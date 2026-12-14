@@ -122,7 +122,7 @@ class Portal(unittest.IsolatedAsyncioTestCase):
         self.assertEqual((await c.get("/api/diary")).json()["entry"], row)
         peer = await self.enter(other, "second@example.invalid")
         self.assertEqual(peer["entry"]["weeks"], {})
-        self.assertEqual((await other.post("/api/delete", json=r.json())).status_code, 409)
+        self.assertEqual((await other.post("/api/delete", json={"rev":r.json()["rev"]})).status_code, 409)
         with self.study.transaction() as db:
             data = db.execute("SELECT pid,data FROM health.diaries").fetchall()
             self.assertTrue(all(b"weeks" not in d["data"] for d in data))
@@ -169,6 +169,96 @@ class Portal(unittest.IsolatedAsyncioTestCase):
         returned = (await self.c.get("/api/diary")).json()["report"]
         self.assertEqual(returned, result)
         self.assertNotIn("pid", json.dumps(returned))
+
+    async def test_only_requesting_browser_can_confirm(self):
+        guest = self.client()
+        request = await self.link(self.c)
+        self.assertEqual((await guest.post("/api/confirm",json=request)).status_code,401)
+        await self.link(guest, "guest@example.invalid")
+        self.assertEqual((await guest.post("/api/confirm",json=request)).status_code,401)
+        renewed = await self.link(self.c)
+        self.assertEqual((await self.c.post("/api/confirm",json=request)).status_code,401)
+        self.assertEqual((await self.c.post("/api/confirm",json=renewed)).status_code,200)
+        self.assertEqual((await guest.get("/api/diary")).status_code,401)
+        self.assertEqual((await self.c.post("/api/confirm",json=renewed)).status_code,401)
+
+    async def test_idle_and_absolute_session_limits(self):
+        first = await self.enter(self.c)
+        self.assertEqual(first["ttl"],600)
+        self.clock += 600
+        self.assertEqual((await self.c.get("/api/diary")).status_code,401)
+        await self.enter(self.c)
+        for step in (500,500,500,299):
+            self.clock += step
+            response=await self.c.get("/api/diary")
+            self.assertEqual(response.status_code,200)
+        self.assertEqual(response.json()["ttl"],1)
+        self.clock += 1
+        self.assertEqual((await self.c.get("/api/diary")).status_code,401)
+
+    async def test_notice_change_requires_renewed_consent_and_resets_sharing(self):
+        me = await self.enter(self.c)
+        r = await self.c.post("/api/sharing",json={"share":True,"notice":self.notice,"rev":me["rev"]})
+        self.assertTrue(r.json()["share"])
+        self.study.notice="Revised test notice"
+        self.study.notice_id=digest(self.study.notice)
+        self.assertEqual((await self.c.get("/api/diary")).status_code,401)
+        stale = await self.c.post("/api/link",json={"email":MAIL,"notice":self.notice})
+        self.assertEqual(stale.status_code,409)
+        self.notice=self.study.notice_id
+        revised = await self.enter(self.c)
+        self.assertFalse(revised["share"])
+        self.assertNotEqual(revised["rev"],r.json()["rev"])
+
+    async def test_failed_delivery_invalidates_link(self):
+        def failed_mail(to,url):
+            self.out.append((to,url.split("#access=")[1]))
+            raise RuntimeError("Artificial delivery failure")
+        self.study.mail=failed_mail
+        failed=await self.c.post("/api/link",json={"email":MAIL,"notice":self.notice})
+        self.assertEqual(failed.status_code,503)
+        self.assertNotIn(MAIL,failed.text)
+        with self.study.transaction() as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM links").fetchone()[0],0)
+            self.assertEqual(db.execute("SELECT count(*) FROM users").fetchone()[0],0)
+
+    async def test_opt_in_release_withdrawal_and_erasure_through_api(self):
+        # Full route coverage without any real email or external server.
+        active=[]
+        for i in range(32):
+            c=self.client()
+            state=await self.enter(c,f"participant-{i}@example.invalid")
+            result=await c.post("/api/diary",json=paired(i)|{"rev":state["rev"]})
+            self.assertEqual(result.status_code,200)
+            revision=result.json()["rev"]
+            if i<31:
+                result=await c.post("/api/sharing",json={"notice":self.notice,"share":True,"rev":revision})
+                self.assertTrue(result.json()["share"])
+                revision=result.json()["rev"]
+            active.append((c,revision))
+        initial=self.study.preview(END)
+        self.assertEqual(initial["groups"][0]["n"],31)
+        withdrew,rev=active[30]
+        result=await withdrew.post("/api/sharing",json={"notice":self.notice,"share":False,"rev":rev})
+        self.assertFalse(result.json()["share"])
+        with self.assertRaises(ValueError):
+            self.study.freeze(END,initial)
+        current=self.study.preview(END)
+        self.assertEqual(current["groups"][0],{"n":30,"p":[34,33,33]})
+        self.assertIsNone(current["groups"][1])
+        self.assertIsNone(current["priorities"])
+        report=self.study.freeze(END,current)
+        viewer=active[-1][0]
+        page=(await viewer.get("/api/diary")).json()
+        self.assertFalse(page["share"])
+        self.assertEqual(page["report"],report)
+        self.assertEqual(page["entry"],paired(31))
+        leaving,rev=active[0]
+        self.assertEqual((await leaving.post("/api/delete",json={"rev":rev})).status_code,200)
+        self.assertEqual((await leaving.get("/api/diary")).status_code,401)
+        self.assertIsNone(self.study.preview(END)["groups"][0])
+        self.assertEqual((await viewer.get("/api/diary")).json()["report"],report)
+
 
     def test_small_groups_and_missing_pairs(self):
         self.assertIsNone(distribution([10,9,10]))

@@ -60,6 +60,8 @@ footer{font-size:.91rem;color:var(--sub);border-top:1px solid var(--line);paddin
 dialog h2{font-size:1.57rem}.close{padding:6px;width:48px}.boxcheck{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-weight:480}.boxcheck input{margin:2px 0}.block{width:100%;margin-top:6px}.quizOption{width:100%}.brand div{overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600;color:var(--teal);padding:12px 0}
 .long{max-height:494px;overflow:auto;padding-right:5px}.community .sub{font-size:.98rem}.titlebar{margin-bottom:23px}
 [hidden]{display:none!important}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.fact .track{margin-top:7px;height:16px}.fact b{display:inline-block;min-width:68px;text-align:right;font-variant-numeric:tabular-nums;color:var(--deep);font-size:1.1rem}.fact:last-child .track i{background:var(--deep)}.fact .spread{gap:4px}
+.evidence{gap:clamp(20px,4vw,55px);margin:22px 0 24px}.evidence h3{line-height:1.35}.community hr{margin-bottom:0}
 @media(max-width:880px){.hero .land{width:53%}.days{grid-template-columns:repeat(4,1fr)}.day{min-height:79px}.tabs{gap:7px}.tab{flex-direction:column;gap:6px;font-size:.95rem}.cols{grid-template-columns:1fr}.hero h1,.hero p{max-width:63%}.hero{padding:28px 4%;min-height:145px}.hero p{font-size:1rem}.tools{gap:4px}.tools button{padding:8px 10px}.wrap{width:94%}}
 @media(max-width:630px){header .wrap{min-height:66px;gap:8px}.brand{font-size:.92rem;gap:6px;flex:1}.brand div span:first-child{font-size:.84rem}.brand svg{width:32px;height:36px}.tools{gap:4px}.tools button{padding:6px;min-width:43px;min-height:44px}.tools select{font-size:.96rem;padding:8px 24px 8px 6px;background-position:right 4px center;min-height:44px}.compactHide{display:none}.hero{margin:15px 0 12px;border-radius:18px;min-height:112px;padding:18px 16px}.hero h1{max-width:80%;font-size:1.65rem;line-height:1.13}.hero p{max-width:71%;font-size:.94rem;margin-top:6px}.hero .land{width:58%;height:auto;mask-image:linear-gradient(90deg,transparent,black 45%)}.tabs{margin:12px 0;gap:5px}.tab{font-size:.88rem;padding:10px 2px;min-height:67px;overflow-wrap:anywhere;letter-spacing:-.25px}.tab .icon{width:23px;height:23px}.panel{padding:16px;border-radius:18px}.stepText,.period{font-size:.93rem}.period .icon{display:none}.spread.meta{gap:3px}.period select{min-height:44px;padding-left:0;padding-right:27px;background-position:right 2px center}.progress{margin:6px 0 18px;gap:4px}.days{gap:8px}.day{min-height:73px;padding:7px 0;border-radius:13px}.day b{font-size:1.54rem}.day span{font-size:.9rem}.day .icon{width:14px;height:14px;right:2px;top:4px}.question{font-size:1.35rem;margin:12px 0 17px}.footline{margin-top:17px;padding-top:16px}.footline button{padding:10px 12px;min-height:49px}.actions{gap:5px}.saveinfo{margin:14px 0;font-size:.9rem}.saveinfo button{min-height:41px}footer{padding:14px 0}.grow{grid-template-columns:80px 1fr 75px;gap:7px;font-size:.91rem}.grow b{font-size:.96rem}.grow.group{grid-template-columns:1fr 56px;gap:4px}.group .track{grid-row:2;grid-column:1/-1}.group b{grid-column:2;grid-row:1}.item{gap:4px}.item .row{gap:4px}.item button{padding:8px}.item>span{flex:1}.sm,small{font-size:.9rem}dialog{padding:17px}.notice{padding:13px}.cols{gap:15px}}
 @media(max-width:380px){.wrap{width:95%}.hero h1{font-size:1.47rem}.hero p{max-width:76%}.panel{padding:14px}.brand{font-size:.83rem}.brand div span:first-child{font-size:.8rem}.tab{font-size:.82rem}.footline button{font-size:.96rem;padding:10px 9px}.period select{font-size:.88rem}.tools button{min-width:41px}.brand svg{width:25px}}
@@ -94,8 +96,12 @@ dialog h2{font-size:1.57rem}.close{padding:6px;width:48px}.boxcheck{display:flex
 <path fill="url(#mist)" d="M0 0H580V184H0Z"/>
 </svg></section>
 <nav class="tabs" id="tabs"></nav>
-<section id="screen" class="panel" tabindex="-1"></section>
+<section id="screen" class="panel" tabindex="-1"><noscript>
+<h2>Open the diary in a web browser</h2><p>Download this file and open it in a browser with JavaScript enabled.</p>
+<p>Apri il file nel browser con JavaScript attivo.</p><p>Abre el archivo en un navegador con JavaScript activado.</p>
+</noscript></section>
 <div class="saveinfo" id="local"></div>
+<p id="privacyHint" class="sub sm" style="max-width:100%;text-align:center;margin:0 auto 20px"></p>
 </main>
 <footer><div class="wrap spread" id="footer"></div></footer>
 <dialog id="modal" aria-labelledby="modalTitle"></dialog>
@@ -167,6 +173,7 @@ sessionTip|Saved weeks stay in memory in this tab until you reload or close it. 
 sessionShort|This tab only|Solo questa scheda|Solo esta pestaña
 noUpload|Your answers stay on this device.|Le risposte restano su questo dispositivo.|Las respuestas se quedan en este dispositivo.
 keep|Keep on device|Conserva sul dispositivo|Guardar en el dispositivo
+localPrivacy|Your answers stay in this browser. This diary does not enrol you in a study.|Le risposte restano nel browser. Il diario non ti iscrive a uno studio.|Tus respuestas quedan en este navegador. El diario no te inscribe en un estudio.
 personal|Personal diary · No clinical score or medical advice|Diario personale · Nessun punteggio clinico o consiglio medico|Diario personal · Sin puntuación clínica ni consejo médico
 read|Research updates|Novità sulla ricerca|Noticias de investigación
 help|How it works|Come funziona|Cómo funciona
@@ -192,7 +199,34 @@ fewer|Fewer days|Meno giorni|Menos días
 same|Same count|Stesso numero|Igual número
 more|More days|Più giorni|Más días
 comparison|How did other people’s weeks change?|Come sono cambiate le settimane degli altri?|¿Cómo cambiaron las semanas de otras personas?
-sampleOnly|Illustration with made-up data. No patient responses have been collected here.|Esempio con dati inventati. Qui non sono state raccolte risposte di pazienti.|Ejemplo con datos ficticios. Aquí no se han recogido respuestas de pacientes.
+published|Published research|Ricerca pubblicata|Estudios publicados
+reported|What did other people report?|Cosa hanno riferito altre persone?|¿Qué contaron otras personas?
+studyContext|These results come from studies of early Parkinson’s. Your diary counts days and uses different questions. These figures cannot predict your experience.|I risultati provengono da studi sul Parkinson in fase iniziale. Il tuo diario conta i giorni e usa domande diverse. Questi dati non possono prevedere il tuo percorso.|Estos resultados proceden de estudios sobre el párkinson en fase inicial. Tu diario cuenta días y usa preguntas distintas. Las cifras no predicen tu evolución.
+interviews|Researchers interviewed the same 32 people once a year for three years. They asked which symptoms bothered them and how daily life was affected. This was a small group.|I ricercatori hanno intervistato le stesse 32 persone una volta all’anno per tre anni. Hanno chiesto quali sintomi dessero fastidio e come influissero sulla vita quotidiana. Il gruppo era piccolo.|Se entrevistó a las mismas 32 personas una vez al año durante tres años. Se preguntó qué síntomas les molestaban y cómo afectaban a su vida cotidiana. Era un grupo pequeño.
+cohort|The PPMI study counted everyone with at least a slight problem at each visit. Fewer people had data at later visits, so a change in percentage does not tell us how many individuals got worse.|Lo studio PPMI ha contato chi aveva un problema anche lieve a ogni visita. Nelle visite successive ci sono dati per meno persone. La variazione della percentuale non indica quante persone siano peggiorate.|El estudio PPMI contó a quienes tenían al menos una dificultad leve en cada visita. Hay menos datos en las visitas posteriores. El cambio de porcentaje no indica cuántas personas empeoraron.
+startPoint|At the start|All’inizio|Al inicio
+oneYear|After 1 year|Dopo 1 anno|Al año
+twoYears|After 2 years|Dopo 2 anni|A los 2 años
+firstVisit|First interview|Prima intervista|Primera entrevista
+thirdVisit|Third interview|Terza intervista|Tercera entrevista
+report0|People reporting more difficulty communicating|Persone che riferivano maggiori difficoltà di comunicazione|Personas que indicaron más dificultad para comunicarse
+report1|People bothered by difficulty walking|Persone a cui dava fastidio la difficoltà nel camminare|Personas a quienes les molestaba la dificultad para caminar
+report2|People who mentioned tremor as bothersome|Persone che segnalavano il tremore come fastidioso|Personas a quienes les molestaba el temblor
+report3|People who mentioned stiffness as bothersome|Persone che segnalavano la rigidità come fastidiosa|Personas a quienes les molestaba la rigidez
+report4|People with sleep problems|Persone con disturbi del sonno|Personas con problemas de sueño
+report5|People experiencing fatigue|Persone con stanchezza|Personas con fatiga
+report6|People with low mood|Persone con umore basso|Personas con el ánimo bajo
+report7|People who had trouble getting up|Persone con difficoltà ad alzarsi|Personas con dificultad para levantarse
+scope0|Communication covers more than voice volume. One participant described having to search for words.|La comunicazione comprende anche aspetti diversi dal volume della voce. Una persona ha raccontato che faceva fatica a trovare le parole.|La comunicación abarca más que el volumen de la voz. Una persona contó que le costaba encontrar las palabras.
+scope1|The interviews asked about the impact of walking difficulties. They did not count the days affected.|Le interviste riguardavano l’impatto delle difficoltà nel camminare. Non si contavano i giorni.|Las entrevistas trataban sobre el impacto de la dificultad para caminar. No se contaban los días.
+scope2|This figure tells us who mentioned tremor. It cannot tell us how often it interfered with a task.|Questo dato indica chi ha segnalato il tremore. Non dice quante volte abbia ostacolato un’attività.|La cifra indica quién mencionó el temblor. No indica con qué frecuencia dificultó una tarea.
+scope3|The study asked whether stiffness was bothersome. The diary asks how often it slowed you down.|Lo studio chiedeva se la rigidità desse fastidio. Il diario chiede quanto spesso rallentasse i movimenti.|El estudio preguntaba si la rigidez molestaba. El diario pregunta con qué frecuencia ralentizó tus movimientos.
+scope4|This study covered sleep problems more broadly than waking up tired.|Lo studio considerava i disturbi del sonno in generale, oltre al risveglio con stanchezza.|El estudio incluyó otros problemas del sueño además de despertarse con cansancio.
+scope5|The count includes slight fatigue, even when people could carry on with activities.|Il conteggio comprende anche la stanchezza lieve che permette di continuare le attività.|La cifra incluye la fatiga leve, incluso cuando se podían continuar las actividades.
+scope6|A report of low mood alone cannot establish a diagnosis of depression.|Riferire umore basso non basta per diagnosticare la depressione.|Sentir el ánimo bajo por sí solo no permite diagnosticar depresión.
+scope7|Getting up is one everyday task. This figure does not tell us who needed another person’s help.|Alzarsi è una delle attività quotidiane. Il dato non indica chi avesse bisogno dell’aiuto di un’altra persona.|Levantarse es una actividad cotidiana. Esta cifra no indica quién necesitaba ayuda de otra persona.
+readArticle|Read the study|Leggi lo studio|Leer el estudio
+seeMethods|How the figures were calculated|Come sono stati calcolati i dati|Cómo se calcularon las cifras
 paired|People who answered in both weeks|Persone che hanno risposto in entrambe le settimane|Personas que respondieron en ambas semanas
 myPair|Your answers for these weeks|Le tue risposte di queste settimane|Tus respuestas para estas semanas
 change|Week 4 compared with week 1|Quarta settimana rispetto alla prima|Semana 4 frente a la primera
@@ -200,7 +234,7 @@ compareNote|We compare each person’s first and fourth weeks in the same period
 clear|Clear choice|Cancella scelta|Borrar elección
 privacy|Privacy and participation|Privacy e partecipazione|Privacidad y participación
 how|Each check-in covers Monday through Sunday. A day counts once, however often a symptom occurred. Zero means no days. Skip leaves an answer blank.|Ogni scheda va dal lunedì alla domenica. Un giorno conta una volta, anche se il sintomo si è ripetuto. Zero significa nessun giorno. Salta lascia la risposta vuota.|Cada registro cubre de lunes a domingo. Cada día cuenta una vez aunque un síntoma se repita. Cero indica ningún día. Omitir deja la respuesta en blanco.
-priv|The diary asks for no name, email or location. This version does not send answers to a server or GitHub. The community example uses invented numbers. Do not post health information on GitHub.|Il diario non chiede nome, email o posizione. Questa versione non invia risposte a server o a GitHub. La comunità usa dati di esempio inventati. Non pubblicare dati sanitari su GitHub.|El diario no pide nombre, correo ni ubicación. Esta versión no envía respuestas a servidores ni a GitHub. Los datos de la comunidad son ficticios. No publiques información médica en GitHub.
+priv|The diary asks for no name, email or location. This version does not send answers to a server or GitHub. Community shows results from published studies. Do not post health information on GitHub.|Il diario non chiede nome, email o posizione. Questa versione non invia risposte a server o a GitHub. Comunità mostra risultati di studi pubblicati. Non pubblicare dati sanitari su GitHub.|El diario no pide nombre, correo ni ubicación. Esta versión no envía respuestas a servidores ni a GitHub. Comunidad muestra resultados de estudios publicados. No publiques información médica en GitHub.
 about|These original questions are a draft for personal reflection. They have not been clinically validated. Discuss health concerns with a clinician.|Queste domande originali sono una bozza per uso personale, senza validazione clinica. Per dubbi sulla salute rivolgiti al medico.|Estas preguntas originales son un borrador para uso personal sin validación clínica. Consulta con un profesional sanitario si algo te preocupa.
 close|Close|Chiudi|Cerrar
 cancel|Cancel|Annulla|Cancelar
@@ -344,17 +378,44 @@ function trends(){
  <p class="notice space">${t('trendNote')}</p>
  ${demo?op('endDemo','exampleEnd','outline space'):`<div class="spread space"><h3>${t('records')}</h3>${op('addWeek','newweek','outline')}</div><div class="long">${dates.map(w=>`<div class="item spread"><span>${period(w)}</span>${op('open:'+w,'reviewAll','flat')}</div>`).join('')}</div>`}`
 }
-const samples=[[42,34,24],[30,45,25],[39,32,29],[32,42,26],[35,37,28],[40,27,33],[31,48,21],[26,44,30]];
-function community(){
- const stats=SERVICE?study?.groups?.[sym]:{n:200,p:samples[sym]};
- return `<div class="community stack">
- <div class="spread"><h2>${t('comparison')}</h2>${SERVICE?'':`<span class="pill warm">${t('example')}</span>`}</div>
- <div class="notice ${SERVICE?'':'attn'}">${SERVICE?t('groupReal'):t('sampleOnly')}</div>
+// See EVIDENCE.md. Interview shares are reported by the authors.
+// PPMI pairs are [people with a non-zero rating, people assessed at the visit].
+const research=[
+ [97], [59.4,90.6], [97], [71],
+ [[224,422],[228,391],[224,376]],
+ [[212,422],[210,391],[215,376]],
+ [[100,422],[114,391],[116,376]], [16,59]
+];
+function evidence(){
+ const points=research[sym],ppmi=Array.isArray(points[0]);
+ const labels=ppmi?['startPoint','oneYear','twoYears']:points.length===2?['firstVisit','thirdVisit']:['thirdVisit'];
+ const paper=ppmi?'Simuni et al. · 2018':'Mammen et al. · 2026';
+ const url=ppmi?'https://doi.org/10.1136/jnnp-2017-316213':'https://pmc.ncbi.nlm.nih.gov/articles/PMC12823644/';
+ const bars=points.map((v,i)=>{
+  const n=ppmi?100*v[0]/v[1]:v, pct=n.toLocaleString(locale(),{maximumFractionDigits:1});
+  return `<div class="fact"><div class="spread"><span>${t(labels[i])}</span>
+  <span>${ppmi?`<span class="sm sub">${v[0]} / ${v[1]}</span>`:''}<b>${pct}%</b></span></div>
+  <span class="track" aria-hidden="true"><i style="width:${n}%"></i></span></div>`
+ }).join('');
+ return `<div class="spread"><h2>${t('reported')}</h2><span class="pill">${t('published')}</span></div>
+ <div class="cols evidence"><div class="stack">
+ <div class="filters">${symptomSelect()}</div><p>${t(ppmi?'cohort':'interviews')}</p></div>
+ <div class="stack"><h3>${t('report'+sym)}</h3><div class="graph">${bars}</div><p class="sub">${t('scope'+sym)}</p></div></div>
+ <p class="notice">${t('studyContext')}</p>
+ <div class="spread"><span>${paper} · ${ext(url,t('readArticle'))}</span>
+ ${ext(REPO+'/blob/main/patient-observatory/EVIDENCE.md',t('seeMethods'))}</div>`
+}
+function released(){
+ const stats=study?.groups?.[sym];
+ return `<h2>${t('comparison')}</h2><div class="notice">${t('groupReal')}</div>
  <div class="cols"><div class="stack"><div class="filters">${symptomSelect()}</div><p>${t('q'+sym)}</p>
- <p class="sub">${SERVICE&&study?.end?period(shift(study.end,-21))+' / '+period(study.end):t('change')}</p></div>
+ <p class="sub">${study?.end?period(shift(study.end,-21))+' / '+period(study.end):t('change')}</p></div>
  <div class="stack">${stats?`<p>${t('paired')} <b>· ${stats.n}</b></p><div class="graph">${['fewer','same','more'].map((k,i)=>row(t(k),stats.p[i],100,'group')).join('')}</div>`:`<p class="notice">${t('small')}</p>`}</div></div>
- ${SERVICE&&study?.end?personalPair(shift(study.end,-21),study.end):''}
- <p class="sub">${t('compareNote')}</p><hr>
+ ${study?.end?personalPair(shift(study.end,-21),study.end):''}
+ <p class="sub">${t('compareNote')}</p>`
+}
+function community(){
+ return `<div class="community stack">${SERVICE?released():evidence()}<hr>
  <h3>${t('prior')}</h3><p>${t('priorQ')}</p><div class="choices">${idx.map(i=>btn('prior:'+i,icon('s'+i)+t('s'+i)+(diary.priority===i?'<span>'+icon('ok')+'</span>':''),'choice','aria-pressed="'+(i===diary.priority)+'"')).join('')}</div>
  <div class="spread"><p class="sub">${t(SERVICE?'priorReal':'priorNote')}</p>${diary.priority===null?'':op('unvote','clear','flat')}</div>
  ${SERVICE&&study?.priorities?`<h3>${t('votes')} · ${study.priorities.n}</h3><div class="graph">${idx.map(i=>row(t('s'+i),study.priorities.p[i],100,'group')).join('')}</div>`:''}</div>`
@@ -399,6 +460,8 @@ function paint(focus=false){
  $('#tabs').innerHTML=['check','trends','group','quiz'].map(k=>btn('tab:'+k,icon(k)+(k==='check'||k==='quiz'?`<span class="compactHide">${t(k)}</span><span class="shortOnly">${t(k==='check'?'short':'shortQuiz')}</span>`:t(k)),'tab','aria-pressed="'+(tab===k)+'"')).join('');
  $('#screen').innerHTML=SERVICE&&!session?loginView():locked?`<div class="stack"><h2>${t('locked')}</h2><div class="row">${op('unlock','unlock','primary')+op('data','mydata','outline')}</div></div>`:({check:checkIn,trends,group:community,quiz})[tab]();
  $('#local').innerHTML=icon('lock')+'<span>'+t(storeMode())+'</span> · '+(!vaultKey&&!locked&&!SERVICE?op('keep','keep'):op('data','mydata'));
+ $('#privacyHint').hidden=SERVICE;
+ if(!SERVICE)$('#privacyHint').textContent=t('localPrivacy');
  $('#footer').innerHTML=`<span>${t('personal')}</span><div class="links">${op('help','help','flat')+ext(REPO+'/tree/main/updates',t('read'))}</div>`;
  if(focus){let screen=$('#screen');screen.focus({preventScroll:true});if(screen.getBoundingClientRect().top<0)screen.scrollIntoView({block:'start'})}
 }
@@ -565,7 +628,19 @@ document.addEventListener('change',e=>{
  if(k==='lang')lang=Number(v);else if(k==='period')navigateWeek(v);else if(k==='sym')sym=Number(v);else if(k==='span')span=Number(v);else return;
  paint();$('#'+k)?.focus({preventScroll:true})
 });
-if(!SERVICE){navigateWeek(last);paint()}
+if(!SERVICE){
+ navigateWeek(last);
+ function selectRoute(){
+  const route=/^#(en|it|es)(?:\/(diary|community|quiz))?$/.exec(location.hash);
+  if(route){
+   lang=['en','it','es'].indexOf(route[1]);
+   tab=route[2]==='community'?'group':route[2]==='quiz'?'quiz':'check'
+  }
+  paint()
+ }
+ selectRoute();
+ window.addEventListener('hashchange',()=>{if(!busy&&!dialog.open)selectRoute()})
+}
 </script>
 </body>
 </html>

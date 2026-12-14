@@ -15,7 +15,9 @@ Our mission is to make the science of Parkinson’s disease understandable, sear
 
 **[Patient Observatory · Osservatorio dei pazienti · Observatorio de pacientes](../patient-observatory/README.md)**
 
-Use the private weekly diary and research quiz in English, Italian or Spanish. It works offline. Community figures are fictional. Please keep personal health information off GitHub.
+[Open the diary](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/) · [Apri il diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/diary) · [Abrir el diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/diary) · [Read the evidence](../patient-observatory/EVIDENCE.md)
+
+No login is needed. Your answers stay in the browser. The Community tab uses published studies. Please keep personal health information off GitHub.
 
 ## Knowledge map
 

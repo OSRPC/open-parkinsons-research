@@ -17,7 +17,11 @@ We check daily and publish when there is substantive news. AI-assisted drafts aw
 
 ## [Patient Observatory](patient-observatory/README.md)
 
-[Download the weekly diary](https://github.com/OSRPC/open-parkinsons-research/raw/refs/heads/main/patient-observatory/index.html) and open the file in your browser. Track eight everyday difficulties, print your own trends and try a four-question research quiz. No account is needed. Answers stay on your device. Group comparisons use fictional examples. Please keep health information off GitHub.
+**[Open the diary](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/) · [Apri il diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/diary) · [Abrir el diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/diary)**
+
+Track eight everyday difficulties, view changes week by week and print your own charts. No sign-in or download is needed. Answers stay in your browser. Choose **Keep on device** for encrypted saving. This diary does not enrol you in a study.
+
+[What other people reported](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/community) · [Research quiz](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/quiz) · [Study sources](patient-observatory/EVIDENCE.md) · [Offline copy and instructions](patient-observatory/README.md)
 
 ## Start here
 
@@ -75,7 +79,9 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
-[Osservatorio dei pazienti](patient-observatory/README.md#italiano) · Diario settimanale privato senza registrazione, grafici e quiz. I dati di gruppo sono inventati.
+**[Apri il diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/diary) · [Comunità](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/community) · [Quiz di ricerca](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/quiz)**
+
+Il diario è gratuito e senza registrazione. Le risposte restano nel browser. La sezione Comunità presenta [risultati di studi pubblicati](patient-observatory/EVIDENCE.md#italiano).
 
 **Open Parkinson’s Research è uno spazio aperto per comprendere la ricerca sul Parkinson e contribuire, una domanda alla volta.** L’obiettivo a lungo termine è aiutare il progresso verso terapie migliori e una cura, rendendo le evidenze più facili da trovare, verificare e riutilizzare.
 
@@ -85,7 +91,9 @@ Le schede attendono una revisione indipendente. Prima di citare i dati controlla
 
 ## En español
 
-[Observatorio de pacientes](patient-observatory/README.md#español) · Diario semanal privado sin registro, gráficos y cuestionario. Las cifras de grupo son ficticias.
+**[Abrir el diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/diary) · [Comunidad](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/community) · [Cuestionario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/quiz)**
+
+El diario es gratuito y no requiere registro. Las respuestas quedan en el navegador. La sección Comunidad muestra [resultados de estudios publicados](patient-observatory/EVIDENCE.md#español).
 
 **Open Parkinson’s Research es un espacio abierto y colaborativo para comprender la investigación sobre el Parkinson y contribuir a ella.** Nuestro objetivo a largo plazo es favorecer mejores tratamientos y avanzar hacia una cura, facilitando la búsqueda, comprobación y reutilización de las evidencias. La [wiki de investigación](wiki/Home.md) contiene explicaciones en inglés, italiano y español; el inglés es la versión principal. Las fichas esperan una revisión independiente. Consulta la [bibliografía de 127 publicaciones](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) y los [avisos editoriales](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), en particular para exenatida y PADOVA. Se aceptan contribuciones escritas, preguntas, traducciones y comprobaciones de fuentes. No publique datos sanitarios personales ni utilice las fichas como recomendaciones de tratamiento.
 

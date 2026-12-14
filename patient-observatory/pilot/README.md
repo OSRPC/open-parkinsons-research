@@ -2,6 +2,8 @@
 
 **Development only. Enrolment is closed.** Use synthetic records and a simulated inbox. The [local diary](../README.md) works without this software. This directory is not a live study, a place to submit responses or a registration page.
 
+[Read the review record and try the patient usability tasks](REVIEW.md)
+
 ## Test without collecting information
 
 From this directory, in an isolated Python 3.12 environment, run the following commands.
@@ -16,7 +18,7 @@ The Python suite uses temporary private storage, an in-process HTTP client and f
 
 ## What joining would mean
 
-- A person reads the operator's participant notice and requests an email link. The link expires after ten minutes. Opening it alone does not create an account. Joining requires confirmation and a separate consent check. The version of the notice is recorded.
+- A person reads the operator's participant notice and requests an email link. The one-use link expires after ten minutes. It also requires the browser cookie that was set when requesting the link. Use the newest link in the requesting browser. Opening it alone does not create an account. Joining requires confirmation and a separate consent check. The version of the notice is recorded.
 - The service uses a keyed lookup derived from the email and a random account identifier. It has no name, nationality, country, postal address or location fields. The app handles the email during delivery. The mail provider sees it. The two databases share a join key and one service can access both. This design is **pseudonymous**. An email address can identify someone.
 - The account holds up to 520 Sunday-ending weeks of eight optional counts and one current research priority. Zero is a response. A missing answer is excluded. Quiz answers stay in the browser.
 - Group sharing starts off. Joining a group report requires a separate affirmative choice in **My data**. With permission, previously recorded weeks and future weeks may contribute. A participant can stop sharing, export a CSV, delete a week, sign out or delete the account. Deletion removes the active account, diary, current sessions, sign-in links and throttling records. Existing releases, copies already downloaded and provider backups require separate consideration.
@@ -50,6 +52,6 @@ The proposed rules suppress an entire table below 30 contributors or if **any** 
 | `OPR_NOTICE` | Path to the participant notice as a UTF-8 plain text file |
 | `OPR_SMTP_HOST`, `OPR_SMTP_USER`, `OPR_SMTP_PASSWORD`, `OPR_SENDER` | Reviewed mail provider and sender credentials |
 
-The service keeps separate SQLite files for access and encrypted diary payloads. It uses separate keys derived from one master secret. Group releases and operational metadata are stored in the clear inside the private directory. The client receives a secure HTTP-only cookie with a 30-minute lifetime. An idle timer attempts to sign out after ten minutes. The operator can read the records with the service key. This is not end-to-end encryption.
+The service keeps separate SQLite files for access and encrypted diary payloads. It uses separate keys derived from one master secret. Group releases and operational metadata are stored in the clear inside the private directory. The server enforces an absolute 30-minute session limit and a ten-minute limit since the last authenticated diary or sharing request. Session and request cookies are secure and HTTP-only. The portal clears the visible diary on expiry. Reloading the portal prompts for a new link. It will not automatically show a diary on a shared device. The operator can read the records with the service key. This is not end-to-end encryption.
 
 Further reading includes the [EDPB health and research overview](https://www.edpb.europa.eu/topics/specific-domains/health-and-research_en) and [OWASP guidance for one-time email links](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html).

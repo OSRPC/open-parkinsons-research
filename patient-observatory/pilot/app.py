@@ -28,6 +28,8 @@ from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictInt, field_
 
 ROOT = Path(__file__).resolve().parent
 COOKIE = "__Host-opr"
+REQUEST_COOKIE = "__Host-opr-request"
+IDLE_SECONDS = 600
 LINK_SECONDS = 600
 SESSION_SECONDS = 1800
 START = dt.date(2026, 1, 4)  # A Sunday. Reporting cycles do not overlap.
@@ -151,10 +153,14 @@ class Study:
             CREATE TABLE IF NOT EXISTS users(tag TEXT PRIMARY KEY, pid TEXT UNIQUE, notice TEXT, accepted INTEGER);
             CREATE TABLE IF NOT EXISTS links(id TEXT PRIMARY KEY, tag TEXT, expires INTEGER);
             CREATE TABLE IF NOT EXISTS limits(tag TEXT, sent INTEGER);
-            CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY, pid TEXT, expires INTEGER);
+            CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY, pid TEXT, expires INTEGER, idle_until INTEGER);
             CREATE TABLE IF NOT EXISTS health.diaries(pid TEXT PRIMARY KEY, rev TEXT, data BLOB, sharing INTEGER, changed INTEGER);
             CREATE TABLE IF NOT EXISTS health.reports(ending TEXT PRIMARY KEY, body TEXT);
             """)
+            columns = {row[1] for row in db.execute("PRAGMA table_info(sessions)")}
+            if "idle_until" not in columns:
+                # Existing sessions have no trustworthy idle timestamp. Expire them.
+                db.execute("ALTER TABLE sessions ADD COLUMN idle_until INTEGER NOT NULL DEFAULT 0")
 
     @contextmanager
     def transaction(self, initial=False):
@@ -169,6 +175,7 @@ class Study:
                 db.commit()
                 return
             for table, clause, cutoff in [("sessions", "expires", self.now()),
+                                          ("sessions", "idle_until", self.now()),
                                           ("links", "expires", self.now()),
                                           ("limits", "sent", self.now() - 3600)]:
                 db.execute(f"DELETE FROM {table} WHERE {clause} <= ?", (int(cutoff),))
@@ -258,7 +265,8 @@ def application(study: Study):
         if req.notice != study.notice_id:
             raise HTTPException(409)
         tag = hmac.digest(study.pepper, req.email.encode(), "sha256").hex()
-        token = random_id()
+        token, challenge = random_id(), random_id()
+        link_id = digest(token + ":" + challenge)
         now = int(study.now())
         with study.transaction() as db:
             if db.execute("SELECT count(*) FROM limits WHERE tag=?", (tag,)).fetchone()[0] >= 4:
@@ -266,23 +274,29 @@ def application(study: Study):
             if db.execute("SELECT count(*) FROM limits").fetchone()[0] >= 200:
                 raise HTTPException(429)
             db.execute("INSERT INTO limits VALUES (?,?)", (tag, now))
-            db.execute("INSERT INTO links VALUES (?,?,?)", (digest(token), tag, now+LINK_SECONDS))
+            db.execute("INSERT INTO links VALUES (?,?,?)", (link_id, tag, now+LINK_SECONDS))
         try:
             study.mail(req.email, study.origin+"/#access="+token)
         except Exception:
             with study.transaction() as db:
-                db.execute("DELETE FROM links WHERE id=?", (digest(token),))
+                db.execute("DELETE FROM links WHERE id=?", (link_id,))
             raise HTTPException(503) from None
-        return {"ok": True}
+        response = JSONResponse({"ok":True})
+        response.set_cookie(REQUEST_COOKIE, challenge, max_age=LINK_SECONDS,
+                            httponly=True, secure=True, samesite="strict", path="/")
+        return response
 
     @api.post("/api/confirm")
-    def confirm(req: Confirm):
+    def confirm(req: Confirm, request: Request):
         if not req.consent or req.notice != study.notice_id:
             raise HTTPException(403)
+        challenge = request.cookies.get(REQUEST_COOKIE, "")
+        if not re.fullmatch(r"[A-Za-z0-9_-]{43}", challenge):
+            raise HTTPException(401)
         sid = random_id()
         now = int(study.now())
         with study.transaction() as db:
-            rec = db.execute("SELECT tag FROM links WHERE id=?", (digest(req.token),)).fetchone()
+            rec = db.execute("SELECT tag FROM links WHERE id=?", (digest(req.token + ":" + challenge),)).fetchone()
             if rec is None:
                 raise HTTPException(401)
             tag = rec["tag"]
@@ -300,8 +314,11 @@ def application(study: Study):
                 db.execute("INSERT INTO health.diaries VALUES (?,?,?,?,?)",
                            (pid, random_id(), study.encode(pid, {"weeks": {}, "priority": None}), 0, now))
             db.execute("DELETE FROM sessions WHERE pid=?", (pid,))
-            db.execute("INSERT INTO sessions VALUES (?,?,?)", (digest(sid), pid, now+SESSION_SECONDS))
+            db.execute("DELETE FROM sessions WHERE id=?", (digest(request.cookies.get(COOKIE, "")),))
+            db.execute("INSERT INTO sessions(id,pid,expires,idle_until) VALUES (?,?,?,?)",
+                       (digest(sid), pid, now+SESSION_SECONDS, now+IDLE_SECONDS))
         response = JSONResponse({"ok": True})
+        response.delete_cookie(REQUEST_COOKIE, path="/", secure=True, httponly=True, samesite="strict")
         response.set_cookie(COOKIE, sid, max_age=SESSION_SECONDS, httponly=True, secure=True,
                             samesite="strict", path="/")
         return response
@@ -309,21 +326,26 @@ def application(study: Study):
 
     def lookup(db, request, rev=None):
         token = request.cookies.get(COOKIE, "")
-        row = db.execute("""SELECT d.*,u.tag FROM sessions s JOIN users u ON u.pid=s.pid
+        row = db.execute("""SELECT d.*,u.tag,s.expires FROM sessions s JOIN users u ON u.pid=s.pid
                            JOIN health.diaries d ON d.pid=u.pid WHERE s.id=? AND u.notice=?""",
                          (digest(token), study.notice_id)).fetchone()
         if not row:
             raise HTTPException(401)
         if rev is not None and not hmac.compare_digest(row["rev"], rev):
             raise HTTPException(409)
+        db.execute("UPDATE sessions SET idle_until=? WHERE id=?",
+                   (min(row["expires"],int(study.now())+IDLE_SECONDS),digest(token)))
         return row
+
+    def remaining(row):
+        return max(0, min(IDLE_SECONDS, row["expires"] - int(study.now())))
 
     @api.get("/api/diary")
     def read(request: Request):
         with study.transaction() as db:
             row = lookup(db,request)
             report = db.execute("SELECT body FROM health.reports ORDER BY ending DESC LIMIT 1").fetchone()
-            return {"entry":study.decode(row), "rev":row["rev"], "share":bool(row["sharing"]),
+            return {"ttl":remaining(row), "entry":study.decode(row), "rev":row["rev"], "share":bool(row["sharing"]),
                     "report":json.loads(report["body"]) if report else None}
 
     @api.post("/api/diary")
@@ -333,7 +355,7 @@ def application(study: Study):
             rev = random_id()
             blob = study.encode(row["pid"],data.model_dump(exclude={"rev"}))
             db.execute("UPDATE health.diaries SET rev=?,data=? WHERE pid=?", (rev,blob,row["pid"]))
-            return {"rev":rev}
+            return {"rev":rev,"ttl":remaining(row)}
 
     @api.post("/api/sharing")
     def share(request: Request, data: Sharing):
@@ -344,11 +366,12 @@ def application(study: Study):
             rev = random_id()
             db.execute("UPDATE health.diaries SET rev=?,sharing=?,changed=? WHERE pid=?",
                        (rev, int(data.share), int(study.now()), row["pid"]))
-            return {"rev":rev,"share":data.share}
+            return {"rev":rev,"share":data.share,"ttl":remaining(row)}
 
     def forget_cookie():
         response = JSONResponse({"ok":True})
-        response.delete_cookie(COOKIE,path="/",secure=True,httponly=True,samesite="strict")
+        for name in (COOKIE, REQUEST_COOKIE):
+            response.delete_cookie(name,path="/",secure=True,httponly=True,samesite="strict")
         return response
 
     @api.post("/api/logout")
@@ -378,7 +401,7 @@ def configured():
     def send(to, url):
         msg = EmailMessage()
         msg["From"], msg["To"], msg["Subject"] = settings["SENDER"], to, "Your private sign-in link"
-        msg.set_content("Open this link only if you requested it. It expires in 10 minutes.\n\n"+url+
+        msg.set_content("Open this link in the same browser where you requested it. It expires in 10 minutes.\n\n"+url+
                         "\n\nIf this wasn't you, ignore this message. Never forward the link.")
         with smtplib.SMTP_SSL(settings["SMTP_HOST"],465,context=ssl.create_default_context(),timeout=12) as smtp:
             smtp.login(settings["SMTP_USER"],settings["SMTP_PASSWORD"])

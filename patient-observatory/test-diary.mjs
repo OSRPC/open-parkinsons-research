@@ -8,7 +8,7 @@ const page = read('index.html');
 const script = page.split('<script>')[1].split('</script>')[0];
 const AsyncFunction = Object.getPrototypeOf(async function(){}).constructor;
 
-function execute(source, checks) {
+function execute(source, checks, hash='#access='+'a'.repeat(43)) {
  const nodes=new Map(), records=new Map();
  const document={
   documentElement:{style:{}},
@@ -25,7 +25,7 @@ function execute(source, checks) {
  const storage={getItem:k=>records.get(k)??null,setItem:(k,v)=>records.set(k,v),removeItem:k=>records.delete(k)};
  const run=new AsyncFunction('document','window','localStorage','assert','location','history','fetch',
                              source+'\n'+checks);
- return run(document,window,storage,assert,{hash:'#access='+'a'.repeat(43)},{replaceState(){}},
+ return run(document,window,storage,assert,{hash},{replaceState(){}},
             async()=>{throw Error('Unexpected network request')})
 }
 
@@ -39,7 +39,15 @@ test('Offline version has no sign-in, server connection or external scripts',asy
   for(lang=0;lang<3;lang++){
    step=0;paint();
    for(step=0;step<8;step++)assert.ok(checkIn().includes(t('q'+step)));
-   assert.ok(community().includes(t('sampleOnly')));
+   for(sym=0;sym<8;sym++){
+    const screen=community();
+    assert.ok(screen.includes(t('published')));
+    assert.ok(screen.includes(t('report'+sym)));
+    assert.ok(screen.includes(t('scope'+sym)));
+    assert.ok(!screen.includes('undefined'));
+    assert.ok(!screen.includes(t('example')));
+   }
+   sym=0;
    for(qi=0;qi<4;qi++){chosen[qi]=correct[qi];assert.ok(quiz().includes(t('good')))}
    assert.ok(quiz().includes('4 / 4'));
    assert.ok(trends().includes(t('emptyTitle')));
@@ -95,12 +103,80 @@ test('Separate portal client compiles, keeps reports out of the login view and h
    session=true;study=null;paint();studyBox();
    assert.ok(dialog.innerHTML.includes(t('notSharing')));
    assert.ok(community().includes(t('small')));
-   assert.ok(!community().includes(t('sampleOnly')));
+   assert.ok(!community().includes(t('published')));
    study={end:last,groups:[{n:40,p:[25,50,25]}],priorities:null};
    assert.ok(community().includes('50%'));
    signOff();assert.ok(loginView().includes(t('signin')));
    assert.equal(study,null);
   }
+ `)
+});
+
+
+test('Published findings use the correct follow-up denominators and the source in each language',async()=>{
+ await execute(script,`
+  const none=[[198,163,152],[210,181,161],[322,277,260]],sizes=[422,391,376];
+  for(lang=0;lang<3;lang++){
+   for(sym=4;sym<=6;sym++){
+    const view=evidence();
+    assert.ok(view.includes('10.1136/jnnp-2017-316213'));
+    for(let j=0;j<3;j++){
+     const total=sizes[j],n=total-none[sym-4][j];
+     assert.deepEqual(research[sym][j],[n,total]);
+     assert.ok(view.includes(n+' / '+total));
+     assert.ok(view.includes((100*n/total).toLocaleString(locale(),{maximumFractionDigits:1})+'%'))
+    }
+   }
+   for(const [i,series] of [[0,[97]],[1,[59.4,90.6]],[2,[97]],[3,[71]],[7,[16,59]]]){
+    sym=i;assert.deepEqual(research[i],series);
+    assert.ok(evidence().includes('PMC12823644'));
+    assert.equal(evidence().includes(t('firstVisit')),series.length===2)
+   }
+  }
+ `)
+});
+
+test('Direct links select a language and page without importing or exposing any answers',async()=>{
+ for(const [hash,language,view] of [['#en/diary',0,'check'],['#it/community',1,'group'],
+   ['#es/quiz',2,'quiz'],['#es',2,'check'],['#it/community?email=example',0,'check']]){
+  await execute(script,`assert.equal(lang,${language});assert.equal(tab,'${view}');assert.ok(isEmpty())`,hash)
+ }
+});
+
+test('Portal client shows the notice, saves only confirmed edits, and clears the diary on expiry',async()=>{
+ const server=script.replace('const SERVICE = false;', 'const SERVICE = true;')+
+     '\nconst NOTICE="test";\n'+read('pilot/study.js');
+ await execute(server,`
+  const calls=[];
+  fetch=async (url,options)=>{
+   const data=options.body?JSON.parse(options.body):null;
+   calls.push([url,data]);
+   assert.equal(options.credentials,'same-origin');
+   if(data)assert.equal(options.headers['X-OPR'],'1');
+   const body={
+    '/api/confirm':{ok:true},
+    '/api/diary':data?{rev:'second',ttl:600}:{rev:'first',entry:empty(),ttl:600,share:false,report:null},
+    '/api/sharing':{rev:'third',share:true,ttl:600}
+   }[url];
+   return {ok:true,status:200,json:async()=>body}
+  };
+  assert.equal(calls.length,0);
+  $('#ack').checked=true;
+  await studyForm('confirmLink');
+  assert.equal(calls[0][1].consent,true);
+  assert.equal(calls[0][1].notice,'test');
+  assert.ok(session);assert.equal(sharing,false);
+  await go('pick:0');
+  assert.equal(calls.length,2);
+  await go('review');await go('save');
+  assert.equal(calls[2][1].weeks[last][0],0);
+  assert.equal(calls[2][1].rev,'first');
+  await setSharing(true);
+  assert.equal(calls[3][1].rev,'second');
+  assert.ok(sharing);assert.equal(rev,'third');
+  expire();assert.equal(rev,'');assert.equal(session,false);
+  assert.equal(weeks().length,0);assert.equal(sharing,false);
+  assert.ok($('#screen').innerHTML.includes(t('signin')));
  `)
 });
 
