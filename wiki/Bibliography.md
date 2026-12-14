@@ -4,6 +4,8 @@
 
 ## English
 
+[Browse 127 publications by topic or export the citations from PubMed](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [Search the CSV](../evidence/bibliography.csv) · [Check corrections and editorial notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections)
+
 This is a **seed bibliography plus live search gateways**, not a claim that every Parkinson publication has been collected or reviewed. Search results change as databases are indexed. To develop a genuinely global resource, include positive, negative, inconclusive, observational, preclinical, rehabilitation and qualitative research; preserve the distinction between them.
 
 ### Live literature searches
@@ -40,7 +42,7 @@ Register a trial once in the canonical index; maintain cross-registry identifier
 | 2019 | Verschuur et al. [PMID 30673543](https://pubmed.ncbi.nlm.nih.gov/30673543/) | RCT; delayed-start levodopa |
 | 2019 | Nalls et al. [PMID 31701892](https://pubmed.ncbi.nlm.nih.gov/31701892/) | GWAS meta-analysis; genetic risk |
 | 2020 | Mullin et al. [PMID 31930374](https://pubmed.ncbi.nlm.nih.gov/31930374/) | Nonrandomized trial; ambroxol |
-| 2022 | Osborne et al. [PMID 34963139](https://pubmed.ncbi.nlm.nih.gov/34963139/) | Physical therapy guideline |
+| 2022 | Osborne et al. [PMID 34963139](https://pubmed.ncbi.nlm.nih.gov/34963139/) | Physical therapy guideline · [correction](https://pubmed.ncbi.nlm.nih.gov/36029042/) |
 | 2022 | Lang et al. [PMID 35921450](https://pubmed.ncbi.nlm.nih.gov/35921450/) | RCT; cinpanemab |
 | 2022 | Pagano et al. [PMID 35921451](https://pubmed.ncbi.nlm.nih.gov/35921451/) | RCT; prasinezumab |
 | 2022 | Devos et al. [PMID 36449420](https://pubmed.ncbi.nlm.nih.gov/36449420/) | RCT; deferiprone |
@@ -48,11 +50,11 @@ Register a trial once in the canonical index; maintain cross-registry identifier
 | 2024 | Ernst et al. [PMID 38588457](https://pubmed.ncbi.nlm.nih.gov/38588457/) | Cochrane network meta-analysis; exercise (updated version) |
 | 2024 | Meissner et al. [PMID 38598572](https://pubmed.ncbi.nlm.nih.gov/38598572/) | RCT; lixisenatide |
 | 2024 | PD COMM [DOI 10.1136/bmj-2023-078341](https://doi.org/10.1136/bmj-2023-078341) | RCT; voice therapy |
-| 2025 | Vijiaratnam et al. [PMID 39919773](https://pubmed.ncbi.nlm.nih.gov/39919773/) | Phase 3 RCT; exenatide |
+| 2025 | Vijiaratnam et al. [PMID 39919773](https://pubmed.ncbi.nlm.nih.gov/39919773/) | Phase 3 exenatide trial · **[expression of concern](https://pubmed.ncbi.nlm.nih.gov/42330995/)** · interpretation on hold |
 | 2025 | Silveira et al. [PMID 40587145](https://pubmed.ncbi.nlm.nih.gov/40587145/) | Phase 2 RCT; ambroxol, dementia |
 | 2025 | Tabar et al. [DOI 10.1038/s41586-025-08845-y](https://doi.org/10.1038/s41586-025-08845-y) | Phase 1; hES cell-derived dopaminergic neurons |
 | 2025 | Sawamoto et al. [DOI 10.1038/s41586-025-08700-0](https://doi.org/10.1038/s41586-025-08700-0) | Phase 1/2; iPSC-derived dopaminergic cells |
-| 2026 | Nikolcheva et al. [PMID 42208564](https://pubmed.ncbi.nlm.nih.gov/42208564/) | Phase 2b RCT; PADOVA |
+| 2026 | Nikolcheva et al. [PMID 42208564](https://pubmed.ncbi.nlm.nih.gov/42208564/) | Phase 2b PADOVA trial · [correction](https://pubmed.ncbi.nlm.nih.gov/42392102/) · recheck before use |
 | 2026 | Paul et al. [DOI 10.1038/s41591-026-04525-0](https://doi.org/10.1038/s41591-026-04525-0) | Phase 1/2; STEM-PD |
 | 2026 | Buff et al. [PMID 42187233](https://pubmed.ncbi.nlm.nih.gov/42187233/) | Review; drug trial pipeline 2015–2024 |
 | 2026 | [PMID 41543973](https://pubmed.ncbi.nlm.nih.gov/41543973/) | Cross-sectional registry analysis; therapeutic research |
@@ -71,11 +73,15 @@ For every reproducible import record database, exact query, search date/time, co
 
 ## Italiano
 
+[Consulta le 127 pubblicazioni](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography). Prima di utilizzare i dati leggi la [segnalazione di cautela su exenatide](https://pubmed.ncbi.nlm.nih.gov/42330995/) e la [correzione relativa a PADOVA](https://pubmed.ncbi.nlm.nih.gov/42392102/).
+
 Questa è una bibliografia iniziale con ricerche dinamiche, **non un inventario completo o una revisione sistematica conclusa**. I collegamenti nella tabella inglese permettono di consultare gli studi di tutti gli anni, le revisioni, gli studi randomizzati, la riabilitazione, i biomarcatori e le terapie sperimentali. ClinicalTrials.gov, WHO ICTRP e i registri nazionali/europei permettono di individuare sperimentazioni anche senza pubblicazione. Occorre distinguere protocollo, risultato nel registro, articolo e analisi successive.
 
 Per costruire un catalogo globale, registrare la strategia di ricerca, la data, il numero di risultati e i criteri di inclusione; rimuovere duplicati mediante identificatori e verificare correzioni e ritrattazioni. Nessuna esclusione a priori per lingua o risultato negativo. Conservare metadati pubblici e collegamenti alle fonti, senza copiare testi protetti o dati sanitari. La tabella inglese è la bibliografia canonica.
 
 ## Español
+
+[Consulta las 127 publicaciones](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography). Antes de utilizar los datos, lee la [expresión de preocupación sobre la exenatida](https://pubmed.ncbi.nlm.nih.gov/42330995/) y la [corrección de PADOVA](https://pubmed.ncbi.nlm.nih.gov/42392102/).
 
 Esta es una bibliografía inicial con búsquedas dinámicas, **no un inventario completo ni una revisión sistemática terminada**. Los enlaces de la tabla inglesa permiten consultar estudios de todos los años, revisiones, ensayos aleatorizados, rehabilitación, biomarcadores y terapias experimentales. ClinicalTrials.gov, WHO ICTRP y los registros nacionales/europeos permiten localizar ensayos incluso sin publicaciones. Hay que distinguir protocolo, resultados del registro, artículo y análisis posteriores.
 

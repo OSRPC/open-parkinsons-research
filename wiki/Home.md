@@ -5,6 +5,12 @@ Version: 14 December 2026 | Editorial status: draft; independent scientific, com
 
 Our mission is to make the science of Parkinson’s disease understandable, searchable and reusable by everyone, and to help identify unanswered questions that could advance better treatments and, ultimately, a cure. This is a research resource, not a medical service.
 
+**[GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki)** · [127 publications](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 trial summaries](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [CSV](../evidence/bibliography.csv) · [Publication notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections)
+
+**Italiano** · [Dodici studi con sintesi in italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) e [bibliografia](Bibliography.md#italiano).
+
+**Español** · [Bibliografía y búsquedas](Bibliography.md#español) y [fuentes internacionales](https://github.com/OSRPC/open-parkinsons-research/wiki/International-resources).
+
 ## Knowledge map
 
 | Topic (English) | Italiano | Español |
@@ -30,4 +36,4 @@ Treatments and rehabilitation can reduce symptoms and improve everyday functioni
 
 English is the source of truth for editorial changes; Italian and Spanish versions should be updated in the same contribution. All languages have equal access to the underlying sources. No personal health data, treatment recommendations, or copyrighted full articles may be uploaded.
 
-This is a repository-hosted Markdown wiki, compatible with ordinary GitHub review and version history. It is not a claim that the separate GitHub Wiki tab has been updated.
+This multilingual guide is maintained in the repository. The [GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) also contains longer English topic guides and bilingual studies. Its [Markdown sources](../evidence/README.md) and registry crosswalk support review. When correcting overlapping content, update both versions and record the change.

@@ -21,7 +21,7 @@ Rehabilitation is part of Parkinson’s care, not an alternative to neurological
 
 **PD COMM, BMJ 2024:** 388 participants with dysarthria were randomized to LSVT LOUD, usual NHS speech therapy or no speech therapy. At three months, LSVT LOUD produced an average 8-point lower self-reported Voice Handicap Index than no therapy (99% CI −13.3 to −2.6). Vocal strain was among reported adverse events; no serious adverse events were recorded. The result is specific to the interventions and population tested. [DOI](https://doi.org/10.1136/bmj-2023-078341).
 
-**APTA 2022 physical therapy guideline:** evidence-based recommendations support individualized physical therapy, including aerobic and resistance exercise, balance, gait and task-specific training. The appropriate program depends on assessment and risk. [PMID 34963139](https://pubmed.ncbi.nlm.nih.gov/34963139/).
+**APTA 2022 physical therapy guideline:** evidence-based recommendations support individualized physical therapy, including aerobic and resistance exercise, balance, gait and task-specific training. The appropriate program depends on assessment and risk. [PMID 34963139](https://pubmed.ncbi.nlm.nih.gov/34963139/) · [Published correction](https://pubmed.ncbi.nlm.nih.gov/36029042/).
 
 ## Italiano
 

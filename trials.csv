@@ -1,6 +1,6 @@
 trial_id,short_name,registry_url,registry_status,registry_results_tables,registry_checked_on,primary_paper_pmid,primary_paper_url,paper_access,checked_on,review_status,page
 NCT02655315,FAIRPARK-II,https://clinicaltrials.gov/study/NCT02655315,completed,not_posted,2026-12-14,36449420,https://pubmed.ncbi.nlm.nih.gov/36449420/,abstract,2026-12-14,draft,trials/NCT02655315.md
 NCT03439943,LIXIPARK,https://clinicaltrials.gov/study/NCT03439943,completed,not_posted,2026-12-14,38598572,https://pubmed.ncbi.nlm.nih.gov/38598572/,abstract,2026-12-14,draft,trials/NCT03439943.md
-NCT04232969,Exenatide-PD3,https://clinicaltrials.gov/study/NCT04232969,completed,not_verified,2026-12-14,39919773,https://pubmed.ncbi.nlm.nih.gov/39919773/,abstract,2026-12-14,draft,trials/NCT04232969.md
-NCT04777331,PADOVA,https://clinicaltrials.gov/study/NCT04777331,active_not_recruiting,posted,2026-12-14,42208564,https://pubmed.ncbi.nlm.nih.gov/42208564/,abstract,2026-12-14,draft,trials/NCT04777331.md
-NCT02914366,Ambroxol-PDD,https://clinicaltrials.gov/study/NCT02914366,not_verified,not_verified,,40587145,https://pubmed.ncbi.nlm.nih.gov/40587145/,abstract,2026-12-14,draft,trials/NCT02914366.md
+NCT04232969,Exenatide-PD3,https://clinicaltrials.gov/study/NCT04232969,completed,not_posted,2026-12-14,39919773,https://pubmed.ncbi.nlm.nih.gov/39919773/,abstract,2026-12-14,needs_recheck,trials/NCT04232969.md
+NCT04777331,PADOVA,https://clinicaltrials.gov/study/NCT04777331,active_not_recruiting,posted,2026-12-14,42208564,https://pubmed.ncbi.nlm.nih.gov/42208564/,abstract,2026-12-14,needs_recheck,trials/NCT04777331.md
+NCT02914366,Ambroxol-PDD,https://clinicaltrials.gov/study/NCT02914366,unknown_status,not_posted,2026-12-14,40587145,https://pubmed.ncbi.nlm.nih.gov/40587145/,abstract,2026-12-14,draft,trials/NCT02914366.md
