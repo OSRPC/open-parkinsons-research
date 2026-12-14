@@ -25,16 +25,16 @@ In the [MDS-UPDRS](https://pubmed.ncbi.nlm.nih.gov/19025984/), Part I covers non
 | [Parkinson’s disease across the course of illness](https://pubmed.ncbi.nlm.nih.gov/33848468/) | Review | Bastiaan R Bloem · Lancet · 2021 · [DOI](https://doi.org/10.1016/S0140-6736(21)00218-X) |
 | [From mechanisms to diagnosis and management](https://pubmed.ncbi.nlm.nih.gov/28332488/) | Review | Werner Poewe · Nat Rev Dis Primers · 2017 · [DOI](https://doi.org/10.1038/nrdp.2017.13) |
 | [How clinicians identify Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/26474316/) | Clinical criteria | Ronald B Postuma · Mov Disord · 2015 · [DOI](https://doi.org/10.1002/mds.26424) |
-| [When to consider atypical parkinsonian disorders](https://pubmed.ncbi.nlm.nih.gov/39185098/) | Consensus | Michiko K Bruno · Neurol Clin Pract · 2024 · [DOI](https://doi.org/10.1212/CPJ.0000000000200345) |
+| [When to consider atypical parkinsonian disorders](https://pubmed.ncbi.nlm.nih.gov/39185098/) | Consensus | Michiko K Bruno · Neurol Clin Pract · 2024 · [DOI](https://doi.org/10.1212/CPJ.0000000000200345) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11341009/) · Correction linked · [39399569](https://pubmed.ncbi.nlm.nih.gov/39399569/) |
 | [Before a clinical diagnosis, what can risk markers tell us?](https://pubmed.ncbi.nlm.nih.gov/31412427/) | Research criteria | Sebastian Heinzel · Mov Disord · 2019 · [DOI](https://doi.org/10.1002/mds.27802) |
 | [Young-onset disease and quality of life](https://pubmed.ncbi.nlm.nih.gov/31176633/) | Review | Raja Mehanna · Parkinsonism Relat Disord · 2019 · [DOI](https://doi.org/10.1016/j.parkreldis.2019.06.001) |
-| [Sex differences across Parkinson’s research](https://pubmed.ncbi.nlm.nih.gov/31282427/) | Review | Silvia Cerri · J Parkinsons Dis · 2019 · [DOI](https://doi.org/10.3233/JPD-191683) |
+| [Sex differences across Parkinson’s research](https://pubmed.ncbi.nlm.nih.gov/31282427/) | Review | Silvia Cerri · J Parkinsons Dis · 2019 · [DOI](https://doi.org/10.3233/JPD-191683) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6700650/) |
 | [What the four parts of the MDS-UPDRS measure](https://pubmed.ncbi.nlm.nih.gov/19025984/) | Scale validation | Christopher G Goetz · Mov Disord · 2008 · [DOI](https://doi.org/10.1002/mds.22340) |
 | [PDQ-39 and patient-reported quality of life](https://pubmed.ncbi.nlm.nih.gov/7613534/) | Scale validation | V Peto · Qual Life Res · 1995 · [DOI](https://doi.org/10.1007/BF02260863) |
 | [NMSQuest and symptoms people may not mention in clinic](https://pubmed.ncbi.nlm.nih.gov/16547944/) | Questionnaire | Kallol Ray Chaudhuri · Mov Disord · 2006 · [DOI](https://doi.org/10.1002/mds.20844) |
-| [Which questions did people affected by Parkinson’s prioritise in the UK?](https://pubmed.ncbi.nlm.nih.gov/25500772/) | Priority setting | Katherine H O Deane · BMJ Open · 2014 · [DOI](https://doi.org/10.1136/bmjopen-2014-006434) |
+| [Which questions did people affected by Parkinson’s prioritise in the UK?](https://pubmed.ncbi.nlm.nih.gov/25500772/) | Priority setting | Katherine H O Deane · BMJ Open · 2014 · [DOI](https://doi.org/10.1136/bmjopen-2014-006434) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281559/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Global burden and access](https://github.com/OSRPC/open-parkinsons-research/wiki/Global-burden-and-access)
 
@@ -71,18 +71,18 @@ The [Latin American meta-analysis](https://pubmed.ncbi.nlm.nih.gov/38069493/) fo
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
 | [Global estimates for 1990–2021](https://pubmed.ncbi.nlm.nih.gov/41435482/) | Burden model | Rong Yang · J Neurol Sci · 2026 · [DOI](https://doi.org/10.1016/j.jns.2025.125703) |
-| [Global estimates for 1990–2016](https://pubmed.ncbi.nlm.nih.gov/30287051/) | Burden model | GBD 2016 Parkinson's Disease Collaborators · Lancet Neurol · 2018 · [DOI](https://doi.org/10.1016/S1474-4422(18)30295-3) · Correction linked · [34800419](https://pubmed.ncbi.nlm.nih.gov/34800419/) |
-| [What population ageing could mean for prevalence in 2050](https://pubmed.ncbi.nlm.nih.gov/40044233/) | Projection | Dongning Su · BMJ · 2025 · [DOI](https://doi.org/10.1136/bmj-2024-080952) |
+| [Global estimates for 1990–2016](https://pubmed.ncbi.nlm.nih.gov/30287051/) | Burden model | GBD 2016 Parkinson's Disease Collaborators · Lancet Neurol · 2018 · [DOI](https://doi.org/10.1016/S1474-4422(18)30295-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6191528/) · Correction linked · [34800419](https://pubmed.ncbi.nlm.nih.gov/34800419/) |
+| [What population ageing could mean for prevalence in 2050](https://pubmed.ncbi.nlm.nih.gov/40044233/) | Projection | Dongning Su · BMJ · 2025 · [DOI](https://doi.org/10.1136/bmj-2024-080952) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11881235/) |
 | [Case finding in rural Tanzania](https://pubmed.ncbi.nlm.nih.gov/18581482/) | Population study | Catherine Dotchin · Mov Disord · 2008 · [DOI](https://doi.org/10.1002/mds.21898) |
 | [Access to therapies and services across African countries](https://pubmed.ncbi.nlm.nih.gov/34080713/) | Survey | Eman Hamid · Mov Disord · 2021 · [DOI](https://doi.org/10.1002/mds.28669) |
-| [Incidence and prevalence in Latin America](https://pubmed.ncbi.nlm.nih.gov/38069493/) | Meta-analysis | Dani J Kim · Mov Disord · 2024 · [DOI](https://doi.org/10.1002/mds.29682) |
+| [Incidence and prevalence in Latin America](https://pubmed.ncbi.nlm.nih.gov/38069493/) | Meta-analysis | Dani J Kim · Mov Disord · 2024 · [DOI](https://doi.org/10.1002/mds.29682) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10872644/) |
 | [Prevalence in China](https://pubmed.ncbi.nlm.nih.gov/34390510/) | Community study | Shige Qi · Mov Disord · 2021 · [DOI](https://doi.org/10.1002/mds.28762) |
 | [Barriers to movement disorder care in India](https://pubmed.ncbi.nlm.nih.gov/40377651/) | Review | Heli Shah · Curr Opin Neurol · 2025 · [DOI](https://doi.org/10.1097/WCO.0000000000001375) |
 | [Ethnic differences in New Zealand estimates](https://pubmed.ncbi.nlm.nih.gov/30035822/) | Population study | Toni L Pitcher · Mov Disord · 2018 · [DOI](https://doi.org/10.1002/mds.27389) |
-| [Middle East and North Africa, 1990–2019](https://pubmed.ncbi.nlm.nih.gov/36642724/) | Burden model | Saeid Safiri · BMC Public Health · 2023 · [DOI](https://doi.org/10.1186/s12889-023-15018-x) |
-| [Who uses specialist care in US Medicare?](https://pubmed.ncbi.nlm.nih.gov/37429849/) | Health services | Caroline Pearson · NPJ Parkinsons Dis · 2023 · [DOI](https://doi.org/10.1038/s41531-023-00523-y) |
+| [Middle East and North Africa, 1990–2019](https://pubmed.ncbi.nlm.nih.gov/36642724/) | Burden model | Saeid Safiri · BMC Public Health · 2023 · [DOI](https://doi.org/10.1186/s12889-023-15018-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9841703/) |
+| [Who uses specialist care in US Medicare?](https://pubmed.ncbi.nlm.nih.gov/37429849/) | Health services | Caroline Pearson · NPJ Parkinsons Dis · 2023 · [DOI](https://doi.org/10.1038/s41531-023-00523-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10333279/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Genetics and ancestry](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetics-and-ancestry)
 
@@ -115,15 +115,15 @@ The [international survey of testing and counselling](https://pubmed.ncbi.nlm.ni
 | [A change in the alpha-synuclein gene in affected families](https://pubmed.ncbi.nlm.nih.gov/9197268/) | Family genetics | M H Polymeropoulos · Science · 1997 · [DOI](https://doi.org/10.1126/science.276.5321.2045) |
 | [PRKN and juvenile parkinsonism](https://pubmed.ncbi.nlm.nih.gov/9560156/) | Family genetics | T Kitada · Nature · 1998 · [DOI](https://doi.org/10.1038/33416) |
 | [The PARK8 gene and inherited parkinsonism](https://pubmed.ncbi.nlm.nih.gov/15541308/) | Family genetics | Coro Paisán-Ruíz · Neuron · 2004 · [DOI](https://doi.org/10.1016/j.neuron.2004.10.023) |
-| [Glucocerebrosidase variants across multiple centres](https://pubmed.ncbi.nlm.nih.gov/19846850/) | Genetic association | E Sidransky · N Engl J Med · 2009 · [DOI](https://doi.org/10.1056/NEJMoa0901281) |
-| [Combining genome-wide association studies](https://pubmed.ncbi.nlm.nih.gov/31701892/) | Genetic meta-analysis | Mike A Nalls · Lancet Neurol · 2019 · [DOI](https://doi.org/10.1016/S1474-4422(19)30320-5) |
-| [A multi-ancestry search for genetic associations](https://pubmed.ncbi.nlm.nih.gov/38155330/) | Genetic meta-analysis | Jonggeol Jeffrey Kim · Nat Genet · 2024 · [DOI](https://doi.org/10.1038/s41588-023-01584-8) |
-| [African and African-admixed populations](https://pubmed.ncbi.nlm.nih.gov/37633302/) | Genetic association | Mie Rizig · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00283-1) |
+| [Glucocerebrosidase variants across multiple centres](https://pubmed.ncbi.nlm.nih.gov/19846850/) | Genetic association | E Sidransky · N Engl J Med · 2009 · [DOI](https://doi.org/10.1056/NEJMoa0901281) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2856322/) |
+| [Combining genome-wide association studies](https://pubmed.ncbi.nlm.nih.gov/31701892/) | Genetic meta-analysis | Mike A Nalls · Lancet Neurol · 2019 · [DOI](https://doi.org/10.1016/S1474-4422(19)30320-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8422160/) |
+| [A multi-ancestry search for genetic associations](https://pubmed.ncbi.nlm.nih.gov/38155330/) | Genetic meta-analysis | Jonggeol Jeffrey Kim · Nat Genet · 2024 · [DOI](https://doi.org/10.1038/s41588-023-01584-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10786718/) |
+| [African and African-admixed populations](https://pubmed.ncbi.nlm.nih.gov/37633302/) | Genetic association | Mie Rizig · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00283-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10593199/) |
 | [Parkinson’s risk loci in East Asian populations](https://pubmed.ncbi.nlm.nih.gov/28011712/) | Genetic association | Jia Nee Foo · Hum Mol Genet · 2017 · [DOI](https://doi.org/10.1093/hmg/ddw379) |
-| [Genetic architecture in Latino populations](https://pubmed.ncbi.nlm.nih.gov/34227697/) | Genetic association | Douglas P Loesch · Ann Neurol · 2021 · [DOI](https://doi.org/10.1002/ana.26153) |
-| [Access to genetic testing and counselling across countries](https://pubmed.ncbi.nlm.nih.gov/37310233/) | Survey | Rachel Saunders-Pullman · Mov Disord · 2023 · [DOI](https://doi.org/10.1002/mds.29442) |
+| [Genetic architecture in Latino populations](https://pubmed.ncbi.nlm.nih.gov/34227697/) | Genetic association | Douglas P Loesch · Ann Neurol · 2021 · [DOI](https://doi.org/10.1002/ana.26153) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8457043/) |
+| [Access to genetic testing and counselling across countries](https://pubmed.ncbi.nlm.nih.gov/37310233/) | Survey | Rachel Saunders-Pullman · Mov Disord · 2023 · [DOI](https://doi.org/10.1002/mds.29442) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10461455/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Biology and environment](https://github.com/OSRPC/open-parkinsons-research/wiki/Biology-and-environment)
 
@@ -159,16 +159,16 @@ The [UK electronic-record study](https://pubmed.ncbi.nlm.nih.gov/42768726/) emul
 | --- | --- | --- |
 | [Alpha-synuclein in Lewy bodies](https://pubmed.ncbi.nlm.nih.gov/9278044/) | Pathology report | M G Spillantini · Nature · 1997 · [DOI](https://doi.org/10.1038/42166) |
 | [Mitochondrial complex I and Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/2566813/) | Laboratory report | A H Schapira · Lancet · 1989 · [DOI](https://doi.org/10.1016/s0140-6736(89)92366-0) |
-| [LRRK2 and Rab proteins](https://pubmed.ncbi.nlm.nih.gov/26824392/) | Laboratory study | Martin Steger · Elife · 2016 · [DOI](https://doi.org/10.7554/eLife.12813) |
-| [Gut microbes, movement and inflammation in mice](https://pubmed.ncbi.nlm.nih.gov/27912057/) | Mouse model | Timothy R Sampson · Cell · 2016 · [DOI](https://doi.org/10.1016/j.cell.2016.11.018) |
-| [Which dopamine neurons appear most vulnerable?](https://pubmed.ncbi.nlm.nih.gov/35513515/) | Human tissue | Tushar Kamath · Nat Neurosci · 2022 · [DOI](https://doi.org/10.1038/s41593-022-01061-1) |
-| [T-cell recognition of alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/28636593/) | Human immunology | David Sulzer · Nature · 2017 · [DOI](https://doi.org/10.1038/nature22815) |
+| [LRRK2 and Rab proteins](https://pubmed.ncbi.nlm.nih.gov/26824392/) | Laboratory study | Martin Steger · Elife · 2016 · [DOI](https://doi.org/10.7554/eLife.12813) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4769169/) |
+| [Gut microbes, movement and inflammation in mice](https://pubmed.ncbi.nlm.nih.gov/27912057/) | Mouse model | Timothy R Sampson · Cell · 2016 · [DOI](https://doi.org/10.1016/j.cell.2016.11.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5718049/) |
+| [Which dopamine neurons appear most vulnerable?](https://pubmed.ncbi.nlm.nih.gov/35513515/) | Human tissue | Tushar Kamath · Nat Neurosci · 2022 · [DOI](https://doi.org/10.1038/s41593-022-01061-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9076534/) |
+| [T-cell recognition of alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/28636593/) | Human immunology | David Sulzer · Nature · 2017 · [DOI](https://doi.org/10.1038/nature22815) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626019/) · Correction linked · [28905919](https://pubmed.ncbi.nlm.nih.gov/28905919/) |
 | [How strong are environmental associations?](https://pubmed.ncbi.nlm.nih.gov/26739246/) | Umbrella review | Vanesa Bellou · Parkinsonism Relat Disord · 2016 · [DOI](https://doi.org/10.1016/j.parkreldis.2015.12.008) |
-| [Pesticide exposure, rotenone and paraquat](https://pubmed.ncbi.nlm.nih.gov/21269927/) | Case-control study | Caroline M Tanner · Environ Health Perspect · 2011 · [DOI](https://doi.org/10.1289/ehp.1002839) |
-| [Water contamination and later diagnoses at Camp Lejeune](https://pubmed.ncbi.nlm.nih.gov/37184848/) | Cohort | Samuel M Goldman · JAMA Neurol · 2023 · [DOI](https://doi.org/10.1001/jamaneurol.2023.1168) |
+| [Pesticide exposure, rotenone and paraquat](https://pubmed.ncbi.nlm.nih.gov/21269927/) | Case-control study | Caroline M Tanner · Environ Health Perspect · 2011 · [DOI](https://doi.org/10.1289/ehp.1002839) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3114824/) |
+| [Water contamination and later diagnoses at Camp Lejeune](https://pubmed.ncbi.nlm.nih.gov/37184848/) | Cohort | Samuel M Goldman · JAMA Neurol · 2023 · [DOI](https://doi.org/10.1001/jamaneurol.2023.1168) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10186205/) |
 | [UDCA exposure and risk in a UK observational analysis](https://pubmed.ncbi.nlm.nih.gov/42768726/) | Health records | Chengsheng Ju · Mov Disord · 2026 · [DOI](https://doi.org/10.1002/mds.70535) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/9278044/) for M G Spillantini. [Record only](https://pubmed.ncbi.nlm.nih.gov/2566813/) for A H Schapira.
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/9278044/) for M G Spillantini. [Record only](https://pubmed.ncbi.nlm.nih.gov/2566813/) for A H Schapira.
 
 **Next topic** · [Biomarkers and progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-progression)
 
@@ -200,18 +200,18 @@ The [REM sleep behaviour cohort](https://pubmed.ncbi.nlm.nih.gov/30789229/) foll
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Why the PPMI cohort was set up](https://pubmed.ncbi.nlm.nih.gov/21930184/) | Cohort design | Parkinson Progression Marker Initiative · Prog Neurobiol · 2011 · [DOI](https://doi.org/10.1016/j.pneurobio.2011.09.005) |
-| [Alpha-synuclein seed amplification in spinal fluid](https://pubmed.ncbi.nlm.nih.gov/37059509/) | Cross-sectional study | Andrew Siderowf · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00109-6) |
-| [Skin biopsy across different synuclein disorders](https://pubmed.ncbi.nlm.nih.gov/38506839/) | Cross-sectional study | Christopher H Gibbons · JAMA · 2024 · [DOI](https://doi.org/10.1001/jama.2024.0792) |
-| [REM sleep behaviour disorder and later diagnoses](https://pubmed.ncbi.nlm.nih.gov/30789229/) | Cohort | Ronald B Postuma · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz030) |
+| [Why the PPMI cohort was set up](https://pubmed.ncbi.nlm.nih.gov/21930184/) | Cohort design | Parkinson Progression Marker Initiative · Prog Neurobiol · 2011 · [DOI](https://doi.org/10.1016/j.pneurobio.2011.09.005) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9014725/) |
+| [Alpha-synuclein seed amplification in spinal fluid](https://pubmed.ncbi.nlm.nih.gov/37059509/) | Cross-sectional study | Andrew Siderowf · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00109-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10627170/) |
+| [Skin biopsy across different synuclein disorders](https://pubmed.ncbi.nlm.nih.gov/38506839/) | Cross-sectional study | Christopher H Gibbons · JAMA · 2024 · [DOI](https://doi.org/10.1001/jama.2024.0792) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10955354/) |
+| [REM sleep behaviour disorder and later diagnoses](https://pubmed.ncbi.nlm.nih.gov/30789229/) | Cohort | Ronald B Postuma · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz030) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391615/) |
 | [SynNeurGe research criteria](https://pubmed.ncbi.nlm.nih.gov/38267191/) | Proposed framework | Günter U Höglinger · Lancet Neurol · 2024 · [DOI](https://doi.org/10.1016/S1474-4422(23)00404-0) · Correction linked · [38365384](https://pubmed.ncbi.nlm.nih.gov/38365384/) |
 | [A staging system for neuronal alpha-synuclein disease](https://pubmed.ncbi.nlm.nih.gov/38267190/) | Proposed framework | Tanya Simuni · Lancet Neurol · 2024 · [DOI](https://doi.org/10.1016/S1474-4422(23)00405-2) |
 | [The MDS perspective on biological classification](https://pubmed.ncbi.nlm.nih.gov/38093469/) | Society statement | Francisco Cardoso · Mov Disord · 2024 · [DOI](https://doi.org/10.1002/mds.29683) |
 | [Wearable movement data before clinical diagnosis](https://pubmed.ncbi.nlm.nih.gov/37400639/) | Digital cohort | Ann-Kathrin Schalkamp · Nat Med · 2023 · [DOI](https://doi.org/10.1038/s41591-023-02440-2) |
 | [CamPaIGN outcomes after ten years](https://pubmed.ncbi.nlm.nih.gov/23781007/) | Cohort | Caroline H Williams-Gray · J Neurol Neurosurg Psychiatry · 2013 · [DOI](https://doi.org/10.1136/jnnp-2013-305277) |
-| [Prognosis across six European incidence cohorts](https://pubmed.ncbi.nlm.nih.gov/41964342/) | Pooled cohorts | Angus D Macleod · Mov Disord · 2026 · [DOI](https://doi.org/10.1002/mds.70303) |
+| [Prognosis across six European incidence cohorts](https://pubmed.ncbi.nlm.nih.gov/41964342/) | Pooled cohorts | Angus D Macleod · Mov Disord · 2026 · [DOI](https://doi.org/10.1002/mds.70303) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13387983/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/38093469/) for Francisco Cardoso.
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/38093469/) for Francisco Cardoso.
 
 **Next topic** · [Levodopa and motor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Levodopa-and-motor-symptoms)
 
@@ -245,18 +245,18 @@ The [LEAP trial](https://pubmed.ncbi.nlm.nih.gov/30673543/) gave both groups lev
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [AAN guidance on early motor symptoms](https://pubmed.ncbi.nlm.nih.gov/34782410/) | Practice guideline | Tamara Pringsheim · Neurology · 2021 · [DOI](https://doi.org/10.1212/WNL.0000000000012868) |
+| [AAN guidance on early motor symptoms](https://pubmed.ncbi.nlm.nih.gov/34782410/) | Practice guideline | Tamara Pringsheim · Neurology · 2021 · [DOI](https://doi.org/10.1212/WNL.0000000000012868) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8672433/) |
 | [Movement Disorder Society review of motor treatments](https://pubmed.ncbi.nlm.nih.gov/29570866/) | Evidence review | Susan H Fox · Mov Disord · 2018 · [DOI](https://doi.org/10.1002/mds.27372) · Correction linked · [30578695](https://pubmed.ncbi.nlm.nih.gov/30578695/) |
-| [Updated evidence on motor fluctuations](https://pubmed.ncbi.nlm.nih.gov/40055961/) | Evidence review | Rob M A de Bie · Mov Disord · 2025 · [DOI](https://doi.org/10.1002/mds.30162) |
+| [Updated evidence on motor fluctuations](https://pubmed.ncbi.nlm.nih.gov/40055961/) | Evidence review | Rob M A de Bie · Mov Disord · 2025 · [DOI](https://doi.org/10.1002/mds.30162) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12089898/) |
 | [ELLDOPA and the interpretation of symptoms and scans](https://pubmed.ncbi.nlm.nih.gov/15590952/) | Randomised trial | Stanley Fahn · N Engl J Med · 2004 · [DOI](https://doi.org/10.1056/NEJMoa033447) |
 | [LEAP and the timing of levodopa](https://pubmed.ncbi.nlm.nih.gov/30673543/) | Randomised trial | Constant V M Verschuur · N Engl J Med · 2019 · [DOI](https://doi.org/10.1056/NEJMoa1809983) |
 | [LEAP after five years, same original study](https://pubmed.ncbi.nlm.nih.gov/38644623/) | Trial follow-up | Henrieke L Frequin · Mov Disord · 2024 · [DOI](https://doi.org/10.1002/mds.29796) |
 | [PD MED and the choice of initial drug class](https://pubmed.ncbi.nlm.nih.gov/24928805/) | Randomised trial | PD Med Collaborative Group · Lancet · 2014 · [DOI](https://doi.org/10.1016/S0140-6736(14)60683-8) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/24928805/) |
 | [Extended versus immediate release of carbidopa and levodopa](https://pubmed.ncbi.nlm.nih.gov/23485610/) | Randomised trial | Robert A Hauser · Lancet Neurol · 2013 · [DOI](https://doi.org/10.1016/S1474-4422(13)70025-5) |
 | [Opicapone for end-of-dose fluctuations](https://pubmed.ncbi.nlm.nih.gov/26725544/) | Randomised trial | Joaquim J Ferreira · Lancet Neurol · 2016 · [DOI](https://doi.org/10.1016/S1474-4422(15)00336-1) |
-| [EASE LID and involuntary movements during levodopa treatment](https://pubmed.ncbi.nlm.nih.gov/28604926/) | Randomised trial | Rajesh Pahwa · JAMA Neurol · 2017 · [DOI](https://doi.org/10.1001/jamaneurol.2017.0943) |
+| [EASE LID and involuntary movements during levodopa treatment](https://pubmed.ncbi.nlm.nih.gov/28604926/) | Randomised trial | Rajesh Pahwa · JAMA Neurol · 2017 · [DOI](https://doi.org/10.1001/jamaneurol.2017.0943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710325/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Infusions and surgery](https://github.com/OSRPC/open-parkinsons-research/wiki/Infusions-and-surgery)
 
@@ -293,16 +293,16 @@ In the [crossover pilot](https://pubmed.ncbi.nlm.nih.gov/39160351/), four men ea
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
 | [Continuous subcutaneous foslevodopa and foscarbidopa](https://pubmed.ncbi.nlm.nih.gov/36402160/) | Randomised trial | Michael J Soileau · Lancet Neurol · 2022 · [DOI](https://doi.org/10.1016/S1474-4422(22)00400-8) · Correction linked · [36804096](https://pubmed.ncbi.nlm.nih.gov/36804096/) |
-| [Levodopa and carbidopa intestinal gel](https://pubmed.ncbi.nlm.nih.gov/24361112/) | Randomised trial | C Warren Olanow · Lancet Neurol · 2014 · [DOI](https://doi.org/10.1016/S1474-4422(13)70293-X) |
+| [Levodopa and carbidopa intestinal gel](https://pubmed.ncbi.nlm.nih.gov/24361112/) | Randomised trial | C Warren Olanow · Lancet Neurol · 2014 · [DOI](https://doi.org/10.1016/S1474-4422(13)70293-X) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4643396/) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/24361112/) |
 | [TOLEDO and daily off time with apomorphine infusion](https://pubmed.ncbi.nlm.nih.gov/30055903/) | Randomised trial | Regina Katzenschlager · Lancet Neurol · 2018 · [DOI](https://doi.org/10.1016/S1474-4422(18)30239-4) |
 | [Brain stimulation compared with medical management](https://pubmed.ncbi.nlm.nih.gov/16943402/) | Randomised trial | Günther Deuschl · N Engl J Med · 2006 · [DOI](https://doi.org/10.1056/NEJMoa060281) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/16943402/) |
 | [EARLYSTIM and quality of life with early motor complications](https://pubmed.ncbi.nlm.nih.gov/23406026/) | Randomised trial | W M M Schuepbach · N Engl J Med · 2013 · [DOI](https://doi.org/10.1056/NEJMoa1205158) |
 | [Comparing two targets for deep brain stimulation](https://pubmed.ncbi.nlm.nih.gov/20519680/) | Randomised trial | Kenneth A Follett · N Engl J Med · 2010 · [DOI](https://doi.org/10.1056/NEJMoa0907083) |
-| [Personalised adaptive versus continuous stimulation](https://pubmed.ncbi.nlm.nih.gov/39160351/) | Crossover pilot | Carina R Oehrn · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03196-z) |
-| [Longer follow-up with adaptive brain stimulation](https://pubmed.ncbi.nlm.nih.gov/40982287/) | Nonrandomised trial | Helen M Bronte-Stewart · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.2781) |
+| [Personalised adaptive versus continuous stimulation](https://pubmed.ncbi.nlm.nih.gov/39160351/) | Crossover pilot | Carina R Oehrn · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03196-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11826929/) |
+| [Longer follow-up with adaptive brain stimulation](https://pubmed.ncbi.nlm.nih.gov/40982287/) | Nonrandomised trial | Helen M Bronte-Stewart · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.2781) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12455485/) |
 | [Focused ultrasound and a three-month definition of response](https://pubmed.ncbi.nlm.nih.gov/36812432/) | Sham-controlled trial | Vibhor Krishna · N Engl J Med · 2023 · [DOI](https://doi.org/10.1056/NEJMoa2202721) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Exercise and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-falls)
 
@@ -336,17 +336,17 @@ The [PDSAFE trial](https://pubmed.ncbi.nlm.nih.gov/30944149/) counted the propor
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Physical therapy for Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/34963139/) | Practice guideline | Jacqueline A Osborne · Phys Ther · 2022 · [DOI](https://doi.org/10.1093/ptj/pzab302) · Correction linked · [36029042](https://pubmed.ncbi.nlm.nih.gov/36029042/) |
-| [Comparing exercise approaches for movement and quality of life](https://pubmed.ncbi.nlm.nih.gov/38588457/) | Cochrane review | Moritz Ernst · Cochrane Database Syst Rev · 2024 · [DOI](https://doi.org/10.1002/14651858.CD013856.pub3) |
-| [Which interventions reduce falls?](https://pubmed.ncbi.nlm.nih.gov/35665915/) | Cochrane review | Natalie E Allen · Cochrane Database Syst Rev · 2022 · [DOI](https://doi.org/10.1002/14651858.CD011574.pub2) |
+| [Physical therapy for Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/34963139/) | Practice guideline | Jacqueline A Osborne · Phys Ther · 2022 · [DOI](https://doi.org/10.1093/ptj/pzab302) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046970/) · Correction linked · [36029042](https://pubmed.ncbi.nlm.nih.gov/36029042/) |
+| [Comparing exercise approaches for movement and quality of life](https://pubmed.ncbi.nlm.nih.gov/38588457/) | Cochrane review | Moritz Ernst · Cochrane Database Syst Rev · 2024 · [DOI](https://doi.org/10.1002/14651858.CD013856.pub3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11001292/) |
+| [Which interventions reduce falls?](https://pubmed.ncbi.nlm.nih.gov/35665915/) | Cochrane review | Natalie E Allen · Cochrane Database Syst Rev · 2022 · [DOI](https://doi.org/10.1002/14651858.CD011574.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9169540/) |
 | [Park-in-Shape and supervised aerobic activity at home](https://pubmed.ncbi.nlm.nih.gov/31521532/) | Randomised trial | Nicolien M van der Kolk · Lancet Neurol · 2019 · [DOI](https://doi.org/10.1016/S1474-4422(19)30285-6) |
-| [Tai chi and postural stability](https://pubmed.ncbi.nlm.nih.gov/22316445/) | Randomised trial | Fuzhong Li · N Engl J Med · 2012 · [DOI](https://doi.org/10.1056/NEJMoa1107911) |
-| [SPARX and high-intensity treadmill exercise](https://pubmed.ncbi.nlm.nih.gov/29228079/) | Phase 2 trial | Margaret Schenkman · JAMA Neurol · 2018 · [DOI](https://doi.org/10.1001/jamaneurol.2017.3517) |
-| [PDSAFE and repeated falls at home](https://pubmed.ncbi.nlm.nih.gov/30944149/) | Randomised trial | Kim Chivers Seymour · J Neurol Neurosurg Psychiatry · 2019 · [DOI](https://doi.org/10.1136/jnnp-2018-319448) |
+| [Tai chi and postural stability](https://pubmed.ncbi.nlm.nih.gov/22316445/) | Randomised trial | Fuzhong Li · N Engl J Med · 2012 · [DOI](https://doi.org/10.1056/NEJMoa1107911) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3285459/) |
+| [SPARX and high-intensity treadmill exercise](https://pubmed.ncbi.nlm.nih.gov/29228079/) | Phase 2 trial | Margaret Schenkman · JAMA Neurol · 2018 · [DOI](https://doi.org/10.1001/jamaneurol.2017.3517) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5838616/) |
+| [PDSAFE and repeated falls at home](https://pubmed.ncbi.nlm.nih.gov/30944149/) | Randomised trial | Kim Chivers Seymour · J Neurol Neurosurg Psychiatry · 2019 · [DOI](https://doi.org/10.1136/jnnp-2018-319448) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6585265/) |
 | [Argentine tango and motor and nonmotor outcomes](https://pubmed.ncbi.nlm.nih.gov/25847555/) | Randomised trial | Silvia Rios Romenets · Complement Ther Med · 2015 · [DOI](https://doi.org/10.1016/j.ctim.2015.01.015) |
-| [Training interventions for freezing of gait](https://pubmed.ncbi.nlm.nih.gov/34508083/) | Systematic review | Moran Gilat · NPJ Parkinsons Dis · 2021 · [DOI](https://doi.org/10.1038/s41531-021-00224-4) |
+| [Training interventions for freezing of gait](https://pubmed.ncbi.nlm.nih.gov/34508083/) | Systematic review | Moran Gilat · NPJ Parkinsons Dis · 2021 · [DOI](https://doi.org/10.1038/s41531-021-00224-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8433229/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Communication and care](https://github.com/OSRPC/open-parkinsons-research/wiki/Communication-and-care)
 
@@ -383,17 +383,17 @@ The [outpatient palliative care trial](https://pubmed.ncbi.nlm.nih.gov/32040141/
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
 | [What changes in communication mean in everyday life](https://pubmed.ncbi.nlm.nih.gov/16540492/) | Interviews | Nick Miller · Age Ageing · 2006 · [DOI](https://doi.org/10.1093/ageing/afj053) |
-| [PD COMM and the impact of voice problems](https://pubmed.ncbi.nlm.nih.gov/38986549/) | Randomised trial | Catherine M Sackley · BMJ · 2024 · [DOI](https://doi.org/10.1136/bmj-2023-078341) |
-| [Expiratory muscle training and swallowing](https://pubmed.ncbi.nlm.nih.gov/21098406/) | Sham-controlled trial | M S Troche · Neurology · 2010 · [DOI](https://doi.org/10.1212/WNL.0b013e3181fef115) |
+| [PD COMM and the impact of voice problems](https://pubmed.ncbi.nlm.nih.gov/38986549/) | Randomised trial | Catherine M Sackley · BMJ · 2024 · [DOI](https://doi.org/10.1136/bmj-2023-078341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/) |
+| [Expiratory muscle training and swallowing](https://pubmed.ncbi.nlm.nih.gov/21098406/) | Sham-controlled trial | M S Troche · Neurology · 2010 · [DOI](https://doi.org/10.1212/WNL.0b013e3181fef115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2995389/) |
 | [Swallowing rehabilitation and the certainty of evidence](https://pubmed.ncbi.nlm.nih.gov/41562412/) | Cochrane review | Irene Battel · Cochrane Database Syst Rev · 2026 · [DOI](https://doi.org/10.1002/14651858.CD015816.pub2) |
 | [Malnutrition and nutritional risk](https://pubmed.ncbi.nlm.nih.gov/34238139/) | Systematic review | Ji Fu · Nutr Neurosci · 2022 · [DOI](https://doi.org/10.1080/1028415X.2021.1948655) |
 | [Occupational therapy and everyday activities at home](https://pubmed.ncbi.nlm.nih.gov/24726066/) | Randomised trial | Ingrid H W M Sturkenboom · Lancet Neurol · 2014 · [DOI](https://doi.org/10.1016/S1474-4422(14)70055-9) · Correction linked · [27302052](https://pubmed.ncbi.nlm.nih.gov/27302052/) · [28304281](https://pubmed.ncbi.nlm.nih.gov/28304281/) |
-| [Outpatient palliative care, quality of life and caregiver burden](https://pubmed.ncbi.nlm.nih.gov/32040141/) | Randomised trial | Benzi M Kluger · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4992) |
+| [Outpatient palliative care, quality of life and caregiver burden](https://pubmed.ncbi.nlm.nih.gov/32040141/) | Randomised trial | Benzi M Kluger · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4992) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7042842/) |
 | [Factors associated with caregiver burden](https://pubmed.ncbi.nlm.nih.gov/41330214/) | Meta-analysis | Wilfred Wing Fung Sin · Int J Nurs Stud · 2026 · [DOI](https://doi.org/10.1016/j.ijnurstu.2025.105299) |
 | [Coordinating care across disciplines](https://pubmed.ncbi.nlm.nih.gov/32598094/) | Systematic review | Roopa Rajan · Mov Disord · 2020 · [DOI](https://doi.org/10.1002/mds.28097) |
 | [Care priorities from patients, care partners and professionals](https://pubmed.ncbi.nlm.nih.gov/40126869/) | Descriptive study | Nancy Dudley · J Hosp Palliat Nurs · 2025 · [DOI](https://doi.org/10.1097/NJH.0000000000001128) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Nonmotor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Nonmotor-symptoms)
 
@@ -425,20 +425,20 @@ Sleep, mood, thinking, pain and changes in automatic body functions may have a l
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Treatments for symptoms beyond movement](https://pubmed.ncbi.nlm.nih.gov/30653247/) | Evidence review | Klaus Seppi · Mov Disord · 2019 · [DOI](https://doi.org/10.1002/mds.27602) |
+| [Treatments for symptoms beyond movement](https://pubmed.ncbi.nlm.nih.gov/30653247/) | Evidence review | Klaus Seppi · Mov Disord · 2019 · [DOI](https://doi.org/10.1002/mds.27602) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6916382/) · Correction linked · [31091362](https://pubmed.ncbi.nlm.nih.gov/31091362/) |
 | [Rivastigmine and dementia associated with Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/15590953/) | Randomised trial | Murat Emre · N Engl J Med · 2004 · [DOI](https://doi.org/10.1056/NEJMoa041470) |
 | [Pimavanserin and psychosis in Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/24183563/) | Randomised trial | Jeffrey Cummings · Lancet · 2014 · [DOI](https://doi.org/10.1016/S0140-6736(13)62106-6) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/24183563/) |
-| [Antidepressants for depression in Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/22496199/) | Randomised trial | I H Richard · Neurology · 2012 · [DOI](https://doi.org/10.1212/WNL.0b013e3182516244) |
-| [Telephone cognitive behavioural therapy for depression](https://pubmed.ncbi.nlm.nih.gov/32238507/) | Randomised trial | Roseanne D Dobkin · Neurology · 2020 · [DOI](https://doi.org/10.1212/WNL.0000000000009292) |
-| [RECOVER and sleep and early morning function](https://pubmed.ncbi.nlm.nih.gov/21322021/) | Randomised trial | Claudia Trenkwalder · Mov Disord · 2011 · [DOI](https://doi.org/10.1002/mds.23441) |
+| [Antidepressants for depression in Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/22496199/) | Randomised trial | I H Richard · Neurology · 2012 · [DOI](https://doi.org/10.1212/WNL.0b013e3182516244) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3324323/) |
+| [Telephone cognitive behavioural therapy for depression](https://pubmed.ncbi.nlm.nih.gov/32238507/) | Randomised trial | Roseanne D Dobkin · Neurology · 2020 · [DOI](https://doi.org/10.1212/WNL.0000000000009292) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282876/) |
+| [RECOVER and sleep and early morning function](https://pubmed.ncbi.nlm.nih.gov/21322021/) | Randomised trial | Claudia Trenkwalder · Mov Disord · 2011 · [DOI](https://doi.org/10.1002/mds.23441) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3072524/) |
 | [Droxidopa and symptoms on standing](https://pubmed.ncbi.nlm.nih.gov/25487613/) | Randomised trial | Robert A Hauser · Mov Disord · 2015 · [DOI](https://doi.org/10.1002/mds.26086) |
-| [Probiotics and constipation](https://pubmed.ncbi.nlm.nih.gov/42634734/) | Randomised trial | Saeedeh Zareie · Curr J Neurol · 2025 · [DOI](https://doi.org/10.18502/cjn.v24i3.21596) |
+| [Probiotics and constipation](https://pubmed.ncbi.nlm.nih.gov/42634734/) | Randomised trial | Saeedeh Zareie · Curr J Neurol · 2025 · [DOI](https://doi.org/10.18502/cjn.v24i3.21596) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13500074/) |
 | [PANDA and severe chronic pain](https://pubmed.ncbi.nlm.nih.gov/26494524/) | Randomised trial | Claudia Trenkwalder · Lancet Neurol · 2015 · [DOI](https://doi.org/10.1016/S1474-4422(15)00243-4) |
 | [Impulse control disorders and medication use](https://pubmed.ncbi.nlm.nih.gov/20457959/) | Cross-sectional study | Daniel Weintraub · Arch Neurol · 2010 · [DOI](https://doi.org/10.1001/archneurol.2010.65) |
-| [Cognitive behavioural therapy for anxiety](https://pubmed.ncbi.nlm.nih.gov/33617699/) | Randomised trial | Anja J H Moonen · Mov Disord · 2021 · [DOI](https://doi.org/10.1002/mds.28533) |
-| [Fatigue interventions and gaps in the evidence](https://pubmed.ncbi.nlm.nih.gov/26447539/) | Cochrane review | Roy G Elbers · Cochrane Database Syst Rev · 2015 · [DOI](https://doi.org/10.1002/14651858.CD010925.pub2) |
+| [Cognitive behavioural therapy for anxiety](https://pubmed.ncbi.nlm.nih.gov/33617699/) | Randomised trial | Anja J H Moonen · Mov Disord · 2021 · [DOI](https://doi.org/10.1002/mds.28533) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9290129/) |
+| [Fatigue interventions and gaps in the evidence](https://pubmed.ncbi.nlm.nih.gov/26447539/) | Cochrane review | Roy G Elbers · Cochrane Database Syst Rev · 2015 · [DOI](https://doi.org/10.1002/14651858.CD010925.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9240814/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Trials to slow progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression)
 
@@ -474,19 +474,19 @@ The trials of [isradipine](https://pubmed.ncbi.nlm.nih.gov/32227247/), [creatine
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Drug trials conducted from 2015 to 2024](https://pubmed.ncbi.nlm.nih.gov/42187233/) | Pipeline review | Susan Buff · J Parkinsons Dis · 2026 · [DOI](https://doi.org/10.1177/1877718X261454154) |
+| [Drug trials conducted from 2015 to 2024](https://pubmed.ncbi.nlm.nih.gov/42187233/) | Pipeline review | Susan Buff · J Parkinsons Dis · 2026 · [DOI](https://doi.org/10.1177/1877718X261454154) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13442941/) |
 | [FAIRPARK-II and the difference between brain iron and symptoms](https://pubmed.ncbi.nlm.nih.gov/36449420/) | Randomised trial | David Devos · N Engl J Med · 2022 · [DOI](https://doi.org/10.1056/NEJMoa2209254) |
 | [LIXIPARK and movement scores with lixisenatide](https://pubmed.ncbi.nlm.nih.gov/38598572/) | Phase 2 trial | Wassilios G Meissner · N Engl J Med · 2024 · [DOI](https://doi.org/10.1056/NEJMoa2312323) |
 | [NLY01 in early untreated disease](https://pubmed.ncbi.nlm.nih.gov/38101901/) | Phase 2 trial | Andrew McGarry · Lancet Neurol · 2024 · [DOI](https://doi.org/10.1016/S1474-4422(23)00378-2) |
-| [Earlier exenatide study published in 2017](https://pubmed.ncbi.nlm.nih.gov/28781108/) | Randomised trial | Dilan Athauda · Lancet · 2017 · [DOI](https://doi.org/10.1016/S0140-6736(17)31585-4) |
+| [Earlier exenatide study published in 2017](https://pubmed.ncbi.nlm.nih.gov/28781108/) | Randomised trial | Dilan Athauda · Lancet · 2017 · [DOI](https://doi.org/10.1016/S0140-6736(17)31585-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5831666/) |
 | [Exenatide in the UK, expression of concern issued in 2026](https://pubmed.ncbi.nlm.nih.gov/39919773/) | Phase 3 trial | Nirosen Vijiaratnam · Lancet · 2025 · [DOI](https://doi.org/10.1016/S0140-6736(24)02808-3) · **Expression of concern** · [notice](https://pubmed.ncbi.nlm.nih.gov/42330995/) · interpretation on hold |
-| [SURE-PD3, inosine and blood urate](https://pubmed.ncbi.nlm.nih.gov/34519802/) | Randomised trial | Parkinson Study Group SURE-PD3 Investigators · JAMA · 2021 · [DOI](https://doi.org/10.1001/jama.2021.10207) |
-| [STEADY-PD III and isradipine](https://pubmed.ncbi.nlm.nih.gov/32227247/) | Randomised trial | Parkinson Study Group STEADY-PD III Investigators · Ann Intern Med · 2020 · [DOI](https://doi.org/10.7326/M19-2534) |
-| [Creatine and clinical progression](https://pubmed.ncbi.nlm.nih.gov/25668262/) | Randomised trial | Writing Group for the NINDS Exploratory Trials in Parkinson Disease (NET-PD) Investigators · JAMA · 2015 · [DOI](https://doi.org/10.1001/jama.2015.120) |
+| [SURE-PD3, inosine and blood urate](https://pubmed.ncbi.nlm.nih.gov/34519802/) | Randomised trial | Parkinson Study Group SURE-PD3 Investigators · JAMA · 2021 · [DOI](https://doi.org/10.1001/jama.2021.10207) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441591/) |
+| [STEADY-PD III and isradipine](https://pubmed.ncbi.nlm.nih.gov/32227247/) | Randomised trial | Parkinson Study Group STEADY-PD III Investigators · Ann Intern Med · 2020 · [DOI](https://doi.org/10.7326/M19-2534) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7465126/) |
+| [Creatine and clinical progression](https://pubmed.ncbi.nlm.nih.gov/25668262/) | Randomised trial | Writing Group for the NINDS Exploratory Trials in Parkinson Disease (NET-PD) Investigators · JAMA · 2015 · [DOI](https://doi.org/10.1001/jama.2015.120) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4349346/) |
 | [QE3 and coenzyme Q10](https://pubmed.ncbi.nlm.nih.gov/24664227/) | Randomised trial | Parkinson Study Group QE3 Investigators · JAMA Neurol · 2014 · [DOI](https://doi.org/10.1001/jamaneurol.2014.131) |
 | [AZA-PD and azathioprine](https://pubmed.ncbi.nlm.nih.gov/41389828/) | Phase 2 trial | Julia C Greenland · Lancet Neurol · 2026 · [DOI](https://doi.org/10.1016/S1474-4422(25)00386-2) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Antibodies and targeted therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Antibodies-and-targeted-therapies)
 
@@ -525,12 +525,12 @@ An [uncontrolled ambroxol study](https://pubmed.ncbi.nlm.nih.gov/31930374/) expl
 | [PASADENA and prasinezumab](https://pubmed.ncbi.nlm.nih.gov/35921451/) | Phase 2 trial | Gennaro Pagano · N Engl J Med · 2022 · [DOI](https://doi.org/10.1056/NEJMoa2202867) |
 | [PADOVA and time to confirmed motor progression](https://pubmed.ncbi.nlm.nih.gov/42208564/) | Phase 2b trial | Tania Nikolcheva · Lancet · 2026 · [DOI](https://doi.org/10.1016/S0140-6736(26)00865-2) · Correction linked · [42392102](https://pubmed.ncbi.nlm.nih.gov/42392102/) |
 | [SPARK and cinpanemab](https://pubmed.ncbi.nlm.nih.gov/35921450/) | Phase 2 trial | Anthony E Lang · N Engl J Med · 2022 · [DOI](https://doi.org/10.1056/NEJMoa2203395) |
-| [UB-312 and the immune response to alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/38902546/) | Early trial | Pepijn Eijsvogel · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03101-8) |
-| [Ambroxol and biological measurements](https://pubmed.ncbi.nlm.nih.gov/31930374/) | Uncontrolled trial | Stephen Mullin · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4611) |
-| [Ambroxol and cognition in Parkinson’s dementia](https://pubmed.ncbi.nlm.nih.gov/40587145/) | Randomised trial | Carolina R A Silveira · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.1687) |
+| [UB-312 and the immune response to alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/38902546/) | Early trial | Pepijn Eijsvogel · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03101-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11405261/) |
+| [Ambroxol and biological measurements](https://pubmed.ncbi.nlm.nih.gov/31930374/) | Uncontrolled trial | Stephen Mullin · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6990847/) |
+| [Ambroxol and cognition in Parkinson’s dementia](https://pubmed.ncbi.nlm.nih.gov/40587145/) | Randomised trial | Carolina R A Silveira · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.1687) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/) |
 | [MOVES-PD and venglustat in GBA1-associated disease](https://pubmed.ncbi.nlm.nih.gov/37479372/) | Randomised trial | Nir Giladi · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00205-3) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Cell and gene therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-and-gene-therapies)
 
@@ -569,14 +569,14 @@ A historical [sham-controlled transplant study](https://pubmed.ncbi.nlm.nih.gov/
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
 | [Early transplantation research using embryonic dopamine neurons](https://pubmed.ncbi.nlm.nih.gov/11236774/) | Sham-controlled trial | C R Freed · N Engl J Med · 2001 · [DOI](https://doi.org/10.1056/NEJM200103083441002) |
-| [Bemdaneprocel cell transplant study](https://pubmed.ncbi.nlm.nih.gov/40240592/) | Phase 1 trial | V Tabar · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08845-y) |
-| [Kyoto study of induced pluripotent stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/40240591/) | Phase 1/2 trial | Nobukatsu Sawamoto · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08700-0) |
-| [Open-label study of embryonic stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/42426223/) | Phase 1/2 trial | G Paul · Nat Med · 2026 · [DOI](https://doi.org/10.1038/s41591-026-04525-0) |
+| [Bemdaneprocel cell transplant study](https://pubmed.ncbi.nlm.nih.gov/40240592/) | Phase 1 trial | V Tabar · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08845-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12095069/) |
+| [Kyoto study of induced pluripotent stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/40240591/) | Phase 1/2 trial | Nobukatsu Sawamoto · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08700-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12095070/) |
+| [Open-label study of embryonic stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/42426223/) | Phase 1/2 trial | G Paul · Nat Med · 2026 · [DOI](https://doi.org/10.1038/s41591-026-04525-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13577911/) |
 | [AAV2-GAD gene therapy in advanced disease](https://pubmed.ncbi.nlm.nih.gov/21419704/) | Sham-controlled trial | Peter A LeWitt · Lancet Neurol · 2011 · [DOI](https://doi.org/10.1016/S1474-4422(11)70039-4) |
-| [GDNF protein delivery and clinical versus imaging outcomes](https://pubmed.ncbi.nlm.nih.gov/30808022/) | Randomised trial | Alan Whone · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz023) |
+| [GDNF protein delivery and clinical versus imaging outcomes](https://pubmed.ncbi.nlm.nih.gov/30808022/) | Randomised trial | Alan Whone · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz023) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391602/) |
 | [Dual-target gene therapy](https://pubmed.ncbi.nlm.nih.gov/42271071/) | Phase 1 trial | Mengyue Niu · Nat Med · 2026 · [DOI](https://doi.org/10.1038/s41591-026-04436-0) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/42271071/) for Mengyue Niu.
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/42271071/) for Mengyue Niu.
 
 **Next topic** · [Parkinson disease and diagnosis](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-diagnosis)
 

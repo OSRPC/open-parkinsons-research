@@ -6,7 +6,7 @@ Our long-term aim is to help progress toward better treatments and a cure by mak
 
 ## Start here
 
-**[Open the GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki)** · [127 publications across 13 topics](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 clinical studies in English and Italian](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [Search the catalogue](evidence/bibliography.csv)
+**[Open the GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki)** · [127 publications across 13 topics](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 clinical studies in English and Italian](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [Search the catalogue](evidence/bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers)
 
 Start with [communication](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-PD-COMM), [mobility and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-falls) or [research on slowing progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression). Each guide links the studies it discusses. The [notice log](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) flags papers that need rechecking. The collection is selective and awaits independent review.
 
