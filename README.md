@@ -6,7 +6,7 @@ Our long-term aim is to help progress toward better treatments and a cure by mak
 
 ## Start here
 
-**[Explore the multilingual Research Wiki](wiki/Home.md)** — English (primary) · Italiano · Español. Six topic pages cover clinical care, rehabilitation, biology and biomarkers, research frontiers, a living bibliography with live searches, and the open research agenda. Draft scientific summaries; independent reviews pending.
+**[Explore the multilingual Research Wiki](wiki/Home.md)** — English (primary) · Italiano · Español. Six topic pages cover clinical care, rehabilitation, biology and biomarkers, research frontiers, a living bibliography with live searches, and the open research agenda. [Metadata discovery tools](scripts/README.md) provide a reproducible route to a larger study catalogue. Draft scientific summaries; independent reviews pending.
 
 Our first project is a **Parkinson’s Trial Wiki**: short, source-linked summaries that follow a clinical trial from its original question to the results that matter to people. The catalogue now includes five draft examples; independent review is the next milestone.
 
