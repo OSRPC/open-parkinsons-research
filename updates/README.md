@@ -15,8 +15,11 @@ We check for research news daily. We publish when there is a substantive update,
 
 [English](2026-12-14.md#english) · [Italiano](2026-12-14.md#italiano) · [Español](2026-12-14.md#español) · [Sources](2026-12-14.md#sources)
 
+- **Negative trial** · Tailored medication counselling did not improve the registered daily-function and motor outcome at six months; missing data limit precision.
+- **Systematic review** · Five GLP-1 trials did not establish a consistent motor benefit or disease modification.
 - **Trial launch** · Can treatment before a Parkinson’s diagnosis make a difference? Path to Prevention has yet to report results.
-- **Review** · What 324 studies tell us about exercise, balance and freezing of gait.
+- **Biomarker** · A patented blood metabolite panel distinguished selected research groups but is not a clinical diagnostic test.
+- **Rehabilitation review** · What 324 studies tell us about exercise, balance and freezing of gait.
 
 <!-- editions-end -->
 

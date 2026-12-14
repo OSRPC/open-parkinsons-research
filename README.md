@@ -9,8 +9,11 @@ Our long-term aim is to help progress toward better treatments and a cure by mak
 
 **14 December 2026** · [English](updates/2026-12-14.md#english) · [Italiano](updates/2026-12-14.md#italiano) · [Español](updates/2026-12-14.md#español) · [Archive](updates/README.md)
 
-- **Trial launch** · [Can treatment before diagnosis change the course of Parkinson’s?](updates/2026-12-14.md#can-treatment-before-diagnosis-change-the-course-of-parkinsons) Path to Prevention has yet to report results.
-- **Review** · [What did 324 exercise studies find about balance and freezing of gait?](updates/2026-12-14.md#what-did-exercise-studies-find-about-balance-and-freezing)
+- **Negative trial** · [Did tailored medication counselling improve daily function or movement?](updates/2026-12-14.md#did-tailored-medication-counselling-improve-daily-function-or-movement)
+- **Systematic review** · [Do GLP-1 receptor agonists consistently improve Parkinson’s motor scores?](updates/2026-12-14.md#do-glp-1-receptor-agonists-consistently-improve-parkinsons-motor-scores)
+- **Trial launch** · [Can treatment before diagnosis change the course of Parkinson’s?](updates/2026-12-14.md#can-treatment-before-diagnosis-change-the-course-of-parkinsons)
+- **Biomarker** · [Could a blood metabolite panel help distinguish Parkinson’s from similar conditions?](updates/2026-12-14.md#could-a-blood-metabolite-panel-help-distinguish-parkinsons-from-similar-conditions)
+- **Rehabilitation** · [What did 324 exercise studies find about balance and freezing of gait?](updates/2026-12-14.md#what-did-exercise-studies-find-about-balance-and-freezing)
 
 We check daily and publish when there is substantive news. AI-assisted drafts await independent review.
 <!-- research-updates-end -->
