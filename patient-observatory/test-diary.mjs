@@ -180,3 +180,93 @@ test('Portal client shows the notice, saves only confirmed edits, and clears the
  `)
 });
 
+
+test('The review page covers 11 public items in three languages and excludes all personal entries',async()=>{
+ await execute(script,`
+  let cases=0;
+  tab='contribute';
+  for(lang=0;lang<3;lang++){
+   for(let topic=0;topic<4;topic++){
+    for(let question=0;question<(topic===3?8:1);question++){
+     feedback={...newFeedback(),topic,question};
+     const shown=feedbackView();
+     assert.ok(!shown.includes('undefined'));
+     assert.ok(shown.includes(t('rPrompt')));
+     assert.ok(shown.includes(reviewRevision));
+     assert.ok(shown.includes('disabled'));
+     assert.equal(feedbackURL(),'');
+     if(topic===3)assert.ok(shown.includes(t('q'+question)));
+     for(let choice=0;choice<5;choice++){
+      feedback={topic,question,choice,preview:true};
+      const blank=feedbackNote();
+      const originalURL=feedbackURL();
+      const parsed=new URL(originalURL);
+      assert.equal(parsed.origin,'https://github.com');
+      assert.equal(parsed.pathname,'/OSRPC/open-parkinsons-research/issues/new');
+      assert.deepEqual([...parsed.searchParams.keys()],['template','title','note']);
+      assert.equal(parsed.searchParams.get('template'),'wording.yml');
+      assert.equal(parsed.searchParams.get('note'),blank);
+      assert.ok(blank.includes(t(suggestionKeys()[choice])));
+      assert.ok(blank.includes(sqlocal().toUpperCase()));
+      assert.ok(blank.includes(reviewRevision.slice(0,12)));
+      assert.ok(originalURL.length<1800);
+      assert.ok(!feedbackView().includes(originalURL));
+      diary={weeks:{'2026-03-08':[7,0,6,1,null,3,2,5]},priority:6};
+      drafts={other:'never-include'};chosen=[0,0,1,1];sym=6;step=7;
+      assert.equal(feedbackNote(),blank);
+      assert.equal(feedbackURL(),originalURL);
+      assert.ok(!feedbackView().includes('2026-03-08'));
+      diary=empty();drafts={};chosen=[];step=0;sym=0;
+      cases++;
+     }
+    }
+   }
+  }
+  assert.equal(cases,165)
+ `)
+});
+test('Feedback can be drafted while locked. Opening a form always takes a separate action',async()=>{
+ await execute(script,`
+  const outbound=[];
+  window.open=(url,where,flags)=>outbound.push([url,where,flags]);
+  locked=true;stored='encrypted content';paint();
+  assert.ok($('#screen').innerHTML.includes(t('rTitle')));
+  assert.ok($('#local').hidden);
+  assert.equal(feedback.topic,3);assert.equal(feedback.question,7);
+  await go('notePreview');assert.equal(feedback.preview,false);
+  await go('suggest:2');await go('openNote');assert.equal(outbound.length,0);
+  await go('notePreview');assert.equal(outbound.length,0);
+  assert.ok(feedbackNote().includes('Q8'));
+  await go('noteEdit');assert.equal(feedbackURL(),'');
+  await go('suggest:1');await go('notePreview');await go('openNote');
+  assert.deepEqual(outbound,[[feedbackURL(),'_blank','noopener,noreferrer']]);
+  assert.ok(locked);assert.equal(stored,'encrypted content');
+  await go('noteReset');assert.deepEqual(feedback,newFeedback());
+  await go('tab:check');assert.ok($('#screen').innerHTML.includes(t('unlock')));
+  assert.ok(!$('#screen').innerHTML.includes(t('q0')));
+ `,'#es/review/q8')
+});
+test('Review links allow only fixed public topics and cannot insert private text',async()=>{
+ for(const item of ['trial','exercise','sleep','questions','q1','q8']){
+  await execute(script,`
+   assert.equal(lang,1);assert.equal(tab,'contribute');
+   assert.ok($('#screen').innerHTML.includes(t('rChoose')));
+   assert.equal(feedbackNote(),'');assert.equal(readDevice(),null)
+  `,'#it/review/'+item)
+ }
+ for(const h of ['#en/review/q9','#en/review?address=never-include','#it/review/sleep/never-include']){
+  await execute(script,`assert.equal(tab,'check');assert.equal(feedbackURL(),'')`,h)
+ }
+});
+test('External review controls are absent from the private study pilot',async()=>{
+ const server=script.replace('const SERVICE = false;', 'const SERVICE = true;')+
+     '\nconst NOTICE="test";\n'+read('pilot/study.js');
+ await execute(server,`
+  session=true;paint();await go('tab:contribute');
+  assert.equal(tab,'check');
+  assert.equal(feedbackView(),'');
+  assert.ok(!$('#tabs').innerHTML.includes('contribute'));
+  feedback.choice=1;feedback.preview=true;
+  assert.equal(feedbackNote(),'');assert.equal(feedbackURL(),'')
+ `)
+});

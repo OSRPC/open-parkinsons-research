@@ -20,6 +20,12 @@ We check for research news daily. We publish when there is a substantive update,
 
 <!-- editions-end -->
 
+## Help review an update
+
+[Review the trial announcement](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/trial) · [Review the exercise summary](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/exercise) · [Italiano](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) · [Español](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review)
+
+Choose a short wording exercise or [check the complete text against its sources](../docs/REVIEWS.md). A suggestion leaves the editorial status unchanged.
+
 ## How to read these updates
 
 A trial announcement describes a question. A results paper describes what happened. Each summary identifies the type of evidence and the limits of its conclusions. [The research catalogue](../evidence/bibliography.csv) is a separate collection of publications.

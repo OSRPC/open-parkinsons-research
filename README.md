@@ -49,6 +49,10 @@ Each page separates the study’s findings from what remains uncertain. Registry
 
 ## Make your first contribution
 
+**[Help review](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review) · [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) · [Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review)**
+
+Read a short passage and suggest clearer wording without sharing your diary. You can save the note privately or choose to post it through GitHub under your public username. For an independent check, see [open reviews and sources](docs/REVIEWS.md#open-reviews).
+
 Choose one small task:
 
 | If you enjoy… | You can help by… |
@@ -79,6 +83,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+[Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) su una domanda o una sintesi. La nota non contiene risposte del diario. [Guida alla revisione](docs/REVIEWS.md#italiano).
+
 **[Apri il diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/diary) · [Comunità](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/community) · [Quiz di ricerca](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/quiz)**
 
 Il diario è gratuito e senza registrazione. Le risposte restano nel browser. La sezione Comunità presenta [risultati di studi pubblicati](patient-observatory/EVIDENCE.md#italiano).
@@ -90,6 +96,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+[Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review) sobre una pregunta o un resumen. La nota no incluye respuestas del diario. [Guía de revisión](docs/REVIEWS.md#español).
 
 **[Abrir el diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/diary) · [Comunidad](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/community) · [Cuestionario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/quiz)**
 

@@ -1,8 +1,14 @@
 # Contributing to Open Parkinson’s Research
 
-A single question, source or correction is useful. You can contribute in English or Italian. Take the time you need. All work can be done in writing.
+A single question, source or correction is useful. You can contribute in English, Italian or Spanish. Take the time you need. All work can be done in writing.
 
 Start with [one small task](docs/FIRST_TASKS.md). We welcome contributions from people living with Parkinson’s, care partners, researchers, clinicians, translators and developers.
+
+## Review a public text
+
+[Help review](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review) · [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) · [Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review)
+
+Choose a preset suggestion and preview the note before sharing. Only the displayed wording feedback is used. A GitHub post makes your username and text public. Keep health details out of all reports. For a full scientific, community or translation review, [choose a text and check the sources](docs/REVIEWS.md) and [open the detailed form](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml).
 
 ## Suggest a change
 

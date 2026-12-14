@@ -67,6 +67,23 @@ dialog h2{font-size:1.57rem}.close{padding:6px;width:48px}.boxcheck{display:flex
 @media(max-width:380px){.wrap{width:95%}.hero h1{font-size:1.47rem}.hero p{max-width:76%}.panel{padding:14px}.brand{font-size:.83rem}.brand div span:first-child{font-size:.8rem}.tab{font-size:.82rem}.footline button{font-size:.96rem;padding:10px 9px}.period select{font-size:.88rem}.tools button{min-width:41px}.brand svg{width:25px}}
 @media print{header .tools,.tabs,.hero,.saveinfo,footer,.footline,button,dialog,.no-print{display:none!important}.panel{border:none;padding:8px}.long{max-height:none;overflow:visible}.grow{break-inside:avoid}.wrap{width:100%}body{background:white}}
 .shortOnly{display:none}@media(max-width:630px){.shortOnly{display:inline}}
+.tabs:has(.tab:nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr))}
+.readbox{background:#f1f8f6;padding:20px;border-radius:16px;border:1px solid #cee4de}
+.readbox .readtext{font-size:1.13rem;line-height:1.55}.readbox .spread.sm{color:var(--sub)}
+.reviewGrid{margin-top:24px;gap:clamp(18px,3vw,40px)}
+.reviewGrid .filters label{flex:1 1 100%;min-width:0}.reviewGrid .filters select{min-width:0}
+.reviewGrid .choice{padding:10px 14px;min-height:50px;line-height:1.35}
+.reviewGrid .list{gap:9px}.reviewGrid .list+.sub{margin-top:12px}
+.reviewNote{font-size:1.08rem;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;line-height:1.5}
+.shareCols{padding-top:18px;border-top:1px solid var(--line);gap:30px}
+.reviewer .links{gap:10px 20px}
+@media(max-width:880px){
+ .tabs:has(.tab:nth-child(5)){grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tab:nth-child(5){grid-column:1/-1;flex-direction:row;min-height:47px;font-size:1rem}
+ .readbox{padding:16px}.reviewGrid .readtext{font-size:1.04rem}
+ .reviewGrid .readbox>*+*{margin-top:10px}
+ .shareCols{gap:18px}
+}
 </style>
 </head>
 <body>
@@ -290,7 +307,62 @@ upTo|Most recent|Ultime|Últimas
 noEntry|No entry|Nessun dato|Sin registro
 failed|Unable to complete this action. Please try again.|Operazione non riuscita. Riprova.|No se pudo completar la operación. Inténtalo de nuevo.
 `);
+add(`rP2P|The trial asks whether starting earlier could make a difference. It is too soon to know whether either drug can slow the progression of symptoms or prevent Parkinson’s. The trial population also differs from people already diagnosed.|È presto per sapere se possano rallentare l’evoluzione dei sintomi o prevenire il Parkinson. Chi ha già ricevuto la diagnosi appartiene a una popolazione diversa da quella studiata.|Aún se desconoce si pueden retrasar la progresión de los síntomas o prevenir el párkinson. La población del estudio es distinta de la que ya ha recibido un diagnóstico.
+rExercise|Researchers reported improvements after exercise more often on measures of balance, posture and fall risk than on measures of freezing, when someone briefly feels unable to take a step. A better balance score alone cannot tell someone whether they will experience fewer episodes of freezing at home.|Dopo l’esercizio, i ricercatori hanno osservato miglioramenti più spesso nelle misure di equilibrio, postura e rischio di caduta che in quelle dei blocchi del cammino, i momenti in cui sembra impossibile fare un passo. Un risultato migliore in una prova di equilibrio, da solo, non permette di sapere se a casa i blocchi saranno meno frequenti.|Tras el ejercicio, los estudios registraron mejoras con mayor frecuencia en las medidas de equilibrio, postura y riesgo de caídas que en las de bloqueo de la marcha, esos momentos en que parece imposible dar un paso. Un mejor resultado en una prueba de equilibrio por sí solo no permite saber si habrá menos bloqueos en casa.
+contribute|Help review|Dai un parere|Da tu opinión
+rTitle|Help make the wording clearer|Aiutaci a rendere i testi più chiari|Ayúdanos a mejorar los textos
+rIntro|Read one short passage and choose a suggestion. Anyone can help. You never need to say whether you have Parkinson’s.|Leggi un breve testo e scegli un suggerimento. Chiunque può partecipare. Non devi dire se hai il Parkinson.|Lee un texto breve y elige una sugerencia. Cualquiera puede participar. No tienes que decir si tienes párkinson.
+rChoose|What would you like to review?|Cosa vuoi rivedere?|¿Qué te gustaría revisar?
+rTrial|Path to Prevention trial|Studio Path to Prevention|Ensayo Path to Prevention
+rActivity|Exercise and freezing|Esercizio e blocchi del cammino|Ejercicio y bloqueo de la marcha
+rSleep|Sleep chart|Grafico del sonno|Gráfico del sueño
+rDiary|A diary question|Una domanda del diario|Una pregunta del diario
+rWhich|Choose a question|Scegli una domanda|Elige una pregunta
+rHighlight|Text to review|Testo da rivedere|Texto para revisar
+rStudy|Trial of two experimental drugs · No results in this summary|Studio su due farmaci sperimentali · La sintesi non riporta risultati|Ensayo de dos fármacos experimentales · Este resumen no presenta resultados
+rDescribe|Researchers looked at 324 studies of exercise in people with Parkinson’s.|I ricercatori hanno esaminato 324 studi sull’esercizio fisico nelle persone con Parkinson.|Los investigadores examinaron 324 estudios sobre el ejercicio en personas con párkinson.
+rWhichHint|Review the question itself. Please leave your answer private.|Valuta solo la formulazione. Tieni per te la risposta.|Revisa solo la redacción. Guarda tu respuesta en privado.
+rChartIntro|People with sleep problems at each PPMI visit|Persone con disturbi del sonno a ogni visita PPMI|Personas con problemas de sueño en cada visita del estudio PPMI
+rReference|Read in context|Leggi il testo completo|Leer en contexto
+rPrompt|What would help a reader?|Che cosa aiuterebbe chi legge?|¿Qué ayudaría a quien lo lea?
+rClear|The wording is clear as written.|Il testo è già chiaro.|El texto se entiende tal como está.
+rEasy|Use shorter sentences and simpler words.|Usare frasi più brevi e parole più semplici.|Usar frases más cortas y palabras más sencillas.
+rTran|Check the language or translation.|Controllare la formulazione o la traduzione.|Revisar la redacción o la traducción.
+rTrialFix|Explain who can take part in the trial.|Spiegare chi può partecipare allo studio.|Explicar quién puede participar en el ensayo.
+rTrialLimit|Make it clearer that we do not yet know whether the drugs work.|Chiarire che ancora non sappiamo se i farmaci funzionino.|Aclarar que aún no sabemos si los fármacos funcionan.
+rActFix|Give an everyday example of freezing while walking.|Fare un esempio quotidiano di un blocco del cammino.|Dar un ejemplo cotidiano de un bloqueo al caminar.
+rActLimit|Explain how a test score differs from what happens at home.|Spiegare la differenza tra un punteggio e ciò che succede a casa.|Explicar la diferencia entre una puntuación y lo que sucede en casa.
+rChartFix|Explain why the first and last percentages differ when both counts are 224.|Spiegare perché la prima e l’ultima percentuale differiscono se in entrambi i casi si contano 224 persone.|Explicar por qué el primer y el último porcentaje difieren si en ambos casos se cuentan 224 personas.
+rChartLimit|Label the number of people with a rating at each visit more clearly.|Indicare meglio quante persone sono state valutate a ogni visita.|Indicar con más claridad cuántas personas fueron evaluadas en cada visita.
+rDiaryFix|Give an example of a day that would count.|Fare un esempio di un giorno da contare.|Dar un ejemplo de un día que se deba contar.
+rDiaryLimit|Explain when to skip this question and when to choose zero.|Spiegare quando saltare la domanda e quando scegliere zero.|Explicar cuándo omitir la pregunta y cuándo elegir cero.
+rNoSend|You will see your note before deciding whether to share it. Nothing is sent automatically.|Puoi leggere la nota prima di decidere se condividerla. Non viene inviato nulla in automatico.|Podrás leer tu nota antes de decidir si compartirla. No se envía nada automáticamente.
+rPrepare|Preview note|Anteprima della nota|Ver la nota
+rPreview|Your note|La tua nota|Tu nota
+rDraft|Draft only|Solo bozza|Solo borrador
+rCopy|Copy note|Copia la nota|Copiar nota
+rCopied|Note copied|Nota copiata|Nota copiada
+rFallback|Select the note to copy it, or save the text file.|Seleziona la nota per copiarla o salva il file di testo.|Selecciona la nota para copiarla o guarda el archivo de texto.
+rSave|Save text file|Salva file di testo|Guardar archivo de texto
+rEdit|Edit suggestion|Modifica suggerimento|Cambiar sugerencia
+rClearDraft|Start over|Ricomincia|Empezar de nuevo
+rNoAccount|Without a GitHub account, copy or save the note and give it to a project organiser you already know. No diary entries, votes or quiz answers are included.|Senza un account GitHub puoi copiare o salvare la nota e passarla a un referente del progetto che conosci. Non include dati del diario, preferenze di ricerca o risposte al quiz.|Si no tienes cuenta de GitHub, copia o guarda la nota y entrégala a un responsable del proyecto que conozcas. No incluye datos del diario, preferencias de investigación ni respuestas del cuestionario.
+rPublic|Share through GitHub|Condividi tramite GitHub|Compartir en GitHub
+rExplain|Opening the form sends the note above to GitHub. Posting requires an account and makes your note and GitHub username public. Review the form before you submit it. Leave out personal and medical details.|Aprendo il modulo invii la nota qui sopra a GitHub. Per pubblicarla serve un account e saranno visibili la nota e il nome utente GitHub. Verifica il modulo prima dell’invio. Non inserire dati personali o sanitari.|Al abrir el formulario envías la nota de arriba a GitHub. Para publicarla necesitas una cuenta. Tu nota y tu nombre de usuario serán públicos. Revisa el formulario antes de enviarlo. No añadas datos personales ni médicos.
+rOpen|Open GitHub draft|Apri la bozza su GitHub|Abrir borrador en GitHub
+rManual|If the form is empty, paste the copied note into the first field.|Se il modulo è vuoto, incolla la nota copiata nel primo campo.|Si el formulario está vacío, pega la nota copiada en el primer campo.
+rTag|Wording feedback|Parere sul testo|Opinión sobre el texto
+rDisclosure|I selected a prepared suggestion in the Observatory. This is feedback on wording only.|Ho scelto un suggerimento dell’Osservatorio. Il parere riguarda soltanto la formulazione.|Elegí una sugerencia del Observatorio. Mi opinión se refiere solo a la redacción.
+rScience|Checking the evidence or a translation?|Stai verificando i dati o una traduzione?|¿Estás revisando las fuentes o una traducción?
+rGuide|Review guide and sources|Guida alla revisione e fonti|Guía de revisión y fuentes
+rExpert|Open the detailed review form|Apri il modulo di revisione dettagliata|Abrir el formulario de revisión detallada
+rReviewInfo|A wording suggestion helps editors improve the text. Independent reviewers still need to check the full summary.|Il tuo suggerimento aiuta a migliorare il testo. La sintesi completa richiede comunque una revisione indipendente.|Tu sugerencia ayuda a mejorar el texto. El resumen completo aún requiere una revisión independiente.
+rLocal|Keep a copy|Conserva una copia|Guardar una copia
+rBlank|Blank form|Modulo vuoto|Formulario en blanco
+rHelpLocked|You can review public wording while your diary is locked.|Puoi rivedere i testi pubblici anche con il diario bloccato.|Puedes revisar textos públicos con el diario bloqueado.
+rSub|Help improve the diary and research summaries.|Aiutaci a migliorare il diario e le sintesi della ricerca.|Ayúdanos a mejorar el diario y los resúmenes de investigación.`);
 const paths={
+ contribute:'M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-6 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM7 8h10M7 12h6',
  lock:'M6 10h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2M7 10V7a5 5 0 1 1 10 0v3M12 15v2',
  check:'M5 3h14q2 0 2 2v15q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M3 9h18M8 2v4m8-4v4m-8 9 3 3 5-6',
  trends:'M3 3v18h18M6 15l5-6 4 3 6-8',
@@ -422,7 +494,7 @@ function community(){
 }
 const correct=[0,1,1,0],sources=[REPO+'/blob/main/updates/2026-12-14.md#path-to-prevention',REPO+'/blob/main/updates/2026-12-14.md#physical-activity','https://www.parkinson.org/library/fact-sheets/managing-off-time'];
 function quiz(){
- if(qi===correct.length)return `<div class="stack"><h2>${t('quizDone')}</h2><p>${t('quizScore')} · <b>${chosen.filter((v,i)=>v===correct[i]).length} / 4</b></p><div class="row">${op('again','again','primary')+ext(REPO+'/tree/main/updates',t('read'))}</div></div>`;
+ if(qi===correct.length)return `<div class="stack"><h2>${t('quizDone')}</h2><p>${t('quizScore')} · <b>${chosen.filter((v,i)=>v===correct[i]).length} / 4</b></p><div class="row">${op('again','again','primary')+ext(REPO+'/tree/main/updates',t('read'))+(SERVICE?'':op('tab:contribute','contribute','outline'))}</div></div>`;
  const answered=chosen[qi]!==undefined;
  return `<div class="stepText">${t('quizTitle')} · ${qi+1} / 4</div>${bar(qi,4)}
  <p class="sub sm">${t('quizInfo')}</p><h2 class="question">${t('why'+qi)}</h2>
@@ -430,6 +502,94 @@ function quiz(){
  ${answered?`<div role="status" class="notice space"><strong>${t(chosen[qi]===correct[qi]?'good':'explain')}</strong><p>${t('x'+qi)}</p></div>
  <div class="spread footline">${sources[qi]?ext(sources[qi],t('source')):''}${op('quizNext',qi===3?'finish':'next','primary')}</div>`:''}`
 }
+// Public copy only. Never read a saved week, quiz selection or research priority here.
+const reviewRevision='b23eaf1f7ff842bfda2416d706839f3dfde78767';
+const reviewItems=[
+ ['trial','rTrial','rTrialFix','rTrialLimit'],
+ ['exercise','rActivity','rActFix','rActLimit'],
+ ['sleep','rSleep','rChartFix','rChartLimit'],
+ ['questions','rDiary','rDiaryFix','rDiaryLimit']
+];
+const newFeedback=()=>({topic:0,question:0,choice:null,preview:false});
+let feedback=newFeedback();
+function suggestionKeys(){
+ const item=reviewItems[feedback.topic];
+ return ['rClear',item[2],item[3],'rEasy','rTran']
+}
+function reviewCode(){
+ return feedback.topic===3?'Q'+(feedback.question+1):reviewItems[feedback.topic][0].toUpperCase()
+}
+function feedbackNote(){
+ const item=reviewItems[feedback.topic],choice=suggestionKeys()[feedback.choice];
+ if(SERVICE||!item||!choice||feedback.choice===null)return '';
+ const language=sqlocal().toUpperCase();
+ const summary=t(item[1])+(feedback.topic===3?' · '+t('s'+feedback.question):'');
+ return [t('rTag')+' · '+language+' · '+reviewCode()+' · '+reviewRevision.slice(0,12),summary,'',t(choice),'',t('rDisclosure')].join('\n')
+}
+function feedbackURL(){
+ if(SERVICE||!feedback.preview||!feedbackNote())return '';
+ const title='[Wording] '+sqlocal().toUpperCase()+' · '+reviewCode()+' · '+reviewRevision.slice(0,12);
+ return REPO+'/issues/new?template=wording.yml&title='+encodeURIComponent(title)+'&note='+encodeURIComponent(feedbackNote())
+}
+const escapeNote=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+function reviewSource(){
+ const base=REPO+'/blob/'+reviewRevision+'/';
+ if(feedback.topic<2)return base+'updates/2026-12-14.md#'+['english','italiano','español'][lang];
+ if(feedback.topic===2)return base+'patient-observatory/EVIDENCE.md'+['','#italiano','#español'][lang];
+ return base+'patient-observatory/pilot/REVIEW.md#review-of-the-eight-questions'
+}
+function reviewExcerpt(){
+ const i=feedback.topic;
+ if(i<2)return `<p class="sm sub">${t(i===0?'rStudy':'rDescribe')}</p><p class="readtext">${t(i===0?'rP2P':'rExercise')}</p>`;
+ if(i===2){
+  const marks=research[4].map(([count,total],k)=>`<div class="spread item"><span>${t(['startPoint','oneYear','twoYears'][k])}</span><b>${count} / ${total} · ${(100*count/total).toLocaleString(locale(),{maximumFractionDigits:1})}%</b></div>`).join('');
+  return `<h3>${t('rChartIntro')}</h3><div>${marks}</div><p>${t('cohort')}</p>`
+ }
+ return `<p class="sm sub">${t('rWhichHint')}</p><p class="readtext">${t('q'+feedback.question)}</p>`
+}
+function feedbackView(){
+ if(SERVICE)return '';
+ const i=feedback.topic;
+ if(feedback.preview&&feedbackNote())return `<div class="stack">
+  <div class="spread"><h2>${t('rPreview')}</h2><span class="pill">${t('rDraft')}</span></div>
+  <div class="readbox reviewNote" id="reviewNote" tabindex="0">${escapeNote(feedbackNote())}</div>
+  <div class="row">${op('noteEdit','rEdit','outline')+op('noteReset','rClearDraft','flat')}</div>
+  <div class="cols shareCols"><div class="stack"><h3>${t('rLocal')}</h3><p>${t('rNoAccount')}</p>
+  <div class="row">${op('noteCopy','rCopy','outline')+op('noteSave','rSave','outline')}</div><p id="copyStatus" role="status" class="sub"></p></div>
+  <div class="stack"><h3>${t('rPublic')}</h3><p>${t('rExplain')}</p>
+  ${op('openNote','rOpen','primary')}<p class="sub sm">${t('rManual')} ${ext(REPO+'/issues/new?template=wording.yml',t('rBlank'))}</p></div></div>
+  <p class="notice">${t('rReviewInfo')}</p></div>`;
+ const select=(label,id,options,index)=>`<label>${t(label)}<select id="${id}">${options.map((s,k)=>opt(k,s,index)).join('')}</select></label>`;
+ return `<div class="stack reviewer">
+  <h2>${t('rTitle')}</h2><p class="sub">${t('rIntro')}</p>
+  <div class="cols reviewGrid"><div class="stack">
+  <div class="filters">${select('rChoose','rTopic',reviewItems.map(item=>t(item[1])),i)}
+  ${i===3?select('rWhich','rQuestion',idx.map(k=>'Q'+(k+1)+' · '+t('s'+k)),feedback.question):''}</div>
+  <div class="stack readbox"><div class="stepText">${t('rHighlight')}</div>
+  ${reviewExcerpt()}<div class="spread sm"><span>${date('2026-12-14',true)}</span>${ext(reviewSource(),t('rReference'))}</div></div>
+  </div><div class="stack"><h3 id="reviewPrompt">${t('rPrompt')}</h3>
+  <div class="list" role="group" aria-labelledby="reviewPrompt">${suggestionKeys().map((key,k)=>btn('suggest:'+k,t(key)+(feedback.choice===k?'<span>'+icon('ok')+'</span>':''),'choice','aria-pressed="'+(feedback.choice===k)+'"')).join('')}</div>
+  <p class="sub sm">${t('rNoSend')}</p>${op('notePreview','rPrepare','primary block',feedback.choice===null?'disabled':'')}</div></div>
+  <div class="spread footline"><h3>${t('rScience')}</h3><div class="links">${ext(REPO+'/blob/main/docs/REVIEWS.md',t('rGuide'))}${ext(REPO+'/issues/new?template=independent-review.yml',t('rExpert'))}</div></div></div>`
+}
+async function feedbackAction(key,arg){
+ if(SERVICE||tab!=='contribute')return;
+ if(key==='suggest'&&/^[0-4]$/.test(arg)){
+  feedback.choice=Number(arg);paint();$('[data-go="suggest:'+arg+'"]').focus({preventScroll:true});return
+ }
+ if(key==='notePreview'&&feedbackNote()){feedback.preview=true;paint(true);return}
+ if(!feedback.preview||!feedbackNote())return;
+ if(key==='noteEdit'){feedback.preview=false;paint(true)}
+ if(key==='noteReset'){feedback=newFeedback();paint(true)}
+ if(key==='noteCopy'){
+  const status=$('#copyStatus');
+  try{await navigator.clipboard.writeText(feedbackNote());status.textContent=t('rCopied')}
+  catch{status.textContent=t('rFallback');$('#reviewNote')?.focus()}
+ }
+ if(key==='noteSave')download('wording-'+reviewCode()+'-'+sqlocal()+'.txt',feedbackNote()+'\n','text/plain;charset=utf-8');
+ if(key==='openNote')window.open(feedbackURL(),'_blank','noopener,noreferrer')
+}
+
 const dialog=$('#modal');
 function popup(title,body){
  dialog.innerHTML=`<div class="spread titlebar"><h2 class="dialog-title" id="modalTitle">${t(title)}</h2>${btn('close',icon('close'),'close','aria-label="'+t('close')+'"')}</div><div class="stack">${body}<div id="problem" role="alert" class="error"></div></div>`;
@@ -453,14 +613,17 @@ function dataBox(){
 function paint(focus=false){
  document.documentElement.lang=sqlocal();document.title=t('title')+' · Open Parkinson’s Research';
  document.documentElement.style.fontSize=big?'121%':'100%';
- $('#title').textContent=t('title');$('#subtitle').textContent=t('subtitle');
+ const reviewing=!SERVICE&&tab==='contribute';
+ $('#title').textContent=t('title');$('#subtitle').textContent=t(reviewing?'rSub':'subtitle');
  $('#tools').innerHTML=`<select id="lang" aria-label="${t('language')}">${['EN','IT','ES'].map((v,i)=>opt(i,v,lang)).join('')}</select>`+
  btn('text','Aa','outline','aria-label="'+t('text')+'" aria-pressed="'+big+'"')+btn('data',icon('lock')+'<span class="compactHide">'+t('mydata')+'</span>','outline','aria-label="'+t('mydata')+'"');
- $('#tabs').hidden=$('#local').hidden=locked||(SERVICE&&!session);
- $('#tabs').innerHTML=['check','trends','group','quiz'].map(k=>btn('tab:'+k,icon(k)+(k==='check'||k==='quiz'?`<span class="compactHide">${t(k)}</span><span class="shortOnly">${t(k==='check'?'short':'shortQuiz')}</span>`:t(k)),'tab','aria-pressed="'+(tab===k)+'"')).join('');
- $('#screen').innerHTML=SERVICE&&!session?loginView():locked?`<div class="stack"><h2>${t('locked')}</h2><div class="row">${op('unlock','unlock','primary')+op('data','mydata','outline')}</div></div>`:({check:checkIn,trends,group:community,quiz})[tab]();
+ $('#tabs').hidden=(locked&&!reviewing)||(SERVICE&&!session);
+ $('#local').hidden=locked||reviewing||(SERVICE&&!session);
+ const tabs=SERVICE?['check','trends','group','quiz']:['check','trends','group','quiz','contribute'];
+ $('#tabs').innerHTML=tabs.map(k=>btn('tab:'+k,icon(k)+(k==='check'||k==='quiz'?`<span class="compactHide">${t(k)}</span><span class="shortOnly">${t(k==='check'?'short':'shortQuiz')}</span>`:t(k)),'tab','aria-pressed="'+(tab===k)+'"')).join('');
+ $('#screen').innerHTML=SERVICE&&!session?loginView():reviewing?feedbackView():locked?`<div class="stack"><h2>${t('locked')}</h2><div class="row">${op('unlock','unlock','primary')+op('data','mydata','outline')}</div><p class="sub">${t('rHelpLocked')}</p><div>${op('tab:contribute','contribute','outline')}</div></div>`:({check:checkIn,trends,group:community,quiz})[tab]();
  $('#local').innerHTML=icon('lock')+'<span>'+t(storeMode())+'</span> · '+(!vaultKey&&!locked&&!SERVICE?op('keep','keep'):op('data','mydata'));
- $('#privacyHint').hidden=SERVICE;
+ $('#privacyHint').hidden=SERVICE||reviewing;
  if(!SERVICE)$('#privacyHint').textContent=t('localPrivacy');
  $('#footer').innerHTML=`<span>${t('personal')}</span><div class="links">${op('help','help','flat')+ext(REPO+'/tree/main/updates',t('read'))}</div>`;
  if(focus){let screen=$('#screen');screen.focus({preventScroll:true});if(screen.getBoundingClientRect().top<0)screen.scrollIntoView({block:'start'})}
@@ -540,6 +703,7 @@ async function vaultAction(type){
 }
 let timeout,deadline=0;
 function resetView(){
+ feedback=newFeedback();
  diary=empty();drafts={};salt=vaultKey=null;chosen=[];qi=0;sym=0;span=4;demo=false;last=endOfWeek();navigateWeek(last);dialog.close();dialog.innerHTML='';$('#status').textContent='';clearTimeout(timeout)
 }
 function lockVault(){resetView();stored=readDevice();locked=!!stored;paint()}
@@ -572,10 +736,14 @@ function advance(){
 async function go(action){
  const [key,arg]=action.split(':');
  switch(key){
+ case 'suggest':case 'notePreview':case 'noteEdit':case 'noteReset':case 'noteSave':case 'noteCopy':case 'openNote':
+  await feedbackAction(key,arg);break;
  case 'text':big=!big;paint();$('[data-go="text"]').focus();break;
  case 'help':showHelp();break;
  case 'close':dialog.close();break;
- case 'tab':tab=arg;demo=false;paint(true);break;
+ case 'tab':
+  if(arg==='contribute'&&SERVICE)return;
+  tab=arg;demo=false;paint(true);break;
  case 'data':dataBox();break;
  case 'back':if(mode==='review')mode='edit';else step=Math.max(0,step-1);paint(true);break;
  case 'pick':choose(Number(arg));paint();$('[data-go="pick:'+arg+'"]').focus({preventScroll:true});break;
@@ -625,16 +793,28 @@ document.addEventListener('click',e=>{const b=e.target.closest('button[data-go]'
 document.addEventListener('submit',e=>{e.preventDefault();run(()=>e.target.id==='vaultForm'?vaultAction(e.target.dataset.mode):studyForm(e.target.id))});
 document.addEventListener('change',e=>{
  if(busy)return;const k=e.target.id,v=e.target.value;
- if(k==='lang')lang=Number(v);else if(k==='period')navigateWeek(v);else if(k==='sym')sym=Number(v);else if(k==='span')span=Number(v);else return;
+ if(k==='lang'){
+  lang=Number(v);feedback={...feedback,choice:null,preview:false}
+ }else if(!SERVICE&&k==='rTopic'&&/^[0-3]$/.test(v)){
+  feedback={...newFeedback(),topic:Number(v)}
+ }else if(!SERVICE&&k==='rQuestion'&&/^[0-7]$/.test(v)){
+  feedback={...newFeedback(),topic:3,question:Number(v)}
+ }else if(k==='period')navigateWeek(v);else if(k==='sym')sym=Number(v);else if(k==='span')span=Number(v);else return;
  paint();$('#'+k)?.focus({preventScroll:true})
 });
 if(!SERVICE){
  navigateWeek(last);
  function selectRoute(){
-  const route=/^#(en|it|es)(?:\/(diary|community|quiz))?$/.exec(location.hash);
+  const route=/^#(en|it|es)(?:\/(diary|community|quiz|review(?:\/(?:trial|exercise|sleep|questions|q[1-8]))?))?$/.exec(location.hash);
   if(route){
    lang=['en','it','es'].indexOf(route[1]);
-   tab=route[2]==='community'?'group':route[2]==='quiz'?'quiz':'check'
+   const [view,part]=(route[2]||'diary').split('/');
+   tab=view==='community'?'group':view==='quiz'?'quiz':view==='review'?'contribute':'check';
+   feedback=newFeedback();
+   if(view==='review'&&part){
+    if(/^q[1-8]$/.test(part)){feedback.topic=3;feedback.question=Number(part.slice(1))-1}
+    else feedback.topic=reviewItems.findIndex(x=>x[0]===part)
+   }
   }
   paint()
  }

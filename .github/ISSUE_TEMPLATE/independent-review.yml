@@ -1,0 +1,74 @@
+name: Scientific, community or translation review
+description: Check a full public summary, its translation, or the diary questions. EN, IT and ES welcome.
+title: "[Review] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read the [review guide and sources](https://github.com/OSRPC/open-parkinsons-research/blob/main/docs/REVIEWS.md). Review one complete item per submission. For a wording suggestion use [the short form](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=wording.yml).
+
+        This is public, including your GitHub username. Omit health status, contact details, private credentials, diary answers and files. Write in English, Italian or Spanish.
+        Tutto è pubblico. Non inserire dati personali o sanitari. Puedes responder en español. No compartas datos personales ni médicos.
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope of this review
+      options:
+        - Scientific evidence and interpretation
+        - Community clarity and relevance
+        - Translation into Italian
+        - Translation into Spanish
+        - Clinical wording or accessibility of the diary
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Which text and version did you check?
+      description: Paste a permanent link to the public text. Include the heading or question number and language.
+      placeholder: "14 December 2026 · Exercise and freezing · EN · b23eaf1f7ff8"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and scope
+      description: Give the primary source and exact location for scientific claims. For translation or clarity, name the sections you compared and any sections you could not check.
+      placeholder: "Article DOI, table or section, full text or abstract, date checked"
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Findings and suggested changes
+      description: Identify what is supported, what could mislead readers, what should change and what remains uncertain. Explain your reasoning even if no change is needed.
+    validations:
+      required: true
+  - type: dropdown
+    id: recommendation
+    attributes:
+      label: Recommendation within your scope
+      options:
+        - No change suggested within the scope checked
+        - Revise and recheck
+        - Unable to complete this review
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Independence, conflicts of interest and AI assistance
+      description: "State whether you helped write the text, identify relevant conflicts and disclose any AI assistance. Write none where appropriate. Describe your expertise in general terms only. Do not disclose a diagnosis."
+    validations:
+      required: true
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Public contribution
+      options:
+        - label: I personally checked the material described above and have excluded private information.
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        Editors verify the scope, independence and remaining checks before changing a summary’s status. This form cannot grant clinical approval or permission to collect data.

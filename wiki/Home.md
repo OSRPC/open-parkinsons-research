@@ -40,6 +40,8 @@ Treatments and rehabilitation can reduce symptoms and improve everyday functioni
 
 ## Participate
 
+[Help review](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review) · [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) · [Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review) · [Open reviews and sources](../docs/REVIEWS.md)
+
 [Existing trial wiki and project](../README.md) · [Trial catalogue](../trials.csv) · [Evidence policy](../docs/EVIDENCE_POLICY.md) · [Contribution guide](../CONTRIBUTING.md) · [Resources](../RESOURCES.md)
 
 English is the source of truth for editorial changes; Italian and Spanish versions should be updated in the same contribution. All languages have equal access to the underlying sources. No personal health data, treatment recommendations, or copyrighted full articles may be uploaded.
