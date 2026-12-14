@@ -61,6 +61,10 @@ Register a trial once in the canonical index; maintain cross-registry identifier
 
 Guidelines: [WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/parkinson-disease) · [NICE NG71](https://www.nice.org.uk/guidance/ng71) · [NINDS](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease).
 
+### Reproducible metadata discovery
+
+The repository provides an optional [metadata discovery script and instructions](../scripts/README.md) for Europe PMC and ClinicalTrials.gov. It can exhaust pagination for a specified query and saves public citation or registry metadata plus a run manifest. It is not a completed global import or an evidence assessment; live integration and automated tests remain pending.
+
 ### Indexing protocol
 
 For every reproducible import record database, exact query, search date/time, coverage, raw count, page/cursor completion, inclusion/exclusion, deduplication rules and a manifest. Store public citation metadata only: identifier, title, authors, journal, year, URL, publication type, source, and review status. Do not redistribute abstracts or full text without permission. Deduplicate by PMID/DOI and registry cross-identifiers, with ambiguous matches sent to review. Screen retractions, corrections and study protocols; preserve versions and audit changes. Link full text rather than copying it.
