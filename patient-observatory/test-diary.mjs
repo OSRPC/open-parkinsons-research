@@ -9,10 +9,11 @@ const script = page.split('<script>')[1].split('</script>')[0];
 const AsyncFunction = Object.getPrototypeOf(async function(){}).constructor;
 
 function execute(source, checks, hash='#access='+'a'.repeat(43)) {
- const nodes=new Map(), records=new Map();
+ const nodes=new Map(), records=new Map(), listeners={};
  const document={
   documentElement:{style:{}},
-  addEventListener(){},
+  addEventListener(name,fn){listeners[name]=fn},
+  dispatchChange(id,value){listeners.change({target:{id,value}})},
   querySelector(key){
    if(!nodes.has(key))nodes.set(key,{
     addEventListener(){},focus(){},getBoundingClientRect(){return {top:0}},
@@ -181,7 +182,7 @@ test('Portal client shows the notice, saves only confirmed edits, and clears the
 });
 
 
-test('The review page covers 11 public items in three languages and excludes all personal entries',async()=>{
+test('The 11 core review topics in three languages exclude all personal entries',async()=>{
  await execute(script,`
   let cases=0;
   tab='contribute';
@@ -269,4 +270,85 @@ test('External review controls are absent from the private study pilot',async()=
   feedback.choice=1;feedback.preview=true;
   assert.equal(feedbackNote(),'');assert.equal(feedbackURL(),'')
  `)
+});
+
+test('All 14 trial passages have exact source links and five private suggestions in each language',async()=>{
+ await execute(script,`
+  assert.equal(trialCards.length,14);
+  assert.equal(new Set(trialCards.map(c=>c.id)).size,14);
+  assert.equal(new Set(trialCards.map(c=>c.slug)).size,14);
+  assert.equal(trialCards.filter(c=>c.notice).length,2);
+  assert.equal(tab,'contribute');assert.equal(feedback.topic,4);
+  const links=[];
+  window.open=(url)=>links.push(url);
+  let cases=0;
+  for(let n=0;n<3;n++){
+   document.dispatchChange('lang',String(n));
+   for(const [index,card] of trialCards.entries()){
+    document.dispatchChange('rCard',String(index));
+    assert.equal(selectedTrial(),card);assert.equal(feedback.choice,null);
+    assert.equal(feedbackURL(),'');
+    const page=feedbackView();
+    assert.ok(!page.includes('undefined'));
+    assert.ok(page.includes(t('rPassage'+index)));
+    assert.ok(page.includes(t(card.notice?'rNoticeStatus':'rStudyStatus')));
+    const ref=REPO+'/blob/'+cardRevision+'/evidence/reader-cards.md#'+card.slug;
+    assert.equal(reviewSource(),ref);
+    assert.ok(page.includes(ref));
+    const form=new URL(detailedReviewURL());
+    assert.equal(form.searchParams.get('target'),sqlocal().toUpperCase()+' · '+ref);
+    assert.equal(form.searchParams.get('template'),'independent-review.yml');
+    assert.ok(form.searchParams.get('title').includes(card.id));
+    for(let k=0;k<5;k++){
+     await go('suggest:'+k);assert.equal(feedbackURL(),'');
+     await go('notePreview');
+     const expected=feedbackNote(),link=feedbackURL();
+     assert.ok(expected.includes(card.id));
+     assert.ok(expected.includes(sqlocal().toUpperCase()));
+     assert.ok(expected.includes(t('rName'+index)));
+     assert.ok(expected.includes(cardRevision.slice(0,12)));
+     assert.ok(expected.includes(t(suggestionKeys()[k])));
+     const issue=new URL(link);
+     assert.equal(issue.origin,'https://github.com');
+     assert.equal(issue.searchParams.get('template'),'wording.yml');
+     assert.equal(issue.searchParams.get('note'),expected);
+     assert.ok(link.length<1800);
+     diary={weeks:{'2026-03-08':[7,0,6,1,null,3,2,5]},priority:6};
+     drafts={other:'never-include'};chosen=[0,0,1,1];sym=6;step=7;
+     assert.equal(feedbackURL(),link);assert.equal(feedbackNote(),expected);
+     assert.equal(detailedReviewURL(),form.href);
+     assert.ok(!feedbackView().includes('2026-03-08'));
+     diary=empty();drafts={};chosen=[];step=0;sym=0;
+     await go('noteEdit');cases++
+    }
+   }
+  }
+  assert.equal(links.length,0);assert.equal(cases,210);
+  await go('notePreview');
+  document.dispatchChange('lang','1');
+  assert.equal(feedbackURL(),'');assert.equal(feedback.choice,null);
+  document.dispatchChange('rTopic','3');assert.equal(selectedTrial(),null);
+  document.dispatchChange('rTopic','4');assert.equal(feedback.study,0);
+  document.dispatchChange('rCard','99');assert.equal(feedback.study,0)
+ `,'#en/review/studies')
+});
+
+test('Trial routes only open named public texts, including warnings while the diary is locked',async()=>{
+ const slugs=await execute(script,'return trialCards.map(c=>c.slug)');
+ for(const slug of slugs){
+  for(const [n,code] of ['en','it','es'].entries()){
+   await execute(script,`
+    assert.equal(lang,${n});
+    assert.equal(feedback.topic,4);assert.equal(selectedTrial().slug,'${slug}');
+    locked=true;stored='encrypted content';paint();
+    assert.ok($('#screen').innerHTML.includes(t('rPassage'+feedback.study)));
+    assert.ok($('#local').hidden);
+    assert.equal(feedbackNote(),'');assert.equal(feedbackURL(),'');
+    assert.equal(readDevice(),null)
+   `,'#'+code+'/review/'+slug)
+  }
+ }
+ for(const h of ['#en/review/trial-name','#it/review/pdsafe/extra','#es/review/leap?note=private','#en/review/undefined']){
+  await execute(script,"assert.equal(tab,'check');assert.equal(selectedTrial(),null);assert.equal(feedbackURL(),'')",h)
+ }
 });

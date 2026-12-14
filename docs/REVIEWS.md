@@ -1,6 +1,6 @@
 # Help review Open Parkinson’s Research
 
-[English](#english) · [Italiano](#italiano) · [Español](#español) · [Open reviews](#open-reviews) · [How decisions are recorded](#how-decisions-are-recorded)
+[English](#english) · [Italiano](#italiano) · [Español](#español) · [14 trials](TRIAL_REVIEWS.md) · [Open reviews](#open-reviews) · [How decisions are recorded](#how-decisions-are-recorded)
 
 ## English
 
@@ -27,6 +27,12 @@ Lee un fragmento, elige una sugerencia y revisa la nota. Puedes empezar por [una
 Copia o guarda la nota para entregársela a un responsable del proyecto que conozcas. Al elegir **Abrir borrador en GitHub**, la nota se envía a GitHub. Para publicarla necesitas una cuenta. Tu nombre de usuario y tu texto serán públicos. Omite datos médicos, datos de contacto y adjuntos. Para una [revisión completa](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml), indica la versión, las fuentes, los límites, las correcciones propuestas, los conflictos de interés y el uso de IA. Puedes escribir en español.
 
 ## Open reviews
+
+**[Review one of 14 trials](TRIAL_REVIEWS.md)** · [English](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/studies) · [Italiano](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) · [Español](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/studies)
+
+The [trial review guide](TRIAL_REVIEWS.md#check-a-complete-summary) covers the 12 study summaries, five companion pages and 14 short passages. It includes a review link for each version, sources and a question for the reviewer. Two papers carry journal notices.
+
+### Research updates and diary
 
 **14 December 2026** · [Source version b23eaf1f7ff8](https://github.com/OSRPC/open-parkinsons-research/tree/b23eaf1f7ff842bfda2416d706839f3dfde78767). The following items are open for review. No completed independent reviews have been recorded for this round.
 
@@ -57,6 +63,8 @@ Choose one item and one scope in the [detailed form](https://github.com/OSRPC/op
 Tell editors whether you helped write the item, any relevant conflicts and what assistance you used. If a necessary fact cannot be verified, identify that limitation. GitHub is public. Do not submit clinical records, professional documents or identity evidence.
 
 ## How decisions are recorded
+
+See the [trial review record](TRIAL_REVIEWS.md#review-record) for the clinical study summaries.
 
 | Item | Scientific or clinical check | Community check | Italian check | Spanish check |
 | --- | --- | --- | --- | --- |

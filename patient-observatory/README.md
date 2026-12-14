@@ -16,6 +16,8 @@ No sign-in or download needed. The diary keeps answers in your browser. Research
 
 ## English
 
+[Choose a trial](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/studies) to give feedback on any of [14 short passages](../evidence/reader-cards.md). For example, [read about falls](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/pdsafe) and choose what would make the comparison clearer. A change of study or language clears your previous selection. The [full reviews](../docs/TRIAL_REVIEWS.md) link to the original reports and publication notices.
+
 [Help review](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review) lets you check one passage or a blank diary question, even with your saved diary locked. Preview the note and copy or save it without an account. Choosing **Open GitHub draft** sends the note and its title to GitHub. Posting requires an account and makes your username and note public. The note includes no diary entries or quiz answers. [See the review guide](../docs/REVIEWS.md).
 
 **How many days this week was it hard to make yourself heard?** Tap a number from 0 to 7 or skip the question. Answer the same questions each week to see what has changed. You can take a break, change an answer and review your week before saving.
@@ -40,6 +42,8 @@ The eight questions cover speech, walking, tremor, stiffness, sleep, fatigue, mo
 
 ## Italiano
 
+[Scegli uno dei 14 studi](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) e suggerisci un miglioramento. Puoi provare con [le cadute ripetute](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/pdsafe).
+
 [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) sulla chiarezza di una domanda o di una sintesi. Puoi salvare la nota senza account. Solo se scegli di aprire la bozza su GitHub la nota viene inviata a GitHub. Pubblicandola rendi visibili testo e nome utente. [Guida alla revisione](../docs/REVIEWS.md#italiano).
 
 [Apri il diario](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/diary) senza registrazione. Non occorre scaricare nulla. Per usarlo offline, scarica [index.html](index.html) con **Download raw file**, apri il file salvato nel browser e scegli **IT**. Con **Aa** puoi ingrandire il testo. Non servono nome, email, paese o registrazione.
@@ -51,6 +55,8 @@ The eight questions cover speech, walking, tremor, stiffness, sleep, fatigue, mo
 Le domande non sono validate clinicamente. Il diario descrive le difficoltà che riferisci e non può determinare la progressione del Parkinson. Per dubbi rivolgiti al medico. Non pubblicare su GitHub dati sanitari, contatti o copie del diario.
 
 ## Español
+
+[Elige uno de los 14 ensayos](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/studies) y sugiere una mejora. Puedes empezar por [las caídas repetidas](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/pdsafe).
 
 [Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review) sobre una pregunta o un resumen. Puedes guardar la nota sin cuenta. Al abrir el borrador en GitHub se envía la nota a GitHub. Si la publicas, el texto y tu nombre de usuario serán públicos. [Guía de revisión](../docs/REVIEWS.md#español).
 

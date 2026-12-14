@@ -11,6 +11,10 @@ The descriptions in the catalogue are short labels written for readers. Use the 
 
 ## Check one item
 
+[14 trials in everyday language](reader-cards.md) · [Scegli uno studio](../docs/TRIAL_REVIEWS.md#choose-a-passage) · [Elige un ensayo](../docs/TRIAL_REVIEWS.md#choose-a-passage)
+
+[Check a complete summary](../docs/TRIAL_REVIEWS.md#check-a-complete-summary) using the review form for the exact passage or page. The two journal warnings remain open.
+
 1. Pick a PMID and open its PubMed record. Check the year, authors, DOI and any linked notices. For a trial, match the identifier, outcome and time point to the registry and results paper.
 2. Describe what was actually measured, who was included, what was uncertain and what the comparison cannot establish. Include the relevant source location and date. Declare any conflicts and AI assistance.
 3. [Propose a correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose) or open a pull request. A maintainer can update the corresponding wiki page after the source files change. This is a manual process. Avoid personal health information and copyrighted full text.

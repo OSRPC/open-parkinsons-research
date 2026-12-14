@@ -25,6 +25,10 @@ Track eight everyday difficulties, view changes week by week and print your own 
 
 ## Start here
 
+**[14 trials in everyday language](evidence/reader-cards.md)** · [English](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/studies) · [Italiano](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) · [Español](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/studies)
+
+Read a short passage on speech, falls, daily life or treatment research. Suggest clearer wording without sharing your symptoms. Two passages explain journal warnings. [Check a complete summary against its sources](docs/TRIAL_REVIEWS.md#check-a-complete-summary).
+
 **[Open the GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki)** · [127 publications across 13 topics](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 clinical studies in English and Italian](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [Search the catalogue](evidence/bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers)
 
 Start with [communication](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-PD-COMM), [mobility and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-falls) or [research on slowing progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression). Each guide links the studies it discusses. The [notice log](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) flags papers that need rechecking. The collection is selective and awaits independent review.
@@ -72,6 +76,7 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 | File | Purpose |
 | --- | --- |
 | [Publication catalogue](evidence/bibliography.csv) | Filter the 127 selected papers by topic, evidence type, identifier or publication notice. |
+| [Independent trial reviews](docs/TRIAL_REVIEWS.md) | Pick a study, check its sources and comment on the exact text you read. |
 | [Wiki trial index](evidence/study-index.csv) | Match the twelve wiki summaries with their published results and registry records. |
 | [Companion trial index](trials.csv) | Find the five standalone pages and their review status. |
 | [Trial page template](TEMPLATE.md) | A common outline for adding another study. |
@@ -82,6 +87,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 | [Community standards](CODE_OF_CONDUCT.md) | Expectations for respectful participation. |
 
 ## In italiano
+
+[Scegli uno dei 14 studi](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) e suggerisci come rendere più chiaro il testo. [Fonti e revisioni](docs/TRIAL_REVIEWS.md).
 
 [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) su una domanda o una sintesi. La nota non contiene risposte del diario. [Guida alla revisione](docs/REVIEWS.md#italiano).
 
@@ -96,6 +103,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+[Elige uno de los 14 ensayos](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/studies) y sugiere cómo aclarar el texto. [Fuentes y revisiones](docs/TRIAL_REVIEWS.md).
 
 [Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review) sobre una pregunta o un resumen. La nota no incluye respuestas del diario. [Guía de revisión](docs/REVIEWS.md#español).
 
