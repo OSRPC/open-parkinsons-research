@@ -5,6 +5,8 @@ Version: 14 December 2026 | Editorial status: draft; independent scientific, com
 
 Our mission is to make the science of Parkinson’s disease understandable, searchable and reusable by everyone, and to help identify unanswered questions that could advance better treatments and, ultimately, a cure. This is a research resource, not a medical service.
 
+**[Research updates · Novità sulla ricerca · Novedades de investigación](../updates/README.md)**
+
 **[GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki)** · [127 publications](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 trial summaries](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [CSV](../evidence/bibliography.csv) · [Publication notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections)
 
 **Italiano** · [Dodici studi con sintesi in italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) e [bibliografia](Bibliography.md#italiano).

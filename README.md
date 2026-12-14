@@ -4,6 +4,17 @@
 
 Our long-term aim is to help progress toward better treatments and a cure by making evidence and unanswered questions easier to find, check and reuse. People living with Parkinson’s, care partners, researchers, clinicians, translators and developers are welcome. You can contribute in writing, at your own pace; no calls or coding are required.
 
+<!-- research-updates-start -->
+## [Latest research updates](updates/README.md)
+
+**14 December 2026** · [English](updates/2026-12-14.md#english) · [Italiano](updates/2026-12-14.md#italiano) · [Español](updates/2026-12-14.md#español) · [Archive](updates/README.md)
+
+- **Trial launch** · [Can treatment before diagnosis change the course of Parkinson’s?](updates/2026-12-14.md#can-treatment-before-diagnosis-change-the-course-of-parkinsons) Path to Prevention has yet to report results.
+- **Review** · [What did 324 exercise studies find about balance and freezing of gait?](updates/2026-12-14.md#what-did-exercise-studies-find-about-balance-and-freezing)
+
+We check daily and publish when there is substantive news. AI-assisted drafts await independent review.
+<!-- research-updates-end -->
+
 ## Start here
 
 **[Open the GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki)** · [127 publications across 13 topics](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 clinical studies in English and Italian](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [Search the catalogue](evidence/bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers)

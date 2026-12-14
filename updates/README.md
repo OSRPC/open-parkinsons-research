@@ -1,0 +1,27 @@
+# Parkinson’s research updates
+
+[Open Parkinson’s Research](../README.md) · [Evidence policy](../docs/EVIDENCE_POLICY.md) · [Suggest a correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)
+
+We check for research news daily. We publish when there is a substantive update, including negative findings and corrections. Each edition links to original sources and explains what remains uncertain. The date below is the publication date of our summary. Each item gives the date of the underlying news or paper.
+
+**Italiano** · Cerchiamo novità ogni giorno e pubblichiamo una sintesi quando ci sono sviluppi rilevanti, compresi risultati negativi e correzioni. Ogni edizione riporta le fonti e i limiti delle evidenze.
+
+**Español** · Revisamos las novedades a diario y publicamos cuando hay cambios relevantes, incluidos resultados negativos y correcciones. Cada edición incluye las fuentes y los límites de la evidencia.
+
+## Editions
+
+<!-- editions-start -->
+### 14 December 2026
+
+[English](2026-12-14.md#english) · [Italiano](2026-12-14.md#italiano) · [Español](2026-12-14.md#español) · [Sources](2026-12-14.md#sources)
+
+- **Trial launch** · Can treatment before a Parkinson’s diagnosis make a difference? Path to Prevention has yet to report results.
+- **Review** · What 324 studies tell us about exercise, balance and freezing of gait.
+
+<!-- editions-end -->
+
+## How to read these updates
+
+A trial announcement describes a question. A results paper describes what happened. Each summary identifies the type of evidence and the limits of its conclusions. [The research catalogue](../evidence/bibliography.csv) is a separate collection of publications.
+
+These AI-assisted research summaries are drafts unless an edition records independent review. They are for education. Discuss treatment decisions with a clinician. If you spot an error, share a public source and leave out any personal health information.

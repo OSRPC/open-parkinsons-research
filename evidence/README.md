@@ -1,5 +1,7 @@
 # Parkinson’s disease research library
 
+**[Research updates · Novità sulla ricerca · Novedades de investigación](../updates/README.md)**
+
 [Browse the wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Search the catalogue](bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers) · [Topic guides](topics.md) · [Study summaries](studies.md) · [Research methods](methods.md)
 
 **First edition · 14 December 2026**  
