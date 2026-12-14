@@ -1,0 +1,20 @@
+# Parkinson’s disease research library
+
+[Browse the wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Search the catalogue](bibliography.csv) · [Topic guides](topics.md) · [Study summaries](studies.md) · [Research methods](methods.md)
+
+**First edition · 14 December 2026**  
+A selected, international bibliography for people living with Parkinson’s, care partners and researchers. Begin with a question in the guides, follow its PubMed link and check the primary source. Search the CSV by topic, author, identifier or plain-language description. Use the PubMed sets in the guides to export full citations to a reference manager.
+
+The descriptions in the catalogue are short labels written for readers. Use the original records for formal titles, all authors and bibliographic details. A paper can report follow-up of the same participants as an earlier paper. Counting publications will overstate the number of independent studies.
+
+## Check one item
+
+1. Pick a PMID and open its PubMed record. Check the year, authors, DOI and any linked notices. For a trial, match the identifier, outcome and time point to the registry and results paper.
+2. Describe what was actually measured, who was included, what was uncertain and what the comparison cannot establish. Include the relevant source location and date. Declare any conflicts and AI assistance.
+3. [Propose a correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose) or open a pull request. A maintainer can update the corresponding wiki page after the source files change. This is a manual process. Avoid personal health information and copyrighted full text.
+
+The [original trial index](../trials.csv) tracks standalone pages in [trials](../trials). The wider catalogue here includes reviews, cohorts, trials and laboratory research. Each has a different purpose.
+
+**Drafts.** AI-assisted selection and writing. Independent scientific, community and translation reviews are pending. These materials support research and education. Ask a qualified clinician about individual care.
+
+[Evidence policy](../docs/EVIDENCE_POLICY.md) · [Contribute](../CONTRIBUTING.md) · [Licence for original text and arrangement](../LICENSE.md)
