@@ -1,0 +1,42 @@
+# Contributing to Open Parkinson’s Research
+
+A single question, source or correction is useful. You can contribute in English or Italian. Take the time you need. All work can be done in writing.
+
+Start with [one small task](docs/FIRST_TASKS.md). We welcome contributions from people living with Parkinson’s, care partners, researchers, clinicians, translators and developers.
+
+## Suggest a change
+
+Choose **Issues → New issue → Suggest a question or change**. If you prefer to work without a GitHub account, give the organiser the following three items in writing. The organiser can post the suggestion with your permission and without your name.
+
+1. Which trial or general research question interests you?
+2. Which fact, sentence or gap should we check?
+3. Which public source supports your suggestion? A question about clarity needs no reference.
+
+**Privacy** · Public posts can be copied. Keep names of participants, personal experiences that could identify anyone, contact details, medical records, genetic data, photos, recordings and individual treatment requests out of contributions. Report a privacy concern privately to the organiser. Never repeat the private details in a public reply.
+
+## Prepare a page
+
+Use the [page outline](TEMPLATE.md) and add a row to the [index](trials.csv). Write in your own words. Link to sources. Please keep copyrighted articles and individual-level data out of the repository.
+
+To propose a file change, use GitHub’s edit button or fork the repository and open a pull request. Keep the change focused, explain its purpose and include its sources. Maintainers review proposals before merging them. No one needs write access to the main repository to suggest an improvement.
+
+- Read the [trial record](https://clinicaltrials.gov/) and search [PubMed](https://pubmed.ncbi.nlm.nih.gov/) by the trial number. Confirm the paper gives the same number and reports the main findings. Distinguish protocols, conference abstracts and later analyses from the main paper.
+- Check the original question, population, comparison, main outcome, time point, uncertainty and harms. Distinguish a change in symptoms, a change on a scan and a change in the underlying disease. Keep all findings specific to that study.
+- Record registry tables and journal publication separately. If a paper is elusive, record “not located”, sources searched and date. Leave open whether it exists. Check for corrections, concerns and retractions.
+- Welcome negative and uncertain results. Exclude treatment advice, promotions and unsupported cure claims. Identify any relevant financial or organisational conflicts.
+
+## Review and corrections
+
+The editor keeps new entries marked **Draft**. An independent researcher or clinician familiar with the subject checks the evidence. A person living with Parkinson’s or a care partner checks clarity, relevance and unanswered questions. Ask a fluent reader to check translated sections. Record the checks, date and any limitations before marking a page **Reviewed**. Give volunteers credit only with permission.
+
+If new evidence challenges a page, flag it for recheck. Keep a dated correction note linking the new source, the change and its reason. Review status applies to this summary alone and never implies endorsement of a treatment.
+
+Read the [evidence policy](docs/EVIDENCE_POLICY.md) for review statuses and CSV fields. AI-assisted drafting is welcome when disclosed, but the contributor must check every citation, quotation and factual claim against its source. AI output does not count as an independent scientific or community review.
+
+## Reuse and community standards
+
+By submitting original text for inclusion, you agree to make that contribution available under the project’s [CC BY 4.0 licence](LICENSE.md). Only submit material you have the right to contribute. External papers, figures, data and software retain their own licences. If software is introduced later, its licence must be specified separately before inclusion.
+
+Please follow the [community standards](CODE_OF_CONDUCT.md). The repository owner coordinates the initial pilot; no scientific advisory board or institutional affiliation is implied. Contributors are credited only with their permission.
+
+[Back to the project](README.md)
