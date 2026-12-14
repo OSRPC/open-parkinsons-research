@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f9f9">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Patient Observatory · Open Parkinson’s Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23db624d' d='M5 3Q19 7 20 17Q21 7 35 3V11Q35 25 20 25Q5 25 5 11Z'/%3E%3Cpath fill='%23156b62' d='M20 38Q1 37 1 18Q17 20 20 33Q23 19 39 18Q39 37 20 38Z'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#153a3a;--sub:#4d6667;--muted:#607677;--teal:#08655e;--deep:#084f4c;--turq:#1a8579;--mint:#e5f4ef;--line:#d9e4e2;--pale:#f2f7f6;--paper:#fff;--bg:#f5f8f8;--red:#9f362c;--warm:#fff2df;--brown:#7c4610;color-scheme:light}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;font:1rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);min-width:0}
+button,input,select{font:inherit;color:inherit;min-height:48px;touch-action:manipulation}
+button,select{cursor:pointer}button{background:none;border:0;font-weight:620;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:10px 17px;line-height:1.35;border-radius:13px}
+button:disabled{cursor:default;color:#617778;background:#e9efee}button:not([disabled]):hover{background:var(--pale)}button:active:not([disabled]){transform:translateY(1px)}
+:focus-visible{outline:3px solid #e37d3a;outline-offset:3px}
+select,input{border:1px solid #a8c1bf;border-radius:12px;background:#fff;max-width:100%;padding:9px 13px}
+select{-webkit-appearance:none;appearance:none;padding-right:38px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='19' height='19' viewBox='0 0 24 24' fill='none' stroke='%232b544e' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center}
+input[type=checkbox]{min-height:0;width:23px;height:23px;flex:none;accent-color:var(--teal)}
+h1,h2,h3,p,fieldset,figure{padding:0;margin:0}h1,h2,h3{font-weight:650;line-height:1.18;text-wrap:pretty}
+h1{font-size:clamp(1.9rem,3.1vw,2.6rem);letter-spacing:-.045em}h2{font-size:clamp(1.52rem,2.5vw,2rem);letter-spacing:-.035em}h3{font-size:1.21rem;letter-spacing:-.02em}
+a{color:var(--teal);text-underline-offset:3px;font-weight:550}a:hover{text-decoration-thickness:2px}
+svg{display:block;flex:none}svg.icon{width:1.27em;height:1.27em;stroke:currentColor;fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+hr{height:1px;background:var(--line);border:0;margin:23px 0}p{max-width:75ch}.sub,small{color:var(--sub)}.sm,small{font-size:.91rem}.stack>*+*{margin-top:16px}.space{margin-top:24px}.topgap{margin-top:12px}
+.row,.spread,.links,.pill,.brand,.tabs,.tools,.lined,.saveinfo{display:flex;align-items:center;gap:12px}.row,.spread,.links,.saveinfo{flex-wrap:wrap}.spread{justify-content:space-between}.wrap{width:min(1060px,92%);margin:0 auto}
+header{background:white;border-bottom:1px solid var(--line)}header .wrap{min-height:78px;padding:10px 0}.brand{gap:11px;line-height:1.16;font-size:1.07rem;letter-spacing:-.025em;font-weight:660}.brand div span{display:block}.brand div span:first-child{color:var(--teal);font-size:.9rem}.brand svg{width:42px;height:44px}.tools{gap:7px}.tools button{padding:9px 13px;font-size:.94rem}.tools select{font-weight:600;font-size:.94rem;min-height:46px;border-color:var(--line)}
+.outline,.choice{border:1.4px solid #bccfcc;background:var(--paper)}
+.primary{background:var(--teal);color:white;padding:13px 24px;min-height:52px}.primary:not([disabled]):hover{background:var(--deep)}
+button.flat{color:var(--teal)}.danger{border:1px solid #e7b5af;color:var(--red)}button.danger:hover{background:#fff1ee}
+button[aria-pressed=true]:not(.tab),.choice[aria-pressed=true]:hover{background:var(--teal);color:white;border-color:var(--teal)}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:24px;background:#e1f2ed;margin:28px 0 18px;padding:34px 4%;min-height:166px;display:flex;flex-direction:column;justify-content:center}
+.hero p{color:#315c55;font-size:1.06rem;line-height:1.45;margin-top:9px}.hero h1,.hero p{max-width:62%}.hero .land{position:absolute;bottom:0;right:0;width:54%;z-index:-1;height:100%}
+.tabs{gap:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0}
+.tab{background:white;border:1px solid var(--line);color:#365655;min-height:57px;font-weight:620;padding:12px 6px;line-height:1.25}
+.tab[aria-pressed=true],button.tab[aria-pressed=true]:hover{background:var(--ink);border-color:var(--ink);color:white}
+.panel{background:white;border-radius:23px;border:1px solid var(--line);padding:clamp(24px,3.3vw,40px);box-shadow:0 5px 16px #173e3705}
+.panel:focus{outline:none}.stepText{font-size:.99rem;color:var(--teal);font-weight:640}
+.period{gap:6px;color:var(--sub);font-size:.96rem}.period select{border:0;padding-left:4px;background-color:transparent;font-weight:580;max-width:100%}
+.progress{display:flex;gap:6px;margin:7px 0 28px}.progress i{height:6px;border-radius:5px;background:#e1eae8;flex:1}
+.progress .done{background:var(--turq)}.progress .here{background:var(--teal)}
+.pill{width:fit-content;gap:7px;font-size:.92rem;font-weight:640;padding:6px 12px;color:var(--teal);background:var(--mint);border-radius:30px}
+.pill.warm{color:var(--brown);background:var(--warm)}.question{max-width:795px;margin:13px 0 24px;line-height:1.27}
+.days{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}.day{min-height:94px;display:flex;flex-direction:column;gap:4px;border:1.6px solid #b5cbc8;border-radius:16px;padding:10px 0;position:relative}
+.day b{font-size:1.85rem;line-height:1.12;font-weight:650;font-variant-numeric:tabular-nums}.day span{font-size:.97rem;font-weight:500;color:var(--sub)}.day[aria-pressed=true] span{color:white}.day .icon{display:none;position:absolute;top:7px;right:7px;width:18px;height:18px}.day[aria-pressed=true] .icon{display:block}
+.footline{margin-top:27px;padding-top:23px;border-top:1px solid var(--line);gap:10px}.actions{margin-left:auto;flex-wrap:wrap;gap:8px;display:flex}
+.saveinfo{color:var(--sub);font-size:.94rem;justify-content:center;margin:20px auto;gap:6px}.saveinfo button{font-size:inherit;text-decoration:underline;text-underline-offset:3px;min-height:40px;color:var(--teal);padding:4px}
+footer{font-size:.91rem;color:var(--sub);border-top:1px solid var(--line);padding:18px 0 25px}.links{gap:20px}footer .wrap{gap:14px}
+.item{padding:11px 0;border-bottom:1px solid var(--line);gap:8px}.item strong{color:var(--teal);font-weight:650}.item:first-child{padding-top:0}.item:last-child{border-bottom:none}.item button{min-height:45px}
+.notice{color:#225e52;background:var(--mint);padding:15px 19px;border-radius:15px;font-size:1rem;line-height:1.55}
+.notice.attn{background:var(--warm);color:#6b4013}.error{color:var(--red);font-weight:600}.note{color:var(--sub);margin-top:10px;font-size:1rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}.cols>div{min-width:0}.title{display:flex;flex-direction:column;gap:10px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px}.choice{justify-content:flex-start;text-align:left;padding:15px;min-height:57px}.choice span{margin-left:auto}
+.list{display:grid;gap:12px}.graph{display:grid;gap:13px;font-variant-numeric:tabular-nums}
+.grow{display:grid;grid-template-columns:108px 1fr 88px;align-items:center;gap:10px}.grow b{text-align:right;font-size:1rem}
+.track{display:block;background:#e8f1ef;height:18px;border-radius:6px;overflow:hidden}.track i{border-radius:6px;height:100%;background:#288578;display:block}.grow.latest i{background:var(--deep)}
+.grow.group{grid-template-columns:minmax(140px,28%) 1fr 65px}.group .track i{background:var(--teal)}.grow.missing .track{height:1px;background:#bed2ce}
+.filters{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}label{font-weight:550;display:block}.filters label{display:flex;flex-direction:column;gap:5px;max-width:100%;flex:auto}.filters select{width:100%}
+.dialog-title{max-width:80%}dialog{width:min(520px,94vw);max-height:90dvh;color:var(--ink);border:1px solid var(--line);border-radius:21px;padding:25px;box-shadow:0 16px 70px #153a3a35}dialog::backdrop{background:#0a303466}
+dialog h2{font-size:1.57rem}.close{padding:6px;width:48px}.boxcheck{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-weight:480}.boxcheck input{margin:2px 0}.block{width:100%;margin-top:6px}.quizOption{width:100%}.brand div{overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600;color:var(--teal);padding:12px 0}
+.long{max-height:494px;overflow:auto;padding-right:5px}.community .sub{font-size:.98rem}.titlebar{margin-bottom:23px}
+[hidden]{display:none!important}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(max-width:880px){.hero .land{width:53%}.days{grid-template-columns:repeat(4,1fr)}.day{min-height:79px}.tabs{gap:7px}.tab{flex-direction:column;gap:6px;font-size:.95rem}.cols{grid-template-columns:1fr}.hero h1,.hero p{max-width:63%}.hero{padding:28px 4%;min-height:145px}.hero p{font-size:1rem}.tools{gap:4px}.tools button{padding:8px 10px}.wrap{width:94%}}
+@media(max-width:630px){header .wrap{min-height:66px;gap:8px}.brand{font-size:.92rem;gap:6px;flex:1}.brand div span:first-child{font-size:.84rem}.brand svg{width:32px;height:36px}.tools{gap:4px}.tools button{padding:6px;min-width:43px;min-height:44px}.tools select{font-size:.96rem;padding:8px 24px 8px 6px;background-position:right 4px center;min-height:44px}.compactHide{display:none}.hero{margin:15px 0 12px;border-radius:18px;min-height:112px;padding:18px 16px}.hero h1{max-width:80%;font-size:1.65rem;line-height:1.13}.hero p{max-width:71%;font-size:.94rem;margin-top:6px}.hero .land{width:58%;height:auto;mask-image:linear-gradient(90deg,transparent,black 45%)}.tabs{margin:12px 0;gap:5px}.tab{font-size:.88rem;padding:10px 2px;min-height:67px;overflow-wrap:anywhere;letter-spacing:-.25px}.tab .icon{width:23px;height:23px}.panel{padding:16px;border-radius:18px}.stepText,.period{font-size:.93rem}.period .icon{display:none}.spread.meta{gap:3px}.period select{min-height:44px;padding-left:0;padding-right:27px;background-position:right 2px center}.progress{margin:6px 0 18px;gap:4px}.days{gap:8px}.day{min-height:73px;padding:7px 0;border-radius:13px}.day b{font-size:1.54rem}.day span{font-size:.9rem}.day .icon{width:14px;height:14px;right:2px;top:4px}.question{font-size:1.35rem;margin:12px 0 17px}.footline{margin-top:17px;padding-top:16px}.footline button{padding:10px 12px;min-height:49px}.actions{gap:5px}.saveinfo{margin:14px 0;font-size:.9rem}.saveinfo button{min-height:41px}footer{padding:14px 0}.grow{grid-template-columns:80px 1fr 75px;gap:7px;font-size:.91rem}.grow b{font-size:.96rem}.grow.group{grid-template-columns:1fr 56px;gap:4px}.group .track{grid-row:2;grid-column:1/-1}.group b{grid-column:2;grid-row:1}.item{gap:4px}.item .row{gap:4px}.item button{padding:8px}.item>span{flex:1}.sm,small{font-size:.9rem}dialog{padding:17px}.notice{padding:13px}.cols{gap:15px}}
+@media(max-width:380px){.wrap{width:95%}.hero h1{font-size:1.47rem}.hero p{max-width:76%}.panel{padding:14px}.brand{font-size:.83rem}.brand div span:first-child{font-size:.8rem}.tab{font-size:.82rem}.footline button{font-size:.96rem;padding:10px 9px}.period select{font-size:.88rem}.tools button{min-width:41px}.brand svg{width:25px}}
+@media print{header .tools,.tabs,.hero,.saveinfo,footer,.footline,button,dialog,.no-print{display:none!important}.panel{border:none;padding:8px}.long{max-height:none;overflow:visible}.grow{break-inside:avoid}.wrap{width:100%}body{background:white}}
+.shortOnly{display:none}@media(max-width:630px){.shortOnly{display:inline}}
+</style>
+</head>
+<body>
+<header><div class="wrap spread">
+<div class="brand"><svg viewBox="0 0 44 47" aria-hidden="true"><path fill="#ed7b63" d="M22 3c4 3 8 7 8 12H14c0-5 4-9 8-12"/><path fill="#d85748" d="M5 6c11 2 15 7 17 13 2-6 6-11 17-13 0 13-6 21-17 21S5 19 5 6"/><path fill="#167566" d="M21 26h2v16h-2zM22 44C7 43 2 34 2 22c11 3 17 9 20 19 3-10 9-16 20-19 0 12-5 21-20 22"/></svg><div><span>Open</span><span>Parkinson’s Research</span></div></div>
+<div class="tools" id="tools"></div></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="title"><h1 id="title"></h1><p id="subtitle"></p>
+<svg class="land" aria-hidden="true" viewBox="0 0 580 184" preserveAspectRatio="xMaxYMax slice">
+<defs>
+<linearGradient id="mist"><stop stop-color="#e1f2ed"/><stop offset=".43" stop-color="#e1f2ed" stop-opacity="0"/></linearGradient>
+<linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#e1f2ed"/><stop offset="1" stop-color="#ffedce"/></linearGradient>
+<g id="tree"><path fill="#18665e" d="M0 0C-8 2-9-11-6-24L0-57C3-56 12-7 7-3Q5 0 0 0"/><path d="M0-29V9" fill="none" stroke="#15534f" stroke-width="2"/></g>
+</defs>
+<path fill="url(#dawn)" d="M0 0H580V184H0Z"/>
+<circle cx="374" cy="76" r="38" fill="#f7a16c"/>
+<g fill="none" stroke="#377772" stroke-width="2" stroke-linecap="round"><path d="M273 42q6-2 10 4 4-7 10-7M300 28q5 0 8 3 1-5 8-5M251 59q6 0 8 4 2-5 7-5"/></g>
+<path fill="#b3d9c9" d="M0 110Q128 49 256 94T458 66Q519 26 580 43V184H0Z"/>
+<path fill="#92c7ba" d="M0 73Q98 58 234 111T419 98Q503 64 580 81V184H0Z"/>
+<path fill="#63ac98" d="M0 106Q119 65 248 105T451 118Q518 72 580 65V184H0Z"/>
+<path fill="#358f7e" d="M0 132Q127 87 251 120T461 139Q540 89 580 95V184H0Z"/>
+<path fill="#b5d5aa" d="M0 168Q140 113 310 133T580 142V184H0Z"/>
+<path fill="#ffedc9" d="M335 121q91-6 87 6c-3 9-100 8-103 18-6 12 73 15 73 39h-59c11-16-61-29-45-41 12-10 120-12 122-17 2-4-49-4-75-5"/>
+<path fill="#246e62" d="M395 184Q477 125 580 116V184Z"/>
+<use href="#tree" transform="translate(492 134) scale(1.02)"/><use href="#tree" transform="translate(513 130) scale(1.42)"/><use href="#tree" transform="translate(534 129) scale(.75)"/><use href="#tree" transform="translate(207 138) scale(.74)"/><use href="#tree" transform="translate(222 138) scale(.52)"/>
+<path fill="#17594f" d="M407 184Q528 137 580 148V184Z"/>
+<path fill="url(#mist)" d="M0 0H580V184H0Z"/>
+</svg></section>
+<nav class="tabs" id="tabs"></nav>
+<section id="screen" class="panel" tabindex="-1"></section>
+<div class="saveinfo" id="local"></div>
+</main>
+<footer><div class="wrap spread" id="footer"></div></footer>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="status" role="status" class="sr"></div>
+<script>
+'use strict';
+const SERVICE = false; // Only a separately operated study server can enable this.
+const REPO='https://github.com/OSRPC/open-parkinsons-research';
+const KEY='opr-vault-1';
+const $=s=>document.querySelector(s);
+const words={};
+function add(rows){for(const line of rows.trim().split('\n')){if(!line.trim())continue;const [key,...v]=line.split('|');if(v.length!==3)throw Error('Invalid language entry '+key);words[key]=v}}
+add(`
+title|Patient Observatory|Osservatorio dei pazienti|Observatorio de pacientes
+subtitle|Track your symptoms, one week at a time.|Segui i tuoi sintomi, settimana dopo settimana.|Sigue tus síntomas semana a semana.
+check|Weekly check-in|Diario settimanale|Registro semanal
+trends|My trends|Andamento|Evolución
+group|Community|Comunità|Comunidad
+quiz|Research quiz|Quiz di ricerca|Cuestionario
+short|Check-in|Diario|Diario
+shortQuiz|Quiz|Quiz|Quiz
+week|Week|Settimana|Semana
+period|Choose a completed week, Monday to Sunday|Scegli una settimana conclusa, da lunedì a domenica|Elige una semana completa de lunes a domingo
+weekTip|Choose a full week from Monday to Sunday. Skip any question you prefer.|Scegli una settimana completa da lunedì a domenica. Puoi saltare qualsiasi domanda.|Elige una semana completa de lunes a domingo. Puedes saltar cualquier pregunta.
+question|Question|Domanda|Pregunta
+of|of|di|de
+day|day|giorno|día
+days|days|giorni|días
+back|Back|Indietro|Atrás
+skip|Skip|Salta|Omitir
+next|Next|Avanti|Siguiente
+done|Review|Rivedi|Revisar
+recheck|Review your week|Rivedi la settimana|Revisa tu semana
+miss|Skipped|Saltata|Omitida
+edit|Edit|Modifica|Editar
+delete|Delete|Elimina|Eliminar
+save|Save week|Salva settimana|Guardar semana
+tabSave|Keep in this tab|Tieni nella scheda|Guardar en esta pestaña
+empty|Please answer at least one question to save a week.|Per salvare, rispondi ad almeno una domanda.|Responde al menos una pregunta para guardar.
+recorded|Week recorded|Settimana registrata|Semana registrada
+draft|In progress|In corso|En curso
+reviewAll|Review answers|Rivedi risposte|Revisar respuestas
+newweek|Add another week|Aggiungi un’altra settimana|Añadir otra semana
+editPeriod|Edit this week|Modifica questa settimana|Editar esta semana
+delWeek|Delete this week’s answers?|Eliminare le risposte della settimana?|¿Eliminar las respuestas de esta semana?
+unsaved|Edits are temporary until you save this week.|Le modifiche sono temporanee finché non salvi la settimana.|Los cambios son temporales hasta que guardes la semana.
+s0|Speech|Voce|Voz
+s1|Walking|Cammino|Marcha
+s2|Tremor|Tremore|Temblor
+s3|Stiffness|Rigidità|Rigidez
+s4|Sleep|Sonno|Sueño
+s5|Fatigue|Stanchezza|Fatiga
+s6|Mood|Umore|Ánimo
+s7|Independence|Autonomia|Autonomía
+q0|On how many days was it hard to make yourself heard?|In quanti giorni hai avuto difficoltà a far sentire la tua voce?|¿Cuántos días te costó hacerte oír al hablar?
+q1|On how many days was walking difficult for you?|In quanti giorni hai avuto difficoltà a camminare?|¿Cuántos días te costó caminar?
+q2|On how many days did shaking make a task harder?|In quanti giorni il tremore ha reso più difficile un’attività?|¿Cuántos días te dificultó alguna tarea el temblor?
+q3|On how many days did stiffness slow you down?|In quanti giorni la rigidità ha rallentato i tuoi movimenti?|¿Cuántos días la rigidez hizo más lentos tus movimientos?
+q4|On how many days did you wake up feeling unrested?|In quanti giorni hai avuto la sensazione di non aver riposato al risveglio?|¿Cuántos días te despertaste sin sentir que habías descansado?
+q5|On how many days did tiredness stop you doing something you wanted to do?|In quanti giorni la stanchezza ti ha impedito di fare qualcosa che volevi fare?|¿Cuántos días el cansancio te impidió hacer algo que querías hacer?
+q6|On how many days did you feel low for much of the day?|In quanti giorni hai avuto l’umore basso per buona parte della giornata?|¿Cuántos días sentiste desánimo durante gran parte del día?
+q7|On how many days did you need help with a daily task you usually do on your own?|In quanti giorni hai avuto bisogno di aiuto per un’attività quotidiana che di solito svolgi in autonomia?|¿Cuántos días necesitaste ayuda para una tarea cotidiana que sueles hacer sin ayuda?
+mydata|My data|I miei dati|Mis datos
+language|Language|Lingua|Idioma
+text|Larger text|Testo più grande|Texto más grande
+current|Session only|Solo sessione|Solo esta sesión
+saved|Encrypted on this browser|Cifrato in questo browser|Cifrado en este navegador
+sessionTip|Saved weeks stay in memory in this tab until you reload or close it. Choose encrypted saving to keep them longer.|Le settimane salvate restano in memoria finché non ricarichi o chiudi la scheda. Scegli il salvataggio cifrato per conservarle.|Las semanas guardadas se mantienen en memoria hasta que recargues o cierres la pestaña. Activa el guardado cifrado para conservarlas.
+sessionShort|This tab only|Solo questa scheda|Solo esta pestaña
+noUpload|Your answers stay on this device.|Le risposte restano su questo dispositivo.|Las respuestas se quedan en este dispositivo.
+keep|Keep on device|Conserva sul dispositivo|Guardar en el dispositivo
+personal|Personal diary · No clinical score or medical advice|Diario personale · Nessun punteggio clinico o consiglio medico|Diario personal · Sin puntuación clínica ni consejo médico
+read|Research updates|Novità sulla ricerca|Noticias de investigación
+help|How it works|Come funziona|Cómo funciona
+emptyTitle|Your diary starts with one week|Il tuo diario inizia con una settimana|Tu diario comienza con una semana
+emptyText|Record your first week to see your own history. You can also add past weeks.|Registra la prima settimana per vedere il tuo andamento. Puoi aggiungere settimane passate.|Registra la primera semana para ver tu evolución. También puedes añadir semanas anteriores.
+record|Record a week|Registra una settimana|Registrar una semana
+sample|See an example|Vedi un esempio|Ver un ejemplo
+example|Fictional example|Esempio fittizio|Ejemplo ficticio
+exampleEnd|Back to my diary|Torna al mio diario|Volver a mi diario
+symp|Symptom|Sintomo|Síntoma
+window|Time period|Periodo|Periodo
+weeks|weeks|settimane|semanas
+history|Days affected per week|Giorni con difficoltà a settimana|Días con dificultad por semana
+range|Each bar covers seven days. A dash means no answer.|Ogni barra copre sette giorni. Un trattino indica una risposta mancante.|Cada barra abarca siete días. Una raya indica que falta la respuesta.
+noMeasure|No answers for this symptom in these weeks.|Nessuna risposta per questo sintomo in queste settimane.|Sin respuestas para este síntoma durante estas semanas.
+trendNote|These are days you reported a difficulty. Sleep, stress and medication timing can affect symptoms. The diary cannot establish disease progression.|Sono i giorni in cui hai segnalato una difficoltà. Il sonno, lo stress e gli orari dei farmaci possono influire sui sintomi. Il diario non può stabilire se la malattia stia progredendo.|Son días en los que indicaste una dificultad. El sueño, el estrés y el horario de medicación pueden influir en los síntomas. El diario no permite establecer la progresión de la enfermedad.
+records|Recorded weeks|Settimane registrate|Semanas registradas
+print|Print this view|Stampa questa pagina|Imprimir esta vista
+prior|Your research priority|La tua priorità di ricerca|Tu prioridad de investigación
+priorQ|Which topic would you most like researchers to study next?|Quale tema vorresti che i ricercatori studiassero prima degli altri?|¿Qué tema te gustaría que investigaran primero?
+priorNote|Your choice stays with your diary. It is never sent as a vote.|La scelta resta nel tuo diario. Non viene inviata come voto.|La elección queda en tu diario. No se envía como voto.
+fewer|Fewer days|Meno giorni|Menos días
+same|Same count|Stesso numero|Igual número
+more|More days|Più giorni|Más días
+comparison|How did other people’s weeks change?|Come sono cambiate le settimane degli altri?|¿Cómo cambiaron las semanas de otras personas?
+sampleOnly|Illustration with made-up data. No patient responses have been collected here.|Esempio con dati inventati. Qui non sono state raccolte risposte di pazienti.|Ejemplo con datos ficticios. Aquí no se han recogido respuestas de pacientes.
+paired|People who answered in both weeks|Persone che hanno risposto in entrambe le settimane|Personas que respondieron en ambas semanas
+myPair|Your answers for these weeks|Le tue risposte di queste settimane|Tus respuestas para estas semanas
+change|Week 4 compared with week 1|Quarta settimana rispetto alla prima|Semana 4 frente a la primera
+compareNote|We compare each person’s first and fourth weeks in the same period. These figures cannot predict what will happen to you.|Per ciascuno confrontiamo la prima e la quarta settimana del periodo. I dati non prevedono come andrà per te.|Para cada persona se comparan la primera y la cuarta semana del período. Las cifras no predicen qué te ocurrirá.
+clear|Clear choice|Cancella scelta|Borrar elección
+privacy|Privacy and participation|Privacy e partecipazione|Privacidad y participación
+how|Each check-in covers Monday through Sunday. A day counts once, however often a symptom occurred. Zero means no days. Skip leaves an answer blank.|Ogni scheda va dal lunedì alla domenica. Un giorno conta una volta, anche se il sintomo si è ripetuto. Zero significa nessun giorno. Salta lascia la risposta vuota.|Cada registro cubre de lunes a domingo. Cada día cuenta una vez aunque un síntoma se repita. Cero indica ningún día. Omitir deja la respuesta en blanco.
+priv|The diary asks for no name, email or location. This version does not send answers to a server or GitHub. The community example uses invented numbers. Do not post health information on GitHub.|Il diario non chiede nome, email o posizione. Questa versione non invia risposte a server o a GitHub. La comunità usa dati di esempio inventati. Non pubblicare dati sanitari su GitHub.|El diario no pide nombre, correo ni ubicación. Esta versión no envía respuestas a servidores ni a GitHub. Los datos de la comunidad son ficticios. No publiques información médica en GitHub.
+about|These original questions are a draft for personal reflection. They have not been clinically validated. Discuss health concerns with a clinician.|Queste domande originali sono una bozza per uso personale, senza validazione clinica. Per dubbi sulla salute rivolgiti al medico.|Estas preguntas originales son un borrador para uso personal sin validación clínica. Consulta con un profesional sanitario si algo te preocupa.
+close|Close|Chiudi|Cerrar
+cancel|Cancel|Annulla|Cancelar
+yes|Confirm|Conferma|Confirmar
+vault|Encrypted saving|Salvataggio cifrato|Guardado cifrado
+setPass|Choose a passphrase with at least 12 characters. Keep it safe. It cannot be reset. Clearing this browser’s data can erase your diary. Keep a backup.|Scegli una frase segreta di almeno 12 caratteri. Conservala al sicuro, non si può recuperare. Cancellare i dati del browser può eliminare il diario. Conserva una copia di sicurezza.|Elige una frase de al menos 12 caracteres. Guárdala bien, no se puede recuperar. Borrar los datos del navegador puede eliminar el diario. Conserva una copia de seguridad.
+pass|Passphrase|Frase segreta|Frase de acceso
+repeat|Repeat passphrase|Ripeti la frase|Repite la frase
+passErr|Use at least 12 characters and enter the same phrase twice.|Usa almeno 12 caratteri e ripeti la stessa frase.|Usa al menos 12 caracteres y repite la misma frase.
+lock|Lock diary|Blocca diario|Bloquear diario
+locked|Diary locked|Diario bloccato|Diario bloqueado
+unlock|Unlock|Sblocca|Desbloquear
+unlockErr|Unable to unlock. Check the passphrase or backup.|Sblocco non riuscito. Controlla la frase o la copia.|No se puede abrir. Revisa la frase o la copia.
+unavailable|Saving failed. Keep this tab open and download your records.|Salvataggio non riuscito. Lascia la scheda aperta e scarica i dati.|No se pudo guardar. Deja la pestaña abierta y descarga tus registros.
+outdated|Another tab changed your diary. Reopen it before saving.|Un’altra scheda ha modificato il diario. Riaprilo prima di salvare.|Otra pestaña cambió el diario. Vuelve a abrirlo antes de guardar.
+secureInfo|The diary locks after 10 minutes of inactivity. Save edits before locking. Data remains in this browser unless you export it.|Il diario si blocca dopo 10 minuti di inattività. Salva le modifiche prima del blocco. I dati restano in questo browser salvo esportazione.|El diario se bloquea tras 10 minutos sin actividad. Guarda los cambios antes de bloquearlo. Los datos quedan en este navegador salvo que los exportes.
+backup|Download encrypted backup|Scarica copia cifrata|Descargar copia cifrada
+restore|Open an encrypted backup|Apri una copia cifrata|Abrir una copia cifrada
+restoreNote|Open a backup in an empty diary. Choose encrypted saving again to keep it here.|Apri la copia in un diario vuoto. Riattiva il salvataggio cifrato per conservarla qui.|Abre la copia en un diario vacío. Vuelve a activar el guardado cifrado para conservarla aquí.
+csv|Download CSV|Scarica CSV|Descargar CSV
+csvWarn|This file contains unencrypted health information. Keep it private.|Il file contiene dati sanitari non cifrati. Conservalo in privato.|Este archivo contiene datos de salud sin cifrar. Mantenlo privado.
+erase|Erase diary|Elimina diario|Borrar diario
+eraseWarn|Permanently erase all entries and drafts in this browser? Previously downloaded files will remain.|Eliminare per sempre tutte le settimane e le bozze da questo browser? I file già scaricati resteranno.|¿Borrar todas las semanas y borradores de este navegador de forma permanente? Los archivos ya descargados permanecerán.
+confirmErase|Yes, erase everything|Sì, elimina tutto|Sí, borrar todo
+priorSaved|Priority saved|Priorità salvata|Prioridad guardada
+
+quizTitle|Reading Parkinson’s research|Leggere la ricerca sul Parkinson|Cómo leer la investigación sobre el párkinson
+quizInfo|Try a short quiz. The answers stay in this tab and are separate from your diary.|Prova il quiz. Le risposte restano in questa scheda, separate dal diario.|Prueba el cuestionario. Las respuestas se quedan en esta pestaña, separadas del diario.
+good|Correct|Corretto|Correcto
+explain|What the evidence says|Cosa dicono i dati|Qué indican los datos
+finish|See results|Vedi risultati|Ver resultados
+again|Try again|Riprova|Repetir
+quizDone|Quiz completed|Quiz completato|Cuestionario completado
+quizScore|Correct on the first try|Risposte corrette al primo tentativo|Aciertos al primer intento
+why0|A trial called Path to Prevention was announced. What can we learn from that announcement?|È stato annunciato lo studio Path to Prevention. Cosa ci dice l’annuncio?|Se anunció el ensayo Path to Prevention. ¿Qué nos dice el anuncio?
+a0|What the researchers plan to test|Che cosa vogliono studiare i ricercatori|Qué planean estudiar los investigadores
+b0|That the treatment prevents Parkinson’s|Che il trattamento previene il Parkinson|Que el tratamiento previene el párkinson
+x0|The announcement described a plan. Benefits and risks need to be evaluated in the trial.|L’annuncio descriveva un progetto. Benefici e rischi vanno valutati nello studio.|El anuncio describía un proyecto. Los beneficios y riesgos deben evaluarse en el ensayo.
+why1|An exercise review counted how often test measures improved. What does its percentage describe?|Una revisione sull’esercizio ha contato quante misure sono migliorate. Cosa descrive la percentuale?|Una revisión sobre ejercicio contó cuántas medidas mejoraron. ¿Qué describe ese porcentaje?
+a1|The chance that one person will improve|La probabilità che migliori una persona|La probabilidad de que mejore una persona
+b1|The share of measures showing improvement|La quota di misure con un miglioramento|La proporción de medidas que mejoraron
+x1|One participant can take several tests. The review counted measures across 324 studies.|Una persona può fare più test. La revisione ha contato le misure in 324 studi.|Una persona puede hacer varias pruebas. La revisión contó medidas de 324 estudios.
+why2|Can one difficult week prove the disease is progressing?|Una settimana difficile dimostra che la malattia sta progredendo?|¿Una semana difícil demuestra que la enfermedad progresa?
+a2|Yes, a single week is enough|Sì, basta una settimana|Sí, una semana basta
+b2|No, symptoms can fluctuate|No, i sintomi possono variare|No, los síntomas pueden variar
+x2|Sleep, stress and medication timing can affect symptoms. A diary can help you describe patterns to your clinician.|Sonno, stress e orari dei farmaci possono influire sui sintomi. Il diario aiuta a descrivere l’andamento al medico.|El sueño, el estrés y el horario de medicación pueden influir en los síntomas. El diario ayuda a explicarlos al médico.
+why3|If someone skips a question, how should we count their answer?|Se una persona salta una domanda, come registriamo la risposta?|Si alguien omite una pregunta, ¿cómo se registra la respuesta?
+a3|Leave the answer missing|Lasciamo la risposta mancante|Se deja la respuesta en blanco
+b3|Count it as zero days|Registriamo zero giorni|Se cuentan cero días
+x3|Skipping gives us no information about that symptom. A zero is an explicit report of no affected days.|Saltare non dà informazioni sul sintomo. Zero indica che la persona non ha segnalato giorni con quella difficoltà.|Omitir no aporta información sobre ese síntoma. Cero indica que la persona comunicó que ningún día tuvo esa dificultad.
+source|Read the source|Leggi la fonte|Leer la fuente
+upTo|Most recent|Ultime|Últimas
+noEntry|No entry|Nessun dato|Sin registro
+failed|Unable to complete this action. Please try again.|Operazione non riuscita. Riprova.|No se pudo completar la operación. Inténtalo de nuevo.
+`);
+const paths={
+ lock:'M6 10h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2M7 10V7a5 5 0 1 1 10 0v3M12 15v2',
+ check:'M5 3h14q2 0 2 2v15q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M3 9h18M8 2v4m8-4v4m-8 9 3 3 5-6',
+ trends:'M3 3v18h18M6 15l5-6 4 3 6-8',
+ group:'M16 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M17 3.5a4 4 0 0 1 0 7.4m1 3.6q4 1 4 6',
+ quiz:'M3 4a13 13 0 0 1 9 2 13 13 0 0 1 9-2v15q-5-1-9 2-4-3-9-2zM12 6v15',
+ s0:'M3 10v5m4-9v12m5-15v18m5-14v10m4-7v4',
+ s1:'M13 4a2 2 0 1 0 4 0 2 2 0 1 0-4 0m-7 9 1-4 5-2 4 5 4 1m-8-6-2 7 5 2v6m-5-8-2 5-4 3',
+ s2:'M2 12h3l2-6 3 13 4-16 3 14 2-5h3',
+ s3:'M3 8h18M4 5 1 8l3 3m16 2 3 3-3 3m-17-3h18',
+ s4:'M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z',
+ s5:'M2 7h17v10H2zM22 10v4M6 10v4',
+ s6:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M8 10h.2m7.6 0h.2M8 15q4 4 8 0',
+ s7:'M3 10 12 3l9 7v11h-6v-7H9v7H3z',
+ ok:'m4 12 5 5L20 6',close:'M5 5l14 14M5 19 19 5',calendar:'M3 5h18v16H3zM3 10h18M8 2v5m8-5v5',
+ download:'M12 3v12M7 10l5 5 5-5M3 16v5h18v-5'
+};
+const icon=k=>`<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="${paths[k]}"/></svg>`;
+let lang=0,big=false,tab='check',week,step=0,mode='edit',demo=false,sym=0,span=4,qi=0,chosen=[],busy=false;
+const t=k=>words[k][lang],locale=()=>['en-GB','it-IT','es-ES'][lang],sqlocal=()=>['en','it','es'][lang];
+const btn=(k,label,cl='',extra='')=>`<button type="button" data-go="${k}" class="${cl}" ${extra}>${label}</button>`;
+const op=(k,label='',cl='',extra='')=>btn(k,t(label||k),cl,extra);
+const ext=(url,label)=>`<a rel="noopener noreferrer" target="_blank" href="${url}">${label}</a>`;
+const endOfWeek=()=>{const now=new Date();return new Date(SERVICE?Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()-now.getUTCDay()):Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()-now.getDay())).toISOString().slice(0,10)};
+const shift=(s,n)=>new Date(Date.parse(s)+n*86400000).toISOString().slice(0,10);
+const date=(s,year=false)=>new Intl.DateTimeFormat(locale(),{timeZone:'UTC',day:'numeric',month:'short',...(year?{year:'numeric'}:{})}).format(new Date(s));
+function period(w){const a=shift(w,-6);return (a.slice(5,7)===w.slice(5,7)?Number(a.slice(-2)):date(a))+' – '+date(w,true)}
+const idx=Array.from({length:8},(_,i)=>i);
+const count=n=>n===null?t('miss'):n+' '+t(n===1?'day':'days');
+const opt=(v,s,c)=>`<option value="${v}" ${v===c?'selected':''}>${s}</option>`;
+const format=arr=>arr.map((v,i)=>opt(i,v,sym)).join('');
+const symptomSelect=()=>`<label>${t('symp')}<select id="sym">${format(idx.map(i=>t('s'+i)))}</select></label>`;
+const empty=()=>({weeks:{},priority:null});
+let diary=empty(),drafts={},last=endOfWeek(),vaultKey=null,salt=null,stored=null,locked=false,session=false,study=null;
+week=last;
+const readDevice=()=>{try{return localStorage.getItem(KEY)}catch{return null}};
+if(!SERVICE){stored=readDevice();locked=!!stored}
+function weeks(){return Object.keys(diary.weeks).sort().reverse()}
+const current=()=>drafts[week]||diary.weeks[week]||idx.map(()=>null);
+const storeMode=()=>SERVICE?'account':locked?'locked':vaultKey?'saved':'sessionShort';
+const isEmpty=()=>weeks().length===0&&diary.priority===null&&!Object.keys(drafts).length;
+function navigateWeek(s){week=s;mode=diary.weeks[week]&&!drafts[week]?'summary':'edit';step=0;tab='check';demo=false}
+function pickPeriod(){
+ const values=[...new Set([...Array.from({length:52},(_,i)=>shift(last,-7*i)),...weeks(),...Object.keys(drafts),week])].sort().reverse();
+ return `<label class="period lined"><span class="sr">${t('period')}</span>${icon('calendar')}<select id="period">${values.map(w=>opt(w,period(w)+(diary.weeks[w]?' ✓':''),week)).join('')}</select></label>`
+}
+function bar(n,m){return `<div class="progress" aria-hidden="true">${Array.from({length:m},(_,i)=>'<i class="'+(i===n?'here':i<n?'done':'')+'"></i>').join('')}</div>`}
+function checkIn(){
+ const vals=current(),review=mode==='review',summary=mode==='summary';
+ if(review||summary){
+   const recorded=vals.some(v=>v!==null);
+   return `<div class="spread titlebar"><h2>${t(review?'recheck':'recorded')}</h2>${pickPeriod()}</div>
+   ${summary?`<p class="notice">${t(SERVICE?'account':vaultKey?'saved':'sessionTip')}</p>`:''}
+   <div class="topgap">${idx.map(i=>`<div class="item spread"><span class="lined">${icon('s'+i)}${t('s'+i)}</span><div class="row"><strong>${count(vals[i])}</strong>${op('edit:'+i,'edit','flat','aria-label="'+t('edit')+' · '+t('s'+i)+'"')}</div></div>`).join('')}</div>
+   ${!recorded?'<p class="error">'+t('empty')+'</p>':''}
+   <div class="spread footline">${review?op('back','back','outline')+op('save',vaultKey||SERVICE?'save':'tabSave','primary',recorded?'':'disabled'):op('delWeek','delete','danger')+`<div class="actions">${op('addWeek','newweek','flat')+op('tab:trends','trends','primary')}</div>`}</div>`
+ }
+ return `<div class="spread meta"><div class="stepText">${t('question')} ${step+1} ${t('of')} 8</div>${pickPeriod()}</div>
+ ${bar(step,8)}
+ <span class="pill">${icon('s'+step)}${t('s'+step)}</span>
+ <h2 class="question" id="q">${t('q'+step)}</h2>
+ <div class="days" role="group" aria-labelledby="q">${idx.map(i=>btn('pick:'+i,icon('ok')+'<b>'+i+'</b><span>'+t(i===1?'day':'days')+'</span>','day','aria-pressed="'+(vals[step]===i)+'"')).join('')}</div>
+ <div class="spread footline">${step?op('back','back','outline'):''}<div class="actions">${op('skip','skip','flat')+op('next',step===7?'done':'next','primary',vals[step]===null?'disabled':'')}</div></div>
+ ${drafts[week]?`<div class="spread topgap sub sm"><span>${t('unsaved')}</span>${op('review','reviewAll','flat')}</div>`:''}`
+}
+
+function row(label,n,max=7,cl=''){
+ return `<div class="grow ${cl} ${n===null?'missing':''}"><span>${label}</span><span class="track" aria-hidden="true">${n===null?'':`<i style="width:${100*n/max}%"></i>`}</span><b>${n===null?'—':max===7?count(n):n+'%'}</b></div>`
+}
+function personalPair(first,lastWeek){
+ const before=diary.weeks[first]?.[sym],after=diary.weeks[lastWeek]?.[sym];
+ if(before==null||after==null||first===lastWeek)return '';
+ return `<div class="notice space"><strong>${t('myPair')}</strong><p>${date(first,true)} · ${count(before)}<br>${date(lastWeek,true)} · ${count(after)}</p><b>${t(after<before?'fewer':after===before?'same':'more')}</b></div>`
+}
+function trends(){
+ const dates=weeks();
+ if(!dates.length&&!demo)return `<div class="stack"><h2>${t('emptyTitle')}</h2><p class="sub">${t('emptyText')}</p><div class="row">${op('record','record','primary')+op('example','sample','outline')}</div></div>`;
+ const n=demo?4:span;
+ const ends=Array.from({length:n},(_,i)=>shift(demo?last:dates[0],-7*(n-1-i)));
+ const vals=ends.map((w,i)=>demo?[5,3,4,2].map(x=>(x+sym*2)%8)[i]:diary.weeks[w]?.[sym]??null);
+ return `<div class="spread titlebar"><h2>${t('history')}</h2>${demo?`<span class="pill warm">${t('example')}</span>`:op('print','print','outline')}</div>
+ <div class="filters">${symptomSelect()}${demo?'':`<label>${t('window')}<select id="span">${[4,12,52].map(n=>opt(n,t('upTo')+' '+n+' '+t('weeks'),span)).join('')}</select></label>`}</div>
+ <p class="note">${t('q'+sym)}<br>${date(shift(ends[0],-6),true)} – ${date(ends.at(-1),true)} · ${t('range')}</p>
+ <div class="graph long space">${vals.every(x=>x===null)?'<p>'+t('noMeasure')+'</p>':ends.map((w,i)=>row(date(w),vals[i],7,i===n-1?'latest':'')).join('')}</div>
+ ${demo?'':personalPair(ends[0],ends.at(-1))}
+ <p class="notice space">${t('trendNote')}</p>
+ ${demo?op('endDemo','exampleEnd','outline space'):`<div class="spread space"><h3>${t('records')}</h3>${op('addWeek','newweek','outline')}</div><div class="long">${dates.map(w=>`<div class="item spread"><span>${period(w)}</span>${op('open:'+w,'reviewAll','flat')}</div>`).join('')}</div>`}`
+}
+const samples=[[42,34,24],[30,45,25],[39,32,29],[32,42,26],[35,37,28],[40,27,33],[31,48,21],[26,44,30]];
+function community(){
+ const stats=SERVICE?study?.groups?.[sym]:{n:200,p:samples[sym]};
+ return `<div class="community stack">
+ <div class="spread"><h2>${t('comparison')}</h2>${SERVICE?'':`<span class="pill warm">${t('example')}</span>`}</div>
+ <div class="notice ${SERVICE?'':'attn'}">${SERVICE?t('groupReal'):t('sampleOnly')}</div>
+ <div class="cols"><div class="stack"><div class="filters">${symptomSelect()}</div><p>${t('q'+sym)}</p>
+ <p class="sub">${SERVICE&&study?.end?period(shift(study.end,-21))+' / '+period(study.end):t('change')}</p></div>
+ <div class="stack">${stats?`<p>${t('paired')} <b>· ${stats.n}</b></p><div class="graph">${['fewer','same','more'].map((k,i)=>row(t(k),stats.p[i],100,'group')).join('')}</div>`:`<p class="notice">${t('small')}</p>`}</div></div>
+ ${SERVICE&&study?.end?personalPair(shift(study.end,-21),study.end):''}
+ <p class="sub">${t('compareNote')}</p><hr>
+ <h3>${t('prior')}</h3><p>${t('priorQ')}</p><div class="choices">${idx.map(i=>btn('prior:'+i,icon('s'+i)+t('s'+i)+(diary.priority===i?'<span>'+icon('ok')+'</span>':''),'choice','aria-pressed="'+(i===diary.priority)+'"')).join('')}</div>
+ <div class="spread"><p class="sub">${t(SERVICE?'priorReal':'priorNote')}</p>${diary.priority===null?'':op('unvote','clear','flat')}</div>
+ ${SERVICE&&study?.priorities?`<h3>${t('votes')} · ${study.priorities.n}</h3><div class="graph">${idx.map(i=>row(t('s'+i),study.priorities.p[i],100,'group')).join('')}</div>`:''}</div>`
+}
+const correct=[0,1,1,0],sources=[REPO+'/blob/main/updates/2026-12-14.md#path-to-prevention',REPO+'/blob/main/updates/2026-12-14.md#physical-activity','https://www.parkinson.org/library/fact-sheets/managing-off-time'];
+function quiz(){
+ if(qi===correct.length)return `<div class="stack"><h2>${t('quizDone')}</h2><p>${t('quizScore')} · <b>${chosen.filter((v,i)=>v===correct[i]).length} / 4</b></p><div class="row">${op('again','again','primary')+ext(REPO+'/tree/main/updates',t('read'))}</div></div>`;
+ const answered=chosen[qi]!==undefined;
+ return `<div class="stepText">${t('quizTitle')} · ${qi+1} / 4</div>${bar(qi,4)}
+ <p class="sub sm">${t('quizInfo')}</p><h2 class="question">${t('why'+qi)}</h2>
+ <div class="list">${['a','b'].map((l,i)=>btn('quizPick:'+i,t(l+qi),'choice quizOption','aria-pressed="'+(chosen[qi]===i)+'"'+(answered?' disabled':''))).join('')}</div>
+ ${answered?`<div role="status" class="notice space"><strong>${t(chosen[qi]===correct[qi]?'good':'explain')}</strong><p>${t('x'+qi)}</p></div>
+ <div class="spread footline">${sources[qi]?ext(sources[qi],t('source')):''}${op('quizNext',qi===3?'finish':'next','primary')}</div>`:''}`
+}
+const dialog=$('#modal');
+function popup(title,body){
+ dialog.innerHTML=`<div class="spread titlebar"><h2 class="dialog-title" id="modalTitle">${t(title)}</h2>${btn('close',icon('close'),'close','aria-label="'+t('close')+'"')}</div><div class="stack">${body}<div id="problem" role="alert" class="error"></div></div>`;
+ if(!dialog.open)dialog.showModal()
+}
+function confirmBox(key,action,label='yes',danger=false){
+ popup(key,`<div class="row">${op('close','cancel','outline')+op(action,label,danger?'danger':'primary')}</div>`)
+}
+function message(k){if(dialog.open)$('#problem').textContent=t(k);else popup(k,op('close','close','outline'))}
+function showHelp(){
+ popup('help',`<p>${t('how')}</p><p>${t('about')}</p><p>${t(SERVICE?'studyPrivacy':'priv')}</p><p>${t('trendNote')}</p><p>${ext('https://www.parkinsons.org.uk/magazine/tips/using-diary-monitor-your-parkinsons','Parkinson’s UK')}</p>`)
+}
+function dataBox(){
+ if(SERVICE)return studyBox();
+ popup('mydata',`<p class="pill">${icon('lock')+t(storeMode())}</p><p>${t('noUpload')}</p>
+ ${locked?op('unlock','unlock','primary'):`<p>${t(vaultKey?'secureInfo':'sessionTip')}</p>
+ <div class="list">${vaultKey?op('lock','lock','primary')+op('backup','backup','outline'):op('keep','keep','primary')}
+ ${isEmpty()?(!vaultKey?op('restore','restore','outline'):''):op('csv','csv','outline')}</div>`}
+ <p class="sub sm">${t('priv')}</p>${stored||!isEmpty()?op('erase','erase','danger'):''}`)
+}
+function paint(focus=false){
+ document.documentElement.lang=sqlocal();document.title=t('title')+' · Open Parkinson’s Research';
+ document.documentElement.style.fontSize=big?'121%':'100%';
+ $('#title').textContent=t('title');$('#subtitle').textContent=t('subtitle');
+ $('#tools').innerHTML=`<select id="lang" aria-label="${t('language')}">${['EN','IT','ES'].map((v,i)=>opt(i,v,lang)).join('')}</select>`+
+ btn('text','Aa','outline','aria-label="'+t('text')+'" aria-pressed="'+big+'"')+btn('data',icon('lock')+'<span class="compactHide">'+t('mydata')+'</span>','outline','aria-label="'+t('mydata')+'"');
+ $('#tabs').hidden=$('#local').hidden=locked||(SERVICE&&!session);
+ $('#tabs').innerHTML=['check','trends','group','quiz'].map(k=>btn('tab:'+k,icon(k)+(k==='check'||k==='quiz'?`<span class="compactHide">${t(k)}</span><span class="shortOnly">${t(k==='check'?'short':'shortQuiz')}</span>`:t(k)),'tab','aria-pressed="'+(tab===k)+'"')).join('');
+ $('#screen').innerHTML=SERVICE&&!session?loginView():locked?`<div class="stack"><h2>${t('locked')}</h2><div class="row">${op('unlock','unlock','primary')+op('data','mydata','outline')}</div></div>`:({check:checkIn,trends,group:community,quiz})[tab]();
+ $('#local').innerHTML=icon('lock')+'<span>'+t(storeMode())+'</span> · '+(!vaultKey&&!locked&&!SERVICE?op('keep','keep'):op('data','mydata'));
+ $('#footer').innerHTML=`<span>${t('personal')}</span><div class="links">${op('help','help','flat')+ext(REPO+'/tree/main/updates',t('read'))}</div>`;
+ if(focus){let screen=$('#screen');screen.focus({preventScroll:true});if(screen.getBoundingClientRect().top<0)screen.scrollIntoView({block:'start'})}
+}
+function notify(k){$('#status').textContent=t(k)}
+
+const utf=new TextEncoder(),unutf=new TextDecoder();
+function b64(bytes){return btoa(Array.from(new Uint8Array(bytes),i=>String.fromCharCode(i)).join(''))}
+function decode(str){return Uint8Array.from(atob(str),c=>c.charCodeAt(0))}
+const rand=n=>crypto.getRandomValues(new Uint8Array(n));
+async function derive(p,s){
+ const key=await crypto.subtle.importKey('raw',utf.encode(p),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:s,iterations:600000},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+async function seal(k,s,data){
+ const iv=rand(12);
+ const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},k,utf.encode(JSON.stringify(data)));
+ return JSON.stringify({format:'opr-1',salt:b64(s),iv:b64(iv),data:b64(ct)})
+}
+const valid=(n)=>n===null||Number.isInteger(n)&&n>=0&&n<=7;
+function validate(obj){
+ if(!obj||!valid(obj.priority)||!obj.weeks||typeof obj.weeks!=='object'||Array.isArray(obj.weeks))throw Error();
+ const result=empty();result.priority=obj.priority;
+ for(const [w,vals] of Object.entries(obj.weeks)){
+  if(!/^\d{4}-\d\d-\d\d$/.test(w)||shift(w,0)!==w||new Date(w).getUTCDay()!==0||!Array.isArray(vals)||vals.length!==8||!vals.every(valid)||!vals.some(n=>n!==null))throw Error();
+  result.weeks[w]=vals
+ }
+ return result
+}
+async function unseal(raw,p){
+ if(!raw||raw.length>1500000)throw Error();
+ const x=JSON.parse(raw),s=decode(x.salt),iv=decode(x.iv);
+ if(x.format!=='opr-1'||s.length!==16||iv.length!==12)throw Error();
+ const k=await derive(p,s);
+ const decoded=await crypto.subtle.decrypt({name:'AES-GCM',iv},k,decode(x.data));
+ return {k,s,d:validate(JSON.parse(unutf.decode(decoded)))}
+}
+function writeDevice(value){
+ if(readDevice()!==stored)throw Error('outdated');
+ localStorage.setItem(KEY,value);stored=value
+}
+async function persist(next){
+ try{
+  if(SERVICE){await updateStudy(next)}
+  else if(vaultKey){const blob=await seal(vaultKey,salt,next);writeDevice(blob)}
+  diary=next;return true
+ }catch(e){message(e.message==='outdated'?'outdated':SERVICE?'syncError':'unavailable');return false}
+}
+function passBox(type){
+ const create=type==='keep',importing=type==='restore';
+ popup(create?'vault':type,`<form class="stack" id="vaultForm" data-mode="${type}">
+ ${create?'<p>'+t('setPass')+'</p>':''}
+ ${importing?'<p>'+t('restoreNote')+'</p><input class="block" id="backupFile" type="file" aria-label="'+t('backup')+'" accept=".json" required>':''}
+ <label>${t('pass')}<input type="password" class="block" autocomplete="${create?'new-password':'current-password'}" id="pass" required></label>
+ ${create?'<label>'+t('repeat')+'<input type="password" autocomplete="new-password" id="repeat" class="block" required></label>':''}
+ <button class="primary block" type="submit">${t(type)}</button></form>`)
+}
+async function vaultAction(type){
+ const p=$('#pass').value;
+ if(type==='keep'){
+  if(p.trim().length<12||p!==$('#repeat').value)return message('passErr');
+  try{const s=rand(16),k=await derive(p,s),blob=await seal(k,s,diary);if(!dialog.open)return;writeDevice(blob);salt=s;vaultKey=k}
+  catch(e){return message(e.message==='outdated'?'outdated':'unavailable')}
+ }else{
+  const f=$('#backupFile')?.files[0],load=type==='restore';
+  if(load&&(!isEmpty()||!f||f.size>1500000))return message('unlockErr');
+  try{
+   const raw=load?await f.text():readDevice(),x=await unseal(raw,p);
+   if(!dialog.open)return;
+   if(!load){stored=raw;vaultKey=x.k;salt=x.s;locked=false}
+   diary=x.d;navigateWeek(weeks()[0]||last)
+  }catch{return message('unlockErr')}
+ }
+ dialog.close();paint(true);idle();
+ if(type==='keep')popup('saved','<p>'+t('secureInfo')+'</p>'+op('close','close','primary'));
+ if(type==='restore')dataBox()
+}
+let timeout,deadline=0;
+function resetView(){
+ diary=empty();drafts={};salt=vaultKey=null;chosen=[];qi=0;sym=0;span=4;demo=false;last=endOfWeek();navigateWeek(last);dialog.close();dialog.innerHTML='';$('#status').textContent='';clearTimeout(timeout)
+}
+function lockVault(){resetView();stored=readDevice();locked=!!stored;paint()}
+function idle(){
+ if(!vaultKey)return;clearTimeout(timeout);deadline=Date.now()+600000;
+ timeout=setTimeout(function lockSoon(){if(busy){timeout=setTimeout(lockSoon,500);return}lockVault()},600000)
+}
+document.addEventListener('visibilitychange',()=>{if(vaultKey&&Date.now()>=deadline&&!busy)lockVault()});
+for(const e of ['pointerdown','keydown','input'])document.addEventListener(e,idle,{passive:true});
+window.addEventListener('pagehide',()=>{if(vaultKey)lockVault()});
+dialog.addEventListener('close',()=>{if(!dialog.open)dialog.replaceChildren()});
+function download(file,content,mime){
+ const url=URL.createObjectURL(new Blob([content],{type:mime})),a=document.createElement('a');
+ a.href=url;a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+function csv(){
+ const rows=[['week_end','speech','walking','tremor','stiffness','unrested','fatigue','low_mood','help_needed','current_research_priority']];
+ const priority=diary.priority===null?'':rows[0][diary.priority+1];
+ for(const w of weeks().reverse())rows.push([w,...diary.weeks[w],priority]);
+ if(!weeks().length)rows.push(['',...idx.map(()=>''),priority]);
+ download('diary.csv',rows.map(r=>r.join(',')).join('\r\n'),'text/csv')
+}
+function choose(n){
+ const vals=current().slice();vals[step]=n;drafts[week]=vals
+}
+function advance(){
+ if(step===7)mode='review';else step++;
+ paint(true)
+}
+async function go(action){
+ const [key,arg]=action.split(':');
+ switch(key){
+ case 'text':big=!big;paint();$('[data-go="text"]').focus();break;
+ case 'help':showHelp();break;
+ case 'close':dialog.close();break;
+ case 'tab':tab=arg;demo=false;paint(true);break;
+ case 'data':dataBox();break;
+ case 'back':if(mode==='review')mode='edit';else step=Math.max(0,step-1);paint(true);break;
+ case 'pick':choose(Number(arg));paint();$('[data-go="pick:'+arg+'"]').focus({preventScroll:true});break;
+ case 'skip':choose(null);advance();break;
+ case 'next':if(current()[step]!==null)advance();break;
+ case 'review':mode='review';paint(true);break;
+ case 'edit':step=Number(arg);mode='edit';paint(true);break;
+ case 'save':{
+   const vals=current().slice();if(!vals.some(n=>n!==null))return;
+   if(!await persist({...diary,weeks:{...diary.weeks,[week]:vals}}))return;
+   delete drafts[week];mode='summary';paint(true);notify('recorded');break
+ }
+ case 'delWeek':confirmBox('delWeek','removeWeek','delete',true);break;
+ case 'removeWeek':{
+   const ws={...diary.weeks};delete ws[week];
+   if(!await persist({...diary,weeks:ws}))return;
+   delete drafts[week];dialog.close();navigateWeek(week);paint(true);break
+ }
+ case 'record':navigateWeek(last);paint(true);break;
+ case 'addWeek':{let s=last;while(diary.weeks[s])s=shift(s,-7);navigateWeek(s);paint(true);break}
+ case 'open':navigateWeek(arg);paint(true);break;
+ case 'example':demo=true;paint(true);break;
+ case 'endDemo':demo=false;paint(true);break;
+ case 'print':window.print();break;
+ case 'prior':case 'unvote':{
+   if(!await persist({...diary,priority:key==='prior'?Number(arg):null}))return;
+   paint();notify('priorSaved');$('[data-go="prior:'+(arg||0)+'"]').focus({preventScroll:true});break
+ }
+ case 'quizPick':chosen[qi]=Number(arg);paint();$('[data-go="quizNext"]').focus();break;
+ case 'quizNext':qi++;paint(true);break;
+ case 'again':qi=0;chosen=[];paint(true);break;
+ case 'erase':confirmBox('eraseWarn','eraseNow','confirmErase',true);break;
+ case 'eraseNow':if(stored){if(readDevice()!==stored)return message('outdated');localStorage.removeItem(KEY)}stored=null;locked=false;resetView();paint(true);break;
+ case 'restore':case 'unlock':case 'keep':passBox(key);break;
+ case 'lock':lockVault();break;
+ case 'csv':confirmBox('csvWarn','downloadCsv','csv');break;
+ case 'downloadCsv':csv();dialog.close();break;
+ case 'backup':download('diary-backup.json',stored,'application/json');dialog.close();break;
+ default:if(SERVICE)await studyAction(action)
+ }
+}
+async function run(task){
+ if(busy)return;busy=true;
+ try{await task()}catch(e){message('failed')}finally{busy=false}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-go]');if(b)run(()=>go(b.dataset.go))});
+document.addEventListener('submit',e=>{e.preventDefault();run(()=>e.target.id==='vaultForm'?vaultAction(e.target.dataset.mode):studyForm(e.target.id))});
+document.addEventListener('change',e=>{
+ if(busy)return;const k=e.target.id,v=e.target.value;
+ if(k==='lang')lang=Number(v);else if(k==='period')navigateWeek(v);else if(k==='sym')sym=Number(v);else if(k==='span')span=Number(v);else return;
+ paint();$('#'+k)?.focus({preventScroll:true})
+});
+if(!SERVICE){navigateWeek(last);paint()}
+</script>
+</body>
+</html>

@@ -15,6 +15,10 @@ Our long-term aim is to help progress toward better treatments and a cure by mak
 We check daily and publish when there is substantive news. AI-assisted drafts await independent review.
 <!-- research-updates-end -->
 
+## [Patient Observatory](patient-observatory/README.md)
+
+[Download the weekly diary](https://github.com/OSRPC/open-parkinsons-research/raw/refs/heads/main/patient-observatory/index.html) and open the file in your browser. Track eight everyday difficulties, print your own trends and try a four-question research quiz. No account is needed. Answers stay on your device. Group comparisons use fictional examples. Please keep health information off GitHub.
+
 ## Start here
 
 **[Open the GitHub Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki)** · [127 publications across 13 topics](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 clinical studies in English and Italian](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [Search the catalogue](evidence/bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers)
@@ -71,6 +75,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+[Osservatorio dei pazienti](patient-observatory/README.md#italiano) · Diario settimanale privato senza registrazione, grafici e quiz. I dati di gruppo sono inventati.
+
 **Open Parkinson’s Research è uno spazio aperto per comprendere la ricerca sul Parkinson e contribuire, una domanda alla volta.** L’obiettivo a lungo termine è aiutare il progresso verso terapie migliori e una cura, rendendo le evidenze più facili da trovare, verificare e riutilizzare.
 
 La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) presenta dodici studi con risultati, limiti e riferimenti originali. La [guida multilingue](wiki/Home.md) comprende anche una panoramica della malattia. Puoi suggerire una fonte o una correzione per iscritto, con i tuoi tempi.
@@ -79,8 +85,12 @@ Le schede attendono una revisione indipendente. Prima di citare i dati controlla
 
 ## En español
 
+[Observatorio de pacientes](patient-observatory/README.md#español) · Diario semanal privado sin registro, gráficos y cuestionario. Las cifras de grupo son ficticias.
+
 **Open Parkinson’s Research es un espacio abierto y colaborativo para comprender la investigación sobre el Parkinson y contribuir a ella.** Nuestro objetivo a largo plazo es favorecer mejores tratamientos y avanzar hacia una cura, facilitando la búsqueda, comprobación y reutilización de las evidencias. La [wiki de investigación](wiki/Home.md) contiene explicaciones en inglés, italiano y español; el inglés es la versión principal. Las fichas esperan una revisión independiente. Consulta la [bibliografía de 127 publicaciones](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) y los [avisos editoriales](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), en particular para exenatida y PADOVA. Se aceptan contribuciones escritas, preguntas, traducciones y comprobaciones de fuentes. No publique datos sanitarios personales ni utilice las fichas como recomendaciones de tratamiento.
 
 ## Reuse and attribution
+
+The Patient Observatory software is available under the [MIT licence](patient-observatory/LICENSE).
 
 Original project documentation and summaries are available under [CC BY 4.0](LICENSE.md). Credit the project and relevant contributors, link the licence, and identify your changes. Linked publications and external datasets retain their own terms. Listing a resource does not imply affiliation or endorsement.

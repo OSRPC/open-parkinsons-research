@@ -13,6 +13,10 @@ Our mission is to make the science of Parkinson’s disease understandable, sear
 
 **Español** · [Bibliografía y búsquedas](Bibliography.md#español) y [fuentes internacionales](https://github.com/OSRPC/open-parkinsons-research/wiki/International-resources).
 
+**[Patient Observatory · Osservatorio dei pazienti · Observatorio de pacientes](../patient-observatory/README.md)**
+
+Use the private weekly diary and research quiz in English, Italian or Spanish. It works offline. Community figures are fictional. Please keep personal health information off GitHub.
+
 ## Knowledge map
 
 | Topic (English) | Italiano | Español |
