@@ -11,6 +11,8 @@ The descriptions in the catalogue are short labels written for readers. Use the 
 
 ## Check one item
 
+[Find the registry and paper for each of 14 trials](trial-results.md#english) · [Dove trovare i risultati](trial-results.md#italiano) · [Dónde encontrar los resultados](trial-results.md#español)
+
 [14 trials in everyday language](reader-cards.md) · [Scegli uno studio](../docs/TRIAL_REVIEWS.md#choose-a-passage) · [Elige un ensayo](../docs/TRIAL_REVIEWS.md#choose-a-passage)
 
 [Check a complete summary](../docs/TRIAL_REVIEWS.md#check-a-complete-summary) using the review form for the exact passage or page. The two journal warnings remain open.

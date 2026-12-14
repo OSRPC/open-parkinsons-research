@@ -28,6 +28,10 @@ Track eight everyday difficulties, view changes week by week and print your own 
 
 ## Start here
 
+**[Find the results of a trial](evidence/trial-results.md#english)** · [Italiano](evidence/trial-results.md#italiano) · [Español](evidence/trial-results.md#español)
+
+Choose a study to find its summary, registry record, published paper and any flagged journal notice together.
+
 **[14 trials in everyday language](evidence/reader-cards.md)** · [English](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/studies) · [Italiano](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) · [Español](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/studies)
 
 Read a short passage on speech, falls, daily life or treatment research. Suggest clearer wording without sharing your symptoms. Two passages explain journal warnings. [Check a complete summary against its sources](docs/TRIAL_REVIEWS.md#check-a-complete-summary).
@@ -66,11 +70,11 @@ Choose one small task:
 | --- | --- |
 | Reading and asking questions | Identifying one unclear sentence or a missing everyday outcome, without sharing anyone’s personal health details. |
 | Research and source checking | Matching a study’s registry number to its main results paper, or checking a number against its source. |
-| Writing or translating | Improving a short explanation or checking that English and Italian express the same uncertainty. |
+| Writing or translating | Improving a short explanation or checking that English, Italian and Spanish express the same uncertainty. |
 | Scientific review | Checking the study design, outcomes, harms and limits against the full paper and supplements. |
 | Working with data or code | Checking the public trial index for duplicate identifiers, missing fields or broken links. |
 
-**[Suggest a question or change](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)** · **[Pick a first task](docs/FIRST_TASKS.md)** · **[Read the contribution guide](CONTRIBUTING.md)**
+**[Suggest a question or change](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)** · **[Pick a first task](docs/FIRST_TASKS.md#english)** · **[Read the contribution guide](CONTRIBUTING.md)**
 
 Anyone with a GitHub account can propose an issue or a pull request. Maintainers review changes before they enter the main repository. People without an account can send feedback to a project organiser through a channel they already use; publication requires their permission. This repository does not collect individual health records.
 
@@ -91,6 +95,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+[Da dove iniziare in cinque minuti](docs/FIRST_TASKS.md#italiano) · [Dove trovare i risultati](evidence/trial-results.md#italiano)
+
 [Scegli uno dei 14 studi](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) e suggerisci come rendere più chiaro il testo. [Fonti e revisioni](docs/TRIAL_REVIEWS.md).
 
 [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) su una domanda o una sintesi. La nota non contiene risposte del diario. [Guida alla revisione](docs/REVIEWS.md#italiano).
@@ -106,6 +112,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+[Cómo empezar en cinco minutos](docs/FIRST_TASKS.md#español) · [Dónde encontrar los resultados](evidence/trial-results.md#español)
 
 [Elige uno de los 14 ensayos](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/studies) y sugiere cómo aclarar el texto. [Fuentes y revisiones](docs/TRIAL_REVIEWS.md).
 

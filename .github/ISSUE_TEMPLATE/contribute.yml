@@ -5,42 +5,47 @@ body:
   - type: markdown
     attributes:
       value: |
-        This is a public discussion. Use public research sources only. Leave out personal health information, contact details and files. English and Italian are welcome.
-        La discussione è pubblica. Usa solo fonti pubbliche. Non inserire dati sanitari personali, recapiti o allegati.
+        This is a public discussion. Use public research sources only. Leave out personal health information, contact details and files. Write in English, Italian or Spanish. Your GitHub username will be visible.
+        Puoi scrivere in italiano. Il testo e il nome utente saranno pubblici. Non inserire dati sanitari, recapiti o allegati.
+        Puedes escribir en español. El texto y el nombre de usuario serán públicos. No incluyas datos de salud, datos de contacto ni archivos.
   - type: dropdown
     id: contribution
     attributes:
-      label: What would you like to contribute? / Come vuoi contribuire?
+      label: Contribution / Contributo / Aportación
       options:
-        - Research question / Domanda di ricerca
-        - Source or correction / Fonte o correzione
-        - Clarity or translation / Chiarezza o traduzione
-        - Review of a draft / Revisione di una bozza
+        - Research question / Domanda di ricerca / Pregunta de investigación
+        - Source or correction / Fonte o correzione / Fuente o corrección
+        - Clarity or translation / Chiarezza o traduzione / Claridad o traducción
+        - Review of a draft / Revisione di una bozza / Revisión de un borrador
     validations:
       required: true
   - type: input
     id: study
     attributes:
-      label: Trial number or topic / Codice dello studio o argomento
+      label: Trial ID or topic / Codice o tema / Código o tema
       placeholder: NCT02655315
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Your suggestion / Proposta
-      description: Explain one change or question. State any relevant conflicts of interest.
+      label: Your suggestion / Proposta / Propuesta
+      description: |
+        Explain one change or question and disclose relevant conflicts of interest or AI assistance.
+        Spiega la modifica o la domanda. Segnala eventuali conflitti di interesse o l’uso di IA.
+        Explica el cambio o la pregunta. Declara posibles conflictos de intereses o el uso de IA.
     validations:
       required: true
   - type: input
     id: source
     attributes:
-      label: Public source for any factual claim / Fonte pubblica per i dati riportati
+      label: Public source / Fonte pubblica / Fuente pública
+      description: Include a link for factual claims. Per i dati, aggiungi un link. Para los datos, incluye un enlace.
       placeholder: https://pubmed.ncbi.nlm.nih.gov/36449420/
   - type: checkboxes
     id: safety
     attributes:
-      label: Before posting / Prima di pubblicare
+      label: Before posting / Prima di pubblicare / Antes de publicar
       options:
-        - label: My post contains no personal health information or treatment advice.
+        - label: No health details or treatment advice / Nessun dato sanitario o consiglio terapeutico / Sin datos de salud ni consejos de tratamiento
           required: true
