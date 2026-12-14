@@ -6,14 +6,19 @@ Our long-term aim is to help progress toward better treatments and a cure by mak
 
 ## Start here
 
-Our first project is a **Parkinson’s Trial Wiki**: short, source-linked summaries that follow a clinical trial from its original question to the results that matter to people. We start with two examples and aim for five independently checked pages.
+**[Explore the multilingual Research Wiki](wiki/Home.md)** — English (primary) · Italiano · Español. Six topic pages cover clinical care, rehabilitation, biology and biomarkers, research frontiers, a living bibliography with live searches, and the open research agenda. Draft scientific summaries; independent reviews pending.
 
-**Pilot · English and Italian · 14 December 2026.** Both examples are drafts. Scientific, community and translation reviews remain pending. The project provides research information, not personal treatment advice.
+Our first project is a **Parkinson’s Trial Wiki**: short, source-linked summaries that follow a clinical trial from its original question to the results that matter to people. The catalogue now includes five draft examples; independent review is the next milestone.
+
+**Pilot · English, Italian and Spanish · 14 December 2026.** All five examples are drafts. Scientific, community and translation reviews remain pending. The project provides research information, not personal treatment advice.
 
 | Read a trial | Study | Review status |
 | --- | --- | --- |
 | [When brain iron fell, did people do better?](trials/NCT02655315.md) | FAIRPARK-II · deferiprone | Draft |
 | [What did a better movement score tell us after a year?](trials/NCT03439943.md) | LIXIPARK · lixisenatide | Draft |
+| [Did exenatide slow progression?](trials/NCT04232969.md) | Exenatide-PD3 | Draft |
+| [Did prasinezumab delay motor progression?](trials/NCT04777331.md) | PADOVA · prasinezumab | Draft |
+| [Did changing lysosomal function improve cognition?](trials/NCT02914366.md) | Ambroxol · Parkinson disease dementia | Draft |
 
 Each page separates the study’s findings from what remains uncertain. Registry results tables and journal publications are recorded separately. Negative and inconclusive findings belong here too.
 
@@ -51,7 +56,11 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 Il primo progetto è una piccola wiki sugli studi clinici: che cosa volevano verificare i ricercatori, quali risultati sono emersi e quali dubbi restano? Puoi segnalare una fonte, migliorare una traduzione, proporre uno studio o spiegare quale frase non è chiara. Si può lavorare interamente per iscritto, con i propri tempi.
 
-Le prime due schede sono **bozze**, in attesa di revisione scientifica e di lettura da parte della comunità. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
+Le cinque schede sono **bozze**, in attesa di revisione scientifica e di lettura da parte della comunità. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
+
+## En español
+
+**Open Parkinson’s Research es un espacio abierto y colaborativo para comprender la investigación sobre el Parkinson y contribuir a ella.** Nuestro objetivo a largo plazo es favorecer mejores tratamientos y avanzar hacia una cura, facilitando la búsqueda, comprobación y reutilización de las evidencias. La [wiki de investigación](wiki/Home.md) contiene explicaciones en inglés, italiano y español; el inglés es la versión principal. Las cinco fichas de ensayos son borradores pendientes de revisión independiente. Se aceptan contribuciones escritas, preguntas, traducciones y comprobaciones de fuentes. No publique datos sanitarios personales ni utilice las fichas como recomendaciones de tratamiento.
 
 ## Reuse and attribution
 
