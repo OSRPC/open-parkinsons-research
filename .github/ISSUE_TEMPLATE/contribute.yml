@@ -1,0 +1,46 @@
+name: Suggest a question or change
+description: Help check a public trial, ask a research question or suggest clearer wording.
+title: "[Research contribution] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public discussion. Use public research sources only. Leave out personal health information, contact details and files. English and Italian are welcome.
+        La discussione è pubblica. Usa solo fonti pubbliche. Non inserire dati sanitari personali, recapiti o allegati.
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: What would you like to contribute? / Come vuoi contribuire?
+      options:
+        - Research question / Domanda di ricerca
+        - Source or correction / Fonte o correzione
+        - Clarity or translation / Chiarezza o traduzione
+        - Review of a draft / Revisione di una bozza
+    validations:
+      required: true
+  - type: input
+    id: study
+    attributes:
+      label: Trial number or topic / Codice dello studio o argomento
+      placeholder: NCT02655315
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your suggestion / Proposta
+      description: Explain one change or question. State any relevant conflicts of interest.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source for any factual claim / Fonte pubblica per i dati riportati
+      placeholder: https://pubmed.ncbi.nlm.nih.gov/36449420/
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before posting / Prima di pubblicare
+      options:
+        - label: My post contains no personal health information or treatment advice.
+          required: true
