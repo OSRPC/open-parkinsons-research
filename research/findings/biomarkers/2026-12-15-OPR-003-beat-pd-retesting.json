@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13347577/",
+      "locator": "DOI 10.1177/1877718X251392799. Full-text sections checked on study hypotheses, participants, assay classification, Results (Participants, Tables 1–2 and Figures 1 and 3 captions), Discussion, funding and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1877718X251392799",
+      "locator": "Same paper. Publisher PDF page 8, printed p. 212. Visual reading of the second bar from the left (LRRK2-PD) and its legend, checked twice against the text and caption.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41574889/",
+      "locator": "PMID 41574889. Indexed abstract, Methods and Results, G2019S and baseline counts.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://doi.org/10.1002/mds.70509",
+      "locator": "DOI 10.1002/mds.70509, PMID 42865036. Indexed Wiley excerpts, CSF assay section, Results, Tables 1–2 (LRRK2 PD, negative panel) and financial disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "ClinicalTrials.gov NCT01141023. Indexed study overview and Contacts and Locations, Israel. Site evidence only.",
+      "access": "registry"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/acn3.772",
+      "locator": "DOI 10.1002/acn3.772, PMID 31211166. Indexed Results passage discussing Table 2, smell scores by RT-QuIC status.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10627170/",
+      "locator": "DOI 10.1016/S1474-4422(23)00109-6, PMID 37059509. Indexed figure legend on age- and sex-adjusted smell percentiles.",
+      "access": "full text"
+    }
+  ],
+  "population": "BEAT-PD (TLV-0204-16), Tel Aviv. Manifest Parkinson’s disease with LRRK2 G2019S, excluding the separately reported dual-variant group. Of 13 participants with baseline cerebrospinal fluid results, 8 tested negative and 5 positive. Five returned for repeat testing.",
+  "comparison": "Among those initially negative, how many tested positive at two years? Compare a hypothetical baseline-only biomarker requirement with accepting positivity at either visit. Keep serial PPMI separate.",
+  "endpoint": "Change from negative to positive on the cerebrospinal fluid α-synuclein seed amplification assay. Secondary calculation of the proportion meeting one hypothetical eligibility criterion.",
+  "time_point": "Baseline and year 2 in BEAT-PD. Median 1.0 year between tests for initially negative retested LRRK2 PD in PPMI (range 0.9–7.0).",
+  "method": "Task v1.0 at dba5826439838c0c450298760859acdd9eaf5c79. See 2026-12-15-OPR-003-beat-pd-retesting.md. Read Figure 3 proportions against the five LRRK2 PD repeat samples in Results. Stable positive 1, new positive 1, stable negative 3. Use Wilson 95% intervals and vary the four missing repeats after negative tests from none to all positive.",
+  "finding": "Reported 44/45 stable across mixed groups. Derived 1/(1+3) = 25.0% changed to positive among retested initial negatives with LRRK2 Parkinson’s. In the baseline group, 5/13 were positive initially, 6/13 have documented positivity at either visit and at most 10/13 could qualify if all four missing repeats after a negative test were positive.",
+  "uncertainty": "Wilson 95% CI 4.6–69.9% for 1/4. The 46.2–76.9% range for either-visit eligibility is a missing-data bound for this group, not a population confidence interval.",
+  "harms": "Observational research. Trial exclusions, effects on access and harms of repeat collection were not estimated here.",
+  "interpretation": "A negative result was not invariably stable. One transition does not establish a population rate, disease progression, underlying pathology change or treatment response.",
+  "challenge": "Seek non-overlapping cohorts with a common two-year visit and comparable assays. Report transitions and missing results by variant and adjusted smell category, with daily functioning measured separately.",
+  "limitations": "Small subgroup, selective follow-up, visual reconstruction, unverified assay equivalence and possible sample overlap with PPMI. A common recruitment site cannot establish duplication. No pooling.",
+  "notices": "15 December 2026. PubMed and publisher searches by title, DOI or PMID for corrections, errata, corrigenda, retractions and expressions of concern surfaced no matching material notice for these studies or the earlier OPR-003 analyses. Indexing and publication histories may be incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. BEAT-PD reports Biogen funding, employment and possible shareholdings, plus assay patents and an Amprion affiliation. Serial PPMI authors report Amprion employment and assay patents."
+}
