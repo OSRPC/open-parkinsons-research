@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1002/mds.70509",
+      "locator": "DOI 10.1002/mds.70509, PMID 42865036. Indexed Wiley full-text passages from Cohort Selection, CSF aSyn-SAA, Statistical Analysis, Results, Tables 1 and 2 (LRRK2 PD and sPD rows), Discussion, disclosures and supplement listing. Direct Wiley view unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42865036/",
+      "locator": "PMID 42865036. Indexed abstract, Methods and Results for pooled follow-up. Same publication as source 1.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "NCT01141023, as cited in source 1. Indexed Study Overview, amendments and Spain location. Observational study context only.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.protocols.io/view/the-parkinson-s-progression-markers-initiative-ppm-dccp2svn.pdf#page=1",
+      "locator": "DOI 10.17504/protocols.io.n92ldmw6ol5b/v2. Indexed title page, version identification only.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40773926/",
+      "locator": "DOI 10.1016/j.ebiom.2025.105866, PMID 40773926. Indexed PubMed abstract, Methods and Findings, publication links and conflicts. Published version.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31211166/",
+      "locator": "DOI 10.1002/acn3.772, PMID 31211166. Indexed abstract, Methods and Results on RT-QuIC in G2019S carriers.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37059509/",
+      "locator": "DOI 10.1016/S1474-4422(23)00109-6, PMID 37059509. Indexed abstract, Methods and Findings on cross-sectional heterogeneity.",
+      "access": "abstract"
+    }
+  ],
+  "population": "PPMI participants with manifest Parkinson’s disease and at least one CSF assay in Coughlin et al., Table 1. LRRK2 PD (171) and sporadic PD (1,032). Nested serial subsets of 125 and 444.",
+  "comparison": "First test versus allowing a qualifying result on either of the first two available visits. Keep all first positives and the original denominators. Hypothetical biomarker criterion only.",
+  "endpoint": "CSF α-synuclein seed amplification positive on the earlier assay or type I on later versions. Type II and inconclusive results remain separate from negatives.",
+  "time_point": "First available visit and one repeat. The 48 initially negative LRRK2 participants with repeats had two visits each, median interval 1.0 year (range 0.9–7.0). No common retest time.",
+  "method": "Exploratory aggregate calculation at fe6befac5f7a97eaa67bde337974ad5c800f5e5e, research/tasks.json v1.0. See 2026-12-15-OPR-003-repeat-eligibility.md. Compare 930/1032 with 110/171. For the minimum gap, allow all 60 − 48 = 12 unobserved repeats after negative tests and the one type II case to qualify on repeat, with zero additions in sporadic PD. Checked by enumeration and direct calculation. Wilson 95% intervals for first-test proportions.",
+  "finding": "Reported 48/48 retested initial negatives in LRRK2 PD stayed negative. Derived first-test difference 25.8 percentage points. At most (110 + 12 + 1)/171 = 71.9% could qualify in LRRK2 PD under this rule versus at least 930/1032 = 90.1% in sporadic PD. Minimum residual gap 18.2 points.",
+  "uncertainty": "Reported Wilson 95% CI for remaining negative among 48 retested participants was 93–100%. The gap bound applies only to these aggregate counts and assumptions. It is not a confidence limit or a population estimate.",
+  "harms": "Observational evidence. Actual trial exclusions, consequences of differential selection and harms of repeat collection were not estimated here.",
+  "interpretation": "One additional result could not eliminate the observed difference under this rule. This says nothing about treatment benefit or disease modification. Motor decline was uncertain in a separate PPMI analysis.",
+  "challenge": "Repeat in a documented independent cohort with fixed timing and common assays. Compare by variant, smell, stage and treatment history. Enough additional positives to equalise the groups would challenge generalisation.",
+  "limitations": "Preferential retesting, uneven follow-up, different enrolment criteria, assay changes, possible cohort overlap and no verified joint genotype-by-smell transition table. Supplement S4 not verified. The type II follow-up is allowed to qualify only to make the bound conservative.",
+  "notices": "15 December 2026. PubMed and journal searches by title, DOI or PMID for corrections, errata, corrigenda, retractions and expressions of concern found no matching material notice for the cited papers. PMID 40236424 is the earlier version of PMID 40773926. Notice histories, supplements and date coverage remain incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Published aggregate evidence only. Coughlin et al. report Amprion employment, patents and in-kind support. Schumacher et al. report industry payments to authors or institutions."
+}
