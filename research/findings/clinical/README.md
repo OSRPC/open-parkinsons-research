@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | OPR-004 | [PD COMM · Could repeated episodes explain the difference in vocal strain?](2026-12-15-OPR-004-vocal-strain.md) | [JSON](2026-12-15-OPR-004-vocal-strain.json) | Draft |
 | 2026-12-15 | OPR-002 | [Ambroxol · Which cognitive difference gives 83.6% power?](2026-12-15-OPR-002-ambroxol-power.md) | [JSON](2026-12-15-OPR-002-ambroxol-power.json) | Draft |
 | 2026-12-15 | OPR-001 | [FAIRPARK-II · Why did more people leave the deferiprone group?](2026-12-15-OPR-001-rescue-withdrawals.md) | [JSON](2026-12-15-OPR-001-rescue-withdrawals.json) | Draft |
 | 2026-12-15 | OPR-002 | [Ambroxol and cognition · What did 36 scores at one year reveal?](2026-12-15-OPR-002-ambroxol-cognition.md) | [JSON](2026-12-15-OPR-002-ambroxol-cognition.json) | Draft |

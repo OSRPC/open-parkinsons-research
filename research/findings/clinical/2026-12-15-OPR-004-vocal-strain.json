@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607778/?report=printable",
+      "locator": "DOI 10.3310/ADWP8001, PMID 39364774. Indexed Table 35, all adverse event categories, arm sizes, people and serious events. Direct Bookshelf view blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2046262#page=165",
+      "locator": "Same report, printed p. 133. Second indexed rendering of the table, cross-check only. Direct PDF unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607789/",
+      "locator": "Same report, Results, adherence and intervention delivery subsections. Indexed full-text passages on starts, crossover and session counts.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607791/?report=printable",
+      "locator": "Same report, Methods, targeted adverse events and serious event reporting. Indexed paragraphs on therapist logs, resource forms and observation periods.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.birmingham.ac.uk/Documents/college-mds/trials/bctu/A-Neuroscience/PDCOMM/investigators/PD-COMM-Protocol-V4.0-14-Nov-2018.pdf",
+      "locator": "ISRCTN12421382, version 4.0, 14 November 2018. PDF sections 10.1–10.4.1 on ascertainment, reporting windows and serious event restrictions.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382",
+      "locator": "Registry PDF, intervention, primary outcome (current and previous), exclusions and outputs. No independent safety results table verified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/",
+      "locator": "PMID 38986549, DOI 10.1136/bmj-2023-078341. Indexed full-text passages on design, delivery and safety results. Direct PMC view blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=7",
+      "locator": "Same trial, indexed PDF Table 2, VHI total score, sample sizes and adjusted contrasts with 99% intervals.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=11",
+      "locator": "Same paper, indexed PDF funding and competing interests paragraphs.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5763537/",
+      "locator": "PMID 29344405, DOI 10.1186/s40814-017-0222-z. Indexed Results, allocation, completion and adverse events.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5763537/pdf/#page=9",
+      "locator": "Same pilot, indexed PDF funding and competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.isrctn.com/ISRCTN75223808",
+      "locator": "Indexed registry entry, title, identifier and eligibility only.",
+      "access": "registry"
+    }
+  ],
+  "population": "UK PD COMM, Parkinson’s disease with dysarthria. Randomised to LSVT LOUD (130), NHS speech and language therapy (129) or no therapy (129). History of vocal strain excluded.",
+  "comparison": "LSVT LOUD versus usual NHS speech therapy by assigned arm. No-therapy surveillance differed. Separate feasibility pilot used for context only.",
+  "endpoint": "People with at least one recorded vocal strain event, bounded from category counts and people with any adverse event. Exploratory analysis. The primary outcome was total Voice Handicap Index (VHI).",
+  "time_point": "Protocol safety window for treatment-related strain from therapy start through 30 days after last treatment. Control reporting through 12 months. Primary VHI at three months after randomisation.",
+  "method": "[Linked report](2026-12-15-OPR-004-vocal-strain.md). Repository c02b042dce7119f4a1ff69aff8b543b0f5834d89. Search on 15 December 2026 for PD COMM, LSVT LOUD, vocal strain, adverse events and ISRCTN12421382. Table 35 lower bound equals people with any event minus all other events, floored at one when strain occurred. Upper bound equals the smaller of people with any event and strain events. Enumerated aggregate overlaps and reran calculations.",
+  "finding": "Of 36 people with 93 events in LSVT LOUD, at least 36 − (93 − 80) = 23 and at most 36 had recorded strain. For NHS therapy the range is 16 − (46 − 45) = 15 to 16. The recorded difference therefore lies between 23/130 − 16/129 and 36/130 − 15/129, or +5.3 to +16.1 percentage points. Repetition alone cannot erase the observed gap.",
+  "uncertainty": "Logical bounds conditional on complete classification of reported events. At the smallest contrast an illustrative unadjusted 99% Newcombe interval spans −6.4 to +16.9 points. Differential detection and incomplete follow-up remain unresolved.",
+  "harms": "Reported 80 versus 45 vocal strain events. No reported serious adverse events under targeted surveillance. No events reported in controls. Separate pilot reported none.",
+  "interpretation": "The adjusted three-month VHI difference favoured LSVT LOUD over NHS therapy by 9.6 points (LSVT minus NHS −9.6, 99% CI −14.9 to −4.4). These aggregate outcomes cannot show individual trade-offs, call success or disease modification.",
+  "challenge": "Seven additional unrecorded NHS cases with no additional LSVT cases would erase the minimum contrast. Test equal follow-up with standardised symptom questions and arm-level counts of distinct people, duration and functional impact.",
+  "limitations": "Therapists had different numbers of contacts, interventions were unblinded and starts differed. Absence of a report cannot confirm absence of symptoms. No participant-level linkage or common surveillance denominator.",
+  "notices": "15 December 2026. Targeted PubMed and publisher searches by title, DOI or PMID for corrections, errata, retractions and expressions of concern surfaced no matching material notice for these or prior clinical findings. Publisher histories and index coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6), no human verification. Independent scientific, community and translation review pending. Public aggregate extraction only. NIHR funded PD COMM and LSVT Global provided training. Pilot disclosures include pharmaceutical payments."
+}
