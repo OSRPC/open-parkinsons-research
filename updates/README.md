@@ -8,6 +8,8 @@ We check for research news daily. We publish when there is a substantive update,
 
 **Español** · Revisamos las novedades a diario y publicamos cuando hay cambios relevantes, incluidos resultados negativos y correcciones. Cada edición incluye las fuentes y los límites de la evidencia.
 
+[Parkinson’s research news in plain language](https://sites.google.com/view/open-parkinsons-research/news) · [Notizie sul Parkinson in italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Noticias sobre el párkinson en español](https://sites.google.com/view/open-parkinsons-research/espanol)
+
 ## Editions
 
 <!-- editions-start -->
