@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "locator": "DOI 10.1056/NEJMoa2209254. Indexed full-text passages on oversight, trial design, outcome definitions, statistical analysis, exploratory MRI and washout results.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=7",
+      "locator": "Indexed PDF p. 2051, total, Parts II and III changes, adjusted contrasts and footnotes.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?download=true#page=5",
+      "locator": "Indexed PDF p. 2049, Figure 1 and text on withdrawals, imputation and MRI group sizes.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?download=true#page=8",
+      "locator": "Indexed PDF p. 2052, header and substantia nigra T2* rows.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=9",
+      "locator": "Indexed PDF p. 2053, serious adverse events and blood disorders. Sources 1–5 are the same trial report.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "locator": "PMID 36449420. Indexed abstract, Methods and Results on initial treatment status, rescue and primary outcome.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "EudraCT 2015-003679-31, indexed eligibility and E.5.1–E.5.2 including secondary assessments at weeks 36 and 40.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?tab=results",
+      "locator": "NCT02655315. Indexed results page labelled as having no posted results. No registry outcome estimates used.",
+      "access": "registry"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X241300295",
+      "locator": "DOI 10.1177/1877718X241300295, PMID 39973479. Indexed article passages on study design, ON assessments, analysis and Table 2 (SKY least-squares contrasts, ITT and per-protocol rows).",
+      "access": "full text"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/1877718X241300295",
+      "locator": "Same paper. Indexed full-text excerpts beside Figure 1, missing-data methods, Table 2 notes and safety withdrawals.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13347414/",
+      "locator": "Same paper. Indexed statistics, efficacy text, Table 2 Part II row, rescue, acknowledgments, funding and disclosures. Direct PMC view blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02728843?tab=results",
+      "locator": "NCT02728843. Indexed Participant Flow, primary outcome 1 analysis counts and means, secondary outcome 4 heading. Direct page shell only.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-004344-19/FR",
+      "locator": "EudraCT 2015-004344-19, indexed fields E.5.1.1 and E.5.2, timing and secondary Part II.",
+      "access": "registry"
+    }
+  ],
+  "population": "Early Parkinson’s disease. FAIRPARK-II randomised 186 per arm with initial dopaminergic treatment withheld unless needed. SKY randomised 28 per group across five groups intended to be on stable dopaminergic therapy. SKY primary analysis included 133 of 140.",
+  "comparison": "FAIRPARK-II adjusted deferiprone minus placebo change minus each of four SKY adjusted deferiprone minus placebo changes. Different regimens and treatment settings. No random assignment between trials.",
+  "endpoint": "MDS-UPDRS motor examination (Part III) and motor experiences of daily living (Part II). Both secondary in FAIRPARK-II. Part III primary and Part II secondary in SKY. Cross-trial comparisons exploratory.",
+  "time_point": "FAIRPARK-II week 36 versus SKY month 9, each relative to baseline. Week 40 washout direction checked separately.",
+  "method": "[Report](2026-12-15-OPR-001-sky-motor-comparison.md). Baseline ffe2c89292d710c0e3002fd6fa3e1f64e1f0cf2e. Searched FAIRPARK-II, SKY, deferiprone, NCT02655315, NCT02728843 and MDS-UPDRS on 15 December 2026. Recovered approximate standard errors from published Table 2 interval widths, combined across independent studies and applied a Bonferroni correction across eight contrasts. Checked rounding sensitivity.",
+  "finding": "All eight point differences were positive. Only the SKY 600 mg group yielded intervals excluding zero on both measures. Derived differences were +8.6 Part III points (approximate simultaneous interval +2.45 to +14.75) and +3.0 Part II points (+0.19 to +5.81). Within SKY, both 600 mg versus placebo intervals included zero.",
+  "uncertainty": "Nominal 95% family coverage across eight exploratory differences under normal approximation. The daily-living lower limit approaches zero under conservative rounding. Differing treatment exposure, follow-up, analysis sets and medication state confound comparisons.",
+  "harms": "FAIRPARK-II serious agranulocytosis 2 versus 0 and serious neutropenia 3 versus 1. SKY reported withdrawals with neutropenia in the 600 and 1200 mg groups.",
+  "interpretation": "The between-study pattern does not establish a protective interaction with dopaminergic treatment. No demonstrated motor benefit in SKY, no basis for inferring disease modification from MRI.",
+  "challenge": "Estimate a prespecified interaction under comparable exposure, medication state and follow-up, retaining observations after rescue. A consistent attenuation across comparable strata would strengthen an interaction hypothesis.",
+  "limitations": "Shared SKY placebo, no pooling, differential attrition, incomplete supplement access, no harmonised post-rescue results and no numerical week 40 reconstruction.",
+  "notices": "PubMed and journal searches on 15 December 2026 by title, DOI or PMID for corrections, errata, expressions of concern and retractions found no matching material notice in accessible results. Histories incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregate results only. FAIRPARK-II received EU support and supplied products. SKY sponsor involvement and employee authorship detailed in report."
+}
