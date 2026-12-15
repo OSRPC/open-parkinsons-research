@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "locator": "Abstract, Methods and Results, PMID 36449420, FAIRPARK-II (NCT02655315)",
+      "access": "abstract"
+    }
+  ],
+  "population": "372 participants with newly diagnosed Parkinson’s disease and no previous levodopa treatment, 186 per arm.",
+  "comparison": "Deferiprone minus placebo in a randomised, double-blind phase 2 study.",
+  "endpoint": "Primary change in MDS-UPDRS total score. Higher scores indicate greater impairment.",
+  "time_point": "Week 36",
+  "method": "Subtract published placebo mean change from the intervention mean change. Compare direction with exploratory MRI. No participant-level analysis.",
+  "finding": "Mean worsening was 15.6 points with deferiprone and 6.3 with placebo. The difference was +9.3 points. Nigrostriatal iron fell more with deferiprone.",
+  "uncertainty": "Reported 95% confidence interval for the difference +6.3 to +12.2 points. This interval comes from the paper. It cannot be recovered from two means alone.",
+  "harms": "The authors report agranulocytosis in two deferiprone recipients and neutropenia in three. Dopaminergic therapy began in 22.0% versus 2.7% respectively for deferiprone and placebo.",
+  "interpretation": "The direction of MRI change did not predict clinical benefit in this comparison. The trial does not establish the mechanism of worsening.",
+  "challenge": "Check rescue treatment, missing assessments and MRI timing in the full report. Replication with concordant patient outcomes would inform whether this finding generalises.",
+  "limitations": "Arithmetic check of rounded means only. Full text, supplements, registry history and MRI effect size remain to be checked. The total score cannot answer a question about telephone use.",
+  "notices": "PubMed record searched for erratum on 2026-12-15. Publisher corrections and retraction status require independent verification.",
+  "disclosure": "Draft prepared by ChatGPT from the published abstract. No independent reviewer. Human checks and conflicts must be documented before reuse."
+}

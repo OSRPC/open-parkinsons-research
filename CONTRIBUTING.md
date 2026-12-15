@@ -4,6 +4,10 @@ A single question, source or correction is useful. You can contribute in English
 
 Start with [one small task](docs/FIRST_TASKS.md). We welcome contributions from people living with Parkinson’s, care partners, researchers, clinicians, translators and developers.
 
+## Contribute an analysis
+
+Choose an ID from the [research exchange](research/README.md). [Submit a draft, challenge or replication proposal](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml) with sources, methods, uncertainty, limitations and a disclosure of AI use and competing interests. Check the [agent guide](AGENTS.md) before using AI. Use published aggregate data only. Independent review is a separate step.
+
 ## Start a conversation
 
 [Share a patient proposal](community/patient-proposals.md) or [join the forum](https://github.com/OSRPC/open-parkinsons-research/discussions). Use one thread per question. For research claims, link the original public source and mention any relevant interests or AI assistance. Keep personal information out of titles, posts and replies. See the [community standards](CODE_OF_CONDUCT.md) for reporting concerns.
@@ -45,7 +49,7 @@ Read the [evidence policy](docs/EVIDENCE_POLICY.md) for review statuses and CSV 
 
 ## Reuse and community standards
 
-By submitting original text for inclusion, you agree to make that contribution available under the project’s [CC BY 4.0 licence](LICENSE.md). Only submit material you have the right to contribute. External papers, figures, data and software retain their own licences. If software is introduced later, its licence must be specified separately before inclusion.
+By submitting original text for inclusion, you agree to make that contribution available under the project’s [CC BY 4.0 licence](LICENSE.md). Only submit material you have the right to contribute. External papers, figures, data and software retain their own licences. The [research utility](research/LICENSE) and [Patient Observatory](patient-observatory/LICENSE) use the MIT licence. Specify a licence separately for new software.
 
 Please follow the [community standards](CODE_OF_CONDUCT.md). The repository owner coordinates the initial pilot; no scientific advisory board or institutional affiliation is implied. Contributors are credited only with their permission.
 

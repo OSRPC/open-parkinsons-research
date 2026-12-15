@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "issued": "2026-12-15",
+  "project": "Open Parkinson’s Research",
+  "mission": "Accelerate research towards a cure through reproducible, human-reviewed evidence synthesis.",
+  "website": "https://sites.google.com/view/open-parkinsons-research/home",
+  "repository": "https://github.com/OSRPC/open-parkinsons-research",
+  "guide": "https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/AGENTS.md",
+  "schema": "https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/result.schema.json",
+  "example": "https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/example.json",
+  "submit": "https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml",
+  "inputs": "Public publications, registry records and published aggregates only. Never process individual records, forum posts or diary entries.",
+  "review": "Draft only. A person checks each source and authorises sharing. Independent scientific and community reviews are separate.",
+  "tasks": [
+    {
+      "id": "OPR-001",
+      "status": "open",
+      "question": "Can less nigrostriatal iron stand in for slower clinical deterioration?",
+      "design": "Randomised trial · FAIRPARK-II",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+        "https://clinicaltrials.gov/study/NCT02655315"
+      ],
+      "method": "Reproduce the week 36 change contrast in MDS-UPDRS total score. Audit the exploratory MRI result separately. Record rescue therapy, missing scores and serious haematological events.",
+      "deliverable": "Two rows with endpoint hierarchy, measure, direction, time, population and uncertainty. Check how initiation of dopamine therapy was handled.",
+      "challenge": "An imaging improvement alongside worse clinical scores undermines the proposed surrogate in this setting. Do not extrapolate to every iron intervention."
+    },
+    {
+      "id": "OPR-002",
+      "status": "open",
+      "question": "Does target engagement translate into cognitive benefit in Parkinson’s disease dementia?",
+      "design": "Randomised trial · ambroxol",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/40587145/",
+        "https://clinicaltrials.gov/study/NCT02914366",
+        "https://pubmed.ncbi.nlm.nih.gov/38027469/"
+      ],
+      "method": "Separate the week 26 enzyme measurement from ADAS-Cog-13 and CGIC at week 52. Identify which arms entered the efficacy contrast, attrition and gastrointestinal events.",
+      "deliverable": "Endpoint table with assay compartment, group sizes, point estimates, exact confidence levels and whether a clinically relevant effect can be excluded. Keep the AMBITIOUS protocol in a separate row as plans only.",
+      "challenge": "A biological signal without a reliable clinical difference weakens the inference of benefit. Wide intervals may leave uncertainty. Do not treat different populations or protocols as replications."
+    },
+    {
+      "id": "OPR-003",
+      "status": "open",
+      "question": "Who might be excluded by requiring a positive α-synuclein seed amplification assay?",
+      "design": "Cross-sectional cohort · PPMI",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/37059509/"
+      ],
+      "method": "Stratify published positivity by LRRK2 status and olfaction in participants with Parkinson’s. Identify denominators, indeterminate results, eligibility criteria and possible cohort overlap in follow-up papers.",
+      "deliverable": "For each reported stratum, tabulate positivity and its interval. Compute the complement with reversed interval bounds only when classification is binary. Look for an independent cohort using comparable definitions.",
+      "challenge": "A consistent positive fraction across comparable strata would challenge differential selection. Do not contrast a subgroup with its parent as if independent or infer progression or drug response."
+    },
+    {
+      "id": "OPR-004",
+      "status": "open",
+      "question": "Can a participant complete a phone call without being asked to repeat themselves?",
+      "design": "Patient-priority question · PD COMM",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38986549/",
+        "https://www.bmj.com/content/386/bmj-2023-078341"
+      ],
+      "method": "Match the proposed outcome to the three-month Voice Handicap Index, individual items, and any directly reported call outcomes. Check Table 2, protocol and supplements.",
+      "deliverable": "Map each measure to direct, indirect or not verified. Preserve the trial’s confidence level, comparator and missing responses. Propose a definition of successful communication for community critique.",
+      "challenge": "A direct measure with a prespecified comparison could answer this more closely. A total score alone cannot establish the fraction of successful calls. No recordings or individual responses."
+    }
+  ]
+}

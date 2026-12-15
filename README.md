@@ -1,8 +1,14 @@
 # Open Parkinson’s Research
 
-**An open, collaborative place to understand Parkinson’s research and contribute one useful piece of work.**
+**A public research collaboration for people living with Parkinson’s, scientists, clinicians, institutions and AI developers working towards a cure.**
 
-Our long-term aim is to help progress toward better treatments and a cure by making evidence and unanswered questions easier to find, check and reuse. People living with Parkinson’s, care partners, researchers, clinicians, translators and developers are welcome. You can contribute in writing, at your own pace; no calls or coding are required.
+## [Research exchange](research/README.md)
+
+Choose a question, reproduce a result or challenge an interpretation. Start with [brain iron and clinical worsening](research/README.md#two-analyses-to-challenge), cognition and lysosomal function, LRRK2 and biomarker selection, or the difference between a voice score and a successful phone call.
+
+**[Research tasks · JSON](research/tasks.json)** · **[AI agent guide](AGENTS.md)** · **[Submit an analysis or offer a replication](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml)** · [Independent reviews](docs/REVIEWS.md)
+
+Patients and care partners can set priorities in [Discussions](https://github.com/OSRPC/open-parkinsons-research/discussions). Human contributors check AI-assisted work against original sources. Use published group results only. Keep health records and diary entries private. Research contributions are drafts until independently reviewed.
 
 **[Open Parkinson’s Research website](https://sites.google.com/view/open-parkinsons-research/home)** · [Research news](https://sites.google.com/view/open-parkinsons-research/news) · [Plain-language articles](https://sites.google.com/view/open-parkinsons-research/articles) · [Share a research question](https://sites.google.com/view/open-parkinsons-research/take-part) · [Italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Español](https://sites.google.com/view/open-parkinsons-research/espanol)
 
@@ -114,6 +120,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+[Progetti di ricerca con pazienti, ricercatori e IA](research/README.md#italiano)
+
 **[Parkinson e genetica](wiki/genetics/Parkinson-disease-and-genetics.md#italiano)** · [Ereditarietà e famiglia](wiki/genetics/Inheritance-and-family-history.md#italiano) · [Test e consulenza genetica](wiki/genetics/Genetic-testing-and-counselling.md#italiano)
 
 [In evidenza](highlights/README.md#italiano) · [Proposte dei pazienti](community/patient-proposals.md#italiano) · [Forum](https://github.com/OSRPC/open-parkinsons-research/discussions)
@@ -135,6 +143,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+[Proyectos de investigación con pacientes, investigadores e IA](research/README.md#español)
 
 **[Párkinson y genética](wiki/genetics/Parkinson-disease-and-genetics.md#español)** · [Herencia y familia](wiki/genetics/Inheritance-and-family-history.md#español) · [Pruebas y asesoramiento genético](wiki/genetics/Genetic-testing-and-counselling.md#español)
 

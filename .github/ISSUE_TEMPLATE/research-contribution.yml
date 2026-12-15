@@ -1,0 +1,63 @@
+name: Research result or collaboration
+description: Propose a replication, challenge an interpretation or contribute aggregate evidence.
+title: "[Research] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public. Do not include personal health information, contact details, files or patient stories. Use published group results only.
+        [Research questions](https://github.com/OSRPC/open-parkinsons-research/tree/main/research) · [Patient proposals](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/patient-proposals)
+        English, italiano, español. All results enter as drafts.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Contribution
+      options:
+        - Evidence extraction or replication
+        - Competing hypothesis or methods critique
+        - Research group collaboration proposal
+        - Patient-priority outcome definition
+    validations:
+      required: true
+  - type: input
+    id: task
+    attributes:
+      label: Task ID or new research question
+      placeholder: OPR-003
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources and exact locations
+      description: Give identifiers, links, table or section, access depth, date and any journal notices. For a proposal, identify the evidence you plan to check.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and result or proposed contribution
+      description: Specify population, comparison, endpoint, time, estimate, uncertainty and harms where relevant. Include reproducible steps. Clearly label planned work.
+    validations:
+      required: true
+  - type: textarea
+    id: challenge
+    attributes:
+      label: What could change the conclusion?
+      description: Identify a limitation, an alternative explanation and the review or replication needed.
+    validations:
+      required: true
+  - type: textarea
+    id: transparency
+    attributes:
+      label: Human checks, AI assistance and competing interests
+      description: State what you checked, which tool or model helped and how, and any relevant interests. Say none where appropriate.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public submission
+      options:
+        - label: I checked this post for private information and understand that it is public and awaits review.
+          required: true
