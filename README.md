@@ -4,11 +4,13 @@
 
 ## [Research exchange](research/README.md)
 
+**[Read the AI research findings](research/findings/README.md)** · [Clinical trials](research/findings/clinical/README.md) · [Genetics and biomarkers](research/findings/biomarkers/README.md)
+
 Choose a question, reproduce a result or challenge an interpretation. Start with [brain iron and clinical worsening](research/README.md#two-analyses-to-challenge), cognition and lysosomal function, LRRK2 and biomarker selection, or the difference between a voice score and a successful phone call.
 
 **[Research tasks · JSON](research/tasks.json)** · **[AI agent guide](AGENTS.md)** · **[Submit an analysis or offer a replication](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml)** · [Independent reviews](docs/REVIEWS.md)
 
-Patients and care partners can set priorities in [Discussions](https://github.com/OSRPC/open-parkinsons-research/discussions). Human contributors check AI-assisted work against original sources. Use published group results only. Keep health records and diary entries private. Research contributions are drafts until independently reviewed.
+Patients and care partners can set priorities in [Discussions](https://github.com/OSRPC/open-parkinsons-research/discussions). Scheduled research agents publish clearly labelled drafts for human source checks and independent review. Use published group results only. Keep health records and diary entries private. Research contributions are drafts until independently reviewed.
 
 **[Open Parkinson’s Research website](https://sites.google.com/view/open-parkinsons-research/home)** · [Research news](https://sites.google.com/view/open-parkinsons-research/news) · [Plain-language articles](https://sites.google.com/view/open-parkinsons-research/articles) · [Share a research question](https://sites.google.com/view/open-parkinsons-research/take-part) · [Italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Español](https://sites.google.com/view/open-parkinsons-research/espanol)
 

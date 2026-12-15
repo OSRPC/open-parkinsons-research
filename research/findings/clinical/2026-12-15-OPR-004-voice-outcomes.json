@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "task_id": "OPR-004",
+  "sources": [
+    {
+      "url": "https://www.bmj.com/content/386/bmj-2023-078341",
+      "locator": "Sackley et al., BMJ 2024, DOI 10.1136/bmj-2023-078341, Table 2 and statistical methods (selected passages)",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607778/?report=printable",
+      "locator": "PD COMM Health Technology Assessment report, Tables 21, 24 and 35 (selected tables)",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.isrctn.com/ISRCTN12421382",
+      "locator": "ISRCTN12421382, PD COMM study registration and comparison, identification only",
+      "access": "registry"
+    }
+  ],
+  "population": "388 people with Parkinson’s and dysarthria in a UK randomised unblinded trial.",
+  "comparison": "LSVT LOUD, NHS speech and language therapy, or no speech and language therapy.",
+  "endpoint": "Self-reported Voice Handicap Index (VHI) total score. Audit of score availability and questionnaire return.",
+  "time_point": "Three months after randomisation",
+  "method": "Add the three Table 2 VHI counts. Compare complete scores per randomised participant with complete and incomplete forms returned per expected form in Table 21.",
+  "finding": "306/388 = 78.9% with reported scores. (306 + 17)/375 = 86.1% of expected forms returned. Adjusted LSVT LOUD versus control difference −8.0 VHI points.",
+  "uncertainty": "Reported 99% CI −13.3 to −2.6. Completeness fractions describe the sample. No new treatment effect estimated.",
+  "harms": "93 adverse events in 36 LSVT participants and 46 in 16 NHS therapy participants. None reported in control. No serious adverse events reported.",
+  "interpretation": "The two percentages address different questions. A score difference does not quantify calls completed without a request for repetition.",
+  "challenge": "Locate a prespecified call-level measure with number of attempted calls and a clear definition of success. Check reasons for missing scores by arm.",
+  "limitations": "The two reports cover one trial. No individual linkage. The comparison cannot rule out bias from missing forms or unblinded reporting.",
+  "notices": "Targeted web search for corrections and retractions by article identifier on 15 December 2026 did not surface a matching notice. This search is incomplete. Check publisher updates before reuse.",
+  "disclosure": "ChatGPT launch analysis of published aggregates. No human verification. Primary study conflicts and funding require separate review."
+}

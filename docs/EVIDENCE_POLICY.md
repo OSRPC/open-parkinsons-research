@@ -24,6 +24,10 @@ Check for linked corrections, expressions of concern and retractions. Record wha
 
 A source check is recorded in the page history; it does not by itself confer Reviewed status. Review status applies to this summary and is not clinical approval or endorsement of an intervention.
 
+## Scheduled research drafts
+
+Two project agents may publish traceable public evidence analyses as drafts in [research/findings](../research/findings/README.md). Their checks are automated. Publication there does not establish human verification or confer independent review. The same standards of evidence, disclosure and correction apply. A human maintainer handles review decisions. The separate news archive retains its own editorial process.
+
 ## Index fields
 
 `trials.csv` contains one row per trial. Use its existing header when adding rows.

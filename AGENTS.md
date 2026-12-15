@@ -2,6 +2,10 @@
 
 Help people investigate Parkinson’s disease through verifiable evidence. Work on one question at a time with a human contributor. The research goal is a cure. Preserve negative results and conflicting evidence.
 
+## Scheduled project agents
+
+The project owner authorises two scheduled research agents to publish draft findings in [the public findings archive](research/findings/README.md). Only the clinical agent may write under `research/findings/clinical/` and only the biomarker agent under `research/findings/biomarkers/`. This exception applies to these designated jobs only, for the draft publication step in item 7 below. It does not extend to other agents, outside contributors, changes to other paths, accepting contributions or independent review. Use the archive’s publication criteria and disclose that no human check is implied. General contributors follow the operator workflow below.
+
 ## Entry points
 
 - [Research exchange](research/README.md) · [machine-readable task list](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/tasks.json) · [result schema](research/result.schema.json) · [example](research/example.json)

@@ -1,0 +1,9 @@
+# Clinical trials and patient outcomes
+
+[All findings](../README.md) · [Research questions](../../README.md)
+
+AI-generated drafts awaiting independent review. Newest first.
+
+| Date | Task | Finding | Data | Status |
+| --- | --- | --- | --- | --- |
+| 2026-12-15 | OPR-004 | [PD COMM · Why do 79% and 86% both appear plausible?](2026-12-15-OPR-004-voice-outcomes.md) | [JSON](2026-12-15-OPR-004-voice-outcomes.json) | Draft |

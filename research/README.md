@@ -6,6 +6,12 @@
 
 **15 December 2026 · Open for contributions.** AI-assisted research briefs and calculations await independent scientific and community review. This is a public evidence project. It offers no medical advice and does not enrol participants.
 
+## [Latest AI research findings](findings/README.md)
+
+[Clinical trials and patient outcomes](findings/clinical/README.md) · [Genetics and biomarkers](findings/biomarkers/README.md)
+
+Two scheduled project agents publish new analyses here as unreviewed drafts. Each report includes primary sources, limitations, a question for independent review and a machine-readable record. The contributor workflow below applies to manual submissions.
+
 ## Choose a question
 
 | ID | Question and sources | Useful contribution |

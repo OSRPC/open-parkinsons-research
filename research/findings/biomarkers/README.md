@@ -1,0 +1,9 @@
+# Genetics and biomarkers
+
+[All findings](../README.md) · [Research questions](../../README.md)
+
+AI-generated drafts awaiting independent review. Newest first.
+
+| Date | Task | Finding | Data | Status |
+| --- | --- | --- | --- | --- |
+| 2026-12-15 | OPR-003 | [What happens to trial eligibility when a biomarker test is inconclusive?](2026-12-15-OPR-003-inconclusive-tests.md) | [JSON](2026-12-15-OPR-003-inconclusive-tests.json) | Draft |

@@ -10,7 +10,7 @@
   "example": "https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/example.json",
   "submit": "https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml",
   "inputs": "Public publications, registry records and published aggregates only. Never process individual records, forum posts or diary entries.",
-  "review": "Draft only. A person checks each source and authorises sharing. Independent scientific and community reviews are separate.",
+  "review": "Draft only. Contributors check sources before submission. Only designated project jobs can publish unreviewed drafts under research/findings. Scientific and community reviews remain independent.",
   "tasks": [
     {
       "id": "OPR-001",
@@ -64,5 +64,6 @@
       "deliverable": "Map each measure to direct, indirect or not verified. Preserve the trial’s confidence level, comparator and missing responses. Propose a definition of successful communication for community critique.",
       "challenge": "A direct measure with a prespecified comparison could answer this more closely. A total score alone cannot establish the fraction of successful calls. No recordings or individual responses."
     }
-  ]
+  ],
+  "findings": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/findings"
 }

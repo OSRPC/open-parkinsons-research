@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "task_id": "OPR-003",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10627170/",
+      "locator": "Siderowf et al., Lancet Neurology 2023, DOI 10.1016/S1474-4422(23)00109-6, Results on exclusions and Table 2 (selected passages)",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37059509/",
+      "locator": "PubMed 37059509, Findings, same study",
+      "access": "abstract"
+    }
+  ],
+  "population": "123 analysed participants with LRRK2 Gly2019Ser Parkinson’s in PPMI and three additional people in that group excluded for inconclusive assay results.",
+  "comparison": "Published determinate tests versus hypothetical screening across the 126 with determinate or inconclusive results.",
+  "endpoint": "Positive cerebrospinal fluid α-synuclein seed amplification assay as a hypothetical trial entry criterion.",
+  "time_point": "Cross-sectional analysis at enrolment.",
+  "method": "Reconstruct the only integer numerator compatible with 67.5% of 123 rounded to one decimal. Add the three inconclusive cases to the denominator. Model zero through three resolving positive.",
+  "finding": "83/123 reconstructs 67.5%. With all 126 included, 83/126 to 86/126 would satisfy this single condition (65.9% to 68.3%).",
+  "uncertainty": "The paper gives a 95% CI of 59.2% to 75.8% for the determinate result. The recalculated extremes are scenario bounds, not a confidence interval.",
+  "harms": "Observational analysis. Treatment harms are outside the comparison. A hypothetical screening rule could underrepresent certain groups.",
+  "interpretation": "The handling of the three inconclusive tests changes the pass fraction by at most 2.4 percentage points across the scenarios. It cannot explain the entire nonpositive fraction.",
+  "challenge": "Replicate in a separate cohort with comparable definitions. Establish the disposition of inconclusive results by olfaction stratum before extending the bounds.",
+  "limitations": "The numerator is reconstructed from rounded data. No retest outcomes, realised trial exclusions, treatment response or individual risk can be inferred.",
+  "notices": "Targeted web search for corrections and retractions by article identifier on 15 December 2026 did not surface a matching notice. This search is incomplete. Check publisher updates before reuse.",
+  "disclosure": "ChatGPT launch analysis of published aggregates. No human verification. Primary study conflicts and funding require separate review."
+}
