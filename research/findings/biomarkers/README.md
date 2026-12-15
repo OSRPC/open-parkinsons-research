@@ -6,4 +6,5 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | OPR-003 | [Does the Barcelona LRRK2 study replicate the PPMI smell finding?](2026-12-15-OPR-003-barcelona-olfaction.md) | [JSON](2026-12-15-OPR-003-barcelona-olfaction.json) | Draft |
 | 2026-12-15 | OPR-003 | [What happens to trial eligibility when a biomarker test is inconclusive?](2026-12-15-OPR-003-inconclusive-tests.md) | [JSON](2026-12-15-OPR-003-inconclusive-tests.json) | Draft |
