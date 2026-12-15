@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Silveira et al., JAMA Neurology (2025), DOI 10.1001/jamaneurol.2025.1687, PMID 40587145. Article text and indexed extracts from Procedures, Statistical Analysis, Participant Characteristics, Table 2, Figures 2–3, safety results and Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Same trial. Selected passages including Figure 3 legend, pharmacodynamics, Conflict of Interest Disclosures and Funding/Support.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/",
+      "locator": "Silveira et al. (2019), DOI 10.1186/s12883-019-1252-3, PMID 30738426. Published protocol, Trial registration, Sample size and Statistical analysis.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "NCT02914366. ICH GCP registry mirror, February 2024 update, Enrollment (Actual), Arms and Interventions and Primary Outcome Measures. Live ClinicalTrials.gov history and results tables could not be verified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "locator": "Mullin et al. (2020), DOI 10.1001/jamaneurol.2019.4611, NCT02941822. Abstract, outcomes and results at day 186.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2758317",
+      "locator": "Mullin et al. Same study, indexed disclosure and funding extracts.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "locator": "AMBITIOUS protocol, DOI 10.1136/bmjno-2023-000535. Abstract only, Methods and analysis and trial registration.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "locator": "AMBITIOUS, ClinicalTrials.gov NCT05287503. Indexed study overview and enrolment, update posted 14 August 2025.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.parkinsonlimpedismov.it/web/image/399154/Abstract%20Congresso%20Roma%202025.pdf#page=35",
+      "locator": "Cilia et al., Rome 2025 congress, abstract C23, Methods and Results, NCT05287503. Preliminary conference report.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s13760-026-03202-w",
+      "locator": "Systematic review, DOI 10.1007/s13760-026-03202-w. Indexed text and reference 9 used only to identify a later preprint, DOI 10.2139/ssrn.7064193.",
+      "access": "full text"
+    }
+  ],
+  "population": "Single-centre phase 2 trial in mild to moderate Parkinson’s disease dementia. 55 randomised, 23 high dose, 8 low dose and 24 placebo. One high-dose participant excluded after diagnostic revision.",
+  "comparison": "Final efficacy analysis compared high-dose ambroxol with placebo. The original published protocol also planned comparisons involving the low dose. Adverse event totals combine active doses.",
+  "endpoint": "Primary efficacy measures were ADAS-Cog-13 and Clinician’s Global Impression of Change (CGIC). Lymphocyte glucocerebrosidase (GCase) activity was a pharmacodynamic measure.",
+  "time_point": "Week 26 for blood enzyme activity and week 52 for the primary clinical comparison and repeat enzyme assessment.",
+  "method": "OPR-002 at 8a186a2804a74b9bedefed9e9b79d7231325a915. Search on 15 December 2026 for NCT02914366, ambroxol PDD ADAS-Cog-13 CGIC GCase withdrawals, Mullin and AMBITIOUS NCT05287503. Compare published protocol, registry mirror, article and related studies. Calculate unadjusted week-52 differences from Table 2 using observed means, SDs and counts with Welch t intervals. No imputation.",
+  "finding": "The reported week-26 lymphocyte GCase mean was 12.45 versus 8.50 nmol/h/mg. Week-52 ADAS-Cog-13 mean was 23.18 (16 observations) versus 20.90 (20), raw difference +2.28. CGIC was −1.00 (16) versus −1.14 (21), raw difference +0.14. Published group-by-time P values were .73 and .76 respectively.",
+  "uncertainty": "Calculated unadjusted 95% CIs were −5.97 to +10.53 for ADAS-Cog-13 and −0.41 to +0.69 for CGIC. These are descriptive, separate from the repeated-measures model. Week-26 enzyme intervals were labelled 91% in the paper. Neither clinical equivalence nor patient-level prediction is established.",
+  "harms": "Gastrointestinal events made up 23/193 adverse events on pooled active doses versus 9/172 on placebo. Withdrawals due to adverse events were 6 high dose, 2 low dose and 3 placebo. Authors attributed no serious events to study drug.",
+  "interpretation": "The trial did not demonstrate cognitive benefit. Aggregate enzyme and clinical means cannot show whether the same people had an early enzyme response and a later cognitive improvement.",
+  "challenge": "Test the prespecified association between early GCase change and later cognition with linked measurements, adjusted treatment effects, uncertainty, daily function and missing-data sensitivity analyses. Confirm out of sample before considering a surrogate.",
+  "limitations": "The observed-case calculation ignores baseline differences, repeated measurements and missing outcomes. The registry amendment timeline, visit-specific enzyme counts and participant overlap across endpoints remain unverified. Separate GBA1 conference results are preliminary.",
+  "notices": "15 December 2026. Targeted DOI, PMID and title searches for corrections, errata, expressions of concern and retractions found no matching material notice for the principal reports. Registry and publisher history checks incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT. No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funded the main study. A senior author disclosed Zywie Bio shareholding, a pending patent and outside grants. See the report for other interests."
+}
