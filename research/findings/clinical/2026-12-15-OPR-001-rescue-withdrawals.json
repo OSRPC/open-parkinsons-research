@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "locator": "DOI 10.1056/NEJMoa2209254. Indexed NEJM article and PDF excerpts, pp. 2046–49 (oversight, eligibility, imaging, statistical analysis, follow-up), Table 2 and footnotes, Table 4 and Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?listPDF=true#page=5",
+      "locator": "Same report, indexed PDF p. 2049, Figure 1 and adjacent text on primary outcome imputation, sensitivity results and exploratory imaging.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=8",
+      "locator": "Same report, indexed PDF p. 2052, Table 3 header and right and left substantia nigra rows.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "locator": "PMID 36449420. Indexed Methods and Results, including wording on dopaminergic therapy initiation.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?a=6&tab=history",
+      "locator": "NCT02655315, indexed version 6, 8 November 2017, primary and secondary outcomes.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?tab=results",
+      "locator": "NCT02655315, indexed results tab showing no posted results. Journal data used here.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "FAIRPARK II, EudraCT 2015-003679-31, indexed protocol fields E.5.1–E.5.2 and timing.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN84188565#page=3",
+      "locator": "ISRCTN84188565, indexed PDF pp. 3–4, cross-identifiers, visits and primary outcome.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13347414/",
+      "locator": "DOI 10.1177/1877718X241300295, PMID 39973479. Indexed article excerpts, design, Figure 2 discussion and SKY efficacy text beside Table 2.",
+      "access": "full text"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/1877718X241300295",
+      "locator": "Same publication, indexed journal passages on disposition (Figures 1–2), motor changes, funding and competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02728843",
+      "locator": "NCT02728843, indexed study overview, randomisation and background treatment.",
+      "access": "registry"
+    },
+    {
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?id=373893",
+      "locator": "ACTRN12617001578392, indexed study design and primary outcome at month 9.",
+      "access": "registry"
+    }
+  ],
+  "population": "FAIRPARK-II, newly diagnosed Parkinson’s without prior dopaminergic treatment. Investigators expected participants could manage without symptomatic medication for nine months. Randomised 186 per arm.",
+  "comparison": "Double-blind phase 2 trial of deferiprone versus placebo. Unadjusted withdrawal proportions use all randomised participants. Clinical score contrast is model-adjusted.",
+  "endpoint": "Primary change in total MDS-UPDRS (higher is worse). Exploratory MRI T2* relaxation. Our post hoc comparison concerns withdrawals for worsening warranting dopaminergic therapy and all other reasons for noncompletion.",
+  "time_point": "Baseline to week 36. Four additional weeks of observation after stopping trial medication.",
+  "method": "Task list v1.0 at 6bb83f882c3c554bf85e804e05ddafb4cdb948ea. See 2026-12-15-OPR-001-rescue-withdrawals.md. From Figure 1, subtract 118 and 165 completers from 186 per arm. Decompose 68 − 21 = (41 − 5) + (27 − 16). Calculate unadjusted risk differences with Newcombe 95% intervals using Wilson limits. Contrast documented progression withdrawals with all placebo noncompletions as a classification check.",
+  "finding": "Of 47 excess noncompletions, 36 (76.6%) were accounted for arithmetically by the difference in withdrawals for worsening warranting treatment. Derived difference (41 − 5)/186 = 19.4 percentage points. Even 41 versus all 21 placebo noncompletions leaves 10.8 points. Reported adjusted score changes 15.6 − 6.3 = +9.3 points despite greater MRI evidence of iron reduction.",
+  "uncertainty": "Derived 95% CI for the withdrawal difference +13.0 to +26.0 percentage points. Reported primary 95% CI +6.3 to +12.2 score points. The 10.8-point comparison is a classification bound conditional on recorded events, not a population confidence limit.",
+  "harms": "At least one serious adverse event in 18/186 versus 9/186. Serious agranulocytosis in 2 versus 0 and serious neutropenia in 3 versus 1. One death in the placebo group.",
+  "interpretation": "The withdrawal imbalance is visible without imputing scores. It supports a clinical disadvantage under these trial conditions. Neither iron reduction nor persistence over a short washout establishes disease modification.",
+  "challenge": "Reconcile follow-up, measured scores and imputation by withdrawal reason and arm. Compare analyses retaining scores after symptomatic treatment with sensitivity analyses allowing different unobserved outcomes by reason. Check daily functioning and longer follow-up.",
+  "limitations": "Reported primary imputations (54 versus 11) differ from noncompletions (68 versus 21). Post-treatment score availability and exact timing of rescue were not established. Imaging text and Table 3 reverse the allocation of 78 and 70. Full protocol, statistical plan and supplements could not be inspected directly.",
+  "notices": "15 December 2026. PubMed and journal searches by title, DOI or PMID for correction, erratum, corrigendum, expression of concern and retraction located no material notice for these reports or the earlier ambroxol and PD COMM findings. The MRI discrepancy remains unresolved. Coverage and version histories are incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. FAIRPARK-II reported EU Horizon 2020 funding and trial products from ApoPharma and Chiesi. The SKY and EMBARK paper reported Chiesi Canada support and employee authors."
+}
