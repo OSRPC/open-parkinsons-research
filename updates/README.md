@@ -11,6 +11,13 @@ We check for research news daily. We publish when there is a substantive update,
 ## Editions
 
 <!-- editions-start -->
+### 15 December 2026
+
+[English](2026-12-15.md#english) · [Italiano](2026-12-15.md#italiano) · [Español](2026-12-15.md#español) · [Sources](2026-12-15.md#sources)
+
+- **Real-world evidence** · Continuous subcutaneous foslevodopa/foscarbidopa was associated with less OFF time, but complications and treatment discontinuation were common.
+- **Retraction** · A 2025 exercise-and-cognition meta-analysis was withdrawn because database errors affected its main results and conclusions.
+
 ### 14 December 2026
 
 [English](2026-12-14.md#english) · [Italiano](2026-12-14.md#italiano) · [Español](2026-12-14.md#español) · [Sources](2026-12-14.md#sources)

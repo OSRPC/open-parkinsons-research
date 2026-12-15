@@ -21,13 +21,10 @@ Read freely. Sign in to GitHub to post or reply in English, Italian or Spanish. 
 <!-- research-updates-start -->
 ## [Latest research updates](updates/README.md)
 
-**14 December 2026** · [English](updates/2026-12-14.md#english) · [Italiano](updates/2026-12-14.md#italiano) · [Español](updates/2026-12-14.md#español) · [Archive](updates/README.md)
+**15 December 2026** · [English](updates/2026-12-15.md#english) · [Italiano](updates/2026-12-15.md#italiano) · [Español](updates/2026-12-15.md#español) · [Archive](updates/README.md)
 
-- **Negative trial** · [Did tailored medication counselling improve daily function or movement?](updates/2026-12-14.md#did-tailored-medication-counselling-improve-daily-function-or-movement)
-- **Systematic review** · [Do GLP-1 receptor agonists consistently improve Parkinson’s motor scores?](updates/2026-12-14.md#do-glp-1-receptor-agonists-consistently-improve-parkinsons-motor-scores)
-- **Trial launch** · [Can treatment before diagnosis change the course of Parkinson’s?](updates/2026-12-14.md#can-treatment-before-diagnosis-change-the-course-of-parkinsons)
-- **Biomarker** · [Could a blood metabolite panel help distinguish Parkinson’s from similar conditions?](updates/2026-12-14.md#could-a-blood-metabolite-panel-help-distinguish-parkinsons-from-similar-conditions)
-- **Rehabilitation** · [What did 324 exercise studies find about balance and freezing of gait?](updates/2026-12-14.md#what-did-exercise-studies-find-about-balance-and-freezing)
+- **Real-world evidence** · [What happened when a continuous levodopa infusion was used in routine care?](updates/2026-12-15.md#what-happened-when-a-continuous-levodopa-infusion-was-used-in-routine-care)
+- **Retraction** · [Why was an exercise-and-cognition meta-analysis retracted?](updates/2026-12-15.md#why-was-an-exercise-and-cognition-meta-analysis-retracted)
 
 We check daily and publish when there is substantive news. AI-assisted drafts await independent review.
 <!-- research-updates-end -->
