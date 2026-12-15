@@ -4,6 +4,8 @@
 
 ## English
 
+**Encyclopedia** · [Movement symptoms](encyclopedia/Movement-symptoms.md#english) · [Symptoms beyond movement](encyclopedia/Symptoms-beyond-movement.md#english) · [Clinical diagnosis](encyclopedia/Clinical-diagnosis.md#english) · [Medicines and motor fluctuations](encyclopedia/Medicines-and-motor-fluctuations.md#english) · [Pumps and deep brain stimulation](encyclopedia/Pumps-and-deep-brain-stimulation.md#english)
+
 Parkinson’s disease is a progressive neurological disorder affecting movement and many non-motor functions. Loss of dopamine-producing neurons is important for movement impairment, but dopamine deficiency is not the whole disease. Slowness of movement, rigidity and tremor can occur alongside sleep disturbances, constipation, mood changes, pain, fatigue, cognitive difficulties, speech or swallowing problems and autonomic dysfunction. People differ in which symptoms appear and how quickly they change.
 
 ### Diagnosis and monitoring
@@ -20,6 +22,8 @@ Questions for research: Which outcomes capture independence? Which non-motor pro
 
 ## Italiano
 
+**Enciclopedia** · [Sintomi motori](encyclopedia/Movement-symptoms.md#italiano) · [Sintomi non motori](encyclopedia/Symptoms-beyond-movement.md#italiano) · [Diagnosi clinica](encyclopedia/Clinical-diagnosis.md#italiano) · [Farmaci e fluttuazioni motorie](encyclopedia/Medicines-and-motor-fluctuations.md#italiano) · [Pompe di infusione e stimolazione cerebrale profonda](encyclopedia/Pumps-and-deep-brain-stimulation.md#italiano)
+
 Il Parkinson è una malattia neurologica progressiva. La perdita di neuroni dopaminergici contribuisce ai disturbi del movimento, ma non spiega l'intera malattia. Lentezza, rigidità e tremore possono associarsi a disturbi del sonno, stitichezza, alterazioni dell'umore, dolore, fatica, difficoltà cognitive, di parola e di deglutizione. I sintomi e l'evoluzione variano da persona a persona.
 
 La diagnosi si basa soprattutto sulla valutazione clinica specialistica e sulla distinzione da altre forme di parkinsonismo; esami e biomarcatori possono contribuire in contesti appropriati. Oltre alle scale cliniche, è importante valutare autonomia, cadute, comunicazione, qualità della vita ed effetti indesiderati.
@@ -27,6 +31,8 @@ La diagnosi si basa soprattutto sulla valutazione clinica specialistica e sulla 
 La levodopa e altri farmaci dopaminergici alleviano i sintomi motori. Per persone selezionate con fluttuazioni difficili da controllare esistono opzioni specialistiche come la stimolazione cerebrale profonda o l'infusione continua di farmaci. La riabilitazione integra le cure. Lo studio LEAP (2019) non ha dimostrato un effetto modificante il decorso della levodopa; EARLYSTIM (2013) ha rilevato un beneficio sulla qualità della vita in pazienti selezionati, non una guarigione. Non modificare la terapia sulla base di questa pagina.
 
 ## Español
+
+**Enciclopedia** · [Síntomas motores](encyclopedia/Movement-symptoms.md#español) · [Síntomas no motores](encyclopedia/Symptoms-beyond-movement.md#español) · [Diagnóstico clínico](encyclopedia/Clinical-diagnosis.md#español) · [Medicamentos y fluctuaciones motoras](encyclopedia/Medicines-and-motor-fluctuations.md#español) · [Bombas de infusión y estimulación cerebral profunda](encyclopedia/Pumps-and-deep-brain-stimulation.md#español)
 
 La enfermedad de Parkinson es un trastorno neurológico progresivo. La pérdida de neuronas dopaminérgicas contribuye a los síntomas motores, pero no explica toda la enfermedad. La lentitud, rigidez y temblor pueden coexistir con trastornos del sueño, estreñimiento, cambios del estado de ánimo, dolor, fatiga, dificultades cognitivas, del habla y de la deglución. Los síntomas y la progresión varían entre personas.
 

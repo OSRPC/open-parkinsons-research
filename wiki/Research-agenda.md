@@ -4,6 +4,8 @@
 
 ## English
 
+**Encyclopedia** · [Causes and risk factors](encyclopedia/Causes-and-risk-factors.md#english) · [Biomarkers and tests](encyclopedia/Biomarkers-and-tests.md#english) · [Prevention research](encyclopedia/Prevention-research.md#english) · [Experimental therapies](encyclopedia/Experimental-therapies.md#english)
+
 The project aims to accelerate reliable discovery by reducing duplication, surfacing overlooked evidence and making research questions transparent. It does not claim that public literature alone can identify a cure.
 
 | Workstream | Research question | First reproducible deliverable |
@@ -33,6 +35,8 @@ Prioritize questions co-defined with people living with Parkinson’s and care p
 
 ## Italiano
 
+**Enciclopedia** · [Cause e fattori di rischio](encyclopedia/Causes-and-risk-factors.md#italiano) · [Biomarcatori ed esami](encyclopedia/Biomarkers-and-tests.md#italiano) · [Ricerca sulla prevenzione](encyclopedia/Prevention-research.md#italiano) · [Terapie sperimentali](encyclopedia/Experimental-therapies.md#italiano)
+
 Il progetto vuole rendere la ricerca riproducibile e ridurre la duplicazione degli sforzi. Le priorità sono un catalogo aggiornabile degli studi, il collegamento tra registri e articoli, l'analisi dei risultati negativi, la comprensione dei sottogruppi biologici, i biomarcatori, la riabilitazione, le terapie cellulari e geniche, la prevenzione e l'equità nell'accesso.
 
 Per ogni domanda definire popolazione, intervento o esposizione, confronto, esiti e tempi. Registrare disegno, campione, esito primario, effetto e incertezza, sicurezza, limiti, finanziamenti, conflitti, fonti e data. Verificare correzioni e ritrattazioni e richiedere revisori indipendenti. PRISMA, RoB 2 e GRADE possono orientare le revisioni formali, ma non attribuire livelli di certezza senza le necessarie valutazioni.
@@ -40,6 +44,8 @@ Per ogni domanda definire popolazione, intervento o esposizione, confronto, esit
 La partecipazione delle persone con Parkinson e dei familiari deve guidare le domande sulla vita quotidiana. Sono benvenuti contributi scritti, traduzioni e verifiche delle fonti. Non caricare dati sanitari individuali, non proporre terapie personali e non presentare ipotesi come fatti.
 
 ## Español
+
+**Enciclopedia** · [Causas y factores de riesgo](encyclopedia/Causes-and-risk-factors.md#español) · [Biomarcadores y pruebas](encyclopedia/Biomarkers-and-tests.md#español) · [Investigación sobre prevención](encyclopedia/Prevention-research.md#español) · [Tratamientos experimentales](encyclopedia/Experimental-therapies.md#español)
 
 El proyecto busca hacer reproducible la investigación y reducir la duplicación de esfuerzos. Las prioridades son un catálogo actualizable de estudios, la vinculación entre registros y artículos, el análisis de resultados negativos, la comprensión de subgrupos biológicos, los biomarcadores, la rehabilitación, las terapias celulares y génicas, la prevención y la equidad de acceso.
 

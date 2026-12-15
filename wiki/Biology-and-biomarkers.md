@@ -6,6 +6,8 @@
 
 ## English
 
+**Encyclopedia** · [Causes and risk factors](encyclopedia/Causes-and-risk-factors.md#english) · [Brain circuits and cell biology](encyclopedia/Brain-circuits-and-cell-biology.md#english) · [Biomarkers and tests](encyclopedia/Biomarkers-and-tests.md#english)
+
 Parkinson’s is biologically heterogeneous. Several pathways may interact, and a mechanism present in one person or model may not explain another person's disease.
 
 | Research pathway | Why it matters | Main unanswered question |
@@ -27,11 +29,15 @@ Priority: combine longitudinal clinical outcomes with well-validated molecular, 
 
 ## Italiano
 
+**Enciclopedia** · [Cause e fattori di rischio](encyclopedia/Causes-and-risk-factors.md#italiano) · [Circuiti cerebrali e biologia cellulare](encyclopedia/Brain-circuits-and-cell-biology.md#italiano) · [Biomarcatori ed esami](encyclopedia/Biomarkers-and-tests.md#italiano)
+
 Il Parkinson presenta eterogeneità biologica. L'alfa-sinucleina, il sistema lisosomiale (in particolare GBA1), LRRK2, la funzione mitocondriale (PINK1/PRKN), l'infiammazione, il metabolismo e l'asse intestino-cervello sono linee di ricerca interconnesse. Non tutti i meccanismi sono dimostrati come cause della progressione; un risultato cellulare o animale non equivale a un beneficio clinico.
 
 Lo studio PPMI del 2023 sull'amplificazione dei semi di alfa-sinucleina ha evidenziato differenze biologiche tra gruppi. Un risultato dell'esame, da solo, non stabilisce una diagnosi universale, una prognosi individuale o l'efficacia di una terapia. La meta-analisi genetica del 2019 ha individuato 90 segnali di rischio indipendenti in 78 regioni, con dati prevalentemente di ascendenza europea. Occorrono coorti più diverse e verifiche funzionali. La priorità è collegare biomarcatori validati a risultati clinici e alla vita quotidiana.
 
 ## Español
+
+**Enciclopedia** · [Causas y factores de riesgo](encyclopedia/Causes-and-risk-factors.md#español) · [Circuitos cerebrales y biología celular](encyclopedia/Brain-circuits-and-cell-biology.md#español) · [Biomarcadores y pruebas](encyclopedia/Biomarkers-and-tests.md#español)
 
 El Parkinson presenta heterogeneidad biológica. La alfa-sinucleína, el sistema lisosomal (en particular GBA1), LRRK2, la función mitocondrial (PINK1/PRKN), la inflamación, el metabolismo y el eje intestino-cerebro son líneas de investigación relacionadas. No todos los mecanismos se han demostrado como causas de la progresión; un resultado celular o animal no equivale a un beneficio clínico.
 

@@ -4,6 +4,8 @@
 
 ## English
 
+**Encyclopedia** · [Prevention research](encyclopedia/Prevention-research.md#english) · [Experimental therapies](encyclopedia/Experimental-therapies.md#english) · [Cell replacement and gene therapy](encyclopedia/Cell-replacement-and-gene-therapy.md#english)
+
 **No cure or established disease-modifying treatment is demonstrated by the evidence reviewed here.** Symptom relief, target engagement, restorative therapy and disease modification are distinct goals. Even a treatment that restores dopamine production may not address every aspect of the disease.
 
 ### Selected human studies
@@ -37,6 +39,8 @@ These are research directions, not recommendations. A 2026 pipeline review ident
 
 ## Italiano
 
+**Enciclopedia** · [Ricerca sulla prevenzione](encyclopedia/Prevention-research.md#italiano) · [Terapie sperimentali](encyclopedia/Experimental-therapies.md#italiano) · [Sostituzione cellulare e terapia genica](encyclopedia/Cell-replacement-and-gene-therapy.md#italiano)
+
 Nelle evidenze esaminate non è dimostrata una cura risolutiva né una terapia che modifichi con certezza il decorso. È necessario distinguere il sollievo dei sintomi, l'azione su un bersaglio biologico, il recupero funzionale e la modifica della progressione.
 
 - **GLP-1** · LIXIPARK (2024) ha rilevato una differenza nell’esame motorio con lixisenatide. Per lo studio di fase 3 con exenatide (2025) la rivista ha pubblicato una [segnalazione di cautela](https://pubmed.ncbi.nlm.nih.gov/42330995/). L’interpretazione resta sospesa.
@@ -48,6 +52,8 @@ Nelle evidenze esaminate non è dimostrata una cura risolutiva né una terapia c
 Le prospettive comprendono medicina di precisione, genetica, terapie geniche, metabolismo, mitocondri, neuroinfiammazione, neuromodulazione e prevenzione. Ogni ipotesi va verificata in studi adeguati. Le fonti originali sono riportate nella tabella in inglese.
 
 ## Español
+
+**Enciclopedia** · [Investigación sobre prevención](encyclopedia/Prevention-research.md#español) · [Tratamientos experimentales](encyclopedia/Experimental-therapies.md#español) · [Reemplazo celular y terapia génica](encyclopedia/Cell-replacement-and-gene-therapy.md#español)
 
 En las pruebas revisadas no se ha demostrado una cura definitiva ni una terapia que modifique con certeza la evolución. Hay que diferenciar el alivio sintomático, la acción sobre una diana biológica, la recuperación funcional y la modificación de la progresión.
 

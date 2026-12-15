@@ -1,0 +1,59 @@
+# Parkinson encyclopedia · Sources and methods
+
+[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español) · [Genetics collection](genetics.md) · [Publications](bibliography.csv) · [Trial index](study-index.csv)
+
+**2026-12-15 · Draft / Bozza / Borrador** · AI-assisted writing and translation. Independent scientific, community and translation reviews pending.
+
+These are educational articles. Each links to selected sources and gives the depth of access. Sources are shared across languages. Use the original papers when checking a result. The table opens the versioned text of each article.
+
+Le voci hanno finalità informative. La sezione Sources riporta le fonti condivise fra le tre lingue e le parti consultate. Per verificare un risultato, risalire al lavoro originale. La tabella apre il testo di ciascuna voce nel repository.
+
+Los artículos son informativos. La sección Sources recoge las fuentes comunes a los tres idiomas y las partes consultadas. Para verificar un resultado, consulta el trabajo original. La tabla abre el texto de cada artículo en el repositorio.
+
+| English | Italiano | Español |
+| --- | --- | --- |
+| [Parkinson encyclopedia](../wiki/encyclopedia/Parkinson-encyclopedia.md#english) | [Enciclopedia del Parkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#italiano) | [Enciclopedia del párkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#español) |
+| [Causes and risk factors](../wiki/encyclopedia/Causes-and-risk-factors.md#english) | [Cause e fattori di rischio](../wiki/encyclopedia/Causes-and-risk-factors.md#italiano) | [Causas y factores de riesgo](../wiki/encyclopedia/Causes-and-risk-factors.md#español) |
+| [Brain circuits and cell biology](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#english) | [Circuiti cerebrali e biologia cellulare](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#italiano) | [Circuitos cerebrales y biología celular](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#español) |
+| [Movement symptoms](../wiki/encyclopedia/Movement-symptoms.md#english) | [Sintomi motori](../wiki/encyclopedia/Movement-symptoms.md#italiano) | [Síntomas motores](../wiki/encyclopedia/Movement-symptoms.md#español) |
+| [Symptoms beyond movement](../wiki/encyclopedia/Symptoms-beyond-movement.md#english) | [Sintomi non motori](../wiki/encyclopedia/Symptoms-beyond-movement.md#italiano) | [Síntomas no motores](../wiki/encyclopedia/Symptoms-beyond-movement.md#español) |
+| [Clinical diagnosis](../wiki/encyclopedia/Clinical-diagnosis.md#english) | [Diagnosi clinica](../wiki/encyclopedia/Clinical-diagnosis.md#italiano) | [Diagnóstico clínico](../wiki/encyclopedia/Clinical-diagnosis.md#español) |
+| [Biomarkers and tests](../wiki/encyclopedia/Biomarkers-and-tests.md#english) | [Biomarcatori ed esami](../wiki/encyclopedia/Biomarkers-and-tests.md#italiano) | [Biomarcadores y pruebas](../wiki/encyclopedia/Biomarkers-and-tests.md#español) |
+| [Medicines and motor fluctuations](../wiki/encyclopedia/Medicines-and-motor-fluctuations.md#english) | [Farmaci e fluttuazioni motorie](../wiki/encyclopedia/Medicines-and-motor-fluctuations.md#italiano) | [Medicamentos y fluctuaciones motoras](../wiki/encyclopedia/Medicines-and-motor-fluctuations.md#español) |
+| [Pumps and deep brain stimulation](../wiki/encyclopedia/Pumps-and-deep-brain-stimulation.md#english) | [Pompe di infusione e stimolazione cerebrale profonda](../wiki/encyclopedia/Pumps-and-deep-brain-stimulation.md#italiano) | [Bombas de infusión y estimulación cerebral profunda](../wiki/encyclopedia/Pumps-and-deep-brain-stimulation.md#español) |
+| [Rehabilitation and daily activities](../wiki/encyclopedia/Rehabilitation-and-daily-activities.md#english) | [Riabilitazione e attività quotidiane](../wiki/encyclopedia/Rehabilitation-and-daily-activities.md#italiano) | [Rehabilitación y actividades cotidianas](../wiki/encyclopedia/Rehabilitation-and-daily-activities.md#español) |
+| [Prevention research](../wiki/encyclopedia/Prevention-research.md#english) | [Ricerca sulla prevenzione](../wiki/encyclopedia/Prevention-research.md#italiano) | [Investigación sobre prevención](../wiki/encyclopedia/Prevention-research.md#español) |
+| [Experimental therapies](../wiki/encyclopedia/Experimental-therapies.md#english) | [Terapie sperimentali](../wiki/encyclopedia/Experimental-therapies.md#italiano) | [Tratamientos experimentales](../wiki/encyclopedia/Experimental-therapies.md#español) |
+| [Cell replacement and gene therapy](../wiki/encyclopedia/Cell-replacement-and-gene-therapy.md#english) | [Sostituzione cellulare e terapia genica](../wiki/encyclopedia/Cell-replacement-and-gene-therapy.md#italiano) | [Reemplazo celular y terapia génica](../wiki/encyclopedia/Cell-replacement-and-gene-therapy.md#español) |
+
+## What was checked
+
+This guide draws on selected sources. Its scope falls short of a systematic review. The date above records source access. Excerpts refer to indexed passages. Section and table references indicate the portions consulted, with no claim to a complete review of every supplement. The publication catalogue and trial index count their own records. References on these pages may overlap them.
+
+| Topic | Where to check the claim | Interpretation and remaining checks |
+| --- | --- | --- |
+| Environment | [Tanner, table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC3114824/) and [Shrestha, paraquat row and discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC7822498/) | Overlapping Agricultural Health Study populations. Keep the case-control odds ratio and the prospective hazard ratio separate. Check exposure ascertainment, confounding and sensitivity analyses. |
+| CSF assay | [Siderowf, tables 1 and 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10627170/) | Selected PPMI groups. The 123 LRRK2 cases are a subgroup of the 545 cases. The calculation using 1,000 people is hypothetical. Review exclusions, indeterminate samples and replication in symptomatic comparison groups. |
+| Sleep | [Postuma, abstract and cohort results](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391615/) | The event includes parkinsonism or dementia. The reported annual rate is for a specialist cohort. No individual projection is derived here. |
+| Prevention | [Slow-SPEED protocol, PMID 42448717](https://pubmed.ncbi.nlm.nih.gov/42448717/) | [NCT06193252](https://clinicaltrials.gov/study/NCT06193252), [NCT06600438](https://clinicaltrials.gov/study/NCT06600438) and [NCT06993142](https://clinicaltrials.gov/study/NCT06993142) are cited by the protocol. Registry pages were incomplete or returned verification screens. Planned sample sizes come from the paper. Registry histories, current status and any later results need separate verification. |
+| Iron chelation | [FAIRPARK-II, abstract](https://pubmed.ncbi.nlm.nih.gov/36449420/) and [NCT02655315](https://clinicaltrials.gov/study/NCT02655315?tab=results) | Identifier and trial title matched the registry search result. All numerical outcomes are from the journal abstract. No registry outcome table was extracted. Check the full text, analysis population, missing data, use of rescue medication, supplementary analyses and harms against the [existing summary](../trials/NCT02655315.md). |
+| Cellular treatment | [Japanese product list, p. 5](https://www.pmda.go.jp/files/000283257.pdf#page=5) and [PMDA conditions, p. 1](https://www.pmda.go.jp/files/000281617.pdf#page=1) | Regulatory scope and dates only. Recheck changes to the Japanese conditions and post-marketing evidence before updating. No inference about approval or availability elsewhere. |
+
+## Search and notice log
+
+Targeted public searches on 2026-12-15 covered PubMed, PubMed Central, ClinicalTrials.gov, regulatory documents, clinical guidelines and patient resources. Searches included combinations of “Parkinson”, “Agricultural Health Study”, “paraquat”, “LRRK2”, “seed amplification”, “isolated REM sleep behaviour disorder”, “Slow-SPEED”, “FAIRPARK II” and “raguneprocel”. Representative notice searches are recorded below.
+
+- "Rotenone, paraquat" 21269927 correction retraction · "Pesticide use and incident" Shrestha pubmed erratum retraction Parkinson spouses
+- "Assessment of heterogeneity" Siderowf Parkinson seed amplification 2023 erratum correction PubMed Lancet
+- "Risk and predictors of dementia and parkinsonism" Postuma correction erratum retraction PubMed Brain 2019
+- "Slow-SPEED" correction erratum retraction protocol prevention exercise 2026 Parkinson 42448717
+- "Trial of Deferiprone in Parkinson" correction erratum retraction Devos 36449420
+- PubMed identifiers 26474316, 34782410, 34963139, 40121531 and 42646623 with title terms and erratum or correction
+
+**Correction linked on the rehabilitation page.** [PMID 36029042](https://pubmed.ncbi.nlm.nih.gov/36029042/) corrects an author affiliation in the [APTA guideline](https://pubmed.ncbi.nlm.nih.gov/34963139/). The [notice](https://doi.org/10.1093/ptj/pzac098) does not change the recommendations discussed here. This targeted search is incomplete. Check publisher notices, retractions, expressions of concern, competing interests, registry amendments and newer evidence during independent review.
+
+## Editorial record
+
+OpenAI ChatGPT assisted with source retrieval, comparison of published figures, writing, translation and link checks. Human reviewers are still needed to check the interpretations, the language, relevance to daily life and any conflicts of interest. Reviewers should name the page, language, section and public source. Please omit private medical or genetic details.
+
+[Evidence policy](../docs/EVIDENCE_POLICY.md) · [Review process](../docs/REVIEWS.md) · [Submit a correction](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml) · [CC BY 4.0](../LICENSE.md)

@@ -4,6 +4,8 @@
 
 [Browse the wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Search the catalogue](bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers) · [Topic guides](topics.md) · [Study summaries](studies.md) · [Research methods](methods.md)
 
+**[Parkinson encyclopedia](../wiki/encyclopedia/Parkinson-encyclopedia.md#english)** · **[Enciclopedia del Parkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#italiano)** · **[Enciclopedia del párkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#español)** · [Sources and methods · Fonti e metodi · Fuentes y métodos](encyclopedia.md)
+
 **[Parkinson’s and genetics](../wiki/genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](../wiki/genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](../wiki/genetics/Parkinson-disease-and-genetics.md#español) · [Genetics sources and review notes](genetics.md)
 
 **First edition · 14 December 2026**  

@@ -6,6 +6,8 @@
 
 ## English
 
+**Encyclopedia** · [Parkinson encyclopedia](encyclopedia/Parkinson-encyclopedia.md#english) · [Biomarkers and tests](encyclopedia/Biomarkers-and-tests.md#english) · [Experimental therapies](encyclopedia/Experimental-therapies.md#english)
+
 [Browse 127 publications by topic or export the citations from PubMed](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [Search the CSV](../evidence/bibliography.csv) · [Check corrections and editorial notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections)
 
 This is a **seed bibliography plus live search gateways**, not a claim that every Parkinson publication has been collected or reviewed. Search results change as databases are indexed. To develop a genuinely global resource, include positive, negative, inconclusive, observational, preclinical, rehabilitation and qualitative research; preserve the distinction between them.
@@ -75,6 +77,8 @@ For every reproducible import record database, exact query, search date/time, co
 
 ## Italiano
 
+**Enciclopedia** · [Enciclopedia del Parkinson](encyclopedia/Parkinson-encyclopedia.md#italiano) · [Biomarcatori ed esami](encyclopedia/Biomarkers-and-tests.md#italiano) · [Terapie sperimentali](encyclopedia/Experimental-therapies.md#italiano)
+
 [Consulta le 127 pubblicazioni](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography). Prima di utilizzare i dati leggi la [segnalazione di cautela su exenatide](https://pubmed.ncbi.nlm.nih.gov/42330995/) e la [correzione relativa a PADOVA](https://pubmed.ncbi.nlm.nih.gov/42392102/).
 
 Questa è una bibliografia iniziale con ricerche dinamiche, **non un inventario completo o una revisione sistematica conclusa**. I collegamenti nella tabella inglese permettono di consultare gli studi di tutti gli anni, le revisioni, gli studi randomizzati, la riabilitazione, i biomarcatori e le terapie sperimentali. ClinicalTrials.gov, WHO ICTRP e i registri nazionali/europei permettono di individuare sperimentazioni anche senza pubblicazione. Occorre distinguere protocollo, risultato nel registro, articolo e analisi successive.
@@ -82,6 +86,8 @@ Questa è una bibliografia iniziale con ricerche dinamiche, **non un inventario 
 Per costruire un catalogo globale, registrare la strategia di ricerca, la data, il numero di risultati e i criteri di inclusione; rimuovere duplicati mediante identificatori e verificare correzioni e ritrattazioni. Nessuna esclusione a priori per lingua o risultato negativo. Conservare metadati pubblici e collegamenti alle fonti, senza copiare testi protetti o dati sanitari. La tabella inglese è la bibliografia canonica.
 
 ## Español
+
+**Enciclopedia** · [Enciclopedia del párkinson](encyclopedia/Parkinson-encyclopedia.md#español) · [Biomarcadores y pruebas](encyclopedia/Biomarkers-and-tests.md#español) · [Tratamientos experimentales](encyclopedia/Experimental-therapies.md#español)
 
 [Consulta las 127 publicaciones](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography). Antes de utilizar los datos, lee la [expresión de preocupación sobre la exenatida](https://pubmed.ncbi.nlm.nih.gov/42330995/) y la [corrección de PADOVA](https://pubmed.ncbi.nlm.nih.gov/42392102/).
 

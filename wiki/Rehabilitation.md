@@ -4,6 +4,8 @@
 
 ## English
 
+**Encyclopedia** · [Rehabilitation and daily activities](encyclopedia/Rehabilitation-and-daily-activities.md#english) · [Movement symptoms](encyclopedia/Movement-symptoms.md#english) · [Symptoms beyond movement](encyclopedia/Symptoms-beyond-movement.md#english)
+
 Rehabilitation is part of Parkinson’s care, not an alternative to neurological treatment. Its goal is to preserve or improve function, participation and quality of life. Research should include people at different disease stages, including people with severe communication or mobility limitations.
 
 | Area | Evidence and clinical purpose | Open questions |
@@ -25,6 +27,8 @@ Rehabilitation is part of Parkinson’s care, not an alternative to neurological
 
 ## Italiano
 
+**Enciclopedia** · [Riabilitazione e attività quotidiane](encyclopedia/Rehabilitation-and-daily-activities.md#italiano) · [Sintomi motori](encyclopedia/Movement-symptoms.md#italiano) · [Sintomi non motori](encyclopedia/Symptoms-beyond-movement.md#italiano)
+
 La riabilitazione integra le cure neurologiche e mira a migliorare o mantenere autonomia, partecipazione e qualità della vita. La fisioterapia può affrontare cammino, equilibrio, forza e mobilità funzionale; la terapia occupazionale aiuta nelle attività quotidiane attraverso adattamenti e ausili. La logopedia può intervenire sulle difficoltà di comunicazione e deglutizione. Sonno, umore, cognizione, fatica e alimentazione richiedono attenzione multidisciplinare.
 
 La revisione Cochrane aggiornata nel 2024 ha incluso 154 studi randomizzati con 7.837 partecipanti: diverse forme di esercizio hanno mostrato benefici sui sintomi motori o sulla qualità della vita, senza dimostrare la superiorità universale di un tipo di esercizio né la neuroprotezione. Rimangono limiti nella valutazione della sicurezza e nelle forme avanzate.
@@ -32,6 +36,8 @@ La revisione Cochrane aggiornata nel 2024 ha incluso 154 studi randomizzati con 
 PD COMM (2024), con 388 partecipanti, ha osservato un miglioramento dell'impatto percepito dei disturbi della voce con LSVT LOUD rispetto all'assenza di logopedia; la differenza media a tre mesi era di 8 punti sulla relativa scala. Tra gli eventi indesiderati è stato segnalato lo sforzo vocale. Non è una prova di efficacia per tutti. Le linee guida APTA (2022) sostengono programmi fisioterapici personalizzati. Difficoltà di deglutizione, cadute e rischio di aspirazione richiedono valutazione professionale.
 
 ## Español
+
+**Enciclopedia** · [Rehabilitación y actividades cotidianas](encyclopedia/Rehabilitation-and-daily-activities.md#español) · [Síntomas motores](encyclopedia/Movement-symptoms.md#español) · [Síntomas no motores](encyclopedia/Symptoms-beyond-movement.md#español)
 
 La rehabilitación complementa la atención neurológica y busca mejorar o mantener la autonomía, la participación y la calidad de vida. La fisioterapia puede abordar la marcha, el equilibrio, la fuerza y la movilidad funcional; la terapia ocupacional facilita las actividades cotidianas mediante adaptaciones y ayudas técnicas. La logopedia o fonoaudiología puede abordar las dificultades de comunicación y deglución. El sueño, el estado de ánimo, la cognición, la fatiga y la nutrición requieren atención multidisciplinar.
 

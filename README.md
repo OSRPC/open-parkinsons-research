@@ -14,6 +14,14 @@ Patients and care partners can set priorities in [Discussions](https://github.co
 
 **[Open Parkinson’s Research website](https://sites.google.com/view/open-parkinsons-research/home)** · [Research news](https://sites.google.com/view/open-parkinsons-research/news) · [Plain-language articles](https://sites.google.com/view/open-parkinsons-research/articles) · [Share a research question](https://sites.google.com/view/open-parkinsons-research/take-part) · [Italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Español](https://sites.google.com/view/open-parkinsons-research/espanol)
 
+## [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia)
+
+**[English](wiki/encyclopedia/Parkinson-encyclopedia.md#english)** · **[Enciclopedia del Parkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#italiano)** · **[Enciclopedia del párkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#español)**
+
+Explore 12 articles on [causes](wiki/encyclopedia/Causes-and-risk-factors.md#english), [brain biology](wiki/encyclopedia/Brain-circuits-and-cell-biology.md#english), [movement](wiki/encyclopedia/Movement-symptoms.md#english), [non-motor symptoms](wiki/encyclopedia/Symptoms-beyond-movement.md#english), [diagnosis](wiki/encyclopedia/Clinical-diagnosis.md#english), [tests](wiki/encyclopedia/Biomarkers-and-tests.md#english), [medicines](wiki/encyclopedia/Medicines-and-motor-fluctuations.md#english), [infusions and surgery](wiki/encyclopedia/Pumps-and-deep-brain-stimulation.md#english), [rehabilitation](wiki/encyclopedia/Rehabilitation-and-daily-activities.md#english), [prevention research](wiki/encyclopedia/Prevention-research.md#english), [experimental treatments](wiki/encyclopedia/Experimental-therapies.md#english) and [cell and gene therapies](wiki/encyclopedia/Cell-replacement-and-gene-therapy.md#english). Each article includes all three languages and selected sources. Independent reviews are pending.
+
+[Sources and methods · Fonti e metodi · Fuentes y métodos](evidence/encyclopedia.md)
+
 ## [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
 
 **[English](wiki/genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](wiki/genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](wiki/genetics/Parkinson-disease-and-genetics.md#español)
@@ -122,6 +130,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+**[Enciclopedia del Parkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#italiano)** · [Sintomi motori](wiki/encyclopedia/Movement-symptoms.md#italiano) · [Diagnosi clinica](wiki/encyclopedia/Clinical-diagnosis.md#italiano) · [Farmaci e fluttuazioni motorie](wiki/encyclopedia/Medicines-and-motor-fluctuations.md#italiano) · [Ricerca sulla prevenzione](wiki/encyclopedia/Prevention-research.md#italiano)
+
 [Progetti di ricerca con pazienti, ricercatori e IA](research/README.md#italiano)
 
 **[Parkinson e genetica](wiki/genetics/Parkinson-disease-and-genetics.md#italiano)** · [Ereditarietà e famiglia](wiki/genetics/Inheritance-and-family-history.md#italiano) · [Test e consulenza genetica](wiki/genetics/Genetic-testing-and-counselling.md#italiano)
@@ -145,6 +155,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+**[Enciclopedia del párkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#español)** · [Síntomas motores](wiki/encyclopedia/Movement-symptoms.md#español) · [Diagnóstico clínico](wiki/encyclopedia/Clinical-diagnosis.md#español) · [Medicamentos y fluctuaciones motoras](wiki/encyclopedia/Medicines-and-motor-fluctuations.md#español) · [Investigación sobre prevención](wiki/encyclopedia/Prevention-research.md#español)
 
 [Proyectos de investigación con pacientes, investigadores e IA](research/README.md#español)
 
