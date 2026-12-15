@@ -1,0 +1,35 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public** · Your username, title and text are visible to everyone. Leave out names, health details, diary entries and attachments. No personal medical advice.
+
+        **Pubblico** · Nome utente, titolo e testo sono visibili a tutti. Evita nomi, dati sanitari, diari e allegati. Nessun consiglio medico personale.
+
+        **Público** · Tu nombre de usuario, título y texto serán visibles para todos. Omite nombres, datos médicos, diarios y archivos adjuntos. Sin consejos médicos personales.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Research idea / Idea di ricerca / Idea de investigación
+      description: One question is enough. Basta una domanda. Basta con una pregunta.
+      placeholder: Could a study measure how easily people can follow a conversation in a noisy café?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would make a difference? / Cosa farebbe la differenza? / ¿Qué supondría una mejora?
+      description: Optional · Facoltativo · Opcional
+      placeholder: Being able to finish a conversation without having to leave the room.
+  - type: input
+    id: source
+    attributes:
+      label: Public study link / Link a uno studio pubblico / Enlace a un estudio público
+      description: Optional · Facoltativo · Opcional
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting / Prima di pubblicare / Antes de publicar
+      options:
+        - label: This is public and contains no personal health details. È pubblico e senza dati sanitari personali. Es público y no contiene datos médicos personales.
+          required: true

@@ -1,6 +1,6 @@
 # Parkinson’s research updates
 
-[Open Parkinson’s Research](../README.md) · [Evidence policy](../docs/EVIDENCE_POLICY.md) · [Suggest a correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)
+[Open Parkinson’s Research](../README.md) · [Research highlights](../highlights/README.md) · [Evidence policy](../docs/EVIDENCE_POLICY.md) · [Suggest a correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)
 
 We check for research news daily. We publish when there is a substantive update, including negative findings and corrections. Each edition links to original sources and explains what remains uncertain. The date below is the publication date of our summary. Each item gives the date of the underlying news or paper.
 

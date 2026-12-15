@@ -4,6 +4,10 @@ A single question, source or correction is useful. You can contribute in English
 
 Start with [one small task](docs/FIRST_TASKS.md). We welcome contributions from people living with Parkinson’s, care partners, researchers, clinicians, translators and developers.
 
+## Start a conversation
+
+[Share a patient proposal](community/patient-proposals.md) or [join the forum](https://github.com/OSRPC/open-parkinsons-research/discussions). Use one thread per question. For research claims, link the original public source and mention any relevant interests or AI assistance. Keep personal information out of titles, posts and replies. See the [community standards](CODE_OF_CONDUCT.md) for reporting concerns.
+
 ## Review a public text
 
 [Help review](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review) · [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) · [Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review)

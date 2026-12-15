@@ -4,6 +4,20 @@
 
 Our long-term aim is to help progress toward better treatments and a cure by making evidence and unanswered questions easier to find, check and reuse. People living with Parkinson’s, care partners, researchers, clinicians, translators and developers are welcome. You can contribute in writing, at your own pace; no calls or coding are required.
 
+## Research highlights and community
+
+**[Research highlights](highlights/README.md)** · [Italiano](highlights/README.md#italiano) · [Español](highlights/README.md#español)
+
+Explore promising ideas and recent findings, with sources and open questions. The first selection covers a trial before diagnosis, blood markers and freezing while walking. Independent review pending.
+
+**[Patient proposals](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/patient-proposals)** · [Share an idea](https://github.com/OSRPC/open-parkinsons-research/discussions/new?category=patient-proposals) · [See an example](community/patient-proposals.md)
+
+What should researchers study next? Patients and care partners can open a separate conversation for each idea. One question is enough.
+
+**[Community forum](https://github.com/OSRPC/open-parkinsons-research/discussions)** · [Discuss the highlights](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/research-highlights) · [Ask a question](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/q-a)
+
+Read freely. Sign in to GitHub to post or reply in English, Italian or Spanish. Your username and posts are public. Keep personal health information and diary entries private.
+
 <!-- research-updates-start -->
 ## [Latest research updates](updates/README.md)
 
@@ -95,6 +109,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+[In evidenza](highlights/README.md#italiano) · [Proposte dei pazienti](community/patient-proposals.md#italiano) · [Forum](https://github.com/OSRPC/open-parkinsons-research/discussions)
+
 [Da dove iniziare in cinque minuti](docs/FIRST_TASKS.md#italiano) · [Dove trovare i risultati](evidence/trial-results.md#italiano)
 
 [Scegli uno dei 14 studi](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) e suggerisci come rendere più chiaro il testo. [Fonti e revisioni](docs/TRIAL_REVIEWS.md).
@@ -112,6 +128,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+[Investigaciones destacadas](highlights/README.md#español) · [Propuestas de pacientes](community/patient-proposals.md#español) · [Foro](https://github.com/OSRPC/open-parkinsons-research/discussions)
 
 [Cómo empezar en cinco minutos](docs/FIRST_TASKS.md#español) · [Dónde encontrar los resultados](evidence/trial-results.md#español)
 
