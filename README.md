@@ -4,7 +4,7 @@
 
 Our long-term aim is to help progress toward better treatments and a cure by making evidence and unanswered questions easier to find, check and reuse. People living with Parkinson’s, care partners, researchers, clinicians, translators and developers are welcome. You can contribute in writing, at your own pace; no calls or coding are required.
 
-**[Visit the website](https://sites.google.com/view/open-parkinsons-research)** · [News](https://sites.google.com/view/open-parkinsons-research/news) · [Articles](https://sites.google.com/view/open-parkinsons-research/articles) · [Take part](https://sites.google.com/view/open-parkinsons-research/take-part) · [Italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Español](https://sites.google.com/view/open-parkinsons-research/espanol)
+**[Open Parkinson’s Research website](https://sites.google.com/view/open-parkinsons-research/home)** · [Research news](https://sites.google.com/view/open-parkinsons-research/news) · [Plain-language articles](https://sites.google.com/view/open-parkinsons-research/articles) · [Share a research question](https://sites.google.com/view/open-parkinsons-research/take-part) · [Italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Español](https://sites.google.com/view/open-parkinsons-research/espanol)
 
 ## Research highlights and community
 
