@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13075382/",
+      "locator": "PMID 41982814, DOI 10.1212/WN9.0000000000000008. PMC author manuscript, Methods (cohorts, SAA and UPSIT), Results (inclusions, external validation and PD-only paragraph), Table 1 cohort and carrier rows, Tables 3 and 4 rightmost column, Discussion, acknowledgments and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.neurology.org/doi/10.1212/WN9.0000000000000008",
+      "locator": "Same paper. Indexed full-text passages only, including the PD-only paragraph and Tables 3 and 4. Direct journal page unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13312348/",
+      "locator": "PMID 42375224, DOI 10.1017/cts.2026.10756. PMC full text, Methods, Results opening, Table 1 paired sample and threshold rows, Discussion, funding and competing interests. No supplement used.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12403045/",
+      "locator": "PMID 40701123. Indexed Methods excerpt from the earlier two-year cohort paper, recruitment only. Direct PMC view blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40701123/",
+      "locator": "Indexed PubMed record, competing interests only. Same study as the preceding source.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02572713",
+      "locator": "Identifier from Venuto Methods. Registry page shell only, fields and history unverified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "Identifier from Venuto Methods. Registry page shell and indexed title only, detailed fields and history unverified.",
+      "access": "registry"
+    }
+  ],
+  "population": "S4 external validation after removing four participants also in PPMI. 50 with Parkinson’s disease (PD) and 21 controls, no identified pathogenic LRRK2 or GBA carriers. Separate application in VALOR-PD among 170 LRRK2 G2019S carriers with paired data, 42 with PD at baseline.",
+  "comparison": "Fully adjusted smell percentile model against measured cerebrospinal fluid (CSF) α-synuclein seed amplification assay (SAA) in S4. Table 4 PD-only cutoff 0.830 and Table 3 mixed cutoff 0.779. Separate descriptive threshold comparison in VALOR-PD.",
+  "endpoint": "Measured positivity among people predicted negative, and fraction missed among all assay positives. VALOR-PD contributes a within-visit comparison of the two predicted eligibility thresholds.",
+  "time_point": "Cross-sectional S4 validation. VALOR-PD baseline and month 36, grouped by baseline PD status.",
+  "method": "[Report](2026-12-15-OPR-003-s4-prescreen.md) at research baseline 7f5c79717267615862f9b876eb4ae760d14196c0. Search on 2026-12-15 for LRRK2 Parkinson SAA UPSIT external validation, S4 and VALOR-PD. Enumerate integer tables matching sensitivity, specificity, both predictive values and accuracy within half a unit in the third decimal. Recheck using Table 1 denominators. Calculate 95% Wilson intervals and subtract nested counts within visits.",
+  "finding": "Derived S4 PD-only counts give 4/6 measured positives among predicted negatives (66.7%, 95% Wilson 30.0–90.3%) and 4/46 missed among assay positives (8.7%, 3.4–20.3%). In the mixed analysis 2/22 predicted negatives were positive (9.1%, 2.5–27.8%). In VALOR-PD among the 42 with PD, 7 scored above 0.5 through 0.778 at baseline and 6 at month 36.",
+  "uncertainty": "Table 1 and all five Table 4 performance measures support 46/50, whereas PD-only prose gives 96.0% (48/50). Conditional reconstruction awaiting clarification. Only six predicted negatives. S4 cannot estimate carrier-specific accuracy.",
+  "harms": "Hypothetical loss of access to confirmatory testing. No observed trial exclusions, treatment exposure or adverse event comparison in this analysis.",
+  "interpretation": "A mixed-cohort negative predictive value cannot establish how well a prescreen rules out measured positivity in LRRK2 PD. Remote scores cannot verify conversion or predict treatment response.",
+  "challenge": "The PD-only model still captured 42/46 assay positives. Case mix, a different threshold and sampling variation could explain the different predictive values. Test a fixed model in an independent genotyped cohort with measured SAA on both sides of the cutoff.",
+  "limitations": "Nested samples, different assay classifications and thresholds. VALOR-PD had no observed SAA, assumed negative GBA status and incomplete follow-up. Possible participant overlap with other cohorts unresolved.",
+  "notices": "PubMed and journal searches by title, DOI or PMID for corrections, errata, expressions of concern and retractions on 2026-12-15 found no material notice in accessible records. Registry details and complete publisher histories unverified. Search details in linked report.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregate extraction and calculations only. Both model papers report no relevant conflicts and share an investigator and NINDS support. Recruitment paper reports 23andMe employment and equity."
+}

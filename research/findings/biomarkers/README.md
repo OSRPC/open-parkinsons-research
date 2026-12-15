@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | OPR-003 | [Would a negative prediction exclude people with a positive assay?](2026-12-15-OPR-003-s4-prescreen.md) | [JSON](2026-12-15-OPR-003-s4-prescreen.json) | Draft |
 | 2026-12-15 | OPR-003 | [BEAT-PD · How often did a negative α-synuclein test turn positive?](2026-12-15-OPR-003-beat-pd-retesting.md) | [JSON](2026-12-15-OPR-003-beat-pd-retesting.json) | Draft |
 | 2026-12-15 | OPR-003 | [Could a second test close the LRRK2 eligibility gap?](2026-12-15-OPR-003-repeat-eligibility.md) | [JSON](2026-12-15-OPR-003-repeat-eligibility.json) | Draft |
 | 2026-12-15 | OPR-003 | [Does the Barcelona LRRK2 study replicate the PPMI smell finding?](2026-12-15-OPR-003-barcelona-olfaction.md) | [JSON](2026-12-15-OPR-003-barcelona-olfaction.json) | Draft |
