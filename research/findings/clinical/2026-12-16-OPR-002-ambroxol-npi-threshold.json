@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "NCT02914366, PMID 40587145, DOI 10.1001/jamaneurol.2025.1687. Indexed full-text passages, Key Points, Statistical Analysis, Table 2 (NPI total, ADAS-Cog-13, CGIC), safety results, Discussion and reference 37, Conflict of Interest Disclosures. Direct page unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "PMC12210149. Indexed full-text passages, participant flow, Figure 3B caption, Discussion of NPI changes, severity threshold and safety.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40587145/",
+      "locator": "PMID 40587145. Indexed abstract, design and results including the printed 91% intervals for enzyme activity.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/",
+      "locator": "PMID 30738426, DOI 10.1186/s12883-019-1252-3. Indexed protocol, primary and secondary outcomes, Mood and neuropsychiatric symptoms.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "NCT02914366, ICH GCP mirror updated 24 February 2024. Detailed description of secondary and exploratory measures, arms and primary outcomes. Direct ClinicalTrials.gov page blocked by browser challenge. Registry history and results tables unverified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26046666/",
+      "locator": "PMID 26046666, DOI 10.1111/jgs.13473. Indexed PubMed abstract, design, setting, participants, measurements, results and conclusion. This is reference 37 in the trial.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.alz.org/getmedia/fac45de4-c45d-4227-8e32-1153b4cdf6f3/npiq-questionnaire.pdf#page=2",
+      "locator": "Alzheimer’s Association hosted instrument. Indexed PDF, Background and Administration, domain count, severity ratings and summation rule.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3204866/",
+      "locator": "PMC3204866. Indexed full-text methods excerpt on NPI-Q severity scoring, range and distinction from NPI frequency ratings. Scoring check only.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11001602/",
+      "locator": "PMID 11001602, DOI 10.1176/jnp.12.2.233. Indexed PubMed abstract on cross-validation and symptom prevalence.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10679992/",
+      "locator": "NCT05287503, PMID 38027469, DOI 10.1136/bmjno-2023-000535. Indexed protocol, randomisation, treatment duration and primary cognitive objectives.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "locator": "NCT05287503. Indexed ClinicalTrials.gov summary on population, comparator and follow-up. Used for design only.",
+      "access": "registry"
+    }
+  ],
+  "population": "Single-centre Canadian Parkinson’s disease dementia trial, 55 randomised (23 high dose, 8 low dose, 24 placebo). One high-dose diagnostic exclusion. The external threshold study involved 45 long-term care residents with dementia.",
+  "comparison": "High-dose ambroxol versus placebo. Check whether the NPI-Q severity threshold cited in the paper applies to its Neuropsychiatric Inventory (NPI) total.",
+  "endpoint": "Planned secondary neuropsychiatric symptoms. ADAS-Cog-13 and clinician global change were primary. A separate week-26 lymphocyte enzyme measure assessed target engagement.",
+  "time_point": "Baseline, week 26 and week 52. The cited threshold study used six monthly assessments.",
+  "method": "[Report and source audit](2026-12-16-OPR-002-ambroxol-npi-threshold.md). Task list v1.0 at 4791852be16375b7b50f01973dc5565b248c1a0c. Public aggregate extraction from Table 2, Discussion, reference 37, NPI-Q scoring instructions, protocol and registry mirror. Check score range, repeat visit-mean subtraction and compute unadjusted Welch interval on observed week-52 scores. Searched PubMed and journals for ambroxol, PDD, NPI, NPI-Q, MCID and conversion, including 9–16 December and unrestricted dates.",
+  "finding": "The cited severity threshold of 2.77–3.18 points applies to the NPI-Q, maximum 12×3=36. Table 2 week-52 NPI totals reach 53 on high dose and 61 on placebo. Visit means shift by −2.45 and +3.73 points respectively. The reported week-52 test gives P=.07. Derived unadjusted week-52 difference is 10.64−17.23=−6.59 points (approximate 95% CI −16.59 to +3.41).",
+  "uncertainty": "Week-52 observations numbered 17/22 and 21/24. Different visit samples preclude inferring mean paired change from the marginal means. The raw interval includes zero. A clinically meaningful difference on the trial scale remains unresolved.",
+  "harms": "Gastrointestinal events accounted for 23/193 adverse events on both doses combined and 9/172 on placebo. Withdrawals attributed to adverse events numbered 6 high dose, 2 low dose and 3 placebo.",
+  "interpretation": "The cited threshold alone cannot establish meaningful placebo worsening or a treatment benefit. The trial did not demonstrate cognitive benefit. No inference of disease modification.",
+  "challenge": "A true symptom effect remains possible. Similar detection of symptoms across instruments does not establish interchangeable change scores. Verify scoring, publish the adjusted contrast with uncertainty and validate change against daily impact in Parkinson’s disease dementia.",
+  "limitations": "Secondary analysis, incomplete observations, wide dispersion. No validated conversion verified for this population. Direct registry history and full instrument coding unavailable. AMBITIOUS is a different population and is used here for design only.",
+  "notices": "16 December 2026. Searched PubMed and journal records by title, DOI or PMID for corrections, errata, expressions of concern and retractions, including earlier clinical sources. No material notice identified in accessible results. Publisher histories incompletely accessible.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Trial disclosures include Zywie Bio shareholding, a pending patent and outside funding. Disclosures for external measurement studies incompletely verified."
+}
