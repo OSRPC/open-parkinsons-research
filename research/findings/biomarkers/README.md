@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-003 | [How does a positive assay requirement change who enters a prodromal study?](2026-12-16-OPR-003-prodromal-selection.md) | [JSON](2026-12-16-OPR-003-prodromal-selection.json) | Draft |
 | 2026-12-15 | OPR-003 | [How much does Norway add to the genetic association with assay positivity?](2026-12-15-OPR-003-norway-score.md) | [JSON](2026-12-15-OPR-003-norway-score.json) | Draft |
 | 2026-12-15 | OPR-003 | [Would a negative prediction exclude people with a positive assay?](2026-12-15-OPR-003-s4-prescreen.md) | [JSON](2026-12-15-OPR-003-s4-prescreen.json) | Draft |
 | 2026-12-15 | OPR-003 | [BEAT-PD · How often did a negative α-synuclein test turn positive?](2026-12-15-OPR-003-beat-pd-retesting.md) | [JSON](2026-12-15-OPR-003-beat-pd-retesting.json) | Draft |

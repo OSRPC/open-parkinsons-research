@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803521/",
+      "locator": "PMID 39913882, DOI 10.1212/WNL.0000000000210279. PMC full text, Methods (cohorts, assay and statistics), opening Results, Table 1, Longitudinal Analysis, Figure 2 caption, Discussion, Study Funding and Disclosure. Supplement and underlying survival data unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083935/",
+      "locator": "PMID 43083935, DOI 10.1007/s00415-026-14286-y. Indexed PubMed abstract, Methods, Results and conflict declaration. No full tables checked.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37059509/",
+      "locator": "PMID 37059509, DOI 10.1016/S1474-4422(23)00109-6. Indexed PubMed abstract, Methods and Findings (olfaction, prodromal group and carriers).",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10627170/",
+      "locator": "Same study as source 3. Indexed full-text excerpts, declaration of interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf",
+      "locator": "PMID 31211166, DOI 10.1002/acn3.772. Published PDF, selected full-text passages on recruitment, Results text comparing smell scores by RT-QuIC status near Tables 2 and 3, Conflicts of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "ClinicalTrials.gov NCT01141023. Indexed registry excerpts, study description and Locations (Barcelona). Direct view only loaded the page shell. No specimen linkage.",
+      "access": "registry"
+    }
+  ],
+  "population": "PPMI observational prodromal cohort with reduced smell or REM sleep behaviour disorder or both and mild dopamine transporter imaging deficits. Of 96 with baseline CSF α-synuclein seed amplification assay (SAA) and follow-up, 51 were classified as sporadic, 25 LRRK2, 18 GBA and 2 SNCA.",
+  "comparison": "Hypothetical positive-only entry versus all 96 with determinate tests. Contrast crude event fractions for SAA-positive and SAA-negative groups under random allocation of observed events within each of the four strata.",
+  "endpoint": "Selection by baseline assay and subsequent clinical diagnosis of Parkinson’s disease or dementia with Lewy bodies. The paper analysed time to diagnosis. The derived benchmark uses only whether an event was recorded by data extraction.",
+  "time_point": "Baseline to data extraction on 8 May 2023. Median follow-up 5.0 years, maximum 9.2 years. No common risk horizon.",
+  "method": "[Analysis and reproducible arithmetic](2026-12-16-OPR-003-prodromal-selection.md). OPR task list v1.0 at fe1c16ea150d444ef3b39147b254796ced235dea. Public aggregate extraction from Table 1 and Longitudinal Analysis. Multiply each stratum's observed event count by its positive fraction and sum. Check by exact hypergeometric enumeration. Recompute exact binomial intervals and complement only binary results. Searched PubMed, journal and registry records for LRRK2, PPMI, SAA and phenoconversion, including 9–16 December and unrestricted dates.",
+  "finding": "Reported 54/96 positive and 23 subsequent diagnoses (19 sporadic, 4 LRRK2). Pooled log-rank p=0.001. Derived LRRK2 share falls from 25/96 (26.0%) to 5/54 (9.3%) with positive-only entry. Under random allocation within strata the expected positive-group event count is 19×44/51 + 4×5/25 = 17.192. Expected crude event fractions are 31.84% versus 13.83%, a difference of 18.01 percentage points from composition alone under this assumption.",
+  "uncertainty": "The benchmark is hypothetical. LRRK2 positivity was 5/25 (exact 95% CI 6.8–40.7%). The separate LRRK2 margins alone permit 0 to 4 of the 4 diagnoses among the 5 positives. Actual overlap was not verified.",
+  "harms": "A positive requirement would exclude 20 of 25 tested LRRK2 participants. Treatment harms and benefits were not assessed in this observational comparison.",
+  "interpretation": "The pooled association does not establish discrimination within LRRK2. The benchmark cannot quantify the proportion of the survival association explained by group mix or estimate treatment response.",
+  "challenge": "A true within-group association may coexist with selection. Chen et al. found no significant association with different functional and stage endpoints. Test within-genotype survival and daily function in a non-overlapping cohort with the same assay and smell definitions.",
+  "limitations": "Selected symptomatic risk cohort, small strata and uneven follow-up. Of 1,119 considered across all cohorts, 16 inconclusive and 5 insufficient samples were excluded alongside other exclusions. Stratum-specific losses, event times by assay and overlap with other PPMI papers unresolved. Supplement unavailable.",
+  "notices": "16 December 2026. PubMed and journal searches by title, PMID or DOI for corrections, errata, expressions of concern and retractions, including prior biomarker sources. No material notice identified in accessible results. Incomplete publisher and supplement access.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. PPMI has foundation and industry funding. Coughlin and Siderowf reports disclose Amprion employment, stock options and patent interests. Chen and Garrido report no competing interests."
+}
