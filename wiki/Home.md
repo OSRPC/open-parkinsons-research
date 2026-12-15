@@ -1,7 +1,7 @@
 # Open Parkinson’s Research — Research wiki
 
 **English (canonical) · Italiano · Español**  
-Version: 14 December 2026 | Editorial status: draft; independent scientific, community and translation review pending.
+15 December 2026 · Draft · Independent scientific, community and translation reviews pending.
 
 Our mission is to make the science of Parkinson’s disease understandable, searchable and reusable by everyone, and to help identify unanswered questions that could advance better treatments and, ultimately, a cure. This is a research resource, not a medical service.
 
@@ -19,12 +19,21 @@ Our mission is to make the science of Parkinson’s disease understandable, sear
 
 No login is needed. Your answers stay in the browser. The Community tab uses published studies. Please keep personal health information off GitHub.
 
+## [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
+
+**[English](genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](genetics/Parkinson-disease-and-genetics.md#español)
+
+Explore [family history](genetics/Inheritance-and-family-history.md#english), [testing](genetics/Genetic-testing-and-counselling.md#english), [genetic reports](genetics/Understanding-genetic-test-results.md#english), [polygenic risk](genetics/Polygenic-risk-and-ancestry.md#english) and [how to read a study](genetics/Reading-Parkinson-genetics-studies.md#english). Each of the 15 articles has a version in all three languages.
+
+[LRRK2](genetics/LRRK2.md) · [GBA1](genetics/GBA1.md) · [SNCA](genetics/SNCA.md) · [PRKN](genetics/PRKN.md) · [PINK1](genetics/PINK1.md) · [PARK7](genetics/PARK7.md) · [VPS35](genetics/VPS35.md) · [RAB32](genetics/RAB32.md) · [Glossary · Glossario · Glosario](genetics/Genetics-glossary.md)
+
 ## Knowledge map
 
 | Topic (English) | Italiano | Español |
 |---|---|---|
 | [Disease, diagnosis and care](Disease-and-care.md#english) | [Malattia, diagnosi e assistenza](Disease-and-care.md#italiano) | [Enfermedad, diagnóstico y atención](Disease-and-care.md#español) |
 | [Rehabilitation and daily life](Rehabilitation.md#english) | [Riabilitazione e vita quotidiana](Rehabilitation.md#italiano) | [Rehabilitación y vida diaria](Rehabilitation.md#español) |
+| [Parkinson’s and genetics](genetics/Parkinson-disease-and-genetics.md#english) | [Parkinson e genetica](genetics/Parkinson-disease-and-genetics.md#italiano) | [Párkinson y genética](genetics/Parkinson-disease-and-genetics.md#español) |
 | [Biology, genetics and biomarkers](Biology-and-biomarkers.md#english) | [Biologia, genetica e biomarcatori](Biology-and-biomarkers.md#italiano) | [Biología, genética y biomarcadores](Biology-and-biomarkers.md#español) |
 | [Disease-modifying and restorative research](Research-frontiers.md#english) | [Ricerca modificante e rigenerativa](Research-frontiers.md#italiano) | [Investigación modificadora y regenerativa](Research-frontiers.md#español) |
 | [Living bibliography and literature searches](Bibliography.md#english) | [Bibliografia e ricerche](Bibliography.md#italiano) | [Bibliografía y búsquedas](Bibliography.md#español) |

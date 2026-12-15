@@ -2,6 +2,8 @@
 
 [Wiki home](Home.md) · Draft · 2026-12-14 · AI-assisted; independent reviews pending.
 
+**[Parkinson’s and genetics](genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](genetics/Parkinson-disease-and-genetics.md#español) · [Source notes](../evidence/genetics.md)
+
 ## English
 
 [Browse 127 publications by topic or export the citations from PubMed](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [Search the CSV](../evidence/bibliography.csv) · [Check corrections and editorial notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections)

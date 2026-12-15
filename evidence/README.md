@@ -4,6 +4,8 @@
 
 [Browse the wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Search the catalogue](bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers) · [Topic guides](topics.md) · [Study summaries](studies.md) · [Research methods](methods.md)
 
+**[Parkinson’s and genetics](../wiki/genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](../wiki/genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](../wiki/genetics/Parkinson-disease-and-genetics.md#español) · [Genetics sources and review notes](genetics.md)
+
 **First edition · 14 December 2026**  
 A selected, international bibliography for people living with Parkinson’s, care partners and researchers. Begin with a question in the guides, follow its PubMed link and check the primary source. Search the CSV by topic, author, identifier or plain-language description. Use the PubMed sets in the guides to export full citations to a reference manager.
 

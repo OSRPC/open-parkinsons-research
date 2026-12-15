@@ -28,6 +28,14 @@ Copia o guarda la nota para entregársela a un responsable del proyecto que cono
 
 ## Open reviews
 
+### Parkinson’s and genetics
+
+**[Parkinson’s and genetics](../wiki/genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](../wiki/genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](../wiki/genetics/Parkinson-disease-and-genetics.md#español)
+
+**15 December 2026 · Draft.** Choose one of the [15 articles and its sources](../evidence/genetics.md). Check a probability against the population it describes, test whether an example is clear, or compare the language versions. Include the exact [article revision](../wiki/genetics) and language in the [review form](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml). Keep personal genetic information private.
+
+### Trial reviews
+
 **[Review one of 14 trials](TRIAL_REVIEWS.md)** · [English](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review/studies) · [Italiano](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review/studies) · [Español](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review/studies)
 
 The [trial review guide](TRIAL_REVIEWS.md#check-a-complete-summary) covers the 12 study summaries, five companion pages and 14 short passages. It includes a review link for each version, sources and a question for the reviewer. Two papers carry journal notices.

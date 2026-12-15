@@ -6,6 +6,12 @@ Our long-term aim is to help progress toward better treatments and a cure by mak
 
 **[Open Parkinson’s Research website](https://sites.google.com/view/open-parkinsons-research/home)** · [Research news](https://sites.google.com/view/open-parkinsons-research/news) · [Plain-language articles](https://sites.google.com/view/open-parkinsons-research/articles) · [Share a research question](https://sites.google.com/view/open-parkinsons-research/take-part) · [Italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Español](https://sites.google.com/view/open-parkinsons-research/espanol)
 
+## [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
+
+**[English](wiki/genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](wiki/genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](wiki/genetics/Parkinson-disease-and-genetics.md#español)
+
+Does Parkinson’s run in families? Start with [inheritance](wiki/genetics/Inheritance-and-family-history.md#english), explore [eight genes](wiki/genetics/Parkinson-disease-and-genetics.md#browse-by-gene) or learn [how to read a genetic report](wiki/genetics/Understanding-genetic-test-results.md#english). The 15 articles include a [glossary](wiki/genetics/Genetics-glossary.md#english) and [worked examples from published studies](wiki/genetics/Reading-Parkinson-genetics-studies.md#english). Independent reviews are pending. Please keep genetic reports and family histories private.
+
 ## Research highlights and community
 
 **[Research highlights](highlights/README.md)** · [Italiano](highlights/README.md#italiano) · [Español](highlights/README.md#español)
@@ -53,7 +59,7 @@ Read a short passage on speech, falls, daily life or treatment research. Suggest
 
 Start with [communication](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-PD-COMM), [mobility and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-falls) or [research on slowing progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression). Each guide links the studies it discusses. The [notice log](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) flags papers that need rechecking. The collection is selective and awaits independent review.
 
-**[Explore the multilingual Research Wiki](wiki/Home.md)** — English (primary) · Italiano · Español. Six topic pages cover clinical care, rehabilitation, biology and biomarkers, research frontiers, a living bibliography with live searches, and the open research agenda. [Metadata discovery tools](scripts/README.md) provide a reproducible route to a larger study catalogue. Draft scientific summaries; independent reviews pending.
+**[Explore the multilingual Research Wiki](wiki/Home.md)** — English (primary) · Italiano · Español. The genetics collection complements six guides covering clinical care, rehabilitation, biology and biomarkers, research frontiers, a living bibliography with live searches, and the open research agenda. [Metadata discovery tools](scripts/README.md) provide a reproducible route to a larger study catalogue. Draft scientific summaries; independent reviews pending.
 
 ### Five companion trial pages
 
@@ -108,6 +114,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+**[Parkinson e genetica](wiki/genetics/Parkinson-disease-and-genetics.md#italiano)** · [Ereditarietà e famiglia](wiki/genetics/Inheritance-and-family-history.md#italiano) · [Test e consulenza genetica](wiki/genetics/Genetic-testing-and-counselling.md#italiano)
+
 [In evidenza](highlights/README.md#italiano) · [Proposte dei pazienti](community/patient-proposals.md#italiano) · [Forum](https://github.com/OSRPC/open-parkinsons-research/discussions)
 
 [Da dove iniziare in cinque minuti](docs/FIRST_TASKS.md#italiano) · [Dove trovare i risultati](evidence/trial-results.md#italiano)
@@ -127,6 +135,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+**[Párkinson y genética](wiki/genetics/Parkinson-disease-and-genetics.md#español)** · [Herencia y familia](wiki/genetics/Inheritance-and-family-history.md#español) · [Pruebas y asesoramiento genético](wiki/genetics/Genetic-testing-and-counselling.md#español)
 
 [Investigaciones destacadas](highlights/README.md#español) · [Propuestas de pacientes](community/patient-proposals.md#español) · [Foro](https://github.com/OSRPC/open-parkinsons-research/discussions)
 

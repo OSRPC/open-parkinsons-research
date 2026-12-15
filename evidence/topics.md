@@ -94,6 +94,10 @@ Reading labels open PubMed. PMC links open archived manuscripts or articles. See
 
 [Wiki home](https://github.com/OSRPC/open-parkinsons-research/wiki/Home) · [Bibliography](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [Studies / Studi](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [Glossary](https://github.com/OSRPC/open-parkinsons-research/wiki/Glossary) · [Methods](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections)
 
+**[Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)** · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español)
+
+[Inheritance and family history](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history) · [Eight genes](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#browse-by-gene) · [Genetic testing](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling) · [Reading a report](https://github.com/OSRPC/open-parkinsons-research/wiki/Understanding-genetic-test-results) · [Polygenic risk](https://github.com/OSRPC/open-parkinsons-research/wiki/Polygenic-risk-and-ancestry)
+
 ## What is the difference between inherited disease and genetic risk?
 
 Studies of families helped identify variants linked to inherited forms of parkinsonism, including [SNCA](https://pubmed.ncbi.nlm.nih.gov/9197268/), [PRKN](https://pubmed.ncbi.nlm.nih.gov/9560156/) and [the PARK8 locus](https://pubmed.ncbi.nlm.nih.gov/15541308/). A different question is whether a variant is more common among people with Parkinson’s than in a comparison group. The [multicentre glucocerebrosidase study](https://pubmed.ncbi.nlm.nih.gov/19846850/) is an example of this second approach.
