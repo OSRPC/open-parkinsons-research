@@ -6,6 +6,10 @@
 
 **[Parkinson encyclopedia](../wiki/encyclopedia/Parkinson-encyclopedia.md#english)** · **[Enciclopedia del Parkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#italiano)** · **[Enciclopedia del párkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#español)** · [Sources and methods · Fonti e metodi · Fuentes y métodos](encyclopedia.md)
 
+**[Research toward a cure](../wiki/cure-research/Research-toward-a-cure.md#english) · [Ricerca verso una cura](../wiki/cure-research/Research-toward-a-cure.md#italiano) · [Investigación para encontrar una cura](../wiki/cure-research/Research-toward-a-cure.md#español)**
+
+[27 studies · CSV](cure-research.csv) · [Sources, methods and publication notices](cure-research.md)
+
 **[Parkinson’s and genetics](../wiki/genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](../wiki/genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](../wiki/genetics/Parkinson-disease-and-genetics.md#español) · [Genetics sources and review notes](genetics.md)
 
 **First edition · 14 December 2026**  

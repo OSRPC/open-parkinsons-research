@@ -22,6 +22,14 @@ Explore 12 articles on [causes](wiki/encyclopedia/Causes-and-risk-factors.md#eng
 
 [Sources and methods · Fonti e metodi · Fuentes y métodos](evidence/encyclopedia.md)
 
+## [Research toward a cure](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure)
+
+**[English](wiki/cure-research/Research-toward-a-cure.md#english) · [Ricerca verso una cura](wiki/cure-research/Research-toward-a-cure.md#italiano) · [Investigación para encontrar una cura](wiki/cure-research/Research-toward-a-cure.md#español)**
+
+Compare [antibodies and vaccines](wiki/cure-research/Antibodies-and-vaccines-against-alpha-synuclein.md#english), [RNA therapies](wiki/cure-research/LRRK2-inhibitors-and-RNA-therapies.md#english), [lysosomal treatments](wiki/cure-research/GBA1-and-lysosomal-therapies.md#english), [cellular energy](wiki/cure-research/Mitochondria-and-NAD-metabolism.md#english) and [cell transplants](wiki/cure-research/Dopamine-cell-transplant-trials.md#english). Explore [how to test for slower progression](wiki/cure-research/How-to-test-for-slower-progression.md#english) and [seven registered trials](wiki/cure-research/Trials-in-progress.md#english). AI-assisted educational drafts await independent review.
+
+[27 studies · CSV](evidence/cure-research.csv) · [Sources, methods and publication notices](evidence/cure-research.md)
+
 ## [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
 
 **[English](wiki/genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](wiki/genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](wiki/genetics/Parkinson-disease-and-genetics.md#español)
@@ -130,6 +138,8 @@ Anyone with a GitHub account can propose an issue or a pull request. Maintainers
 
 ## In italiano
 
+**[Ricerca verso una cura](wiki/cure-research/Research-toward-a-cure.md#italiano)** · [Come verificare se la malattia rallenta](wiki/cure-research/How-to-test-for-slower-progression.md#italiano) · [Studi in corso](wiki/cure-research/Trials-in-progress.md#italiano)
+
 **[Enciclopedia del Parkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#italiano)** · [Sintomi motori](wiki/encyclopedia/Movement-symptoms.md#italiano) · [Diagnosi clinica](wiki/encyclopedia/Clinical-diagnosis.md#italiano) · [Farmaci e fluttuazioni motorie](wiki/encyclopedia/Medicines-and-motor-fluctuations.md#italiano) · [Ricerca sulla prevenzione](wiki/encyclopedia/Prevention-research.md#italiano)
 
 [Progetti di ricerca con pazienti, ricercatori e IA](research/README.md#italiano)
@@ -155,6 +165,8 @@ La [guida italiana](https://github.com/OSRPC/open-parkinsons-research/wiki/In-it
 Le schede attendono una revisione indipendente. Prima di citare i dati controlla le [segnalazioni editoriali](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections), in particolare per exenatide e PADOVA. Usa soltanto fonti pubbliche e non inserire dati sanitari personali. Le schede non forniscono indicazioni terapeutiche.
 
 ## En español
+
+**[Investigación para encontrar una cura](wiki/cure-research/Research-toward-a-cure.md#español)** · [Cómo comprobar si la enfermedad avanza más despacio](wiki/cure-research/How-to-test-for-slower-progression.md#español) · [Ensayos en curso](wiki/cure-research/Trials-in-progress.md#español)
 
 **[Enciclopedia del párkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#español)** · [Síntomas motores](wiki/encyclopedia/Movement-symptoms.md#español) · [Diagnóstico clínico](wiki/encyclopedia/Clinical-diagnosis.md#español) · [Medicamentos y fluctuaciones motoras](wiki/encyclopedia/Medicines-and-motor-fluctuations.md#español) · [Investigación sobre prevención](wiki/encyclopedia/Prevention-research.md#español)
 

@@ -4,6 +4,8 @@
 
 ## English
 
+**[Research toward a cure](cure-research/Research-toward-a-cure.md#english)** · [How to test for slower progression](cure-research/How-to-test-for-slower-progression.md#english) · [Trials in progress](cure-research/Trials-in-progress.md#english)
+
 **Encyclopedia** · [Causes and risk factors](encyclopedia/Causes-and-risk-factors.md#english) · [Biomarkers and tests](encyclopedia/Biomarkers-and-tests.md#english) · [Prevention research](encyclopedia/Prevention-research.md#english) · [Experimental therapies](encyclopedia/Experimental-therapies.md#english)
 
 The project aims to accelerate reliable discovery by reducing duplication, surfacing overlooked evidence and making research questions transparent. It does not claim that public literature alone can identify a cure.
@@ -35,6 +37,8 @@ Prioritize questions co-defined with people living with Parkinson’s and care p
 
 ## Italiano
 
+**[Ricerca verso una cura](cure-research/Research-toward-a-cure.md#italiano)** · [Come verificare se la malattia rallenta](cure-research/How-to-test-for-slower-progression.md#italiano) · [Studi in corso](cure-research/Trials-in-progress.md#italiano)
+
 **Enciclopedia** · [Cause e fattori di rischio](encyclopedia/Causes-and-risk-factors.md#italiano) · [Biomarcatori ed esami](encyclopedia/Biomarkers-and-tests.md#italiano) · [Ricerca sulla prevenzione](encyclopedia/Prevention-research.md#italiano) · [Terapie sperimentali](encyclopedia/Experimental-therapies.md#italiano)
 
 Il progetto vuole rendere la ricerca riproducibile e ridurre la duplicazione degli sforzi. Le priorità sono un catalogo aggiornabile degli studi, il collegamento tra registri e articoli, l'analisi dei risultati negativi, la comprensione dei sottogruppi biologici, i biomarcatori, la riabilitazione, le terapie cellulari e geniche, la prevenzione e l'equità nell'accesso.
@@ -44,6 +48,8 @@ Per ogni domanda definire popolazione, intervento o esposizione, confronto, esit
 La partecipazione delle persone con Parkinson e dei familiari deve guidare le domande sulla vita quotidiana. Sono benvenuti contributi scritti, traduzioni e verifiche delle fonti. Non caricare dati sanitari individuali, non proporre terapie personali e non presentare ipotesi come fatti.
 
 ## Español
+
+**[Investigación para encontrar una cura](cure-research/Research-toward-a-cure.md#español)** · [Cómo comprobar si la enfermedad avanza más despacio](cure-research/How-to-test-for-slower-progression.md#español) · [Ensayos en curso](cure-research/Trials-in-progress.md#español)
 
 **Enciclopedia** · [Causas y factores de riesgo](encyclopedia/Causes-and-risk-factors.md#español) · [Biomarcadores y pruebas](encyclopedia/Biomarkers-and-tests.md#español) · [Investigación sobre prevención](encyclopedia/Prevention-research.md#español) · [Tratamientos experimentales](encyclopedia/Experimental-therapies.md#español)
 

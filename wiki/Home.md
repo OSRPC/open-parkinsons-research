@@ -27,6 +27,14 @@ Explore 12 articles on [causes](encyclopedia/Causes-and-risk-factors.md#english)
 
 [Sources and methods · Fonti e metodi · Fuentes y métodos](../evidence/encyclopedia.md)
 
+## [Research toward a cure](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure)
+
+**[English](cure-research/Research-toward-a-cure.md#english) · [Ricerca verso una cura](cure-research/Research-toward-a-cure.md#italiano) · [Investigación para encontrar una cura](cure-research/Research-toward-a-cure.md#español)**
+
+Compare [antibodies and vaccines](cure-research/Antibodies-and-vaccines-against-alpha-synuclein.md#english), [RNA therapies](cure-research/LRRK2-inhibitors-and-RNA-therapies.md#english), [lysosomal treatments](cure-research/GBA1-and-lysosomal-therapies.md#english), [cellular energy](cure-research/Mitochondria-and-NAD-metabolism.md#english) and [cell transplants](cure-research/Dopamine-cell-transplant-trials.md#english). Explore [how to test for slower progression](cure-research/How-to-test-for-slower-progression.md#english) and [seven registered trials](cure-research/Trials-in-progress.md#english). AI-assisted educational drafts await independent review.
+
+[27 studies · CSV](../evidence/cure-research.csv) · [Sources, methods and publication notices](../evidence/cure-research.md)
+
 ## [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
 
 **[English](genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](genetics/Parkinson-disease-and-genetics.md#español)
@@ -40,6 +48,7 @@ Explore [family history](genetics/Inheritance-and-family-history.md#english), [t
 | Topic (English) | Italiano | Español |
 |---|---|---|
 | [Parkinson encyclopedia](encyclopedia/Parkinson-encyclopedia.md#english) | [Enciclopedia del Parkinson](encyclopedia/Parkinson-encyclopedia.md#italiano) | [Enciclopedia del párkinson](encyclopedia/Parkinson-encyclopedia.md#español) |
+| [Research toward a cure](cure-research/Research-toward-a-cure.md#english) | [Ricerca verso una cura](cure-research/Research-toward-a-cure.md#italiano) | [Investigación para encontrar una cura](cure-research/Research-toward-a-cure.md#español) |
 | [Disease, diagnosis and care](Disease-and-care.md#english) | [Malattia, diagnosi e assistenza](Disease-and-care.md#italiano) | [Enfermedad, diagnóstico y atención](Disease-and-care.md#español) |
 | [Rehabilitation and daily life](Rehabilitation.md#english) | [Riabilitazione e vita quotidiana](Rehabilitation.md#italiano) | [Rehabilitación y vida diaria](Rehabilitation.md#español) |
 | [Parkinson’s and genetics](genetics/Parkinson-disease-and-genetics.md#english) | [Parkinson e genetica](genetics/Parkinson-disease-and-genetics.md#italiano) | [Párkinson y genética](genetics/Parkinson-disease-and-genetics.md#español) |

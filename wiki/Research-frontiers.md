@@ -4,6 +4,8 @@
 
 ## English
 
+**[Research toward a cure](cure-research/Research-toward-a-cure.md#english)** · [Antibodies and vaccines against alpha-synuclein](cure-research/Antibodies-and-vaccines-against-alpha-synuclein.md#english) · [GBA1 and lysosomal therapies](cure-research/GBA1-and-lysosomal-therapies.md#english) · [GLP-1 drugs and Parkinson disease](cure-research/GLP1-drugs-and-Parkinson-disease.md#english) · [Dopamine cell transplant trials](cure-research/Dopamine-cell-transplant-trials.md#english)
+
 **Encyclopedia** · [Prevention research](encyclopedia/Prevention-research.md#english) · [Experimental therapies](encyclopedia/Experimental-therapies.md#english) · [Cell replacement and gene therapy](encyclopedia/Cell-replacement-and-gene-therapy.md#english)
 
 **No cure or established disease-modifying treatment is demonstrated by the evidence reviewed here.** Symptom relief, target engagement, restorative therapy and disease modification are distinct goals. Even a treatment that restores dopamine production may not address every aspect of the disease.
@@ -39,6 +41,8 @@ These are research directions, not recommendations. A 2026 pipeline review ident
 
 ## Italiano
 
+**[Ricerca verso una cura](cure-research/Research-toward-a-cure.md#italiano)** · [Anticorpi e vaccini contro l’alfa-sinucleina](cure-research/Antibodies-and-vaccines-against-alpha-synuclein.md#italiano) · [GBA1 e terapie mirate ai lisosomi](cure-research/GBA1-and-lysosomal-therapies.md#italiano) · [Farmaci GLP-1 e Parkinson](cure-research/GLP1-drugs-and-Parkinson-disease.md#italiano) · [Studi sul trapianto di neuroni dopaminergici](cure-research/Dopamine-cell-transplant-trials.md#italiano)
+
 **Enciclopedia** · [Ricerca sulla prevenzione](encyclopedia/Prevention-research.md#italiano) · [Terapie sperimentali](encyclopedia/Experimental-therapies.md#italiano) · [Sostituzione cellulare e terapia genica](encyclopedia/Cell-replacement-and-gene-therapy.md#italiano)
 
 Nelle evidenze esaminate non è dimostrata una cura risolutiva né una terapia che modifichi con certezza il decorso. È necessario distinguere il sollievo dei sintomi, l'azione su un bersaglio biologico, il recupero funzionale e la modifica della progressione.
@@ -52,6 +56,8 @@ Nelle evidenze esaminate non è dimostrata una cura risolutiva né una terapia c
 Le prospettive comprendono medicina di precisione, genetica, terapie geniche, metabolismo, mitocondri, neuroinfiammazione, neuromodulazione e prevenzione. Ogni ipotesi va verificata in studi adeguati. Le fonti originali sono riportate nella tabella in inglese.
 
 ## Español
+
+**[Investigación para encontrar una cura](cure-research/Research-toward-a-cure.md#español)** · [Anticuerpos y vacunas contra la alfa-sinucleína](cure-research/Antibodies-and-vaccines-against-alpha-synuclein.md#español) · [GBA1 y terapias dirigidas a los lisosomas](cure-research/GBA1-and-lysosomal-therapies.md#español) · [Fármacos GLP-1 y párkinson](cure-research/GLP1-drugs-and-Parkinson-disease.md#español) · [Ensayos de trasplante de neuronas dopaminérgicas](cure-research/Dopamine-cell-transplant-trials.md#español)
 
 **Enciclopedia** · [Investigación sobre prevención](encyclopedia/Prevention-research.md#español) · [Tratamientos experimentales](encyclopedia/Experimental-therapies.md#español) · [Reemplazo celular y terapia génica](encyclopedia/Cell-replacement-and-gene-therapy.md#español)
 

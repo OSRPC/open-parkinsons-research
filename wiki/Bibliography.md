@@ -6,6 +6,8 @@
 
 ## English
 
+**[Research toward a cure](cure-research/Research-toward-a-cure.md#english)** · [Trials in progress](cure-research/Trials-in-progress.md#english)
+
 **Encyclopedia** · [Parkinson encyclopedia](encyclopedia/Parkinson-encyclopedia.md#english) · [Biomarkers and tests](encyclopedia/Biomarkers-and-tests.md#english) · [Experimental therapies](encyclopedia/Experimental-therapies.md#english)
 
 [Browse 127 publications by topic or export the citations from PubMed](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [Search the CSV](../evidence/bibliography.csv) · [Check corrections and editorial notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections)
@@ -77,6 +79,8 @@ For every reproducible import record database, exact query, search date/time, co
 
 ## Italiano
 
+**[Ricerca verso una cura](cure-research/Research-toward-a-cure.md#italiano)** · [Studi in corso](cure-research/Trials-in-progress.md#italiano)
+
 **Enciclopedia** · [Enciclopedia del Parkinson](encyclopedia/Parkinson-encyclopedia.md#italiano) · [Biomarcatori ed esami](encyclopedia/Biomarkers-and-tests.md#italiano) · [Terapie sperimentali](encyclopedia/Experimental-therapies.md#italiano)
 
 [Consulta le 127 pubblicazioni](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography). Prima di utilizzare i dati leggi la [segnalazione di cautela su exenatide](https://pubmed.ncbi.nlm.nih.gov/42330995/) e la [correzione relativa a PADOVA](https://pubmed.ncbi.nlm.nih.gov/42392102/).
@@ -86,6 +90,8 @@ Questa è una bibliografia iniziale con ricerche dinamiche, **non un inventario 
 Per costruire un catalogo globale, registrare la strategia di ricerca, la data, il numero di risultati e i criteri di inclusione; rimuovere duplicati mediante identificatori e verificare correzioni e ritrattazioni. Nessuna esclusione a priori per lingua o risultato negativo. Conservare metadati pubblici e collegamenti alle fonti, senza copiare testi protetti o dati sanitari. La tabella inglese è la bibliografia canonica.
 
 ## Español
+
+**[Investigación para encontrar una cura](cure-research/Research-toward-a-cure.md#español)** · [Ensayos en curso](cure-research/Trials-in-progress.md#español)
 
 **Enciclopedia** · [Enciclopedia del párkinson](encyclopedia/Parkinson-encyclopedia.md#español) · [Biomarcadores y pruebas](encyclopedia/Biomarkers-and-tests.md#español) · [Tratamientos experimentales](encyclopedia/Experimental-therapies.md#español)
 

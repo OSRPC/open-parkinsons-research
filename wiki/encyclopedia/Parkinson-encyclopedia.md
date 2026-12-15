@@ -22,6 +22,7 @@
 | How can daily activities get easier? | [Movement, communication and swallowing](Rehabilitation-and-daily-activities.md#english) |
 | Could onset be delayed? | [Prevention research](Prevention-research.md#english) |
 | What would count as a breakthrough? | [Experimental therapies](Experimental-therapies.md#english) · [Cell replacement and gene therapy](Cell-replacement-and-gene-therapy.md#english) |
+| Which strategies are being tested for a cure? | [Research toward a cure](../cure-research/Research-toward-a-cure.md#english) · [Trials in progress](../cure-research/Trials-in-progress.md#english) |
 
 ### Follow a question from the gene to the clinic
 
@@ -53,6 +54,7 @@ La **malattia di Parkinson** è una patologia progressiva del sistema nervoso. P
 | Come facilitare le attività quotidiane? | [Movimento, comunicazione e deglutizione](Rehabilitation-and-daily-activities.md#italiano) |
 | È possibile ritardare l’esordio? | [Ricerca sulla prevenzione](Prevention-research.md#italiano) |
 | Come riconoscere un progresso terapeutico? | [Terapie sperimentali](Experimental-therapies.md#italiano) · [Sostituzione cellulare e terapia genica](Cell-replacement-and-gene-therapy.md#italiano) |
+| Quali strategie si studiano per trovare una cura? | [Ricerca verso una cura](../cure-research/Research-toward-a-cure.md#italiano) · [Studi in corso](../cure-research/Trials-in-progress.md#italiano) |
 
 ### Dal gene alla clinica
 
@@ -84,6 +86,7 @@ La **enfermedad de Parkinson** es un trastorno progresivo del sistema nervioso. 
 | ¿Cómo facilitar las actividades diarias? | [Movimiento, comunicación y deglución](Rehabilitation-and-daily-activities.md#español) |
 | ¿Se puede retrasar la aparición de la enfermedad? | [Investigación sobre prevención](Prevention-research.md#español) |
 | ¿Cómo reconocer un avance terapéutico? | [Tratamientos experimentales](Experimental-therapies.md#español) · [Reemplazo celular y terapia génica](Cell-replacement-and-gene-therapy.md#español) |
+| ¿Qué estrategias se investigan para encontrar una cura? | [Investigación para encontrar una cura](../cure-research/Research-toward-a-cure.md#español) · [Ensayos en curso](../cure-research/Trials-in-progress.md#español) |
 
 ### Del gen a la clínica
 
