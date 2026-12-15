@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-15",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/",
+      "locator": "BMC Neurology (2019), DOI 10.1186/s12883-019-1252-3, PMID 30738426. Full-text Trial registration, Safety, Sample size and Statistical analysis.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/article-abstract/2835760",
+      "locator": "JAMA Neurology (2025), DOI 10.1001/jamaneurol.2025.1687. Follow Supplemental Content to Supplement 2. Publisher PDF text, eMethods 1.3.1–1.3.2, PDF pp. 2–3, eTable 1 p. 4 and eTable 2 p. 9. Stable article link used because the PDF link expires.",
+      "access": "supplement"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Same trial and DOI, PMID 40587145. Article abstract and indexed text, Procedures, Safety and Tolerability, efficacy results, Figure 3B discussion, Conflict of Interest Disclosures and Funding/Support.",
+      "access": "full text"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "NCT02914366. ICH GCP mirror, February 2024 update, Enrollment, Arms and Interventions, Primary and Secondary Outcome Measures. Live registry history and results tables not verified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10679992/pdf/#page=1",
+      "locator": "Colucci et al., DOI 10.1136/bmjno-2023-000535, PMID 38027469. Indexed protocol abstract, Methods and analysis.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "locator": "NCT05287503. Indexed Study Overview, population and intervention.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.parkinsonlimpedismov.it/web/image/399154/Abstract%20Congresso%20Roma%202025.pdf#page=35",
+      "locator": "Cilia et al., Rome 2025, congress abstract C23, NCT05287503. Indexed Methods and Results. Conference evidence only.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Same article as source 3. Indexed full-text passage accompanying Figure 3B, blood GCase measurements.",
+      "access": "full text"
+    }
+  ],
+  "population": "Canadian trial NCT02914366, mild to moderate Parkinson’s disease dementia. Original calculation assumed 20 evaluable participants per arm. The trial randomised 55 in total. The revised efficacy comparison included 22 high-dose and 24 placebo participants after one exclusion.",
+  "comparison": "Original plan compared average ambroxol change across two doses with placebo and low dose with high dose. Revised comparison used high dose versus placebo.",
+  "endpoint": "Planned difference in one-year ADAS-Cog change. The trial reported ADAS-Cog-13 and clinician global change as primary clinical outcomes. Lymphocyte GCase activity was a separate biological measure.",
+  "time_point": "One-year planning assumptions and week 52 clinical outcomes. Lymphocyte enzyme activity at week 26.",
+  "method": "Task v1.0 at f8d2029ddc1f94c13fbdcf407af556fab413022f. See 2026-12-15-OPR-002-ambroxol-power.md. Reconstruct the original two-sided 5% contrasts with a common SD of 5.5 and 57 residual degrees of freedom. Check noncentral t against noncentral F and numerical integration. Examine the separate revised formula from Supplement 2.",
+  "finding": "The original assumed changes of 7, 5 and 0 imply 7 − (5 + 0)/2 = 4.5 points. Derived power at 4.5 is 83.6%, matching the published percentage. At the printed 2.5 it is 37.2%. The planned low versus high comparison reproduces 80.7%. The revision separately targeted 7 points. The trial did not demonstrate cognitive benefit.",
+  "uncertainty": "These are prospective design calculations conditional on stated assumptions. They do not measure achieved power, treatment effect or clinical importance. The week 52 summary gives group-by-time P = .73 and .76 without an adjusted contrast interval in the table inspected.",
+  "harms": "The trial reported 23 gastrointestinal events among 193 adverse events on both doses and 9 among 172 on placebo. Adverse events prompted 6 high-dose, 2 low-dose and 3 placebo withdrawals.",
+  "interpretation": "The printed 2.5 appears to be the assumed average treated change. Quoting 83.6% for a 2.5-point advantage over placebo would overstate sensitivity under this reconstruction. Target engagement cannot establish symptomatic relief or disease modification.",
+  "challenge": "Reproduce the original SAS output using the exact contrast coefficients and variance model. Publish the revised adjusted week 52 differences with confidence intervals and sensitivity analyses for missing outcomes.",
+  "limitations": "Original SAS program and full amendment chronology not verified. The reconstruction assumes independent equal-size groups and pooled change-score variance. Final repeated measures, attrition and a different comparison preclude reading these powers as properties of the reported result.",
+  "notices": "15 December 2026. PubMed and publisher searches by title, DOI or PMID for corrections, errata, corrigenda, retractions and expressions of concern surfaced no matching material notice for this discrepancy or the earlier clinical drafts. Index coverage and version histories are incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funded the Canadian trial. A senior author reported outside grants, Zywie Bio shareholding and a pending patent. AMBITIOUS conference disclosures not verified."
+}
