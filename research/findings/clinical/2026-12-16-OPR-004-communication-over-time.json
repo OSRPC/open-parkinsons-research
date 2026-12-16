@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=7",
+      "access": "full text",
+      "locator": "Catherine M Sackley et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ, 2024, 386, e078341. DOI 10.1136/bmj-2023-078341, PMID 38986549. Externally peer-reviewed primary trial report (p 11). Publisher PDF text, pp 1, 3–5, 7–9 and 11, Figure 1, Tables 2 and 3 including ‡, appendix 1 Table E, Communication rows."
+    },
+    {
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/98613/1/Sackley_etal_bmj-2023-078341.pdf#page=7",
+      "access": "full text",
+      "locator": "University of East Anglia copy of [1], same paper and participants. PDF text, p 7 Table 2 and p 8 Table 3, communication rows."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251680/pdf/#page=2",
+      "access": "protocol",
+      "locator": "C M Sackley et al. A multicentre, randomised controlled trial to compare the clinical and cost-effectiveness of Lee Silverman Voice Treatment versus standard NHS Speech and Language Therapy versus control in Parkinson’s disease: a study protocol for a randomised controlled trial. Trials, 2020, 21(1), 436. DOI 10.1186/s13063-020-04354-7, PMID 32460885. Published protocol, listed as peer reviewed in [4]. PMC PDF, p 2 abstract continuation and p 8 analysis plan, especially Secondary outcome analyses."
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382#page=1",
+      "access": "registry",
+      "locator": "University of Birmingham (sponsor). PD COMM Study. ISRCTN registry, 2016, edited 21 May 2026. DOI 10.1186/ISRCTN12421382. Registry PDF, Primary outcome(s), Key secondary outcome(s), Sponsor information and Study outputs. Unpaginated record, no journal peer review assumed."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/",
+      "access": "full text",
+      "locator": "Janna J L Maas et al. Effectiveness of remotely delivered speech therapy in persons with Parkinson’s disease – a randomised controlled trial. eClinicalMedicine, 2024, 76, 102823. DOI 10.1016/j.eclinm.2024.102823, PMID 39309726. Primary trial article, article-level peer review unverified here. PMC HTML, Summary, Procedures paragraphs 1–2, Results before Table 2, Table 2 PDQ-39 rows, text before Figure 2, Long-term follow-up measurement, Declaration of interests and Acknowledgements."
+    },
+    {
+      "access": "full text",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/",
+      "locator": "PubMed Central copy of [1], same paper. Indexed full-text extract only, Table 2, PDQ-39 communication row (p 7 in the journal PDF). Direct PMC page returned a browser check."
+    }
+  ],
+  "population": "PD COMM (ISRCTN12421382), 388 people with Parkinson’s disease and dysarthria in a UK unblinded randomised trial [1, pp 1 and 5, Figure 1].",
+  "comparison": "LSVT LOUD (130) versus no speech and language therapy (129) and versus usual NHS speech and language therapy (129). NHS versus no therapy checks the role of the comparator.",
+  "endpoint": "Secondary PDQ-39 communication domain, lower is better. Primary endpoint was Voice Handicap Index total at three months. Neither score counts calls completed without a repeat request.",
+  "time_point": "3 and 12 months after randomisation. The planned repeated-measures model also included month 6.",
+  "method": "[Analysis](2026-12-16-OPR-004-communication-over-time.md) at main base 8736de377cf4a1ffd4553be7e871806f935f5ac3. Exploratory subtraction of adjusted differences, month 12 minus month 3 [1–2, pp 7–8, Tables 2–3]. If h and k are half-widths of the reported 99% intervals, the critical correlation for change d is (h²+k²−d²)/(2hk) under a common normal approximation. Bound paired availability using arm sizes and visit counts.",
+  "finding": "LSVT minus no therapy changed by +2.4 points, from −6.2 to −3.8. LSVT minus NHS changed by −1.4, from −3.5 to −4.9. NHS minus no therapy changed by +3.7. The apparent narrowing was comparator-dependent.",
+  "uncertainty": "An approximate two-sided 99% interval for change would exclude zero only above correlations of about 0.916 and 0.973 for the respective LSVT contrasts. These are sensitivity thresholds. The correlations are unknown. From visit totals alone, 237–300 participants could have both scores.",
+  "harms": "PD COMM recorded 93, 46 and 0 events in LSVT, NHS and no therapy, mostly vocal strain. No serious events reported under restricted surveillance [1, pp 1, 3, 8–9].",
+  "interpretation": "The estimates do not establish fading or persistence of a communication advantage. Symptom impact, phone-call performance and disease progression are distinct outcomes.",
+  "challenge": "Report adjusted month-12 minus month-3 treatment contrasts with covariance, paired counts, sensitivity to missing outcomes and prespecified direct phone-call outcomes.",
+  "limitations": "The overall communication model failed to converge [1, p 8, Table 3 ‡]. Changing respondents, unblinded ratings, differences in comparator trajectories and chance could explain the pattern. PERSPECTIVE lacked a concurrent control at week 32 [5, Procedures].",
+  "notices": "Searched PubMed-indexed records and journal notices by name, identifier or title with correction, erratum, retraction and expression of concern, including PD COMM, 38986549, 32460885, 39309726 and prior clinical reports. No material notice identified in accessible matches. Searches were incomplete and some returned unrelated records or no usable result.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. NIHR funded PD COMM and LSVT Global provided training [1, p 11]. Public aggregate evidence only. No clinical advice."
+}
