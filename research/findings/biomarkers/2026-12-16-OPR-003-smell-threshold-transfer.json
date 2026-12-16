@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/s41467-025-62458-7.pdf#page=4",
+      "locator": "Mastenbroek SE et al. Two-step detection of Lewy body pathology via smell-function testing and CSF α-synuclein seed amplification. Nature Communications (2025) 16(1), article 7182. DOI 10.1038/s41467-025-62458-7, PMID 40764485. Peer-reviewed observational study. Indexed journal PDF, p. 3 Sensitivity analyses, p. 4 continuation, p. 5 Fig. 3a–c, p. 6 Participants and Outcomes, p. 7 Statistical analyses, p. 9 Competing interests and Peer review information.",
+      "access": "full text"
+    },
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10212986/1/Barkhof_s41467-025-62458-7.pdf#page=4",
+      "locator": "UCL Discovery copy of [1], same DOI and participants. Indexed PDF pp. 3–7 and 9, particularly Fig. 3, its caption, cohort exclusions and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf#page=3",
+      "locator": "Garrido A et al. α-synuclein RT-QuIC in cerebrospinal fluid of LRRK2-linked Parkinson’s disease. Annals of Clinical and Translational Neurology (2019) 6(6), 1024–1032. DOI 10.1002/acn3.772, PMID 31211166. Primary observational study. Indexed Edinburgh copy with its own printed pagination, p. 2 recruitment and assessment, pp. 3–4 Results and Table 1, p. 7 Conflicts of Interest. Review history unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "Michael J. Fox Foundation for Parkinson’s Research, responsible party. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). ClinicalTrials.gov, NCT01141023, update posted 14 November 2023. Indexed Study Overview, Brief Summary and identifier only. Registry record.",
+      "access": "registry"
+    }
+  ],
+  "population": "Mixed PPMI validation cohort with both tests (1,209), excluding genetic PD mutations and prodromal recruitment per Methods. Arizona autopsy development cohort (358). Barcelona G2019S PD (15) provides context only.",
+  "comparison": "Confirmatory testing after a higher-risk classification based on smell identification, age and sex versus testing everyone with both measures available.",
+  "endpoint": "Proportion of all positive cerebrospinal fluid (CSF) α-synuclein seed amplification assays that a prescreen would miss. The development target was cortical Lewy body pathology.",
+  "time_point": "Cross-sectional classification in living participants. Development used smell testing before death and pathology at autopsy. No common follow-up horizon inferred.",
+  "method": "[Analysis](2026-12-16-OPR-003-smell-threshold-transfer.md) at fe3b400e48f80ae3341fb3d332220a1de87a0d2c. Searched PPMI, UPSIT, two-step detection, LRRK2 and α-synuclein seeding. Reconstructed implied missed fraction from Fig. 3b–c as q(1−NPV)/[q(1−NPV)+(1−q)PPV] with q the proportion skipping testing. Reran exact fractions and checked against reported positivity.",
+  "finding": "The reported 26% test reduction, 69% NPV and 82% PPV imply approximately 0.0806/(0.0806+0.6068) = 11.7% missed among assay positives. A 95% retention target at that reduction and PPV would require about 87.7% NPV.",
+  "uncertainty": "Separate rounded iteration summaries do not identify a joint table. Combining marginal interval endpoints gives 8.8–15.5% missed as a sensitivity check only, without joint confidence coverage.",
+  "harms": "No treatment comparison. Potential consequences include avoidable exclusion and the burden of CSF sampling. Neither is quantified as a clinical harm here.",
+  "interpretation": "The autopsy threshold does not guarantee equivalent assay-positive retention in life. The estimate cannot be assigned to LRRK2 carriers or used to predict treatment response.",
+  "challenge": "Check paired aggregate classifications by genotype and clinical group, including inconclusive results. Among people with sporadic Parkinson’s and a positive CSF seed assay, does baseline smell performance predict subsequent cognitive decline after accounting for age, sex, baseline cognition and incomplete follow-up?",
+  "limitations": "Selected cohort, different assay settings and reference standards, no verified joint iteration data or full missing-test flow. Potential overlap with other PPMI publications. Barcelona did not report this classification.",
+  "notices": "Grouped PubMed and journal searches by title, DOI and identifiers for corrections, errata, expressions of concern and retractions on 16 December 2026 yielded no verified material amendment affecting this analysis. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

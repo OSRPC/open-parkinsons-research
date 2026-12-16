@@ -9,6 +9,15 @@
       "answer": "Silveira’s visit counts allow at most 16 high-dose and 20 placebo participants with early lymphocyte GCase change and later ADAS-Cog-13 change. Actual joint counts are unclear. Alcalay modelled repeated blood activity and Kazemi used baseline CSF or plasma activity. Neither analysis establishes that a rise through week 26 predicts cognition over the next 26 weeks. No matched estimate verified.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-16-OPR-003-smell-threshold-transfer",
+      "to": "clinical",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Among people with sporadic Parkinson’s and a positive CSF seed assay, does baseline smell performance predict subsequent cognitive decline after accounting for age, sex, baseline cognition and incomplete follow-up?",
+      "status": "draft"
     }
   ]
 }
