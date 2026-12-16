@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/",
+      "access": "full text",
+      "locator": "PD COMM · Sackley et al., BMJ. PMID 38986549, DOI 10.1136/bmj-2023-078341, ISRCTN12421382. PMC full-text sections on statistical analysis, Tables 2 and 3 with notes, safety, discussion and reference 33, funding and disclosures. BMJ direct page unavailable."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251680/",
+      "access": "protocol",
+      "locator": "PD COMM protocol. DOI 10.1186/s13063-020-04354-7. PMC text on primary and secondary outcomes, assessment schedule, statistical and secondary outcome analyses."
+    },
+    {
+      "url": "https://www.isrctn.com/ISRCTN12421382",
+      "access": "registry",
+      "locator": "PD COMM registration. Indexed ISRCTN outcome fields including communication and visit times. Direct page led to a holding screen. Amendment history and separate results tables unverified."
+    },
+    {
+      "url": "https://academic.oup.com/ageing/article-pdf/30/4/299/85850/300299.pdf#page=3",
+      "access": "full text",
+      "locator": "Peto et al., Age and Ageing. PMID 11509307, DOI 10.1093/ageing/30.4.299. Publisher PDF text, pp 299–301, Methods and Statistical analysis, Tables 1 and 2, Communication rows and footnotes."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/",
+      "access": "full text",
+      "locator": "PERSPECTIVE · Maas et al.. PMID 39309726, DOI 10.1016/j.eclinm.2024.102823. PMC full-text sections on selection, masking, study design, statistical analysis, serious events and missing data before Table 2, PDQ-39 rows, post hoc analysis beside Figure 2B and Discussion. Funding and indexed Declaration of interests. Domain appendix unverified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8990485/",
+      "access": "protocol",
+      "locator": "PERSPECTIVE protocol. PMID 35395953, DOI 10.1186/s13063-022-06160-9. Indexed PubMed abstract and PMC Table 2, registration fields, primary outcome and secondary ID NL67867.091.18 matching the trial report."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT03963388",
+      "access": "registry",
+      "locator": "PERSPECTIVE registration. NCT03963388 linked through the protocol. Study and history pages returned only the site interface. API retrieval failed. No independent verification of amendments or registry results."
+    }
+  ],
+  "population": "PD COMM randomised 388 people with Parkinson’s and dysarthria in the UK. PERSPECTIVE randomised 214 people with Parkinson’s and reduced intelligibility in the Netherlands. A separate six-month survey estimated a communication benchmark.",
+  "comparison": "LSVT LOUD versus no speech therapy and usual NHS speech therapy. Separately, personalised remote therapy versus waiting list. No pooling.",
+  "endpoint": "PDQ-39 communication, lower is better. Secondary in PD COMM and post hoc in PERSPECTIVE. The primary outcomes were respectively the Voice Handicap Index total and PDQ-39 summary. No direct count of calls completed without repetition verified.",
+  "time_point": "PD COMM at 3, 6 and 12 months. PERSPECTIVE at 8 weeks, with no concurrent control at 32 weeks. Survey at 6 months.",
+  "method": "Task v1.0, main 4b14111f60c08a0186e063f7e878ea4ff0d58f7e. Extracted published aggregates. Reversed the survey sign to express deterioration, calculated t and Welch intervals from change SDs, then reversed trial differences to express benefit and subtracted a fixed 4.2 from each estimate and its reordered limits. See 2026-12-16-OPR-004-communication-benchmark.md for arithmetic, searches and links.",
+  "finding": "The 4.2 points describe mean deterioration among 197 respondents feeling slightly worse. The difference from 419 reporting stability was 4.2 − 0.8 = 3.4. PD COMM at three months versus no therapy showed −6.2 points (99% CI −11.9 to −0.6). PERSPECTIVE at eight weeks showed −5.3 (95% CI −9.4 to −1.2). Derived benefit beyond 4.2 was +2.0 and +1.1 points respectively.",
+  "uncertainty": "Conditional on a fixed benchmark, margins span −3.6 to +7.7 (99%) and −3.0 to +5.2 (95%). Approximate survey 95% CI for mean deterioration 1.57 to 6.83 and for the difference from stable respondents 0.34 to 6.46. No validated individual improvement threshold follows.",
+  "harms": "PD COMM reported adverse events in 36/130, 16/129 and 0/129 respectively, mostly vocal strain, with no serious events. PERSPECTIVE reported five serious events per arm judged unrelated to the intervention or procedures.",
+  "interpretation": "Both trials support a possible short-term improvement in perceived communication. Neither establishes that the mean benefit exceeds 4.2 points. No inference about disease modification.",
+  "challenge": "The survey authors allowed symmetry of small changes. Even granting symmetry, the intervals include smaller benefits. Test improvement and worsening separately against patient ratings and prespecified call outcomes.",
+  "limitations": "Unblinded participants, multiple outcomes, different therapies and follow-up, incomplete responses and retrospective survey ratings. PD COMM had 325/388 communication scores at three months and 300/388 at twelve. PERSPECTIVE communication-specific counts remain unverified. A twelve-month PD COMM interval includes zero.",
+  "notices": "16 December 2026. Targeted searches of PubMed-indexed records and journal notices by title, PMID or DOI for corrections, errata, expressions of concern and retractions, including earlier clinical sources. No material notice identified in accessible results. Incomplete publisher and registry access. See paired report for search details.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. NIHR funded PD COMM and LSVT Global provided training. PERSPECTIVE investigators disclosed grants and institutional industry fees. Survey conflicts unverified."
+}

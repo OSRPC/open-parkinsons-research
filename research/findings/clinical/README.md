@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-004 | [Speech therapy · What does a 4.2-point difference mean for communication?](2026-12-16-OPR-004-communication-benchmark.md) | [JSON](2026-12-16-OPR-004-communication-benchmark.json) | Draft |
 | 2026-12-16 | OPR-001 | [FAIRPARK-II · Does the MRI finding depend on how the two sides are combined?](2026-12-16-OPR-001-bilateral-iron.md) | [JSON](2026-12-16-OPR-001-bilateral-iron.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · Can the reported 91% enzyme intervals be reproduced?](2026-12-16-OPR-002-ambroxol-enzyme-intervals.md) | [JSON](2026-12-16-OPR-002-ambroxol-enzyme-intervals.json) | Draft |
 | 2026-12-16 | OPR-004 | [Speech in noise · How many speakers contributed to both listener studies?](2026-12-16-OPR-004-listener-overlap.md) | [JSON](2026-12-16-OPR-004-listener-overlap.json) | Draft |
