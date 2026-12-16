@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Silveira CRA et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology (2025) 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Primary randomised trial. PubMed Central full HTML, abstract Design, Methods and Results, Figure 1, Tables 1–2, Figure 3 legend, GCase Activity Levels and Discussion. Supplement 2 contents list only.",
+      "access": "full text"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Same trial and citation as [1]. JAMA Network indexed HTML, Article Information, Conflict of Interest Disclosures and Funding/Support only. Same participants.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545591/pdf/#page=8",
+      "locator": "Alcalay RN et al. Longitudinal Measurements of Glucocerebrosidase activity in Parkinson’s patients. Annals of Clinical and Translational Neurology (2020) 7(10), 1816–1830. DOI 10.1002/acn3.51164, PMID 32888397. Primary observational analysis. PubMed Central indexed PDF, pp. 1817–1818 recruitment and samples, p. 1820 models, pp. 1823–1824 Results and Table 3, pp. 1826–1827 Discussion and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42843141/",
+      "locator": "Kazemi E. Baseline CSF and plasma glucocerebrosidase activity predict longitudinal cognitive decline in Parkinson's disease: A PPMI longitudinal cohort study. Journal of Clinical Neuroscience (2026) 154, article 112325. No separate issue verified. DOI 10.1016/j.jocn.2026.112325, PMID 42843141. Observational analysis. PubMed abstract only for methods and results, plus bibliographic and conflict fields.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/",
+      "locator": "Silveira CRA et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology (2019) 19(1), article 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426. Protocol, indexed PMC passage on primary outcome measures and PubMed abstract, Methods and Trial registration.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/nct02914366",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Treatment for Parkinson's Disease Dementia. ClinicalTrials.gov NCT02914366, ICH GCP registry mirror updated 24 February 2024. Unpaginated Detailed Description, neuropsychological testing schedule and primary outcomes. Design only.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "locator": "Colucci F et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson's disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open (2023) 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469, NCT05287503. Protocol, PubMed abstract only, Methods and analysis and Trial registration numbers.",
+      "access": "abstract"
+    }
+  ],
+  "population": "NCT02914366, mild to moderate Parkinson’s disease dementia. 55 randomised. Comparison includes 22 high-dose and 24 placebo after one exclusion and omission of eight low-dose participants. Separate PPMI observational analyses.",
+  "comparison": "Proposed within-arm comparison of early lymphocyte GCase change and later ADAS-Cog-13 change. Compare against repeated blood activity and baseline CSF or plasma analyses in PPMI.",
+  "endpoint": "Number with matched enzyme and cognitive measurements and nominal partial correlation thresholds. Distinguish from the trial’s ADAS-Cog-13 and CGIC primary endpoints.",
+  "time_point": "GCase from baseline to week 26, cognition from week 26 to week 52. PPMI measures on different schedules.",
+  "method": "[Analysis](2026-12-16-OPR-002-enzyme-cognition-lag.md), base f647bfd92950e092370f6dbc7390bbc535a5cb1d. Silveira Tables 1 and 2. Bound intersection by subtracting missing counts from arm size and capping at the smallest observed count. Enumerate overlaps for m enzyme pairs. For n complete records and three covariates use d = n − 5 and two-sided t threshold at .05 divided by the square root of d plus squared threshold. Rechecked by beta quantile.",
+  "finding": "At most 16 high-dose and 20 placebo participants could contribute complete data. With m enzyme pairs, lower bounds are max(0,m−10) and max(0,m−7). Best-case nominal absolute partial correlation cutoffs are 0.553 and 0.482. No matched estimate verified. Alcalay p. 1823 reported an inverse association after blood cell correction. Kazemi abstract tested starting levels.",
+  "uncertainty": "Exact overlap unknown. Statistical thresholds are calculated, not observed effects or power. Silveira Figure 3B and GCase Activity Levels report 91% intervals at week 26. Table 2 week 52 group by time P = .73 for cognition and .76 for CGIC.",
+  "harms": "Silveira Safety and Tolerability. Adverse-event withdrawals numbered six high-dose, two low-dose and three placebo. Gastrointestinal reports accounted for 23/193 pooled ambroxol events and 9/172 placebo events.",
+  "interpretation": "Group differences in enzyme activity and baseline prognostic associations cannot establish a relationship between early change and later cognition or a disease-modifying effect.",
+  "challenge": "Estimate within-arm slopes and their difference with confidence intervals, account for starting GCase and baseline and week-26 cognition, assess missingness and validate incremental prediction externally.",
+  "limitations": "Selective attrition, unknown joint availability and possible PPMI overlap. Different specimens, stages and genotype restrictions. Supplement and registry history unverified. Kazemi abstract only for scientific results.",
+  "notices": "16 December 2026. Searches of PubMed-indexed records and journal notices by title, DOI or grouped PMIDs for corrections, errata, retractions and expressions of concern identified no material notice in accessible results. Index coverage and publisher histories were incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. Disclosures include Zywie Bio holdings and pending patent in the trial, Sanofi employment in Alcalay and speaking or advisory fees in AMBITIOUS."
+}

@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-002 | [Ambroxol · Can early enzyme changes predict later cognitive decline?](2026-12-16-OPR-002-enzyme-cognition-lag.md) | [JSON](2026-12-16-OPR-002-enzyme-cognition-lag.json) | Draft |
 | 2026-12-16 | OPR-003 | [LRRK2 · Can the sex mix explain why positive-only entry selects younger participants?](2026-12-16-OPR-003-age-selection.md) | [JSON](2026-12-16-OPR-003-age-selection.json) | Draft |
 | 2026-12-16 | OPR-003 | [LRRK2 · How does the mix of variants affect the motor decline comparison?](2026-12-16-OPR-003-motor-variant-mix.md) | [JSON](2026-12-16-OPR-003-motor-variant-mix.json) | Draft |
 | 2026-12-16 | OPR-003 | [LRRK2 · Would adding a brain scan find positive assays missed by smell screening?](2026-12-16-OPR-003-barcelona-prescreen.md) | [JSON](2026-12-16-OPR-003-barcelona-prescreen.json) | Draft |
