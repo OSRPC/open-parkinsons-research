@@ -64,13 +64,15 @@ Un grupo empezó a tomar levodopa 40 semanas antes que el otro. En la semana 80 
 ## TOLEDO
 
 **Daily off time · TOLEDO**  
-During “off” time, movement symptoms return as medication wears off. Over 12 weeks, daily off time fell by about 1 hour and 53 minutes more on average with an apomorphine infusion than with placebo. Six people stopped apomorphine because of side effects.
+During “off” time, movement symptoms return as medication wears off. At week 12, the apomorphine infusion group recorded an average reduction in daily OFF time of 2.47 hours; the placebo group recorded 0.58 hours. The difference between the groups was 1.89 hours per day (about 1 hour and 53 minutes), not a guaranteed improvement for each person. Six participants in the apomorphine group withdrew because of treatment-related adverse events.
 
 **Ore in fase OFF · TOLEDO**  
-Durante la fase OFF i sintomi motori ricompaiono quando l’effetto dei farmaci diminuisce. In 12 settimane, il tempo giornaliero in fase OFF è diminuito in media di circa 1 ora e 53 minuti in più con l’infusione di apomorfina rispetto al placebo. Sei persone hanno interrotto l’apomorfina per effetti indesiderati.
+Durante la fase OFF i sintomi motori ricompaiono quando l’effetto dei farmaci diminuisce. Alla settimana 12, il tempo giornaliero in fase OFF si è ridotto in media di 2,47 ore nel gruppo con infusione di apomorfina e di 0,58 ore nel gruppo placebo. La differenza tra i gruppi è di 1,89 ore al giorno (circa 1 ora e 53 minuti), non un miglioramento garantito per ogni persona. Sei partecipanti del gruppo apomorfina si sono ritirati per eventi avversi legati al trattamento.
 
 **Tiempo en OFF · TOLEDO**  
-En la fase OFF vuelven los síntomas del movimiento al disminuir el efecto de la medicación. En 12 semanas, el tiempo diario en OFF se redujo, en promedio, cerca de 1 hora y 53 minutos más con la infusión de apomorfina que con placebo. Seis personas dejaron la apomorfina por efectos adversos.
+En la fase OFF reaparecen los síntomas motores cuando disminuye el efecto de la medicación. A las 12 semanas, la reducción media del tiempo diario en OFF fue de 2,47 horas en el grupo de infusión de apomorfina y de 0,58 horas en el grupo placebo. La diferencia entre los grupos fue de 1,89 horas al día (aproximadamente 1 hora y 53 minutos); no es una mejoría garantizada para cada persona. Seis participantes del grupo de apomorfina abandonaron el ensayo por acontecimientos adversos relacionados con el tratamiento.
+
+**Editorial clarification · 16 December 2026:** group comparison checked against the published abstract (PMID 30055903); independent scientific, community and translation reviews remain pending. / Chiarimento redazionale: revisioni indipendenti in attesa. / Aclaración editorial: revisiones independientes pendientes.
 
 [Study summary · EN, IT](studies.md#study-toledo) · [PMID 30055903](https://pubmed.ncbi.nlm.nih.gov/30055903/) · [NCT02006121](https://clinicaltrials.gov/study/NCT02006121) · [What “off” means](https://www.parkinson.org/sites/default/files/documents/Managing-off-time-2024.pdf)
 
