@@ -9,6 +9,15 @@
       "answer": "Chahine et al. adjusted daily function for age and baseline Part II. Age and starting score interactions with time could not be verified. From the age quartiles and attendance totals, the proportion aged at least 65 at entry had to be higher among assay negatives through year 2 under conventional ranks. Later visits and the exact score sample remain uncertain. The separate model with explicit time interactions tested the motor examination.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-16-OPR-003-smell-cognition-follow-up",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-16-OPR-003-smell-threshold-transfer",
+      "outcome": "unresolved",
+      "answer": "In 344 assay-positive participants, 302 had year-three MoCA scores. Even assigning the maximum baseline score to all 42 without repeat scores leaves a small paired mean fall. The published stage models do not estimate the smell effect. The earlier adjusted smell association came from a broader cohort. Whether smell predicts decline within the positive group remains unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
