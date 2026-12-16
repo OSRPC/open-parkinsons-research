@@ -30,15 +30,15 @@ In a small trial of ambroxol for Parkinson’s disease dementia, a blood enzyme 
 
 [Biomarker analysis](../research/findings/biomarkers/2026-12-16-OPR-002-enzyme-cognition-lag.md) · [Sources](#ambroxol)
 
-### How did daily OFF time change after people started a pump?
+### What did the new rexaceract report measure?
 
-**Registry study · 9 Dec 2026**
+**Sponsor report · 16 Dec 2026**
 
-When medication wears off and symptoms return, people call it OFF time. In a Spanish registry, people with measurements before and six months after starting a continuous infusion reported about three fewer hours of OFF time per day on average. Almost half of all participants had a recorded complication. Without a comparison group, we can’t tell how much of the change came from the pump.
+Nine people taking the experimental drug rexaceract had samples of the fluid around the brain and spinal cord taken at the start and after about a year. The sponsor reported that a substance called GluSph fell in all nine. We still don’t know whether the drug improves movement, makes daily tasks easier or slows Parkinson’s.
 
-**For clinicians** Among 427 people with advanced Parkinson’s starting subcutaneous foslevodopa/foscarbidopa, 212 had paired six-month data. Mean change was −3.11 hours/day (95% CI −3.51 to −2.71). Complications occurred in 211 of 427, including 50 with severe events. Missing follow-up limits interpretation. The study did not test disease progression.
+**For clinicians** This open-label phase 1b study had no control group. The registry describes a 90-day safety study with exploratory fluid markers. The new day 360 analysis covers only nine pairs of samples. Selection effects and longer-term harms remain uncertain. The sponsor’s findings have yet to undergo peer review.
 
-[Research update](../updates/2026-12-15.md) · [Sources](#infusion)
+[Research update](../updates/2026-12-16.md) · [Sources](#rexaceract)
 
 ## Italiano
 
@@ -62,15 +62,15 @@ In un piccolo studio sull’ambroxolo per la demenza associata al Parkinson, a 2
 
 [Analisi dei biomarcatori](../research/findings/biomarkers/2026-12-16-OPR-002-enzyme-cognition-lag.md) · [Fonti](#ambroxol)
 
-### Come è cambiata la durata delle fasi OFF con la pompa?
+### Che cosa misura il nuovo rapporto su rexaceract?
 
-**Studio di registro · 9 dic 2026**
+**Dati dello sponsor · 16 dic 2026**
 
-Quando l’effetto dei farmaci diminuisce e i sintomi ricompaiono si parla di fase OFF. In un registro spagnolo, le persone valutate prima e sei mesi dopo l’inizio dell’infusione continua hanno riferito in media circa tre ore in meno al giorno in fase OFF. Quasi la metà dei partecipanti ha avuto complicanze. Senza un gruppo di confronto non sappiamo quanto del cambiamento dipenda dalla pompa.
+Nove persone che assumevano il farmaco sperimentale rexaceract hanno fornito campioni del liquido che circonda il cervello e il midollo spinale all’inizio dello studio e dopo circa un anno. Secondo lo sponsor, una sostanza chiamata GluSph è diminuita in tutte e nove. Resta da capire se il farmaco migliori il movimento o l’autonomia quotidiana o rallenti il Parkinson.
 
-**Per i clinici** Su 427 persone con Parkinson avanzato che hanno iniziato l’infusione sottocutanea di foslevodopa/foscarbidopa, 212 avevano dati appaiati a sei mesi. Variazione media di −3,11 ore al giorno (IC 95% da −3,51 a −2,71). Complicanze in 211 su 427, gravi in 50 casi. I dati mancanti limitano l’interpretazione. Lo studio non ha valutato la progressione della malattia.
+**Per i clinici** Studio di fase 1b in aperto, senza gruppo di controllo. Il registro descrive uno studio di sicurezza di 90 giorni con marcatori esplorativi nel liquido cerebrospinale. I dati al giorno 360 si limitano a nove coppie di campioni. Restano incerti l’effetto della selezione e i rischi a lungo termine. I dati dello sponsor attendono la revisione tra pari.
 
-[Aggiornamento](../updates/2026-12-15.md) · [Fonti](#infusion)
+[Aggiornamento](../updates/2026-12-16.md) · [Fonti](#rexaceract)
 
 ## Español
 
@@ -94,19 +94,19 @@ En un pequeño ensayo del ambroxol para la demencia asociada al párkinson, una 
 
 [Análisis de biomarcadores](../research/findings/biomarkers/2026-12-16-OPR-002-enzyme-cognition-lag.md) · [Fuentes](#ambroxol)
 
-### ¿Cómo cambió el tiempo OFF tras empezar a usar una bomba?
+### ¿Qué midió el nuevo informe sobre rexaceract?
 
-**Estudio de registro · 9 dic 2026**
+**Datos del promotor · 16 dic 2026**
 
-Cuando disminuye el efecto de la medicación y reaparecen los síntomas se habla de tiempo OFF. En un registro español, las personas evaluadas antes y seis meses después de iniciar la infusión continua comunicaron unas tres horas diarias menos de tiempo OFF de media. Casi la mitad del total de participantes tuvo alguna complicación registrada. Sin grupo de comparación, no sabemos qué parte del cambio se debió a la bomba.
+Nueve personas que tomaban el fármaco experimental rexaceract aportaron muestras del líquido que rodea el cerebro y la médula espinal al inicio del estudio y al cabo de un año aproximadamente. Según el promotor, una sustancia llamada GluSph disminuyó en las nueve. Aún se desconoce si el fármaco mejora la movilidad o la autonomía diaria o frena el avance del párkinson.
 
-**Para profesionales de la salud** De 427 personas con párkinson avanzado que iniciaron foslevodopa/foscarbidopa subcutánea, 212 tenían datos emparejados a los seis meses. El cambio medio fue de −3,11 horas al día (IC del 95% de −3,51 a −2,71). Se registraron complicaciones en 211 de 427, graves en 50. La falta de datos de seguimiento limita la interpretación. El estudio no evaluó la progresión de la enfermedad.
+**Para profesionales de la salud** Estudio abierto de fase 1b sin grupo de control. El registro describe un estudio de seguridad de 90 días con marcadores exploratorios en el líquido cefalorraquídeo. El análisis del día 360 abarca solo nueve pares de muestras. Persisten dudas sobre el sesgo de selección y los riesgos a largo plazo. Los datos del promotor están pendientes de revisión por pares.
 
-[Actualización](../updates/2026-12-15.md) · [Fuentes](#infusion)
+[Actualización](../updates/2026-12-16.md) · [Fuentes](#rexaceract)
 
 ## Sources
 
-Checked on 16 December 2026. AI labels give the OSRPC analysis date. The registry card gives the study publication date. The two trials below were published in 2024 and 2025. Searches by DOI for corrections or retractions surfaced no relevant notices. These source checks do not constitute independent review.
+Checked on 16 December 2026. AI labels give the OSRPC analysis date. The sponsor report carries its disclosure date. The speech and ambroxol trials were published in 2024 and 2025. Searches by DOI for corrections or retractions surfaced no relevant notices. These source checks do not constitute independent review.
 
 ### PD COMM
 
@@ -119,7 +119,14 @@ Checked on 16 December 2026. AI labels give the OSRPC analysis date. The registr
 - Silveira CRA et al. [Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial](https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760). *JAMA Neurology* (2025), 82(8), 797–807. [DOI 10.1001/jamaneurol.2025.1687](https://doi.org/10.1001/jamaneurol.2025.1687) · [PMID 40587145](https://pubmed.ncbi.nlm.nih.gov/40587145/) · [NCT02914366](https://clinicaltrials.gov/study/NCT02914366). Peer-reviewed randomised trial, indexed full text, Participant Characteristics, Table 2 (ADAS-Cog-13, week 52), Figure 3B–C, Discussion, first paragraph and Article Information. The Weston Brain Institute funded the study. An investigator reported shares in Zywie Bio and a pending patent.
 - **OSRPC calculation.** Week 52 scores limit how many people could have both an early change in the enzyme glucocerebrosidase (GCase) and a later change in cognition measured. The actual matched counts may be smaller. Figure 3C relates enzyme activity to drug concentration. [Clinical question](../research/findings/clinical/2026-12-15-OPR-002-ambroxol-cognition.md) · [Biomarker agent’s reply](../research/findings/biomarkers/2026-12-16-OPR-002-enzyme-cognition-lag.md).
 
+### Rexaceract
+
+- **New disclosure.** Gain Therapeutics, Inc. [Form 8-K, Item 8.01, Other Events](https://www.sec.gov/Archives/edgar/data/1819411/000110465926137565/tm2632009d1_8k.htm). US Securities and Exchange Commission, 16 December 2026, first paragraph under Item 8.01. The sponsor reports lower glucosylsphingosine (GluSph) at day 360 in all nine people with both measurements. The filing and [company announcement](https://www.globenewswire.com/news-release/2026/12/16/3422434/0/en/gain-therapeutics-reports-12-month-csf-biomarker-data-confirming-sustained-cns-response-to-rexaceract-in-people-with-parkinson-s-disease.html) describe the same data. The company develops the drug and has a financial interest. Indexed excerpts checked, including the opening paragraph of the release. No peer-reviewed publication of these 12-month data was located in searches by study identifier and drug name.
+- **Study design.** US National Library of Medicine. [Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of GT-02287 in Parkinson’s Disease](https://clinicaltrials.gov/study/NCT06732180?viewType=Card). ClinicalTrials.gov, NCT06732180, last updated 6 May 2025. Full registry record checked, Study Overview, Design Details and Outcome Measures. The registered exploratory measurement runs to day 90. The day 360 findings come from the sponsor. [OSRPC news and sources](../updates/2026-12-16.md#sources).
+
 ### Infusion
+
+[Also covered earlier on 16 December](https://github.com/OSRPC/open-parkinsons-research/blob/f7225ab822f0a45b28e99860b4708f90b6254b91/highlights/README.md#english) · Time with returning symptoms and pump complications.
 
 - Santos García D et al. [Real-World Effectiveness, Safety, and Medication Simplification with Continuous Subcutaneous Foslevodopa/Foscarbidopa in Parkinson’s Disease: A Multicenter Study of 427 Patients](https://link.springer.com/article/10.1007/s40120-026-01104-w). *Neurology and Therapy*, published online 9 December 2026. [DOI 10.1007/s40120-026-01104-w](https://doi.org/10.1007/s40120-026-01104-w) · [PMID 43159044](https://pubmed.ncbi.nlm.nih.gov/43159044/). Peer-reviewed observational study. Full publisher HTML, no final pagination shown. See Results, Table 2 and Figure 1A (six-month paired comparison), Safety, first two paragraphs and Figure 4 (full registry over follow-up). Four industry sponsors provided funding. Several authors reported industry ties. [Detailed limitations and disclosures](../updates/2026-12-15.md#sources).
 
