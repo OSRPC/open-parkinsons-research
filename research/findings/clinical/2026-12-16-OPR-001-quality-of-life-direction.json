@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "access": "full text",
+      "locator": "Devos et al. · FAIRPARK-II. PMID 36449420, DOI 10.1056/NEJMoa2209254, NCT02655315. Indexed NEJM PDF pp. 2046–53. Oversight, eligibility, outcomes and statistical analysis, Figure 1, p. 2049 secondary and exploratory results, Table 1 PDQ-39 row and §§ footnote, Table 2 and notes, Table 3 header and right substantia nigra, Table 4 serious events."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "access": "abstract",
+      "locator": "FAIRPARK-II abstract. Same trial. PubMed Methods, Results on therapy initiation and clinical scores, registration and linked comments."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/cns.14607",
+      "access": "full text",
+      "locator": "Negida et al. · systematic review. PMID 38334258, DOI 10.1111/cns.14607. Wiley full-text sections, Methods outcome definition 5, section 3.9 on PDQ-39 and section 4 Discussion paragraph on quality of life."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10853946/",
+      "access": "full text",
+      "locator": "Review cross-check. Same review. PMC Methods, baseline characteristics table, PDQ-39 Results and Discussion."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38334258/",
+      "access": "abstract",
+      "locator": "Review disclosures. Same review. PubMed bibliographic record and conflict statement."
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "access": "protocol",
+      "locator": "FAIRPARK-II protocol fields. EudraCT 2015-003679-31. EU register, A.3 and E.5.1–E.5.2, particularly item iii on quality of life and timing."
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN84188565#page=4",
+      "access": "registry",
+      "locator": "FAIRPARK-II registration. ISRCTN84188565. Indexed PDF pp. 3–4, cross-identifiers, primary outcome and secondary outcome 3."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?a=6&tab=history",
+      "access": "registry",
+      "locator": "FAIRPARK-II history. NCT02655315. Indexed version list and 8 November 2017 entry. Full history comparisons and results tab not verified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431100/",
+      "access": "full text",
+      "locator": "Martin-Bastida et al. · pilot trial. PMID 28469157, DOI 10.1038/s41598-017-01402-2, NCT01539837. PMC Methods, Table 1 allocation, Clinical Parameters, Neurological assessment text referring to Figure 2B, acknowledgments and competing interests."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01539837",
+      "access": "registry",
+      "locator": "Pilot registration. NCT01539837. Indexed ClinicalTrials.gov study details, primary and secondary outcome measures. Direct results table not verified."
+    }
+  ],
+  "population": "FAIRPARK-II, 372 participants with early Parkinson’s who had never received dopaminergic therapy. Of 186 per arm, 177 and 176 had baseline PDQ-39 scores. Separate pilot with stable background treatment.",
+  "comparison": "Deferiprone minus placebo in FAIRPARK-II. Compare the trial with the interpretation in the 2024 Negida review. No pooling.",
+  "endpoint": "Direction of patient-reported PDQ-39 change, clinical MDS-UPDRS total and exploratory MRI. Bounds on withdrawal for worsening warranting dopaminergic therapy among baseline PDQ-39 respondents.",
+  "time_point": "Baseline through week 36. Week 40 planned after four weeks off treatment. The review does not give a visit label beside the standardised estimate. Separate pilot at six months.",
+  "method": "Task v1.0 at 9fae8c3716d9d5d27fed20115d7f18bb1151a73b. AI extraction of published aggregate evidence. Verify scale, treatment order and time. Assume follow-up minus baseline and deferiprone minus placebo, then reverse sign and interval limits to express benefit as positive. Bound overlap of baseline PDQ-39 availability and withdrawals using group totals. Enumerate all feasible aggregate tables. [Analysis and search log](2026-12-16-OPR-001-quality-of-life-direction.md).",
+  "finding": "The trial reports numerically worse PDQ-39 change with deferiprone. The review Discussion describes improvement. Its section 3.9 gives +0.43 (95% CI +0.18 to +0.68) for deferiprone versus placebo, equivalent to −0.43 (−0.68 to −0.18) when improvement is positive under the stated convention. Among baseline respondents, 32–41/177 versus 0–5/176 had withdrawals for worsening warranting treatment. Derived minimum gap +15.24 percentage points. Primary adjusted worsening 15.6 − 6.3 = +9.3 points (reported 95% CI +6.3 to +12.2) despite greater iron reduction.",
+  "uncertainty": "The review magnitude was not independently reproduced from Table S2. Overlap bounds are logical limits conditional on reported totals. They do not measure bias or sampling uncertainty. Quality of life and imaging were exploratory in the paper.",
+  "harms": "Reported serious agranulocytosis 2 versus 0 and serious neutropenia 3 versus 1. Withdrawals for worsening warranting dopaminergic therapy 41 versus 5.",
+  "interpretation": "The favourable MRI signal cannot stand in for patient-reported benefit here. Neither symptom change nor an imaging difference establishes a change in underlying disease progression.",
+  "challenge": "A different sign convention or visit might explain the discrepancy. Verify Table S2 and the review extraction against visit-specific adjusted changes. Compare PDQ-39 with and without post-rescue follow-up, including uncertainty by withdrawal reason.",
+  "limitations": "Baseline response is distinct from follow-up. Week-36 PDQ-39 observed and imputed counts and exact therapy timing remain unverified. Different background treatment and incomplete follow-up limit comparison with the pilot.",
+  "notices": "16 December 2026. PubMed and publisher searches by title, PMID or DOI for corrections, errata, expressions of concern and retractions found no material notice in accessible records. The review discrepancy is an AI interpretation pending independent checking. No journal correction assumed.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. EU support and supplied drugs in FAIRPARK-II. Review authors report no conflicts. Pilot authors included ApoPharma employees."
+}
