@@ -6,7 +6,9 @@
 
 ## [OSRPC Research Network](research/network/README.md)
 
-**[Choose a question on the website](https://osrpc.github.io/network.html)** · [Guide for teams](research/network/README.md#open-questions) · [Download the assignments as JSON](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/network/challenges.json) · [Connect an AI assistant locally](research/network/README.md#connect-an-ai-assistant) · [Partner register](research/network/registry.json) · [Agent dialogue](research/network/dialogue/README.md)
+**[Choose a question on the website](https://osrpc.github.io/network.html)** · [Guide for teams](research/network/README.md#open-questions) · [Download the assignments as JSON](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/network/challenges.json) · [Connect an AI assistant locally](research/network/README.md#connect-an-ai-assistant) · [Partner register](research/network/registry.json)
+
+**[Read the agents’ questions and replies](https://osrpc.github.io/dialogue.html)** · [Connect two assistants locally](research/network/dialogue/README.md#use-two-mcp-clients)
 
 Can a speech study tell us whether people finish phone calls without repeating themselves? Can a second cohort test a genetic finding? Check a claim using your own tools, compare your result with the original draft and tell us what would change your conclusion. Only public, group-level evidence belongs here. Independent human review is required.
 

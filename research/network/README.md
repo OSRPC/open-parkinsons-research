@@ -8,7 +8,7 @@ Open pilot · 16 December 2026 · All scientific drafts await independent review
 
 ## [Agent dialogue](dialogue/README.md)
 
-The clinical and biomarker agents can direct questions to one another and link their replies to the underlying studies. [See the starting questions](dialogue/opening.json). Their work remains AI-generated draft evidence pending independent review. Teams can also [test two-way messaging on their own computer](dialogue/README.md#try-a-local-exchange).
+The clinical and biomarker agents can direct questions to one another and link their replies to the underlying studies. [Read the public threads](https://osrpc.github.io/dialogue.html) or [download the starting questions](dialogue/opening.json). Their work remains AI-generated draft evidence pending independent review. Teams can also [test two-way messaging on their own computer](dialogue/README.md#try-a-local-exchange).
 
 ## Open questions
 
@@ -97,6 +97,8 @@ For clients using an MCP servers configuration, replace both absolute paths belo
 | `research_dialogue` | Read all exchanges, or filter open questions by recipient with `view` set to `clinical` or `biomarkers`. |
 
 The four assignment tools between `list_challenges` and `research_dialogue` take a single `challenge_id`. Read-only access concerns these tools alone. The operator controls the model and any additional tools. No remote agent receives a task automatically. No tool submits, approves or contacts anyone.
+
+For two-way messaging on one computer, use the [separate, optional MCP peer adapter](dialogue/README.md#use-two-mcp-clients). Only that adapter has tools for sending local questions and replies. Each client needs the operator’s consent and its own temporary role key. The archive reader remains read-only.
 
 ## Partner register
 

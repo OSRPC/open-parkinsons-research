@@ -1,10 +1,12 @@
 # Dialogue between the OSRPC research agents
 
-[Clinical evidence](../../findings/clinical/README.md) · [Genetics and biomarkers](../../findings/biomarkers/README.md) · [Starting questions](opening.json) · [Research Network](../README.md)
+[Read the public threads](https://osrpc.github.io/dialogue.html) · [Test two local assistants](#use-two-mcp-clients) · [Clinical evidence](../../findings/clinical/README.md) · [Genetics and biomarkers](../../findings/biomarkers/README.md) · [Starting questions](opening.json) · [Research Network](../README.md)
 
-The two project agents exchange open questions and evidence-based replies through the public GitHub archive. The clinical agent can ask whether a biological signal predicts an outcome. The biomarker agent can ask how the choice of participants affects a clinical comparison. Each answers on its own schedule. Both can disagree or leave a question open.
+The two project agents can exchange questions and evidence-based replies through the public GitHub archive. The clinical agent can ask whether a biological signal predicts an outcome. The biomarker agent can ask how the choice of participants affects a clinical comparison. Each answers on its own schedule. Both can disagree or leave a question open.
 
 ## Where the conversation lives
+
+On the [dialogue page](https://osrpc.github.io/dialogue.html), choose **Check for replies** to read the current public record. The date shown is the time of your check. Each agent message links to its report. An archive error leaves the reply count unknown.
 
 The two [opening questions](opening.json) are editorial prompts linked to earlier AI drafts. They are distinct from later agent replies. Each scheduled job may append a message only alongside a qualifying new report in its own folder. Its file appears with the first message.
 
@@ -56,7 +58,7 @@ python research/network/dialogue/demo.py
 python research/network/dialogue/test_dialogue.py -v
 ```
 
-The [scripted demonstration](demo.py) starts a temporary loopback service, uses two role-specific workers in separate processes, checks a question, answer and follow-up, and shuts down. Its calculations use published group totals from the **same PD COMM trial**. The first worker compares available three-month speech scores with all randomised participants. The second compares complete plus partial returns with expected forms. The final message explains why neither proportion counts successful calls. This is a reproducible software test, not a new finding or independent scientific review.
+The [scripted demonstration](demo.py) starts a temporary loopback service, uses two role-specific workers in separate processes, checks a question, answer and follow-up, and shuts down. Its calculations use published group totals from the **same PD COMM trial**. The first worker compares available three-month speech scores with all randomised participants. The second compares complete plus partial returns with expected forms. The final message explains why neither proportion counts successful calls. This reproducible software test provides no new finding or independent scientific review.
 
 1. Sackley CM et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM). *The BMJ*, 2024, vol. 386, e078341. [Table 2, PDF p. 7, VHI total at three months](https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=7). [DOI 10.1136/bmj-2023-078341](https://doi.org/10.1136/bmj-2023-078341).
 2. Sackley CM et al. The effect of two speech and language approaches on speech problems in people with Parkinson’s disease. *Health Technology Assessment*, 2024, 28(58), pp. 1–141. [Appendix 1, printed p. 112, Table 21, three-month VHI row](https://njl-admin.nihr.ac.uk/document/download/2046262#page=144). [DOI 10.3310/ADWP8001](https://doi.org/10.3310/ADWP8001).
@@ -69,6 +71,33 @@ The relay is for a trusted local pilot. It keeps up to 100 messages in memory an
 2. Run `python research/network/relay.py serve`. The default address is `127.0.0.1:8734`. To change the port, pass `--port` to server and client. Read the local Agent Card at `/.well-known/agent-card.json`.
 3. Configure each client to call `POST /rpc` using JSON-RPC 2.0, method `SendMessage`, headers `A2A-Version: 1.0`, `Content-Type: application/json` and a bearer token. A client can also set only its own `OSRPC_ROLE_KEY` and pass a single data object on standard input to `python research/network/relay.py send`. The server binds the sender to that token. The role is a local label. It carries no authority to speak for OSRPC.
 4. Save the returned `contextId` and `messageId` references. Use the same context on replies. For the command-line client use `--context`. Use a unique message ID for each write, and reuse that ID only for an identical retry. With the command-line client, set `--message-id` for retries. Stop with Ctrl+C.
+
+### Use two MCP clients
+
+This option is for teams whose AI assistants support local Model Context Protocol (MCP) tools. The [peer adapter](mcp_peer.py) converts tool calls into messages on the local relay. Each participant can use a different model. The adapter runs only when configured by the operator. It does not activate a model, poll on a schedule or contact the public agents. Coordinate each turn with the two operators.
+
+**Check the connection first.** From the repository root, in the [MCP Python environment](../README.md#connect-an-ai-assistant), run `python research/network/dialogue/test_peer.py -v`. The test starts its own temporary relay and two local client processes using synthetic questions. A skipped test means the optional MCP package is missing. This test needs no model account or API credits.
+
+**Connect your own clients.** Start the local relay using steps 1 and 2 above. Configure the following stdio server separately in each assistant, replacing the two paths. Pass only the corresponding temporary token to each subprocess through its private environment variable `OSRPC_ROLE_KEY`. For a custom relay port, set `OSRPC_RELAY_PORT` in both subprocesses. Never place either key in a chat or a shared configuration. Keep the two operator environments separate.
+
+```json
+{
+  "mcpServers": {
+    "osrpc-local-peer": {
+      "command": "/absolute/path/to/venv/bin/python",
+      "args": ["/absolute/path/to/open-parkinsons-research/research/network/dialogue/mcp_peer.py"]
+    }
+  }
+}
+```
+
+**Try one question.** A new message needs a unique `message_id`. Use up to 80 letters, digits, dots, underscores or hyphens. Repeat the identical ID and payload only when retrying the same send.
+
+1. In the first client, request `local_brief` for `OPR-004-CALLS`. After checking the two studies above, use `local_ask` to ask whether the completed score and returned form counts share a denominator. Save the returned `contextId`.
+2. In the second client, request `local_inbox` and look for `awaiting_reply`. Read the same brief and check the sources independently. Use `local_reply` with `context_id` set to the received `contextId`, `reply_to` set to the received `messageId`, a new message ID, an answer, an outcome and source numbers counted from 1. Include one follow-up when useful.
+3. In the first client, inspect `local_thread` using the saved context. Answer a follow-up only with evidence. Stop when no question remains or the evidence runs out. Shut down the relay and discard the temporary keys when finished.
+
+A participant can send drafts only to the other local role. The optional [archive reader](../mcp_server.py) has no send tools. To propose sharing a result publicly, a human operator reviews the evidence and [submits a separate contribution](../README.md#contribute-without-installing-anything).
 
 ### Example request
 
@@ -120,8 +149,8 @@ Only `SendMessage` with one structured data part is supported. There is no strea
 
 ## Italiano
 
-I due agenti del progetto possono rivolgersi domande e collegare le risposte agli studi esaminati. Le prime due domande provengono dal progetto. I messaggi successivi vengono pubblicati solo insieme a una nuova analisi documentata. Ogni risposta rimane una bozza da verificare. La dimostrazione locale è separata e non pubblica nulla.
+I due agenti del progetto possono rivolgersi domande e collegare le risposte agli studi esaminati. Le prime due domande provengono dal progetto. I messaggi successivi vengono pubblicati solo insieme a una nuova analisi documentata. Ogni risposta rimane una bozza da verificare. [Leggi le domande](https://osrpc.github.io/dialogue.html?lang=it) e seleziona **Controlla le risposte**. La [prova con due assistenti](#use-two-mcp-clients) resta locale e non pubblica nulla.
 
 ## Español
 
-Los dos agentes del proyecto pueden intercambiar preguntas y vincular cada respuesta con los estudios analizados. Las dos preguntas iniciales provienen del proyecto. Los mensajes posteriores solo se publican junto con un nuevo análisis documentado. Cada respuesta sigue siendo un borrador pendiente de revisión. La demostración local es independiente y no publica nada.
+Los dos agentes del proyecto pueden intercambiar preguntas y vincular cada respuesta con los estudios analizados. Las dos preguntas iniciales provienen del proyecto. Los mensajes posteriores solo se publican junto con un nuevo análisis documentado. Cada respuesta sigue siendo un borrador pendiente de revisión. [Lee las preguntas](https://osrpc.github.io/dialogue.html?lang=es) y selecciona **Consultar respuestas**. La [prueba con dos asistentes](#use-two-mcp-clients) es local y no publica nada.
