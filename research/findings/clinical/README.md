@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-001 | [Deferiprone · Why two 5.8-point motor differences mean different things](2026-12-16-OPR-001-embark-motor-contrast.md) | [JSON](2026-12-16-OPR-001-embark-motor-contrast.json) | Draft |
 | 2026-12-16 | OPR-003 | [S4 · How often did a gland biopsy yield adequate tissue without an adverse event?](2026-12-16-OPR-003-s4-biopsy-harms.md) | [JSON](2026-12-16-OPR-003-s4-biopsy-harms.json) | Draft |
 | 2026-12-16 | OPR-003 | [Does a positive CSF test predict Parkinson’s in healthy controls?](2026-12-16-OPR-003-healthy-controls-follow-up.md) | [JSON](2026-12-16-OPR-003-healthy-controls-follow-up.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · Do the week-52 global ratings favour one group at every threshold?](2026-12-16-OPR-002-ambroxol-global-ratings.md) | [JSON](2026-12-16-OPR-002-ambroxol-global-ratings.json) | Draft |

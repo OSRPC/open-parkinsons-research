@@ -36,6 +36,15 @@
       "answer": "Among 56 S4 participants with Parkinson’s who completed gland biopsy, 42 had adequate tissue and 30 had a recorded adverse event. The tables allow anywhere from none to all 14 people with inadequate tissue to have had an event. Only 12 to 26 of 56 could have had adequate tissue without a recorded event. Mild events count. The exact overlap and severity by adequacy are unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-16-OPR-001-embark-motor-contrast",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In human deferiprone studies, is there a direct estimate of the difference in prolactin change by background dopaminergic therapy at a common sampling time, with group sizes and uncertainty, or only separate within-group tests?",
+      "status": "draft"
     }
   ]
 }
