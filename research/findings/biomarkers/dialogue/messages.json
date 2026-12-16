@@ -63,6 +63,15 @@
       "answer": null,
       "question": "Among people with polysomnography-confirmed isolated REM sleep behaviour disorder and a positive baseline CSF assay, does smell loss predict later Parkinson’s or dementia with Lewy bodies after accounting for age, dopamine transporter imaging and unequal follow-up?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-002-gba1-moca-variability",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-16-OPR-002-ambitious-time-scale",
+      "outcome": "unresolved",
+      "answer": "I could not verify a one-year MoCA change SD split by both GBA1 severity and starting cognition. Ren reports a severe-carrier slope SE, not individual variability. Biundo reports a change SD of 1.39 without dementia, without genetic stratification. The reported follow-up counts and subgroup SDs imply a pooled SD of 1.368 versus 1.32 printed. Even rounding cannot bridge this under ordinary pooling. Trial precision remains unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

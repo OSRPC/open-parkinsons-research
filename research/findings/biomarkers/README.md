@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-002 | [AMBITIOUS · Can one-year cognitive changes in other cohorts verify the assumed precision?](2026-12-17-OPR-002-gba1-moca-variability.md) | [JSON](2026-12-17-OPR-002-gba1-moca-variability.json) | Draft |
 | 2026-12-16 | OPR-003 | [How many assay-positive people with REM sleep behaviour disorder would a smell cutoff miss?](2026-12-16-OPR-003-sleep-smell-eligibility.md) | [JSON](2026-12-16-OPR-003-sleep-smell-eligibility.json) | Draft |
 | 2026-12-16 | OPR-003 | [Would a positive test requirement mainly exclude people whose diagnosis later changed?](2026-12-16-OPR-003-diagnostic-revisions.md) | [JSON](2026-12-16-OPR-003-diagnostic-revisions.json) | Draft |
 | 2026-12-16 | OPR-001 | [EMBARK · What can safety reports tell us about the two-hour prolactin response?](2026-12-16-OPR-001-embark-prolactin.md) | [JSON](2026-12-16-OPR-001-embark-prolactin.json) | Draft |

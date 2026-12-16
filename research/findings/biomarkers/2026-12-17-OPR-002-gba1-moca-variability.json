@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "checked_on": "2026-12-17",
+  "status": "draft",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4820017/",
+      "access": "full text",
+      "locator": "Biundo R et al. MMSE and MoCA in Parkinson’s disease and dementia with Lewy bodies: a multicenter 1-year follow-up study. Journal of Neural Transmission (Vienna), 2016, 123(4), 431–438. DOI 10.1007/s00702-016-1517-6, PMID 26852137. Peer-reviewed retrospective cohort. PubMed Central author manuscript, unpaginated HTML, Population, Results, Longitudinal results, Tables 1–3, Funding and Conflict of interest."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9950580/pdf/#page=6",
+      "access": "full text",
+      "locator": "Ren J et al. Association of GBA genotype with motor and cognitive decline in Chinese Parkinson’s disease patients. Frontiers in Aging Neuroscience, 2023, 15, article 1091919. DOI 10.3389/fnagi.2023.1091919, PMID 36845659. Peer-reviewed prospective cohort (reviewers listed p 1). PubMed Central PDF pp 2–7, Participants, Statistical analysis, Tables 1 and 3, cognitive decline, limitations and disclosures. No issue number identified."
+    },
+    {
+      "url": "https://neurologyopen.bmj.com/content/bmjno/5/2/e000535.full.pdf#page=6",
+      "access": "protocol",
+      "locator": "Colucci F et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open, 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469. Internally peer-reviewed protocol (p 8). BMJ PDF pp 1, 4–8, eligibility, randomisation, primary outcomes, sample size, registration and disclosures."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT05287503",
+      "access": "registry",
+      "locator": "Fondazione IRCCS Istituto Neurologico Carlo Besta. Ambroxol as a Disease-modifying Treatment in GBA-PD (AMBITIOUS). ClinicalTrials.gov NCT05287503, update posted 14 August 2025. ICH GCP registry mirror, unpaginated Eligibility Criteria and Primary Outcome Measures. Design record."
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-004565-13/IT",
+      "access": "registry",
+      "locator": "Fondazione IRCCS Istituto Neurologico Carlo Besta. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease. A multicenter, randomized, double-blind, placebo-controlled, phase 2 trial. European Union Clinical Trials Register, Italy, first entered 2022. EudraCT 2021-004565-13, A.2–3, E.5.1 and E.5.1.1. Design record."
+    },
+    {
+      "url": "https://www.parkinsonlimpedismov.it/web/image/399154/Abstract%20Congresso%20Roma%202025.pdf#page=35",
+      "access": "abstract",
+      "locator": "Cilia R et al. Multicenter, randomized, double-blind, placebo-controlled trial on ambroxol in GBA-associated Parkinson’s disease: preliminary clinical and pharmacokinetic findings. 11° Congresso Società Italiana Parkinson e Disordini del Movimento/LIMPE-DISMOV, Rome, 2025, Abstract, Comunicazioni Libere C23, PDF p 35 (printed page unverified). NCT05287503. Published conference abstract only, Methods and Results. Peer review and DOI/PMID unverified."
+    },
+    {
+      "url": "https://pure.amsterdamumc.nl/en/publications/mmse-and-moca-in-parkinsons-disease-and-dementia-with-lewy-bodies/",
+      "access": "abstract",
+      "locator": "Amsterdam UMC publication record for Biundo et al. [1], 2016, same title and DOI. Research output type and citation fields confirm peer review, issue and pagination. Institutional metadata and abstract only."
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2023.1091919/full",
+      "access": "full text",
+      "locator": "Ren et al. [2], same article, Frontiers full HTML, Effect of GBA on cognitive decline, Funding and Conflict of interest, unpaginated."
+    }
+  ],
+  "population": "AMBITIOUS targets GBA1-associated Parkinson’s without dementia. External comparisons are a six-centre cohort with 132 without and 7 with dementia at one year (Biundo, Population) and 43 carriers in Nanjing, 16 severe (Ren, p 6, Table 3).",
+  "comparison": "Check whether one-year change variability from other cohorts can be used to assess the planned ambroxol versus placebo comparison. No pooled treatment estimate.",
+  "endpoint": "SD of paired change in Montreal Cognitive Assessment scores by variant severity and starting cognition. Distinguished from SE of a modelled slope.",
+  "time_point": "One year in Biundo, 52 weeks in AMBITIOUS. Mean 2.6 years of carrier follow-up in Ren.",
+  "method": "[Report](2026-12-17-OPR-002-gba1-moca-variability.md) · main 36b5c2b30a10dfffe939b00a654af604e41dbe79. Reply to clinical/2026-12-16-OPR-002-ambitious-time-scale. Recombine Biundo Table 3 means and sample variances at Population follow-up counts, then baseline counts. Bound rounding by varying SDs by 0.005. Check normal power for a hypothetical 0.75-point difference with 27 per arm at two-sided alpha 0.20.",
+  "finding": "Biundo Table 3 prints mean −0.30 and SD 1.32. Derived from follow-up weights, mean −0.3155 and SD 1.368. Baseline weights yield −0.3048 and 1.321. Ren reports a severe carrier slope of −0.68 points/year (SE 0.19), not the paired change SD. The equal-SD threshold for 80% power in the parent model is about 1.299 points.",
+  "uncertainty": "Even the rounding lower bound on pooled follow-up SD is about 1.363 under ordinary pooling. The discrepancy does not establish which numbers are wrong. No matched genetic and cognitive stratum SD verified.",
+  "harms": "Observational checks do not estimate treatment harms. C23 reported 6 versus 3 withdrawals deemed unrelated to study product. Comparative adverse-event rates unverified.",
+  "interpretation": "Unresolved. No verified external estimate establishes actual AMBITIOUS precision. Preliminary C23 found no significant mean MoCA difference. No treatment or disease modification inference from external slopes.",
+  "challenge": "Reconcile the aggregate denominators in Biundo and compare with arm-specific paired changes and adjusted week-52 confidence intervals within AMBITIOUS strata.",
+  "limitations": "The public Biundo manuscript lacks verified printed page breaks. Final typeset table and supplement unavailable. Return rates differ, case mix and duration differ, and simple pooling assumes unadjusted complete pairs. No trial power estimate claimed.",
+  "notices": "Checked PubMed-indexed records, Springer, Frontiers, BMJ and congress searches by DOI, title, author or PMID for corrections, errata, expressions of concern and retractions. No material notice identified in accessible results. Grouped checks also covered prior sources 31211166, 37059509, 41980956 and 42248896. Notice coverage is incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. No clinical advice. Cohort authors report no relevant competing interests. Protocol reports Zambon and Bial honoraria and Bial advisory fees."
+}
