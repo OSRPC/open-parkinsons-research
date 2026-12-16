@@ -36,6 +36,15 @@
       "answer": null,
       "question": "In prospective Parkinson’s cohorts with submandibular gland biopsy, how often did participants experience adverse events despite an inadequate specimen, and can published totals bound that overlap when linked counts are missing?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-16-OPR-001-embark-prolactin",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-16-OPR-001-embark-motor-contrast",
+      "outcome": "qualifies",
+      "answer": "EMBARK reports separate two-hour tests. I could not verify a direct contrast, paired counts or standard errors. Its safety text implies raised prolactin was recorded as a drug reaction in 3 of 9 people without prior dopaminergic therapy versus 0 or 1 of 27 already treated. This bounds reporting over follow-up, not hormone change at two hours. The supplement remains unverified. FAIRPARK-II compared deferiprone with placebo at week 36.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

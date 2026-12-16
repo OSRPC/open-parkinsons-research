@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X241300295",
+      "locator": "Devos D, Rascol O, Meissner WG, et al. Therapeutic modalities of deferiprone in Parkinson’s disease: SKY and EMBARK studies. Journal of Parkinson’s Disease (2025) 15(1), 72–86. DOI 10.1177/1877718X241300295, PMID 39973479. Peer-reviewed primary report. SAGE full text, EMBARK sections in Results and Discussion. ACTRN12617001578392, distinct from SKY (NCT02728843).",
+      "access": "full text"
+    },
+    {
+      "url": "https://research-management.mq.edu.au/ws/portalfiles/portal/426624196/Publisher_version_open_access_.pdf#page=13",
+      "locator": "Same Devos et al. (2025) publication. Macquarie University publisher PDF, indexed text. Printed pp. 75–76 Procedures and Outcomes, p. 79 Baseline demographics (EMBARK), p. 80 Additional secondary endpoints and Safety, p. 81 Table 2, p. 82 Safety (EMBARK), p. 84 Discussion and Acknowledgments, p. 85 Funding. Supplement not verified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?id=373893",
+      "locator": "ApoPharma Inc. Deferiprone for the Treatment of Parkinson’s Disease. Australian New Zealand Clinical Trials Registry, ACTRN12617001578392 (2017, updated 7 January 2020). Unpaginated registration, Control group, Primary outcome [1], Secondary outcome [5] and Timepoint [5], Study design and Recruitment.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?listPDF=true#page=8",
+      "locator": "Devos D, Labreuche J, Rascol O, et al., FAIRPARK-II Study Group. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine (2022) 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315. Peer-reviewed primary randomised trial, indexed journal PDF. Printed pp. 2045–2047 Abstract, Trial Design and Oversight and Trial Interventions and Procedures, p. 2052 Table 3, prolactin row and dagger footnote.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "Centre Hospitalier Régional et Universitaire de Lille. Conservative iron chelation as a disease-modifying strategy in Parkinson’s disease. EU Clinical Trials Register (2016), EudraCT 2015-003679-31, protocol 2015_22. Unpaginated Austrian entry, A.3, B.1 and E.5, endpoints.",
+      "access": "registry"
+    }
+  ],
+  "population": "EMBARK safety population with Parkinson’s disease, 9 without prior dopaminergic therapy and 27 already receiving it. Both groups took deferiprone. Only 3 and 16 completed the study. Devos et al. (2025), p. 79.",
+  "comparison": "No prior versus existing dopaminergic therapy in open-label EMBARK. FAIRPARK-II randomised deferiprone versus placebo, a different comparison.",
+  "endpoint": "Blood prolactin increased as an adverse drug reaction, distinct from measured change in prolactin concentration. Neither is the primary motor outcome.",
+  "time_point": "Reactions monitored from dosing through month 10 or withdrawal. Separate hormone tests two hours postdose in EMBARK. FAIRPARK-II compared change to week 36.",
+  "method": "[Report and search](2026-12-16-OPR-001-embark-prolactin.md) · main efc0d5c7505e7e8bdddc5a7849f70f03f0cc10c8 · [Clinical question](../clinical/2026-12-16-OPR-001-embark-motor-contrast.md). Use the exhaustive list of reactions affecting more than one participant in the treated group, pp. 79–82. Enumerate both possible counts. Invert equal-tail binomial tests. Check whether separate P values determine the direction under a two-sided normal approximation.",
+  "finding": "Reported 3/9 without prior treatment. Treated count bounded at 0–1/27 by the reporting threshold. Derived crude difference 29.6–33.3 percentage points. At least one of the three did not complete. Separate two-hour P values .0004 and .2136 do not identify the difference in mean change.",
+  "uncertainty": "Exact 95% binomial intervals for 3/9, 0/27 and 1/27 are 7.5–70.1%, 0–12.8% and 0.1–19.0%. Count bounds are not confidence limits. Direct two-hour comparison and assay denominators unverified.",
+  "harms": "Raised prolactin was among reasons for withdrawal without prior therapy. Mean exposure was shorter in that group. Investigator attribution cannot establish causation.",
+  "interpretation": "The reaction frequency comparison qualifies the clinical draft without resolving its hormone question. No inference of motor protection, prediction, mediation or disease modification.",
+  "challenge": "Report paired changes at a common visit, sample sizes, timing relative to medication, missingness, uncertainty and the between-group change contrast. Link reactions to prespecified thresholds in aggregate.",
+  "limitations": "Small nonrandomised groups, differential exposure, attrition and possible differences in testing or coding. Pharmacodynamic supplement and Supplemental Table 4 inaccessible. Industry funding and sponsor participation.",
+  "notices": "16 December 2026. Targeted DOI, PMID and title searches for errata, corrections, retractions and expressions of concern. No material notice verified for the estimates used. Index coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. No clinical advice."
+}
