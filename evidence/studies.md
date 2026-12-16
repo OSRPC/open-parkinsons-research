@@ -192,7 +192,9 @@ The double-blind trial randomly assigned 107 people with persistent motor fluctu
 
 ### Results and uncertainty
 
-Daily off time fell by 2.47 hours with apomorphine and 0.58 hours with placebo. The difference was **−1.89 hours a day** (95% CI −3.16 to −0.62). This is roughly 1 hour and 53 minutes per day on average.
+Daily off time fell by 2.47 hours with apomorphine and 0.58 hours with placebo. The difference was **−1.89 hours a day** (95% CI −3.16 to −0.62). This represents an average additional reduction of about 1 hour and 53 minutes of OFF time per day compared with placebo, not the total reduction in the active-treatment group or a prediction for an individual.
+
+**Editorial clarification, 16 December 2026:** the between-group comparison was rechecked against the published TOLEDO abstract; no change to the reported data or independent review status.
 
 ### Harms and limits
 
@@ -200,7 +202,7 @@ The result covers the blinded period. The later open-label phase cannot provide 
 
 ### In italiano
 
-Lo studio ha assegnato casualmente 107 persone con fluttuazioni motorie a un’infusione di apomorfina o placebo. Nell’analisi principale di 106 persone, dopo 12 settimane il tempo giornaliero in fase «off» è diminuito in media di 1,89 ore in più con apomorfina (IC al 95% da 0,62 a 3,16 ore in più di riduzione). Sei persone hanno interrotto il trattamento attivo per eventi avversi attribuiti alla terapia. Rimane da valutare l’impegno quotidiano richiesto dall’infusione.
+Lo studio ha assegnato casualmente 107 persone con fluttuazioni motorie a un’infusione di apomorfina o placebo. Nell’analisi principale di 106 persone, dopo 12 settimane il tempo giornaliero in fase «off» è diminuito in media di 1,89 ore in più con apomorfina (IC al 95% da 0,62 a 3,16 ore in più di riduzione). La differenza equivale a circa 1 ora e 53 minuti al giorno rispetto al placebo; è una media tra gruppi, non un beneficio garantito per la singola persona. Sei persone hanno interrotto il trattamento attivo per eventi avversi attribuiti alla terapia. Rimane da valutare l’impegno quotidiano richiesto dall’infusione.
 
 ### What should a reviewer check?
 
