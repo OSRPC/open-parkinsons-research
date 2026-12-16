@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.mdpi.com/2073-4425/17/4/449",
+      "locator": "DOI 10.3390/genes17040449, PMID 42074567. Publisher full text, §§2.1–2.4, 3.1–3.2 and 3.3.2, Discussion limitations, Funding, Acknowledgments and Conflicts. Supplement descriptions only.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13116718/",
+      "locator": "Same study, PMCID PMC13116718. Indexed full-text PDF excerpt, p. 7, SAA+ and SAA− headers and LRRK2 rows All, G2019S and R1441.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-4425/17/4/449/notes",
+      "locator": "Publisher history for DOI 10.3390/genes17040449, HTML update and version of record entries.",
+      "access": "notice"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11925012/",
+      "locator": "DOI 10.1093/braincomms/fcaf103, PMID 40114783. Indexed full-text excerpts, p. 6 Results on exclusions and baseline variants, p. 14 Competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://escholarship.org/content/qt7nv0d8dw/qt7nv0d8dw.pdf?t=s45rk0",
+      "locator": "PMID 37059509, DOI 10.1016/S1474-4422(23)00109-6. Author manuscript PDF, pp. 6–9 eligibility and inconclusive results, Tables 2–3 pp. 21–22, LRRK2 columns and hyposmia rows, competing interests pp. 1–2.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf",
+      "locator": "PMID 31211166, DOI 10.1002/acn3.772. PDF excerpts, article pp. 2–4 participant selection, RT-QuIC results and smell comparison referring to Table 2, p. 7 conflicts.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "ClinicalTrials.gov NCT01141023. Indexed registry sections on genetic eligibility, Amendment 12 and Barcelona locations. Full version history inaccessible. No registry result used.",
+      "access": "registry"
+    }
+  ],
+  "population": "PPMI participants with manifest Parkinson’s disease and genetic data in Negida et al. Of 1,390 genotyped participants, 170 carried G2019S and 18 carried pooled R1441G/C/H. Binary results were tabulated for 146 and 17 respectively.",
+  "comparison": "G2019S versus pooled R1441G/C/H under a hypothetical requirement for a positive cerebrospinal fluid α-synuclein seed amplification assay (SAA).",
+  "endpoint": "Proportion positive within variant group, negative complement among binary calls and sensitivity to unclassified results.",
+  "time_point": "Baseline, cross-sectional. PPMI data accessed by the investigators on 26 January 2026.",
+  "method": "[Report](2026-12-16-OPR-003-variant-selection.md). OPR task list v1.0 at 9381ff1939859b3cdcca83b53495ef692eefaa66. Search on 16 December 2026 for LRRK2, R1441, G2019S, seed amplification, PPMI and hyposmia, including 9–16 December and older studies. Reconstruct participant denominators from Table 3 in PMID 42074567. Compute Wilson 95% intervals, reverse limits for negatives and enumerate all binary completions of the 24 and 1 unclassified cases against §3.1 totals.",
+  "finding": "Derived G2019S positivity 103/(103+43) = 70.5% versus 5/(5+12) = 29.4% for pooled R1441. The observed difference is 41.1 percentage points. Even 103/170 versus 6/18 gives a gap of 27.3 points if these are nested groups and existing calls stand.",
+  "uncertainty": "Wilson 95% intervals for positivity are 62.7–77.3% and 13.3–53.1%, respectively. The 27.3–46.9 point range across completions describes these published groups only and excludes sampling uncertainty.",
+  "harms": "No intervention or comparative safety outcome. A positive-only rule could underrepresent one variant group and limit how well trial findings apply to it.",
+  "interpretation": "Unadjusted selection association. This exercise cannot predict progression, treatment effects or disease modification.",
+  "challenge": "The earlier Chahine PPMI report also describes 12/17 negatives in its discussion of R1441G. Overlap is plausible. Compare within matched smell and recruitment strata in a separate cohort and retain an explicit inconclusive category.",
+  "limitations": "Rare pooled variants, genetically enriched recruitment and unknown reasons for absent calls. The bounds assume consistent variant assignment and nested samples. No joint olfaction table, assay version matching or participant independence verified. The Barcelona G2019S series lacks a second variant group.",
+  "notices": "Checked Genes version notes and searched identifiers with correction, erratum, retraction and expression of concern terms on 16 December 2026. A September HTML update has no stated reason in the version list. No material notice identified in accessible records. Registry history and supplements were incompletely accessible.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6) from public aggregate reports. No human verification. Independent scientific, community and translation review pending. PPMI has foundation and industry support. Negida et al. report grant support for author time and professional ties. Siderowf et al. disclose Amprion employment, stock and patent interests."
+}
