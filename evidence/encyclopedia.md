@@ -14,6 +14,7 @@ Los artículos son informativos. La sección Sources recoge las fuentes comunes 
 | --- | --- | --- |
 | [Parkinson encyclopedia](../wiki/encyclopedia/Parkinson-encyclopedia.md#english) | [Enciclopedia del Parkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#italiano) | [Enciclopedia del párkinson](../wiki/encyclopedia/Parkinson-encyclopedia.md#español) |
 | [Causes and risk factors](../wiki/encyclopedia/Causes-and-risk-factors.md#english) | [Cause e fattori di rischio](../wiki/encyclopedia/Causes-and-risk-factors.md#italiano) | [Causas y factores de riesgo](../wiki/encyclopedia/Causes-and-risk-factors.md#español) |
+| [Toxic parkinsonism](../wiki/encyclopedia/Toxic-parkinsonism.md#english) | [Parkinsonismo tossico](../wiki/encyclopedia/Toxic-parkinsonism.md#italiano) | [Parkinsonismo tóxico](../wiki/encyclopedia/Toxic-parkinsonism.md#español) |
 | [Brain circuits and cell biology](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#english) | [Circuiti cerebrali e biologia cellulare](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#italiano) | [Circuitos cerebrales y biología celular](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#español) |
 | [Movement symptoms](../wiki/encyclopedia/Movement-symptoms.md#english) | [Sintomi motori](../wiki/encyclopedia/Movement-symptoms.md#italiano) | [Síntomas motores](../wiki/encyclopedia/Movement-symptoms.md#español) |
 | [Symptoms beyond movement](../wiki/encyclopedia/Symptoms-beyond-movement.md#english) | [Sintomi non motori](../wiki/encyclopedia/Symptoms-beyond-movement.md#italiano) | [Síntomas no motores](../wiki/encyclopedia/Symptoms-beyond-movement.md#español) |
@@ -51,6 +52,16 @@ Targeted public searches on 2026-12-15 covered PubMed, PubMed Central, ClinicalT
 - PubMed identifiers 26474316, 34782410, 34963139, 40121531 and 42646623 with title terms and erratum or correction
 
 **Correction linked on the rehabilitation page.** [PMID 36029042](https://pubmed.ncbi.nlm.nih.gov/36029042/) corrects an author affiliation in the [APTA guideline](https://pubmed.ncbi.nlm.nih.gov/34963139/). The [notice](https://doi.org/10.1093/ptj/pzac098) does not change the recommendations discussed here. This targeted search is incomplete. Check publisher notices, retractions, expressions of concern, competing interests, registry amendments and newer evidence during independent review.
+
+## Toxic parkinsonism
+
+**2026-12-16 · Draft / Bozza / Borrador** · [Source list and access depth](../wiki/encyclopedia/Toxic-parkinsonism.md#sources)
+
+The comparison asks how timing, associated neurological signs, imaging and follow-up distinguish injury from an identified toxic agent from Parkinson’s disease and other causes. Targeted searches of PubMed, PMC, GeneReviews and publisher texts combined “secondary parkinsonism” with “carbon monoxide”, “methanol”, “manganism”, “welders”, “MPTP”, “drug-induced”, “LRRK2”, “dopamine transporter imaging” and “paraquat”. The scope is selective. No systematic screening or meta-analysis was performed.
+
+- Check the CO recovery denominator (16 with one-year follow-up) and the difference between change in a motor score and incidence of disease. Review co-exposure and follow-up selection in the welding cohort. Do not pool the manganese follow-ups or the overlapping Agricultural Health Study analyses.
+- Targeted PubMed notice searches used Choi, Ballard and Racette title terms, selected PMIDs including 12138307, 3874373 and 28031394, and correction, erratum, retraction or expression of concern. No relevant notice surfaced in these limited results. This does not establish a clean publication record. Full texts for abstract-only reports, supplementary material, publisher notices, conflicts and translations remain for independent review.
+- OpenAI ChatGPT compared published group data and drafted the three versions. Scientific, community and language reviews pending. Reviewers with movement disorders, medical toxicology or occupational medicine expertise are particularly welcome.
 
 ## Editorial record
 

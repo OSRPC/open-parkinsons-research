@@ -1,7 +1,7 @@
 # Open Parkinson’s Research — Research wiki
 
 **English (canonical) · Italiano · Español**  
-15 December 2026 · Draft · Independent scientific, community and translation reviews pending.
+16 December 2026 · Draft · Independent scientific, community and translation reviews pending.
 
 Our mission is to make the science of Parkinson’s disease understandable, searchable and reusable by everyone, and to help identify unanswered questions that could advance better treatments and, ultimately, a cure. This is a research resource, not a medical service.
 
@@ -23,7 +23,7 @@ No login is needed. Your answers stay in the browser. The Community tab uses pub
 
 **[English](encyclopedia/Parkinson-encyclopedia.md#english)** · **[Enciclopedia del Parkinson](encyclopedia/Parkinson-encyclopedia.md#italiano)** · **[Enciclopedia del párkinson](encyclopedia/Parkinson-encyclopedia.md#español)**
 
-Explore 12 articles on [causes](encyclopedia/Causes-and-risk-factors.md#english), [brain biology](encyclopedia/Brain-circuits-and-cell-biology.md#english), [movement](encyclopedia/Movement-symptoms.md#english), [non-motor symptoms](encyclopedia/Symptoms-beyond-movement.md#english), [diagnosis](encyclopedia/Clinical-diagnosis.md#english), [tests](encyclopedia/Biomarkers-and-tests.md#english), [medicines](encyclopedia/Medicines-and-motor-fluctuations.md#english), [infusions and surgery](encyclopedia/Pumps-and-deep-brain-stimulation.md#english), [rehabilitation](encyclopedia/Rehabilitation-and-daily-activities.md#english), [prevention research](encyclopedia/Prevention-research.md#english), [experimental treatments](encyclopedia/Experimental-therapies.md#english) and [cell and gene therapies](encyclopedia/Cell-replacement-and-gene-therapy.md#english). Each article includes all three languages and selected sources. Independent reviews are pending.
+Explore 13 articles on [causes](encyclopedia/Causes-and-risk-factors.md#english), [toxic parkinsonism](encyclopedia/Toxic-parkinsonism.md#english), [brain biology](encyclopedia/Brain-circuits-and-cell-biology.md#english), [movement](encyclopedia/Movement-symptoms.md#english), [non-motor symptoms](encyclopedia/Symptoms-beyond-movement.md#english), [diagnosis](encyclopedia/Clinical-diagnosis.md#english), [tests](encyclopedia/Biomarkers-and-tests.md#english), [medicines](encyclopedia/Medicines-and-motor-fluctuations.md#english), [infusions and surgery](encyclopedia/Pumps-and-deep-brain-stimulation.md#english), [rehabilitation](encyclopedia/Rehabilitation-and-daily-activities.md#english), [prevention research](encyclopedia/Prevention-research.md#english), [experimental treatments](encyclopedia/Experimental-therapies.md#english) and [cell and gene therapies](encyclopedia/Cell-replacement-and-gene-therapy.md#english). Each article includes all three languages and selected sources. Independent reviews are pending.
 
 [Sources and methods · Fonti e metodi · Fuentes y métodos](../evidence/encyclopedia.md)
 

@@ -25,7 +25,7 @@ The first study found an association. In the second, the interval includes 1, th
 
 The studies drew on the **same underlying cohort**. Detailed interviews after diagnosis can be affected by recall. Collecting exposure information before disease develops reduces that problem, but a broad “ever used” category can obscure differences in dose. The studies also identified cases differently. A useful next test would combine independent exposure records with specialist assessment in another population.
 
-**Continue** · [What happens inside nerve cells?](Brain-circuits-and-cell-biology.md#english) · [How can prevention be tested?](Prevention-research.md#english)
+**Continue** · [Toxic parkinsonism](Toxic-parkinsonism.md#english) · [What happens inside nerve cells?](Brain-circuits-and-cell-biology.md#english) · [How can prevention be tested?](Prevention-research.md#english)
 
 [Parkinson encyclopedia](Parkinson-encyclopedia.md#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -52,7 +52,7 @@ Il primo studio ha rilevato un’associazione. Nel secondo l’intervallo compre
 
 I dati provengono dalla **stessa coorte**. Dopo la diagnosi il ricordo delle esposizioni può cambiare. Raccogliere i dati in anticipo riduce questo problema, ma la categoria «uso almeno una volta» può nascondere forti differenze di dose. Anche i metodi per individuare i casi erano diversi. Una verifica utile sarebbe incrociare registri indipendenti di esposizione e valutazioni specialistiche in un’altra popolazione.
 
-**Per approfondire** · [Che cosa accade nei neuroni?](Brain-circuits-and-cell-biology.md#italiano) · [Come si studia la prevenzione?](Prevention-research.md#italiano)
+**Per approfondire** · [Parkinsonismo tossico](Toxic-parkinsonism.md#italiano) · [Che cosa accade nei neuroni?](Brain-circuits-and-cell-biology.md#italiano) · [Come si studia la prevenzione?](Prevention-research.md#italiano)
 
 [Enciclopedia del Parkinson](Parkinson-encyclopedia.md#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -79,7 +79,7 @@ El primer estudio encontró una asociación. En el segundo, el intervalo incluye
 
 Los datos proceden de la **misma cohorte**. El diagnóstico puede influir en el recuerdo de exposiciones pasadas. Recoger los datos antes reduce ese problema, aunque la categoría «uso alguna vez» puede ocultar diferencias de dosis. También variaba la forma de identificar los casos. Una comprobación útil sería combinar registros independientes de exposición y evaluaciones especializadas en otra población.
 
-**Para profundizar** · [¿Qué ocurre en las neuronas?](Brain-circuits-and-cell-biology.md#español) · [¿Cómo se investiga la prevención?](Prevention-research.md#español)
+**Para profundizar** · [Parkinsonismo tóxico](Toxic-parkinsonism.md#español) · [¿Qué ocurre en las neuronas?](Brain-circuits-and-cell-biology.md#español) · [¿Cómo se investiga la prevención?](Prevention-research.md#español)
 
 [Enciclopedia del párkinson](Parkinson-encyclopedia.md#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 

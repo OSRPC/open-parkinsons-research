@@ -21,7 +21,7 @@
 
 Structural MRI can help investigate alternatives. When essential tremor and parkinsonism are difficult to distinguish, a specialist may request dopamine transporter imaging. An abnormal scan can occur in several disorders. [Biomarkers and tests](Biomarkers-and-tests.md#english) explains what a result can answer.
 
-**Related** · [Movement signs](Movement-symptoms.md#english) · [Other symptoms](Symptoms-beyond-movement.md#english) · [When genetic counselling can help](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#english)
+**Related** · [Toxic parkinsonism](Toxic-parkinsonism.md#english) · [Movement signs](Movement-symptoms.md#english) · [Other symptoms](Symptoms-beyond-movement.md#english) · [When genetic counselling can help](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#english)
 
 [Parkinson encyclopedia](Parkinson-encyclopedia.md#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -44,7 +44,7 @@ Il **parkinsonismo** è un insieme di segni motori. La **malattia di Parkinson**
 
 La risonanza magnetica strutturale può aiutare a cercare altre cause. Se è difficile distinguere il tremore essenziale dal parkinsonismo, lo specialista può richiedere un esame del trasportatore della dopamina. Un risultato anomalo può comparire in patologie diverse. Vedi [biomarcatori ed esami](Biomarkers-and-tests.md#italiano).
 
-**Voci correlate** · [Segni motori](Movement-symptoms.md#italiano) · [Altri sintomi](Symptoms-beyond-movement.md#italiano) · [Consulenza genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano)
+**Voci correlate** · [Parkinsonismo tossico](Toxic-parkinsonism.md#italiano) · [Segni motori](Movement-symptoms.md#italiano) · [Altri sintomi](Symptoms-beyond-movement.md#italiano) · [Consulenza genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano)
 
 [Enciclopedia del Parkinson](Parkinson-encyclopedia.md#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -67,7 +67,7 @@ El **parkinsonismo** es un conjunto de signos motores. La **enfermedad de Parkin
 
 La resonancia magnética estructural puede ayudar a investigar otras causas. Si cuesta distinguir el temblor esencial del parkinsonismo, el especialista puede solicitar una prueba del transportador de dopamina. Varias enfermedades pueden dar un resultado anormal. Véase [biomarcadores y pruebas](Biomarkers-and-tests.md#español).
 
-**Véase también** · [Signos motores](Movement-symptoms.md#español) · [Otros síntomas](Symptoms-beyond-movement.md#español) · [Asesoramiento genético](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#español)
+**Véase también** · [Parkinsonismo tóxico](Toxic-parkinsonism.md#español) · [Signos motores](Movement-symptoms.md#español) · [Otros síntomas](Symptoms-beyond-movement.md#español) · [Asesoramiento genético](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#español)
 
 [Enciclopedia del párkinson](Parkinson-encyclopedia.md#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 

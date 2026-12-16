@@ -16,6 +16,7 @@
 | --- | --- |
 | Could Parkinson’s run in my family? | [Genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Inheritance](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#english) · [Genetic testing](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#english) |
 | Why does it develop? | [Causes and risk factors](Causes-and-risk-factors.md#english) · [Brain circuits and cell biology](Brain-circuits-and-cell-biology.md#english) |
+| Can poisoning cause parkinsonism? | [Toxic parkinsonism](Toxic-parkinsonism.md#english) |
 | What can change besides a tremor? | [Movement symptoms](Movement-symptoms.md#english) · [Sleep, mood and other symptoms](Symptoms-beyond-movement.md#english) |
 | How do specialists reach a diagnosis? | [Clinical diagnosis](Clinical-diagnosis.md#english) · [Biomarkers and tests](Biomarkers-and-tests.md#english) |
 | What helps when symptoms fluctuate? | [Medicines and ON/OFF periods](Medicines-and-motor-fluctuations.md#english) · [Pumps and deep brain stimulation](Pumps-and-deep-brain-stimulation.md#english) |
@@ -48,6 +49,7 @@ La **malattia di Parkinson** è una patologia progressiva del sistema nervoso. P
 | --- | --- |
 | Il Parkinson può essere ereditario? | [Genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Ereditarietà](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#italiano) · [Test genetici](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano) |
 | Perché si sviluppa? | [Cause e fattori di rischio](Causes-and-risk-factors.md#italiano) · [Circuiti cerebrali e biologia cellulare](Brain-circuits-and-cell-biology.md#italiano) |
+| Un’intossicazione può causare parkinsonismo? | [Parkinsonismo tossico](Toxic-parkinsonism.md#italiano) |
 | Che cosa può cambiare oltre al tremore? | [Sintomi motori](Movement-symptoms.md#italiano) · [Sonno, umore e altri sintomi](Symptoms-beyond-movement.md#italiano) |
 | Come si arriva alla diagnosi? | [Diagnosi clinica](Clinical-diagnosis.md#italiano) · [Biomarcatori ed esami](Biomarkers-and-tests.md#italiano) |
 | Che cosa può aiutare quando i sintomi fluttuano? | [Farmaci e fasi ON/OFF](Medicines-and-motor-fluctuations.md#italiano) · [Pompe e stimolazione cerebrale profonda](Pumps-and-deep-brain-stimulation.md#italiano) |
@@ -80,6 +82,7 @@ La **enfermedad de Parkinson** es un trastorno progresivo del sistema nervioso. 
 | --- | --- |
 | ¿El párkinson puede ser hereditario? | [Genética](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español) · [Herencia](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#español) · [Pruebas genéticas](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#español) |
 | ¿Por qué aparece? | [Causas y factores de riesgo](Causes-and-risk-factors.md#español) · [Circuitos cerebrales y biología celular](Brain-circuits-and-cell-biology.md#español) |
+| ¿Puede una intoxicación causar parkinsonismo? | [Parkinsonismo tóxico](Toxic-parkinsonism.md#español) |
 | ¿Qué puede cambiar además del temblor? | [Síntomas motores](Movement-symptoms.md#español) · [Sueño, ánimo y otros síntomas](Symptoms-beyond-movement.md#español) |
 | ¿Cómo se llega al diagnóstico? | [Diagnóstico clínico](Clinical-diagnosis.md#español) · [Biomarcadores y pruebas](Biomarkers-and-tests.md#español) |
 | ¿Qué ayuda cuando fluctúan los síntomas? | [Medicamentos y fases ON/OFF](Medicines-and-motor-fluctuations.md#español) · [Bombas y estimulación cerebral profunda](Pumps-and-deep-brain-stimulation.md#español) |
