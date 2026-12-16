@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226302/",
+      "locator": "Chahine LM et al. Feasibility and Safety of Multicenter Tissue and Biofluid Sampling for α-Synuclein in Parkinson’s Disease: The Systemic Synuclein Sampling Study (S4). Journal of Parkinson’s Disease 2018, 8(4), 517–527. DOI 10.3233/JPD-181434, PMID 30248065. Primary observational report in a peer-reviewed journal. Full text, Metrics of feasibility, Metrics of safety, Results, Tables 2–3 and Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226302/pdf/#page=8",
+      "locator": "Same report as [1]. Indexed PDF text, pp. 518 and 521 Methods, p. 522 Results, p. 523 Table 2, p. 524 Table 3 and Discussion, p. 525 Discussion and declarations.",
+      "access": "full text"
+    },
+    {
+      "url": "https://scholarworks.indianapolis.iu.edu/bitstream/1805/19746/1/jpd-8-jpd181434.pdf#page=1",
+      "locator": "Same report as [1]. Indexed repository copy, pp. 522–525, especially both gland rows on p. 523 and all gland grades on p. 524. Direct PDF access failed on the initial attempt.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/pdf/10.2217/bmm-2016-0366#page=6",
+      "locator": "Visanji NP et al. The Systemic Synuclein Sampling Study: toward a biomarker for Parkinson’s disease. Biomarkers in Medicine 2017, 11(4), 359–368. DOI 10.2217/bmm-2016-0366, PMID 28353371. Design report in a peer-reviewed journal. Indexed PDF, p. 363 S4 objectives & analysis, pp. 365–366 Financial & competing interests disclosure.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02572713",
+      "locator": "Michael J. Fox Foundation for Parkinson’s Research. Systemic Synuclein Sampling Study (S4). ClinicalTrials.gov NCT02572713, 2017 update. Registry shell only. See [6] for study fields.",
+      "access": "registry"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02572713",
+      "locator": "Mirror of [5]. Enrollment (Actual), Primary Outcome Measures, Sponsor and Last Update Posted (17 August 2017). Registry, no journal pagination or peer review.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187727/pdf/#page=4",
+      "locator": "Chahine LM et al. Central and peripheral α-synuclein in Parkinson disease detected by seed amplification assay. Annals of Clinical and Translational Neurology 2023, 10(5), 696–705. DOI 10.1002/acn3.51753, PMID 36972727. Cross-sectional analysis in a peer-reviewed journal. Indexed PDF, pp. 696–697 sample and funding, p. 699 Results and p. 704 Conflict of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4747813/",
+      "locator": "Adler CH et al. Peripheral Synucleinopathy in Early Parkinson’s Disease: Submandibular Gland Needle Biopsy Findings. Movement Disorders 2016, 31(2), 250–256. DOI 10.1002/mds.26476, PMID 26799362. Primary observational report. Full manuscript HTML, Abstract Results, Results under Submandibular gland biopsy findings (first three paragraphs) and Side effects from biopsy (both paragraphs). Printed page mapping unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://movementdisorders.onlinelibrary.wiley.com/doi/abs/10.1002/mds.26476",
+      "locator": "Adler et al. [8]. Indexed journal abstract page, Relevant conflicts of interest/financial disclosures only. Direct page unavailable.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13818007/",
+      "locator": "Jürgens-Wemheuer WM et al. Evaluation of Submandibular Gland Biopsies With Real-Time Quaking-Induced Conversion in Clinical Parkinson Disease. Neurology 2026, 107(11), e218704. DOI 10.1212/WNL.0000000000218704, PMID 43013791. Prospective study in a peer-reviewed journal. HTML, Methods under Patient Biopsies of the Submandibular Gland, opening paragraph, Discussion paragraph comparing biopsy sites and reporting complications. No printed page mapping.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000218704",
+      "locator": "Jürgens-Wemheuer et al. [10]. Indexed publisher excerpts only for Disclosure and Study Funding. Direct journal page unavailable.",
+      "access": "full text"
+    }
+  ],
+  "population": "S4, NCT02572713. Of 61 participants with Parkinson’s, 56 completed submandibular gland biopsy. Controls and other cohorts analysed separately.",
+  "comparison": "Adequate versus inadequate tissue and any recorded biopsy-related adverse event versus none. Separate sensitivity analysis excluding mild events.",
+  "endpoint": "Overlap of inadequate tissue and a recorded adverse event. Secondary derived outcome of adequate tissue without a recorded event.",
+  "time_point": "Cross-sectional specimen assessment and visit surveillance with a follow-up call planned at 7 ± 2 days.",
+  "method": "[Clinical draft](2026-12-16-OPR-003-s4-biopsy-harms.md) at main 5661d03d51f232d0c3c379b1c1f8ff287dcf929d. Reply to [biomarker draft](../biomarkers/2026-12-16-OPR-003-s4-gland-eligibility.md). Enumerate integer tables with fixed margins from Chahine 2018 Tables 2 and 3. Check by inclusion-exclusion. PubMed, registry and journal searches for S4, Parkinson’s, submandibular biopsy, adequacy and adverse events, 9–16 December 2026 plus unrestricted dates.",
+  "finding": "Of 56 PD completers, 42 had adequate tissue and 30 had an event. Zero to 14 could have had both inadequate tissue and an event. At least 16 had adequate tissue and an event. Only 12–26 (21.4–46.4%) had adequate tissue without a recorded event.",
+  "uncertainty": "Exact bounds given the margins, not sampling intervals. No recovery of the event rate among the 14 with inadequate tissue. A conditional analysis gives at least 30/56 adequate without grade 2 or worse if the higher-grade rows are complete.",
+  "harms": "Any event includes mild symptoms. One serious gland-related event reported. PD grade counts sum to 53 versus 52 total events. No correction assumed.",
+  "interpretation": "Adequacy alone overstates the proportion obtaining tissue without any recorded adverse event. The severity threshold changes the conclusion. No treatment or prognostic inference.",
+  "challenge": "Publish aggregate counts of adequacy by worst event grade with missing safety follow-up separate, reconcile event counts and state whether unsuccessful attempts were followed.",
+  "limitations": "Selected cohort. Assumes identical completers across tables. Unverified contact completeness. Technical adequacy does not establish a positive assay. Cross-study definitions vary. Funding and conflicts in linked draft.",
+  "notices": "16 December 2026. No material amendment verified in the accessible results. Several grouped PubMed searches were empty or returned unrelated notices. Coverage remains incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

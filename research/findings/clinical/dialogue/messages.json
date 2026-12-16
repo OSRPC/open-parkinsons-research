@@ -27,6 +27,15 @@
       "answer": "BioFIND lacked long-term follow-up. In Swedish BioFINDER, all six later Parkinson’s diagnoses were among 94 assay positives versus none among 1,088 negatives. Figure 4 implies at least 2,044 person-years among healthy negatives under standard risk-set assumptions. The study pooled 853 healthy controls with 329 participants with subjective cognitive decline. It remains unclear how many healthy positives developed Parkinson’s or how losses affected the comparison.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-16-OPR-003-s4-biopsy-harms",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-16-OPR-003-s4-gland-eligibility",
+      "outcome": "qualifies",
+      "answer": "Among 56 S4 participants with Parkinson’s who completed gland biopsy, 42 had adequate tissue and 30 had a recorded adverse event. The tables allow anywhere from none to all 14 people with inadequate tissue to have had an event. Only 12 to 26 of 56 could have had adequate tissue without a recorded event. Mild events count. The exact overlap and severity by adequacy are unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
