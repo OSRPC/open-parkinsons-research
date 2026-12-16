@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "access": "full text",
+      "locator": "Silveira et al. · Canadian trial. JAMA Neurology, PMID 40587145, DOI 10.1001/jamaneurol.2025.1687, NCT02914366. PMC full-text sections on procedures and statistics, safety, Figure 2F legend, Table 2, Plasma Biomarkers, Figure 3B and GCase activity, Discussion and supplement index."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "Publisher text · same trial. JAMA text via indexed publisher copy. Cross-checked Figure 2F caption and Plasma Biomarkers paragraphs. Indexed conflict and funding disclosures. Direct supplement downloads failed, including via PMC. eTables 3 and 4 were identified by title only."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/",
+      "access": "protocol",
+      "locator": "Canadian protocol. PMID 30738426, DOI 10.1186/s12883-019-1252-3. Published protocol text, abstract, registration, safety and statistical analysis including week-52 contrasts."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02914366",
+      "access": "registry",
+      "locator": "Canadian registration. NCT02914366. Official page returned the site interface. History and API inaccessible. No independent verification of amendments or results tables."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "access": "registry",
+      "locator": "Canadian registry mirror. ICH GCP, update dated 24 February 2024. Study overview, arms and Primary Outcome Measures. Design only."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37932720/",
+      "access": "abstract",
+      "locator": "Lin et al. · prospective Parkinson’s cohort. PMID 37932720, DOI 10.1186/s12916-023-03120-1. PubMed Methods, Results, figure descriptions and conflict declaration."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "access": "abstract",
+      "locator": "Mullin et al. · uncontrolled study. PMID 31930374, NCT02941822. Indexed PubMed abstract, design, primary outcomes and day-186 results."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "access": "protocol",
+      "locator": "AMBITIOUS protocol. PMID 38027469, DOI 10.1136/bmjno-2023-000535. Indexed protocol abstract, Methods and analysis and trial registration."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "access": "registry",
+      "locator": "AMBITIOUS registration. NCT05287503. Indexed study description and identifier, placebo comparison and duration. No registry result used."
+    }
+  ],
+  "population": "Canadian Parkinson’s disease dementia trial NCT02914366. Of 55 randomised, 22 high-dose and 24 placebo participants comprised the efficacy groups after one diagnostic exclusion and omission of the eight low-dose participants.",
+  "comparison": "High-dose ambroxol versus placebo. Separate the initial plasma analysis from the post hoc restriction based on late adverse events or treatment status.",
+  "endpoint": "Plasma glial fibrillary acidic protein (GFAP), exploratory. Primary efficacy outcomes were ADAS-Cog-13 and clinician global change (CGIC). Lymphocyte GCase was a separate pharmacodynamic measure.",
+  "time_point": "Baseline and week 52 for plasma GFAP, week 26 for GCase, week 52 for primary efficacy.",
+  "method": "Task v1.0 at 4d7ba60e3bbab42e2a4d7025fc9e05b6c3462951. Compare reported paired counts with Figure 2F and exclusions. Divide each 95% interval half-width by its SD. Check rounding, invert ordinary normal intervals as a diagnostic and enumerate possible overlaps. Report and source log in 2026-12-16-OPR-002-ambroxol-gfap-pairs.md.",
+  "finding": "Initial plasma analysis (15 high-dose and 20 placebo pairs) reported no between-group differences. Post hoc GFAP interaction t = −2.87, P = .008. Figure 2F counts 16 and 21 equal the efficacy groups minus 6 and 3. They exceed the original pair counts. If the same panel is nested, 9–15 and 17–20 pairs could remain. The displayed visit means yield a raw difference in changes of −42.73 pg/mL, with pairing unverified.",
+  "uncertainty": "Within each arm, interval half-width divided by SD differs between visits beyond rounding. Simple normal inversion suggests approximately 14 and 12 observations on high dose and 19 and 17 on placebo. Conditional on these counts and nesting, 10–12 and 17 pairs are possible. No exact count, paired interval or independent reproduction of the interaction is claimed.",
+  "harms": "Reported adverse-event withdrawals were 6 high-dose, 2 low-dose and 3 placebo. Gastrointestinal events made up 23/193 events on pooled ambroxol and 9/172 on placebo. The authors attributed no serious event to treatment. Overlap with post hoc exclusions is unknown.",
+  "interpretation": "The GFAP signal cannot establish cognitive benefit or disease modification. Week-52 ADAS-Cog-13 and CGIC group-by-time P values were .73 and .76.",
+  "challenge": "The caption may describe eligibility for the restricted analysis, and model-based intervals or different assay availability could explain the discrepancies. Report paired counts, changes and confidence intervals before and after exclusions, then validate against later cognition in an independent randomised cohort.",
+  "limitations": "Aggregate evidence only. No verification of supplementary eTables 3–4, complete trial amendment history, visit-specific GFAP denominators, covariance or joint cognitive outcomes. Post-randomisation selection and multiple outcomes limit inference.",
+  "notices": "16 December 2026. Targeted searches for corrections, errata, expressions of concern and retractions by title, PMID or DOI including earlier clinical sources. No material notice identified in accessible results. Publisher histories incompletely accessible.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funding. Trial investigator disclosed outside grants, Zywie Bio shareholding and a pending patent. Lin et al. reported no competing interests."
+}
