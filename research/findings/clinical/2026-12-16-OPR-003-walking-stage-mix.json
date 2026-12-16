@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://movementdisorders.onlinelibrary.wiley.com/doi/10.1002/mds.70197",
+      "locator": "Sarah M. Brooker et al. Clinical and Imaging Characteristics of Parkinson’s Disease with Negative Alpha-Synuclein Seed Amplification Assay. Movement Disorders, 2026, 41(5), 1114–1127. DOI 10.1002/mds.70197, PMID 41603617. Peer-reviewed observational analysis [6]. Wiley HTML, Methods, Table 1, Longitudinal Analysis, Figure 3 caption and diagnostic sensitivity analysis.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206160/pdf/#page=9",
+      "locator": "Brooker et al. [1]. PubMed Central indexed PDF text, pp 1115–1122, 1125. Figure 3B and H read from indexed figure text, with low-resolution graphic for context. The full-page screenshot and the separate Table S7 file were blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41531-026-01346-3.pdf#page=7",
+      "locator": "Andrea Mastrangelo et al. Clinical correlates of a negative cerebrospinal fluid α-synuclein seed amplification assay result in Parkinson’s disease. npj Parkinson’s Disease, 2026, 12(1), article 97. DOI 10.1038/s41531-026-01346-3, PMID 41980956. Primary observational cohort. Nature HTML and PDF text, pp 2–3, 7–9 and 11, Figure 1, Tables 1 and 5, Methods and disclosures. Article-specific peer review status unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://static-content.springer.com/esm/art:10.1038%2Fs41531-026-01346-3/MediaObjects/41531_2026_1346_MOESM1_ESM.pdf",
+      "locator": "Mastrangelo et al. [2]. Springer Nature supplementary information, PDF pp 6 and 8, aggregate Supplementary Tables 6 and 8 and footnotes, sporadic subgroup.",
+      "access": "supplement"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "US National Library of Medicine, ClinicalTrials.gov. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). NCT01141023, update posted 14 November 2023. Indexed Study Overview, Brief Summary only. Observational registry.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-2.0-Original-Protocol_SCHEDULE-OF-ACTIVITES.pdf#page=1",
+      "locator": "Parkinson’s Progression Markers Initiative (PPMI). Parkinson’s Disease and PD Genetic Schedule of Activities (Years 0–5). PPMI website, 2.0 original protocol schedule, PDF p 1, MDS-UPDRS Part III and Hoehn & Yahr rows and footnote a. Publication year unverified.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.ppmi-info.org/sites/default/files/docs/presentations/2025%20PPMI%20Annual%20Meeting%20-Day%201.pdf#page=21",
+      "locator": "Parkinson’s Progression Markers Initiative. 2025 PPMI Annual Meeting, Day 1. PPMI website, PDF p 21, PPMI SITES, University of Tübingen entry only. Institutional presentation.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.researchwithrutgers.org/en/publications/clinical-and-imaging-characteristics-of-parkinsons-disease-with-n/",
+      "locator": "Rutgers, The State University of New Jersey. Research output record for Brooker et al. [1], 2026. Institutional metadata, research output type and DOI only.",
+      "access": "full text"
+    }
+  ],
+  "population": "Sporadic Parkinson’s disease. PPMI enrolled within two years of diagnosis with abnormal dopamine transporter imaging. Tübingen required Parkinson’s at last assessment. See [1] pp 1116–1119 and [2] pp 2–3, 7 and supplementary Table 6 in the report.",
+  "comparison": "Negative versus positive CSF α-synuclein seed amplification assay. Fixed baseline groups in PPMI, time-varying status in Tübingen. PPMI matched 79 vs 237, with 67 vs 209 at time zero in Figure 3B. Tübingen sporadic subgroup 53 vs 306 at baseline, 250 in stage analysis.",
+  "endpoint": "First walking or balance composite in PPMI versus a separate first Hoehn and Yahr stage ≥3 in both cohorts. Baseline repeated falls assessed separately.",
+  "time_point": "PPMI two-year walking percentages and three-year Kaplan–Meier curves from enrolment. Tübingen from first CSF sample to first documented milestone or last visit.",
+  "method": "[Report](2026-12-16-OPR-003-walking-stage-mix.md) · [Parent](../biomarkers/2026-12-16-OPR-003-diagnostic-revisions.md) · main 60fa588e97adaae2a2ed7c0b4a0453a19a5fdf53. 16 December 2026. Searched PubMed-indexed records, journals, registries and protocols for Parkinson, PPMI, negative SAA, walking, milestones and Tübingen over 9–16 December and without date limits. Cross-checked the reported starting stages against the figure totals. Enumerated 336 permissible stage distributions in pairs. Maximum ratio of stage weights = max((19/67)/(48/209), (59/67)/(134/209)). Reran using exact fractions.",
+  "finding": "Reported [1] pp 1120, 1122, Longitudinal Analysis and Figure 3B,H. Walking outcomes 13% vs 3%. Separate stage ≥3 log-rank p < 0.0001. Derived under equal within-stage risks and ascertainment, 3% × 1.37347 ≈ 4.12% maximum expected risk in negatives. Tübingen [2] supplementary Table 8, stage ≥3 adjusted HR 0.54 (95% CI 0.23–1.27).",
+  "uncertainty": "Conditional expectation bound only. Sampling and censoring remain. Only 53% of PPMI negatives had two-year data [1, p 1120]. Baseline repeated falls in Tübingen [2, supplementary Table 6] were available for 30/53 and 235/306. Extreme allocations give −13.3 to +53.3 percentage points for the full-group difference.",
+  "harms": "Observational cohorts. No comparative treatment safety estimate. Positive-only selection could exclude people at risk of mobility difficulties.",
+  "interpretation": "Starting stage mix alone falls short in the model. The same nominal stage endpoint still yields different evidence across cohorts. No individual prediction, symptomatic benefit or disease modification established.",
+  "challenge": "Standardise two-year risks on direct gait and postural scores within stage using common entry, assessment windows, exclusions and fixed baseline assay. Check missingness and revisions.",
+  "limitations": "Baseline walking severity within stage unresolved. Assays, enrolment, visit mode and censoring differ. Participant overlap unknown. Indexed figure text, low-resolution graphic and inaccessible PPMI Table S7. Prospective specification unverified.",
+  "notices": "Searched PubMed-indexed records and journal sites including Wiley and Nature by title, DOI or PMID for corrections, errata, retractions and expressions of concern. No material notice identified in accessible results. Grouped prior-source checks included PMIDs 36449420, 40587145, 38986549, 39973479 and 40773926. Some searches returned no usable records. Notice coverage and registry histories remain incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregate data only. No clinical advice. PPMI authors reported foundation support or consulting and Amprion ties [1, p 1115]. Tübingen investigators declared no competing interests [2, p 11]."
+}

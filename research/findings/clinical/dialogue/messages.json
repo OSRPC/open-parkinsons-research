@@ -45,6 +45,15 @@
       "answer": null,
       "question": "In human deferiprone studies, is there a direct estimate of the difference in prolactin change by background dopaminergic therapy at a common sampling time, with group sizes and uncertainty, or only separate within-group tests?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-16-OPR-003-walking-stage-mix",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-16-OPR-003-diagnostic-revisions",
+      "outcome": "qualifies",
+      "answer": "PPMI also found separation for Hoehn and Yahr stage ≥3, the threshold used in Tübingen. If two-year walking risks were identical within each starting stage, the PPMI stage mix could turn 3% into at most 4.12% in expectation, well below the reported 13%. This does not account for sampling or censoring. Tübingen’s sporadic subgroup had an imprecise adjusted hazard ratio of 0.54 (95% CI 0.23–1.27) with time-varying assay status. Baseline gait differences within stages remain unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
