@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?listPDF=true#page=9",
+      "locator": "Devos D, Labreuche J, Rascol O, et al., FAIRPARK-II Study Group. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine (2022) 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315. Primary randomised trial report. Indexed journal PDF, pp. 2045–2054, Methods, Fig. 1, Tables 2–4 and Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "locator": "Devos et al. [1], same paper. Indexed journal HTML, Table 4 final four rows cross-checked against p. 2053.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "Centre Hospitalier Régional et Universitaire de Lille. Conservative iron chelation as a disease-modifying strategy in Parkinson’s disease. European Union Clinical Trials Register (first entry 2016), EudraCT 2015-003679-31, Austria. Protocol record, fields A.3, B.1.1, E.2.2 item 7, E.4 and E.5.1–2.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?a=6&tab=history",
+      "locator": "US National Library of Medicine. ClinicalTrials.gov, NCT02655315, record history version 6 (8 November 2017). Indexed primary and secondary outcome text, baseline to weeks 36 and 40. Registry entry.",
+      "access": "registry"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X241300295",
+      "locator": "Devos D, Rascol O, Meissner WG, et al. Therapeutic modalities of deferiprone in Parkinson’s disease: SKY and EMBARK studies. Journal of Parkinson’s Disease (2025) 15(1), 72–86. DOI 10.1177/1877718X241300295, PMID 39973479. Primary clinical study report. Sage Journals HTML, SKY (NCT02728843) Methods, Results around Fig. 1 and Table 2, Efficacy (SKY), disclosures and funding. Print page breaks unavailable. The disclosure section explicitly refers to peer review.",
+      "access": "full text"
+    }
+  ],
+  "population": "FAIRPARK-II, newly diagnosed Parkinson’s disease without previous dopaminergic therapy. All 186 randomised participants per arm.",
+  "comparison": "Deferiprone versus placebo. Descriptive timing analysis with fixed randomised denominators, plus conditional bounds among participants still followed at day 60.",
+  "endpoint": "Discontinuation attributed to worsening, distinct from first rescue dose. Primary total MDS-UPDRS change and exploratory iron imaging for context.",
+  "time_point": "Table 4 delays below 60 days, 60–275 days and above 275 days during 40-week reporting. Figure 1 at weeks 36 and 40.",
+  "method": "Task v1.0 at 483cfc17d7b5a7f81711c916aa22b1b638da65d7. AI extraction of public aggregate counts. Partition the arm difference by reported delay. Calculate Newcombe intervals and enumerate possible timing of other departures. [Methods and source checks](2026-12-16-OPR-001-discontinuation-timing.md).",
+  "finding": "Of 37 excess discontinuations, 31 (83.8%) fell in days 60–275. Difference 100 × (36 − 5)/186 = +16.7 percentage points (approximate 95% CI +10.6 to +23.1). Week 36 primary difference +9.3 points (reported 95% CI +6.3 to +12.2) despite greater brain iron reduction.",
+  "uncertainty": "If participant flow and discontinuations align, the difference among those remaining at day 60 is bounded at 17.1–20.8 percentage points. This is a descriptive sensitivity range. Later follow-up spans a longer interval.",
+  "harms": "Serious adverse events affected 18 versus 9 participants, including agranulocytosis in 2 versus 0 and serious neutropenia in 3 versus 1.",
+  "interpretation": "The excess extends beyond the first 60 days. Neither symptom onset, hazard acceleration, first rescue dose nor disease modification can be inferred from these counts.",
+  "challenge": "Report arm-specific numbers at risk and cross-tabulate discontinuation, first rescue dose and symptom change at day 60 and week 12, separating other exits.",
+  "limitations": "The 40-week table and week-36 flow are different summaries. Risk sets, exact dates and supplement were not verified. Selective withdrawal and clinical thresholds could influence timing.",
+  "notices": "16 December 2026. Targeted searches for corrections, errata, expressions of concern and retractions found no material notice affecting these estimates in accessible records. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. EU funding and industry product supply in FAIRPARK-II. Chiesi support and employment in SKY."
+}

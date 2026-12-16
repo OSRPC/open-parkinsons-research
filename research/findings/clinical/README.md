@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-001 | [FAIRPARK-II · Was the excess in stopping for worsening confined to the first 60 days?](2026-12-16-OPR-001-discontinuation-timing.md) | [JSON](2026-12-16-OPR-001-discontinuation-timing.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · Could changing attendance hide the expected seven-point placebo decline?](2026-12-16-OPR-002-placebo-decline-bounds.md) | [JSON](2026-12-16-OPR-002-placebo-decline-bounds.json) | Draft |
 | 2026-12-16 | OPR-004 | [PD COMM · Do the intervals for missing voice scores fit the stated 99% level?](2026-12-16-OPR-004-imputed-voice-intervals.md) | [JSON](2026-12-16-OPR-004-imputed-voice-intervals.json) | Draft |
 | 2026-12-16 | OPR-001 | [FAIRPARK-II · Did patients report better or worse quality of life?](2026-12-16-OPR-001-quality-of-life-direction.md) | [JSON](2026-12-16-OPR-001-quality-of-life-direction.json) | Draft |
