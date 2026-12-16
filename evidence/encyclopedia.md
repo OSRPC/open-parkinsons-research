@@ -17,6 +17,7 @@ Los artículos son informativos. La sección Sources recoge las fuentes comunes 
 | [Toxic parkinsonism](../wiki/encyclopedia/Toxic-parkinsonism.md#english) | [Parkinsonismo tossico](../wiki/encyclopedia/Toxic-parkinsonism.md#italiano) | [Parkinsonismo tóxico](../wiki/encyclopedia/Toxic-parkinsonism.md#español) |
 | [Brain circuits and cell biology](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#english) | [Circuiti cerebrali e biologia cellulare](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#italiano) | [Circuitos cerebrales y biología celular](../wiki/encyclopedia/Brain-circuits-and-cell-biology.md#español) |
 | [Movement symptoms](../wiki/encyclopedia/Movement-symptoms.md#english) | [Sintomi motori](../wiki/encyclopedia/Movement-symptoms.md#italiano) | [Síntomas motores](../wiki/encyclopedia/Movement-symptoms.md#español) |
+| [Freezing of gait and speech blocks](../wiki/encyclopedia/Freezing-of-gait-and-speech-blocks.md#english) | [Blocchi della marcia e balbuzie](../wiki/encyclopedia/Freezing-of-gait-and-speech-blocks.md#italiano) | [Bloqueos de la marcha y tartamudez](../wiki/encyclopedia/Freezing-of-gait-and-speech-blocks.md#español) |
 | [Symptoms beyond movement](../wiki/encyclopedia/Symptoms-beyond-movement.md#english) | [Sintomi non motori](../wiki/encyclopedia/Symptoms-beyond-movement.md#italiano) | [Síntomas no motores](../wiki/encyclopedia/Symptoms-beyond-movement.md#español) |
 | [Clinical diagnosis](../wiki/encyclopedia/Clinical-diagnosis.md#english) | [Diagnosi clinica](../wiki/encyclopedia/Clinical-diagnosis.md#italiano) | [Diagnóstico clínico](../wiki/encyclopedia/Clinical-diagnosis.md#español) |
 | [Biomarkers and tests](../wiki/encyclopedia/Biomarkers-and-tests.md#english) | [Biomarcatori ed esami](../wiki/encyclopedia/Biomarkers-and-tests.md#italiano) | [Biomarcadores y pruebas](../wiki/encyclopedia/Biomarkers-and-tests.md#español) |
@@ -62,6 +63,17 @@ The comparison asks how timing, associated neurological signs, imaging and follo
 - Check the CO recovery denominator (16 with one-year follow-up) and the difference between change in a motor score and incidence of disease. Review co-exposure and follow-up selection in the welding cohort. Do not pool the manganese follow-ups or the overlapping Agricultural Health Study analyses.
 - Targeted PubMed notice searches used Choi, Ballard and Racette title terms, selected PMIDs including 12138307, 3874373 and 28031394, and correction, erratum, retraction or expression of concern. No relevant notice surfaced in these limited results. This does not establish a clean publication record. Full texts for abstract-only reports, supplementary material, publisher notices, conflicts and translations remain for independent review.
 - OpenAI ChatGPT compared published group data and drafted the three versions. Scientific, community and language reviews pending. Reviewers with movement disorders, medical toxicology or occupational medicine expertise are particularly welcome.
+
+## Freezing of gait and speech blocks
+
+**2026-12-16 · Draft / Bozza / Borrador** · [References and access depth](../wiki/encyclopedia/Freezing-of-gait-and-speech-blocks.md#sources)
+
+Do episodes of failed stepping and speech initiation share a mechanism? A targeted search of PubMed, PMC, NIDCD and NHS resources combined “Parkinson”, “freezing of gait”, “speech initiation”, “stuttering”, “anticipatory postural adjustments”, “putamen”, “vestibular reflexes”, “labyrinthitis” and “vestibular neuritis”. This narrative comparison prioritises within-person tasks, separates experimental and clinical measures and includes conflicting vestibular findings. No meta-analysis was attempted.
+
+- Check Park’s nine-person subgroup against the full paper, including cue conditions, multiplicity and correlation estimates. Do not equate sentence latency or prosody with a silent block, or gait speed with freezing frequency.
+- Check overlap of the two speech cohorts and the conversation denominator in Gooch et al. Verify the subgroup denominators for bilateral oVEMP absence in Jiang et al. against the original tables. Compare case definitions, stimulation and age effects with Kim et al. Normal peripheral reflexes cannot settle questions about integration of sensory information.
+- Targeted PubMed searches combined title terms for Park, Ricciardi, Gooch, Fairbairn, Theys, Jiang and Kim with correction, erratum and retraction. No relevant notice surfaced in these limited results. Recheck full texts, publisher notices, conflicts and translations independently.
+- OpenAI ChatGPT compared published group data and drafted the three versions. The final section proposes a testable comparison. It reports no new data. Independent review by movement disorder, speech-language and vestibular specialists, community members and fluent readers is pending.
 
 ## Editorial record
 

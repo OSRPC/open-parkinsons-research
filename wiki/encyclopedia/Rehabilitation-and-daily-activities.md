@@ -28,7 +28,7 @@ Swallowing needs separate attention. Difficulty swallowing can let food or liqui
 
 A gain in walking ability is valuable in its own right. Establishing that exercise delays disease onset requires a [different type of study](Prevention-research.md#english).
 
-**Related** · [Freezing and falls](Movement-symptoms.md#english) · [Fatigue, sleep and mood](Symptoms-beyond-movement.md#english)
+**Related** · [Freezing of gait and speech blocks](Freezing-of-gait-and-speech-blocks.md#english) · [Freezing and falls](Movement-symptoms.md#english) · [Fatigue, sleep and mood](Symptoms-beyond-movement.md#english)
 
 [Parkinson encyclopedia](Parkinson-encyclopedia.md#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -58,7 +58,7 @@ La deglutizione richiede una valutazione specifica. In caso di difficoltà, cibo
 
 Camminare meglio è già un risultato importante. Per stabilire se l’esercizio ritardi l’esordio della malattia serve [un altro tipo di studio](Prevention-research.md#italiano).
 
-**Voci correlate** · [Blocchi e cadute](Movement-symptoms.md#italiano) · [Fatica, sonno e umore](Symptoms-beyond-movement.md#italiano)
+**Voci correlate** · [Blocchi della marcia e balbuzie](Freezing-of-gait-and-speech-blocks.md#italiano) · [Blocchi e cadute](Movement-symptoms.md#italiano) · [Fatica, sonno e umore](Symptoms-beyond-movement.md#italiano)
 
 [Enciclopedia del Parkinson](Parkinson-encyclopedia.md#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -88,7 +88,7 @@ La deglución requiere atención específica. Si cuesta tragar, los alimentos o 
 
 Caminar mejor ya es un resultado valioso. Determinar si el ejercicio retrasa la aparición de la enfermedad requiere [otro tipo de estudio](Prevention-research.md#español).
 
-**Véase también** · [Bloqueos y caídas](Movement-symptoms.md#español) · [Fatiga, sueño y ánimo](Symptoms-beyond-movement.md#español)
+**Véase también** · [Bloqueos de la marcha y tartamudez](Freezing-of-gait-and-speech-blocks.md#español) · [Bloqueos y caídas](Movement-symptoms.md#español) · [Fatiga, sueño y ánimo](Symptoms-beyond-movement.md#español)
 
 [Enciclopedia del párkinson](Parkinson-encyclopedia.md#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 

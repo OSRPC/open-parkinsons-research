@@ -18,6 +18,7 @@
 | Why does it develop? | [Causes and risk factors](Causes-and-risk-factors.md#english) · [Brain circuits and cell biology](Brain-circuits-and-cell-biology.md#english) |
 | Can poisoning cause parkinsonism? | [Toxic parkinsonism](Toxic-parkinsonism.md#english) |
 | What can change besides a tremor? | [Movement symptoms](Movement-symptoms.md#english) · [Sleep, mood and other symptoms](Symptoms-beyond-movement.md#english) |
+| Why can a step or a sound get stuck? | [Freezing of gait and speech blocks](Freezing-of-gait-and-speech-blocks.md#english) |
 | How do specialists reach a diagnosis? | [Clinical diagnosis](Clinical-diagnosis.md#english) · [Biomarkers and tests](Biomarkers-and-tests.md#english) |
 | What helps when symptoms fluctuate? | [Medicines and ON/OFF periods](Medicines-and-motor-fluctuations.md#english) · [Pumps and deep brain stimulation](Pumps-and-deep-brain-stimulation.md#english) |
 | How can daily activities get easier? | [Movement, communication and swallowing](Rehabilitation-and-daily-activities.md#english) |
@@ -51,6 +52,7 @@ La **malattia di Parkinson** è una patologia progressiva del sistema nervoso. P
 | Perché si sviluppa? | [Cause e fattori di rischio](Causes-and-risk-factors.md#italiano) · [Circuiti cerebrali e biologia cellulare](Brain-circuits-and-cell-biology.md#italiano) |
 | Un’intossicazione può causare parkinsonismo? | [Parkinsonismo tossico](Toxic-parkinsonism.md#italiano) |
 | Che cosa può cambiare oltre al tremore? | [Sintomi motori](Movement-symptoms.md#italiano) · [Sonno, umore e altri sintomi](Symptoms-beyond-movement.md#italiano) |
+| Perché si bloccano un passo o un suono? | [Blocchi della marcia e balbuzie](Freezing-of-gait-and-speech-blocks.md#italiano) |
 | Come si arriva alla diagnosi? | [Diagnosi clinica](Clinical-diagnosis.md#italiano) · [Biomarcatori ed esami](Biomarkers-and-tests.md#italiano) |
 | Che cosa può aiutare quando i sintomi fluttuano? | [Farmaci e fasi ON/OFF](Medicines-and-motor-fluctuations.md#italiano) · [Pompe e stimolazione cerebrale profonda](Pumps-and-deep-brain-stimulation.md#italiano) |
 | Come facilitare le attività quotidiane? | [Movimento, comunicazione e deglutizione](Rehabilitation-and-daily-activities.md#italiano) |
@@ -84,6 +86,7 @@ La **enfermedad de Parkinson** es un trastorno progresivo del sistema nervioso. 
 | ¿Por qué aparece? | [Causas y factores de riesgo](Causes-and-risk-factors.md#español) · [Circuitos cerebrales y biología celular](Brain-circuits-and-cell-biology.md#español) |
 | ¿Puede una intoxicación causar parkinsonismo? | [Parkinsonismo tóxico](Toxic-parkinsonism.md#español) |
 | ¿Qué puede cambiar además del temblor? | [Síntomas motores](Movement-symptoms.md#español) · [Sueño, ánimo y otros síntomas](Symptoms-beyond-movement.md#español) |
+| ¿Por qué se bloquean un paso o un sonido? | [Bloqueos de la marcha y tartamudez](Freezing-of-gait-and-speech-blocks.md#español) |
 | ¿Cómo se llega al diagnóstico? | [Diagnóstico clínico](Clinical-diagnosis.md#español) · [Biomarcadores y pruebas](Biomarkers-and-tests.md#español) |
 | ¿Qué ayuda cuando fluctúan los síntomas? | [Medicamentos y fases ON/OFF](Medicines-and-motor-fluctuations.md#español) · [Bombas y estimulación cerebral profunda](Pumps-and-deep-brain-stimulation.md#español) |
 | ¿Cómo facilitar las actividades diarias? | [Movimiento, comunicación y deglución](Rehabilitation-and-daily-activities.md#español) |

@@ -28,6 +28,8 @@ Someone may walk steadily down a quiet corridor and freeze on turning into a cro
 
 These observations help describe a problem. A [clinical assessment](Clinical-diagnosis.md#english) considers other causes as well. See [rehabilitation for everyday activities](Rehabilitation-and-daily-activities.md#english).
 
+**[Freezing of gait and speech blocks](Freezing-of-gait-and-speech-blocks.md#english)**
+
 [Parkinson encyclopedia](Parkinson-encyclopedia.md#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
 ## Italiano
@@ -56,6 +58,8 @@ Una persona può percorrere senza difficoltà un corridoio tranquillo e bloccars
 
 Queste osservazioni aiutano a descrivere il problema. La [valutazione clinica](Clinical-diagnosis.md#italiano) considera anche altre cause. Vedi la [riabilitazione nelle attività quotidiane](Rehabilitation-and-daily-activities.md#italiano).
 
+**[Blocchi della marcia e balbuzie](Freezing-of-gait-and-speech-blocks.md#italiano)**
+
 [Enciclopedia del Parkinson](Parkinson-encyclopedia.md#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
 ## Español
@@ -83,6 +87,8 @@ La **discinesia** es otro tipo de movimiento. Pueden aparecer movimientos involu
 Alguien puede caminar sin dificultad por un pasillo tranquilo y bloquearse al girar para entrar en una cocina llena de gente. Una prueba en línea recta puede pasar por alto la principal dificultad en casa. Al leer un estudio sobre bloqueos, conviene identificar qué giros o umbrales se evaluaron, si se registraron caídas fuera de la consulta y en qué [fase ON u OFF](Medicines-and-motor-fluctuations.md#español) se hicieron las mediciones.
 
 Estas observaciones ayudan a describir el problema. La [evaluación clínica](Clinical-diagnosis.md#español) también considera otras causas. Véase la [rehabilitación para las actividades diarias](Rehabilitation-and-daily-activities.md#español).
+
+**[Bloqueos de la marcha y tartamudez](Freezing-of-gait-and-speech-blocks.md#español)**
 
 [Enciclopedia del párkinson](Parkinson-encyclopedia.md#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
