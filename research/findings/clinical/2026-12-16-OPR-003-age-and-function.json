@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11925012/pdf/#page=7",
+      "locator": "Chahine LM et al. LRRK2-associated parkinsonism with and without in vivo evidence of alpha-synuclein aggregates: longitudinal clinical and biomarker characterization. Brain Communications (2025) 7(2), fcaf103. DOI 10.1093/braincomms/fcaf103, PMID 40114783. PPMI observational analysis, indexed PubMed Central journal PDF. Printed pp. 4–6, eligibility, statistical analysis and sample characteristics, p. 7 Tables 1–2 and footnotes, p. 8 longitudinal results, p. 9 Table 4, pp. 11 and 13–14 discussion, limitations and disclosures. Supplementary Table 4 unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354789/pdf/#page=5",
+      "locator": "Schumacher JG et al. Baseline α-synuclein seeding activity and disease progression in sporadic and genetic Parkinson's disease in the PPMI cohort. EBioMedicine (2025) 119, 105866. DOI 10.1016/j.ebiom.2025.105866, PMID 40773926. No separate issue verified. PPMI observational analysis, indexed PubMed Central journal PDF. Printed p. 1 funding, pp. 2–3 eligibility, outcomes and statistical analysis, p. 4 Table 1, p. 5 Table 2 and model note, pp. 7–8 disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1877718X251392799",
+      "locator": "Fraser KB et al. Analysis of α-synuclein seed amplification assay in carriers of GBA1 and LRRK2 pathogenic variants. Journal of Parkinson’s Disease (2026) 16(2), 205–216. DOI 10.1177/1877718X251392799, PMID 41574889. BEAT-PD TLV-0204-16 observational study, Sage Journals PDF. Printed pp. 205 and 207–208, abstract, recruitment and results, p. 211 Table 2, p. 214 funding and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "US National Library of Medicine, ClinicalTrials.gov. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). NCT01141023, indexed update 14 November 2023. Observational registry, unpaginated Study Overview, Brief Summary and Detailed Description amendments. Design only, full history unverified.",
+      "access": "registry"
+    }
+  ],
+  "population": "PPMI LRRK2 parkinsonism. Chahine et al. classified 102 positive and 46 negative, with 96 and 45 respectively attending at least one annual follow-up.",
+  "comparison": "Negative versus positive CSF alpha-synuclein seed amplification assay for age composition. Positive minus negative for reported Part II slopes.",
+  "endpoint": "Share aged at least 65 at entry among attendees and adjustment for age and starting function in MDS-UPDRS Part II progression.",
+  "time_point": "Baseline and years 1–4. The separate Schumacher Part III analysis used up to seven years.",
+  "method": "[Analysis](2026-12-16-OPR-003-age-and-function.md) at base ad20dc03b1d18d53d681a71b473e49338f3f4cc1. Chahine Tables 1 and 4, pp. 7 and 9. Lower quartile 65.2 among 46 negatives permits at most 12 below 65 under standard ranks. Median 61.5 among 102 positives permits at most 51 aged 65 or older. Minimise the gap with all 12 younger negatives and 51 older positives attending. Reran by aggregate enumeration.",
+  "finding": "Calculated lower limits on the difference in shares were 31/43 minus 51/91 at year 1 and 27/39 minus 51/78 at year 2, about 16.05 and 3.85 percentage points. Chahine pp. 5–8 reported adjustment for age and baseline outcome and a Part II slope difference of +0.729 points/year (interaction P = .037).",
+  "uncertainty": "Attendance bounds allow either direction by years 3 and 4. Reported 95% Wald intervals for annual Part II slopes were 0.467 to 1.207 in positives and −0.466 to 0.682 in negatives. Age and baseline score interactions with time unverified for Part II.",
+  "harms": "Observational evidence cannot estimate comparative treatment harms. Positive-only selection risks underrepresenting older people.",
+  "interpretation": "The older age composition persists into early follow-up under stated assumptions. How much age explains the slope contrast is unresolved. No causal or treatment inference.",
+  "challenge": "Estimate Part II slopes with explicit age and baseline score interactions with time and standardise over common support. Schumacher tested a different endpoint, Part III.",
+  "limitations": "Retrospective threshold, conventional quartile ranks, complete baseline ages assumed, exact score counts unknown. Selective imaging exclusions, variant mix, treatment, missing visits and possible PPMI overlap. Supplementary Table 4 unverified.",
+  "notices": "16 December 2026. Searched PubMed-indexed records and journal pages by title, DOI or grouped PMIDs for corrections, errata, expressions of concern and retractions. No material notice identified in accessible results. Index coverage and publisher histories are incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. PPMI public-private funding, institutional payments and advisory roles in Schumacher, Biogen sponsorship and assay interests in Fraser. Full disclosures linked in Markdown."
+}
