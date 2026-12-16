@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Silveira CRA et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Randomised trial in a peer-reviewed journal. Indexed PMC full text, unpaginated. Primary Efficacy Outcomes, Statistical Analysis, Participant Characteristics, Safety and Tolerability, Primary and Secondary Outcomes, Figure 2C legend, Table 2 CGIC and ADAS-Cog-13, Figure 3B legend, GCase Activity Levels and Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/pdf/#page=1",
+      "locator": "Silveira CRA et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology 2019, 19(1), article 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426. Published protocol. Indexed PDF p. 5, Assessment procedures and Primary outcome measures, ADCS-CGIC paragraphs. Competing interests checked by section.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Treatment for Parkinson’s Disease Dementia. ClinicalTrials.gov NCT02914366, update posted 28 February 2024. ICH GCP registry mirror, Detailed Description and Primary Outcome Measures, CGIC row. Registry record, no journal pagination or peer review.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/nejmoa041470#page=1",
+      "locator": "Emre M et al. Rivastigmine for Dementia Associated with Parkinson’s Disease. The New England Journal of Medicine 2004, 351(24), 2509–2518. DOI 10.1056/NEJMoa041470, PMID 15590953. Randomised trial. Indexed PDF p. 2509 Abstract, p. 2511 efficacy assessments, p. 2512 funding, p. 2515 Figure 2B and p. 2517 Discussion and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "locator": "Colucci F et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469, NCT05287503. Published protocol. PubMed abstract only for methods and trial registration, plus competing interest statement.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Silveira CRA et al., JAMA Neurology 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687. Same trial as source 1. Indexed JAMA Network article excerpts only, Table 2 CGIC, Conflict of Interest Disclosures and Funding/Support. No direct full-page access.",
+      "access": "full text"
+    }
+  ],
+  "population": "Canadian Parkinson’s disease dementia trial NCT02914366. Efficacy groups of 22 high-dose and 24 placebo participants after one diagnostic exclusion and omission of the low-dose group. Week-52 CGIC available for 16 and 21.",
+  "comparison": "High-dose ambroxol versus placebo. Exploratory ordinal comparison of clinician global change scores.",
+  "endpoint": "Observed fractions at or below each CGIC cut point, with no assumed clinical direction for the numerical coding. ADAS-Cog-13 and blood GCase provide context.",
+  "time_point": "CGIC and cognition at week 52. Lymphocyte GCase activity at week 26.",
+  "method": "[Analysis](2026-12-16-OPR-002-ambroxol-global-ratings.md) · main ea465c702a4a6ec2fd6b92b0a4c26c7e16f3f874. Enumerated integer category counts matching Table 2 sample sizes, ranges and rounded means and sample SDs. Tested crossing of cumulative proportions, then stress-tested the missing ratings. PubMed, journal and registry searches for NCT02914366, ambroxol, PDD, CGIC, AMBITIOUS and rivastigmine with 9–16 December 2026 overlap and unrestricted dates.",
+  "finding": "Derived. At or below −2, 3/16 high dose versus 4–10/21 placebo. At or below −1, 13/16 versus 13–16/21. Every compatible observed distribution crosses. Reported week-52 group-by-time P values were .76 for CGIC and .73 for ADAS-Cog-13.",
+  "uncertainty": "One compatible high-dose histogram and four placebo histograms under the stated assumptions. Bounds describe aggregate compatibility, not sampling precision. With six and three missing ratings, either ordering is possible in the efficacy groups.",
+  "harms": "Reported gastrointestinal disorders affected 10/22 high-dose participants. Six high-dose and three placebo participants withdrew due to adverse events. The link to particular missing ratings is unknown.",
+  "interpretation": "The observed mean difference cannot imply a uniformly shifted global rating distribution. Higher blood enzyme activity does not establish clinical benefit, symptom relief or disease modification.",
+  "challenge": "Check the category labels, aggregate counts per arm, reasons for missing scores and prespecified ordinal sensitivity analysis. Noninteger or model-adjusted summaries could invalidate the reconstruction.",
+  "limitations": "Small, single-centre study. Clinical direction of signed scores unverified. No score linkage to enzyme measurements. Supplements and historical registry versions not verified. Primary report discloses outside grants, equity and a pending patent.",
+  "notices": "16 December 2026. Targeted searches by DOI, title and grouped PMIDs for corrections, errata and retractions found no verified material amendment in accessible results. Incomplete coverage.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. No clinical advice."
+}
