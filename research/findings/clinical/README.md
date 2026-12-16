@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-002 | [Ambroxol · Could repeat reports explain the gastrointestinal difference?](2026-12-16-OPR-002-ambroxol-gi-reports.md) | [JSON](2026-12-16-OPR-002-ambroxol-gi-reports.json) | Draft |
 | 2026-12-16 | OPR-004 | [PD COMM · How much does the apparent benefit in severe voice handicap depend on the comparison group?](2026-12-16-OPR-004-voice-severity.md) | [JSON](2026-12-16-OPR-004-voice-severity.json) | Draft |
 | 2026-12-16 | OPR-001 | [Deferiprone · Does counting weakness change the fatigue comparison?](2026-12-16-OPR-001-fatigue-and-weakness.md) | [JSON](2026-12-16-OPR-001-fatigue-and-weakness.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · How many paired samples support the plasma GFAP signal?](2026-12-16-OPR-002-ambroxol-gfap-pairs.md) | [JSON](2026-12-16-OPR-002-ambroxol-gfap-pairs.json) | Draft |

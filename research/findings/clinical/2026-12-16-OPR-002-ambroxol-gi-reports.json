@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "access": "full text",
+      "locator": "Silveira et al. · Canadian randomised trial. NCT02914366, PMID 40587145, DOI 10.1001/jamaneurol.2025.1687. Indexed PMC full text, Procedures, Statistical Analysis, Table 1 footnote a, Safety and Tolerability, Table 2, Figure 3B and associated text, Discussion opening and supplement list. Indexed conflict and funding statements."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "JAMA Neurology · same trial. Publisher full text via indexed copy, Participants, Participant Characteristics, Safety and Tolerability (event totals and paragraph on 18 organ classes), Primary and Secondary Outcomes and opening Discussion."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12883-019-1252-3",
+      "access": "protocol",
+      "locator": "Canadian protocol. PMID 30738426, DOI 10.1186/s12883-019-1252-3. Published protocol text, trial design, safety monitoring paragraph on questions at each visit and competing interests."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02914366",
+      "access": "registry",
+      "locator": "Canadian registration. NCT02914366. Official page shell only. History and API unavailable. No results table verified."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "access": "registry",
+      "locator": "Registry mirror. ICH GCP copy dated 24 February 2024, study aims, arms and Primary Outcome Measures. Used for design only."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2758317",
+      "access": "full text",
+      "locator": "Mullin et al. · uncontrolled study. NCT02941822, PMID 31930374, DOI 10.1001/jamaneurol.2019.4611. Indexed JAMA Neurology full text, Methods and safety results referencing eTable 5, indexed disclosures."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10679992/pdf/#page=1",
+      "access": "protocol",
+      "locator": "Colucci et al. · AMBITIOUS protocol. PMID 38027469, DOI 10.1136/bmjno-2023-000535. Protocol PDF, Methods and analysis and Trial registration numbers."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "access": "registry",
+      "locator": "AMBITIOUS registration. NCT05287503. Indexed ClinicalTrials.gov study overview, population and planned comparison only."
+    }
+  ],
+  "population": "Canadian Parkinson’s disease dementia trial, 55 randomised. Of 23 assigned high dose, one was excluded after a diagnostic change. The gastrointestinal paragraph uses 22 high dose, 8 low dose and the trial reports 24 placebo.",
+  "comparison": "High-dose ambroxol versus placebo. Low dose kept separate from the participant comparison. Published adverse event totals pool the two doses for gastrointestinal events.",
+  "endpoint": "At least one recorded gastrointestinal disorder per participant. Exploratory bounds on overlap with availability of the primary ADAS-Cog-13 cognitive score.",
+  "time_point": "Safety reports during the 52-week study, with individual observation times unverified. Week 52 cognition and global assessment. Week 26 lymphocyte glucocerebrosidase for context.",
+  "method": "Task v1.0 at 04f3c29805100a88d79a01ad8a4e0e9aba77b742. AI extraction of published aggregate counts. For k=1 through 9 unique placebo reporters calculate 100 × (10/22 − k/24), repeat using 10/23 and compare two-sided Fisher probabilities by exact enumeration and SciPy. Bound overlap using group totals. [Analysis and search log](2026-12-16-OPR-002-ambroxol-gi-reports.md).",
+  "finding": "Reported 10/22 high-dose participants and 3/8 low-dose participants with gastrointestinal disorders. Nine placebo events imply at most 9/24 affected. Derived high-dose minus placebo range +7.95 to +41.29 percentage points. At least 4 of the 10 high-dose reporters contributed a week-52 cognitive score if the same 22 formed both groups of observations.",
+  "uncertainty": "Logical bounds conditional on recording, not confidence limits. With 3 versus 4 affected placebo participants the exploratory two-sided Fisher P changes from 0.0212 to 0.0543. The actual count is unverified.",
+  "harms": "Reported gastrointestinal events comprised 23/193 events on both doses combined and 9/172 on placebo. Adverse events prompted 6 high-dose, 2 low-dose and 3 placebo withdrawals. Authors attributed no serious event to treatment.",
+  "interpretation": "Repetition alone cannot erase the recorded difference. Differential follow-up and chance could influence it. The week-26 enzyme signal did not establish cognitive benefit or disease modification.",
+  "challenge": "Check arm-specific counts of unique reporters, time to first report, observation after drug discontinuation and week-52 score availability by gastrointestinal status. Two additional unobserved placebo reporters beyond nine would reverse the crude direction if high-dose counts stayed fixed.",
+  "limitations": "The placebo numerator, person-time, completeness of follow-up and joint safety and efficacy table remain unverified. Supplement 2 could not be retrieved. No adjustment for multiplicity or unequal surveillance.",
+  "notices": "On 16 December 2026 searched PubMed-indexed records and journal results by title, DOI or PMID for errata, corrections, retractions and expressions of concern. No material notice identified in accessible records. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funded the trial. A trial investigator disclosed outside grants, Zywie Bio shareholding and a pending patent."
+}
