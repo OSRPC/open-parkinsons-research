@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "access": "abstract",
+      "locator": "FAIRPARK-II · Devos et al.. PMID 36449420, DOI 10.1056/NEJMoa2209254. Indexed abstract, Methods and Results, randomisation, clinical contrast and exploratory iron findings."
+    },
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "access": "full text",
+      "locator": "FAIRPARK-II · design and analysis. Indexed NEJM text, Trial Oversight, Outcomes, Table 2 and its model footnote, Table 4 and adverse event narrative."
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?listPDF=true#page=9",
+      "access": "full text",
+      "locator": "FAIRPARK-II · safety. Indexed PDF p. 2053, Table 4, 40-week header, participants with serious events, blood disorders and fatigue under general disorders. Checked against the HTML table."
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?listPDF=true#page=5",
+      "access": "full text",
+      "locator": "FAIRPARK-II · follow-up. Indexed PDF p. 2049, Figure 1 and adjacent Results, completion, rescue and imputation."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?a=6&tab=history",
+      "access": "registry",
+      "locator": "FAIRPARK-II · registry history. NCT02655315, indexed version 6, 8 November 2017, week 36 primary endpoint and week 40 monitoring."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?tab=results",
+      "access": "registry",
+      "locator": "FAIRPARK-II · results tab. Indexed as no study results posted. All FAIRPARK-II estimates here come from the publication."
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "access": "protocol",
+      "locator": "FAIRPARK-II · EU protocol record. EudraCT 2015-003679-31, indexed protocol fields on MRI exclusions, clinical assessments at weeks 36 and 40, and funding."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02728843?tab=results",
+      "access": "registry",
+      "locator": "SKY · trial results. NCT02728843, LA48-0215. Indexed results, Participant Flow, outcomes 1 and 8, Adverse Events time frame, arm order, serious totals and Other (Not Including Serious) Adverse Events, General disorders, Asthenia and Fatigue rows. Checked affected counts and event counts in separate indexed extracts of this record. Direct page returned a browser check."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02728843?cond=Neurodegenerative+Diseases&rank=3&term=Deferiprone&viewType=Table",
+      "access": "registry",
+      "locator": "SKY · eligibility. Indexed study details, inclusion criteria for stable background medication."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X241300295",
+      "access": "full text",
+      "locator": "SKY · Devos et al.. DOI 10.1177/1877718X241300295, PMID 39973479. Indexed article passages, Methods, SKY efficacy and safety including text around Table 3 and the distinction between events and attributed reactions. EMBARK excluded."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13347414/",
+      "access": "full text",
+      "locator": "SKY · participant disposition. Indexed text from the same publication, SKY withdrawals, medication deviations, serious events and adverse reactions."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39973479/",
+      "access": "abstract",
+      "locator": "SKY · disclosures. Indexed PubMed abstract and competing interests section, including Chiesi Canada employment."
+    }
+  ],
+  "population": "Randomised early Parkinson’s cohorts. SKY enrolled 140 with stable background dopaminergic therapy intended. FAIRPARK-II enrolled 372 who had never taken levodopa. Analysed separately.",
+  "comparison": "SKY four fixed doses of deferiprone, 28 per group, versus one shared placebo group of 28. Descriptive equal mix of the active arms versus placebo. FAIRPARK-II weight-based deferiprone versus placebo, 186 per arm.",
+  "endpoint": "Reported participants with fatigue, expanded in SKY to anyone with fatigue or asthenia. Post hoc safety comparison. Clinical and exploratory MRI results provide context.",
+  "time_point": "SKY adverse event table through 10 months, separate from the 9-month motor primary outcome and safety summary. FAIRPARK-II adverse events over 40 weeks and primary clinical change at 36 weeks.",
+  "method": "[Report](2026-12-16-OPR-001-fatigue-and-weakness.md). Task v1.0 at ae8c829f6b7b00b158318c5426dbee33ec1f815b. Searched PubMed, journal and registry records for Parkinson, deferiprone, fatigue, asthenia, SKY and FAIRPARK-II on 16 December 2026, including 9–16 December and unrestricted searches. From public group counts, enumerate overlap within each arm from zero to the smaller count, subtract overlap from the sum and pool active arms once. Subtract placebo proportions. Two-sided Newcombe 95% intervals with Wilson limits, no continuity correction.",
+  "finding": "SKY fatigue alone, (0+1+1+4)/112 minus 2/28 = −1.79 percentage points. Adding asthenia gives (3 + [2 to 3] + [2 to 3] + 4)/112 minus 2/28 = +2.68 to +4.46 points. FAIRPARK-II fatigue alone, (46−21)/186 = +13.44 points.",
+  "uncertainty": "SKY fatigue 95% interval −17.55 to +6.01 points. Both endpoints of the overlap range have intervals spanning zero, as does the intermediate count. One additional affected placebo participant would move the combined range to −0.89 to +0.89 points. FAIRPARK-II fatigue interval +5.66 to +21.11 points.",
+  "harms": "FAIRPARK-II serious events affected 18 versus 9 participants, including serious agranulocytosis 2 versus 0 and neutropenia 3 versus 1. SKY serious events affected 9 across active arms versus 2 on placebo. No causal attribution assumed.",
+  "interpretation": "The direction in SKY depends on which symptom terms count. Neither the symptom comparison nor the exploratory iron reduction establishes disease modification or a protective effect of background medication.",
+  "challenge": "A real dose effect, symptom coding, reporting time and chance could explain different patterns. Predefine both symptoms and report overlap, time observed, rescue timing and interference with daily activities.",
+  "limitations": "Terms can represent different experiences. Small shared control, heterogeneous fixed doses, incomplete follow-up and unadjusted post hoc comparisons. The combined endpoint cannot be matched in FAIRPARK-II from the reviewed table. No participant-level linkage.",
+  "notices": "16 December 2026. PubMed and journal searches by PMID, DOI or trial name for corrections, errata, expressions of concern and retractions, including earlier clinical sources. No material notice identified in accessible results. Full histories and supplements unverified.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Horizon 2020 supported FAIRPARK-II. ApoPharma and Chiesi supplied trial products. ApoPharma sponsored SKY and authors disclosed Chiesi Canada employment."
+}

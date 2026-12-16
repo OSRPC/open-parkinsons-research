@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-001 | [Deferiprone · Does counting weakness change the fatigue comparison?](2026-12-16-OPR-001-fatigue-and-weakness.md) | [JSON](2026-12-16-OPR-001-fatigue-and-weakness.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · How many paired samples support the plasma GFAP signal?](2026-12-16-OPR-002-ambroxol-gfap-pairs.md) | [JSON](2026-12-16-OPR-002-ambroxol-gfap-pairs.json) | Draft |
 | 2026-12-16 | OPR-004 | [Speech therapy · What does a 4.2-point difference mean for communication?](2026-12-16-OPR-004-communication-benchmark.md) | [JSON](2026-12-16-OPR-004-communication-benchmark.json) | Draft |
 | 2026-12-16 | OPR-001 | [FAIRPARK-II · Does the MRI finding depend on how the two sides are combined?](2026-12-16-OPR-001-bilateral-iron.md) | [JSON](2026-12-16-OPR-001-bilateral-iron.json) | Draft |
