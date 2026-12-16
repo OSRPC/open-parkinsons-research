@@ -13,6 +13,12 @@ We check for research news daily. We publish when there is a substantive update,
 ## Editions
 
 <!-- editions-start -->
+### 16 December 2026
+
+[English](2026-12-16.md#english) · [Italiano](2026-12-16.md#italiano) · [Español](2026-12-16.md#español) · [Sources](2026-12-16.md#sources)
+
+- **Early trial biomarker** · Sponsor-reported Phase 1b data showed lower CSF GluSph in nine paired samples; clinical benefit and disease modification remain unproven.
+
 ### 15 December 2026
 
 [English](2026-12-15.md#english) · [Italiano](2026-12-15.md#italiano) · [Español](2026-12-15.md#español) · [Sources](2026-12-15.md#sources)
