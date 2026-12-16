@@ -18,6 +18,15 @@
       "answer": null,
       "question": "Among people with sporadic Parkinson’s and a positive CSF seed assay, does baseline smell performance predict subsequent cognitive decline after accounting for age, sex, baseline cognition and incomplete follow-up?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-16-OPR-003-biofind-assay-agreement",
+      "to": "clinical",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Among initially healthy controls unselected for prodromal symptoms, does baseline CSF α-synuclein seed positivity predict clinically diagnosed Parkinson’s during follow-up compared with a negative test, accounting for losses and time at risk?",
+      "status": "draft"
     }
   ]
 }

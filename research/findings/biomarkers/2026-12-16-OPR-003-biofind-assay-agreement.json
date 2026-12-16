@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6519150/pdf/#page=5",
+      "locator": "Kang UJ et al. Comparative study of cerebrospinal fluid α-synuclein seeding aggregation assays for diagnosis of Parkinson’s disease. Movement Disorders 2019, 34(4), 536–544. DOI 10.1002/mds.27646, PMID 30840785. Peer-reviewed primary study. Indexed PMC PDF pp. 536–538 disclosures, BioFIND study and design, Evaluations and assay classifications, p. 539 Results opening and Figure 1A reference, p. 540 genetic results and Table 2 with note, p. 542 Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7886040/pdf/#page=5",
+      "locator": "Orrù CD et al. A rapid α-synuclein seed assay of Parkinson’s disease CSF panel shows high diagnostic accuracy. Annals of Clinical and Translational Neurology 2021, 8(2), 374–384. DOI 10.1002/acn3.51280, PMID 33373501. Primary study in a peer-reviewed journal. Indexed PMC PDF p. 375 Participants, pp. 378–379 Results and Table 1 with notes 1–2, p. 381 Discussion, p. 383 Conflict of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf#page=3",
+      "locator": "Garrido A et al. α-Synuclein RT-QuIC in cerebrospinal fluid of LRRK2-linked Parkinson’s disease. Annals of Clinical and Translational Neurology 2019, 6(6), 1024–1032. DOI 10.1002/acn3.772, PMID 31211166. Peer-reviewed primary study. Edinburgh PDF’s own p. 2 Patient groups and clinical assessment, p. 4 Table 1 and Results paragraph on UPSIT referring to Table 2, p. 7 Conflicts of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37059509/",
+      "locator": "Siderowf A et al. Assessment of heterogeneity among participants in the Parkinson’s Progression Markers Initiative cohort using α-synuclein seed amplification: a cross-sectional study. The Lancet Neurology 2023, 22(5), 407–417. DOI 10.1016/S1474-4422(23)00109-6, PMID 37059509. Primary cross-sectional study. PubMed abstract only, Methods, Findings (LRRK2 and normal olfaction sentence) and Funding. No page-specific claim.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://movementdisorders.onlinelibrary.wiley.com/doi/10.1002/mds.27646",
+      "locator": "Kang et al. [1], same paper. Wiley full-text HTML, Results, Table 2 including footnote and Discussion paragraph on concordant samples.",
+      "access": "full text"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/acn3.51280",
+      "locator": "Orrù et al. [2], same paper. Wiley full-text HTML, Results, Table 1 including notes 1 and 2, Discussion paragraph on apparent false positives.",
+      "access": "full text"
+    }
+  ],
+  "population": "BioFIND. 105 clinically diagnosed Parkinson’s cases and 79 healthy controls with paired CSF assays. Later rapid assay panel includes 108 and 85 respectively. Barcelona and PPMI provide context only.",
+  "comparison": "Hypothetical screening with PMCA, first-generation RT-QuIC, either positive, both positive or both plus rapid RT-QuIC positive. Same specimens in the common panel.",
+  "endpoint": "Fraction meeting the biomarker criterion among all tested within each clinical group. Distinct from sensitivity restricted to concordant calls.",
+  "time_point": "Cross-sectional BioFIND CSF collection at visit 2 about two weeks after baseline. Reanalysis of the same panel.",
+  "method": "[Analysis](2026-12-16-OPR-003-biofind-assay-agreement.md) · main ed01d2176379a791a9b5f9d8d550bbd71d5e44a7. Invert percentages to nearest tenth. Joint positives equal half the sum of positive totals minus half the discordant count. Enumerate rapid positives within each paired cell and added group consistent with rapid totals. Marginal Wilson 95% intervals. Check binary ROC area against Table 1. Searched PubMed, journal sites and ClinicalTrials.gov for BioFIND, LRRK2, olfaction, assay concordance and eligibility, 9–16 December 2026 plus unrestricted dates.",
+  "finding": "Derived from Kang Table 2. Both assays positive in 99/105 cases and 5/79 controls compared with either positive in 102/105 and 17/79. Orrù Table 1 implies 100/102 concordant cases positive, exceeding the earlier joint count by one if the panel and calls were unchanged.",
+  "uncertainty": "Both-positive Wilson 95% intervals 88.1–97.4% in cases and 2.7–14.0% in controls. Rapid totals alone with unchanged paired classifications allow 96–99 triple positives among 105 cases. Requiring two triple negatives from the Discussion narrows that to 98–99. Logical bounds. No exact yield verified.",
+  "harms": "A stricter rule could exclude otherwise eligible participants. These studies do not measure clinical harms from exclusion.",
+  "interpretation": "Agreement among tests cannot by itself establish accuracy against pathology, prognosis or treatment benefit. These proportions cannot be assigned to LRRK2 or smell strata.",
+  "challenge": "A published common-panel cross-tabulation of all three binary results, with call versions and uncertain classifications, could distinguish a denominator difference from changed calls. Clinical follow-up question in the linked draft.",
+  "limitations": "Selected volunteers, sparse LRRK2 representation, no matched genotype by smell cross-tabulation, limited follow-up, possible differences in sample matching or classification. Assay patent interests and commercial ties disclosed in the primary reports.",
+  "notices": "16 December 2026. Targeted DOI, PMID and title searches for corrections, errata and retractions found no verified resolution. Coverage incomplete. This audit does not establish a journal error.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. No clinical advice."
+}
