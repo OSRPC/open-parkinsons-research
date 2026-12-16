@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32639484/",
+      "locator": "NCT00123084, PMID 32639484, DOI 10.1016/j.eclinm.2020.100429. Indexed PubMed abstract, Method, Findings, registration and interests.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327886/pdf/#page=5",
+      "locator": "Same study. Indexed PDF p. 5, Figure 1, randomisation and excluded speech samples by arm.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327886/pdf/#page=7",
+      "locator": "Same study. Indexed PDF p. 7, replay permission, repeated stimuli, scoring, §§2.6–2.7 and Results including exclusions and safety.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327886/pdf/#page=8",
+      "locator": "Same study. Indexed PDF p. 8, Table 3 and adjacent between-group comparisons.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.mdpi.com/2076-3425/11/7/857",
+      "locator": "PMID 34199093, DOI 10.3390/brainsci11070857. Indexed full text, §§2.1–2.2 identifying the shared trial and analysis sets, Table 4 and Conflicts of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301858/pdf/#page=7",
+      "locator": "Same study. Indexed PDF p. 7, Figure 1, exclusions by arm. Healthy controls excluded from this calculation.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301858/",
+      "locator": "Same study. Indexed full text, mixed-effects results for mall noise and babble, discussion of hypothesis 3b.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30264896/",
+      "locator": "PMID 30264896, DOI 10.1002/mds.27460. Indexed abstract, Methods and Results on primary sound pressure and secondary communication.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261685/",
+      "locator": "Same study. Indexed full text, CETI-M scoring and Hypothesis 3, Table 4, arm order and numbers contributing changes.",
+      "access": "full text"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT00123084",
+      "locator": "NCT00123084. ICH GCP registry mirror, July 2018 update, treatment arms and Primary Outcome Measures. ClinicalTrials.gov presented a browser challenge. Original protocol and amendment history unverified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.birmingham.ac.uk/Documents/college-mds/trials/bctu/A-Neuroscience/PDCOMM/investigators/PD-COMM-Protocol-V4.0-14-Nov-2018.pdf#page=42",
+      "locator": "ISRCTN12421382, protocol v4.0. Indexed PDF p. 42, primary outcome.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382#page=5",
+      "locator": "ISRCTN12421382. Indexed PDF p. 5, primary outcome entry updated 1 November 2019.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=7",
+      "locator": "PMID 38986549, DOI 10.1136/bmj-2023-078341. Indexed PDF Table 2, three-month VHI and adjusted differences.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.bmj.com/content/386/bmj-2023-078341",
+      "locator": "Same UK study. Indexed article excerpts, results, funding and competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38986549/",
+      "locator": "Same UK study. Indexed PubMed Results, confidence level and adverse events.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://libres.uncg.edu/ir/uncg/f/umi-uncg-1040.pdf#page=93",
+      "locator": "Indexed PDF Appendix C reproducing the Jacobson et al. instrument, items 4 and 7. Instrument content only. Exact trial form unverified.",
+      "access": "full text"
+    }
+  ],
+  "population": "US speech trial NCT00123084, 64 people with Parkinson’s randomised (22 voice, 20 articulation, 22 untreated). UK PD COMM ISRCTN12421382 is a separate trial.",
+  "comparison": "LSVT LOUD versus LSVT ARTIC and no treatment in the US. UK comparators were NHS speech therapy and no speech therapy.",
+  "endpoint": "Overlap of speakers contributing sentence transcription, single-word recognition and self-reported communication. No verified denominator for phone calls completed without a repetition request.",
+  "time_point": "US baseline to post-treatment after one month, communication change to seven months. UK voice handicap at three months.",
+  "method": "[Report and arithmetic](2026-12-16-OPR-004-listener-overlap.md). Task list v1.0 at f53aee35b85dde444124445ac9f44c69235a8447. Public counts from Levy and Schulz flow diagrams and Ramig Table 4. For S and W observations within N randomised speakers, sum max(0,S+W−N) and min(S,W) across arms. Enumerate feasible counts to check bounds, adding seven-month respondents as a third set. PubMed, journal, protocol and registry searches for PD COMM, LSVT, transcription, repeat and NCT00123084, including 9–16 December and unrestricted dates.",
+  "finding": "Derived from arm totals, 51–56 of 57 sentence speakers also contributed to the 58-person word study. At least 47 contributed to both and seven-month communication scores. The sentence task allowed one replay. Voice treatment improved transcription accuracy more than no treatment by a reported 42.8 percentage points (95% CI 22.4–63.2).",
+  "uncertainty": "Overlap limits are arithmetic bounds, not confidence intervals. Exact linkage, replay frequency and first-hearing scores were unverified. Seven-month self-reported between-group comparison P=0.08.",
+  "harms": "Levy reported no adverse events. PD COMM reported 93 events with LSVT LOUD and 46 with NHS therapy, mostly vocal strain, none with no therapy and no serious events. Different surveillance limits comparisons.",
+  "interpretation": "The listener studies address complementary tasks in one randomised cohort. Better intelligibility under test conditions cannot establish call success, benefit on first hearing or disease modification.",
+  "challenge": "Voice training may improve communication in noise. Test sustained benefit using a prespecified call-level outcome, reporting attempted and avoided calls and missing follow-up by arm.",
+  "limitations": "Secondary publications share speakers. One sentence per time point, optional replay, young normal-hearing listeners and a separate UK questionnaire limit generalisation. Registry history and exact analysis prespecification unverified.",
+  "notices": "16 December 2026. Checked PubMed and journals by trial, title, PMID or DOI for corrections, errata and retractions, including earlier clinical topics. No material notice identified in accessible results. Incomplete publisher and supplement access.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. US reports include LSVT Global funding and author employment, consulting and ownership. LSVT Global supplied UK training."
+}

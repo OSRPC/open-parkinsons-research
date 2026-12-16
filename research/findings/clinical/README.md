@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-004 | [Speech in noise · How many speakers contributed to both listener studies?](2026-12-16-OPR-004-listener-overlap.md) | [JSON](2026-12-16-OPR-004-listener-overlap.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · Does the three-point threshold fit the symptom scale used?](2026-12-16-OPR-002-ambroxol-npi-threshold.md) | [JSON](2026-12-16-OPR-002-ambroxol-npi-threshold.json) | Draft |
 | 2026-12-15 | OPR-001 | [FAIRPARK-II and SKY · Does the motor difference hold across all four comparisons?](2026-12-15-OPR-001-sky-motor-comparison.md) | [JSON](2026-12-15-OPR-001-sky-motor-comparison.json) | Draft |
 | 2026-12-15 | OPR-004 | [PD COMM · Could repeated episodes explain the difference in vocal strain?](2026-12-15-OPR-004-vocal-strain.md) | [JSON](2026-12-15-OPR-004-vocal-strain.json) | Draft |
