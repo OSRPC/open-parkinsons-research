@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "access": "full text",
+      "locator": "Silveira et al. · JAMA Neurology, DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Indexed PMC full text, Procedures, Primary Efficacy Outcomes, Statistical Analysis, Participant Characteristics, adverse events, Table 2 ADAS-Cog-13 and CGIC, GCase Activity Levels and Discussion."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "Silveira et al. · Same trial. Indexed JAMA passages for design, Conflict of Interest Disclosures and Funding/Support."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/",
+      "access": "protocol",
+      "locator": "Canadian protocol · PMID 30738426, PMC6368728. Indexed Primary outcome measures, scale specification."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "access": "registry",
+      "locator": "Canadian registry · NCT02914366. ICH GCP mirror, eligibility and Primary Outcome Measures rows for ADAS-Cog and CGIC. Official record and full change history inaccessible directly."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959988/",
+      "access": "full text",
+      "locator": "Scale reference · PMC4959988. Indexed description of standard and expanded ADAS-Cog ranges and direction. Used only for scoring."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15590953/",
+      "access": "abstract",
+      "locator": "Emre et al. · PMID 15590953, DOI 10.1056/NEJMoa041470. Indexed PubMed Methods and Results, ADAS-cog comparison, enrolment and completion."
+    },
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa041470",
+      "access": "full text",
+      "locator": "Emre et al. · Same trial. Indexed NEJM affiliation section only, Novartis affiliations."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "access": "protocol",
+      "locator": "AMBITIOUS · PMID 38027469, NCT05287503. Indexed protocol abstract, primary cognitive outcomes."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "access": "registry",
+      "locator": "AMBITIOUS registry · NCT05287503. Indexed ClinicalTrials.gov conversion endpoint and time frame. Direct access check prevented history and results verification."
+    }
+  ],
+  "population": "Canadian randomised trial of Parkinson’s disease dementia. 24 placebo participants, 23 baseline and 20 week-52 cognitive observations. High-dose efficacy cohort 22 after exclusion.",
+  "comparison": "Bound change among placebo participants observed twice and calculate a separate threshold for all 24. Context from the high-dose versus placebo comparison.",
+  "endpoint": "ADAS-Cog-13, higher scores worse. The design assumed +7 points on placebo and zero on high dose. Lymphocyte GCase and clinician global assessment considered separately.",
+  "time_point": "Baseline through week 52, with peripheral enzyme activity at week 26.",
+  "method": "Task v1.0 at c45e06dea44e6a08b857c228acc34c2d2a311c3b. AI extraction of public aggregate data. Enumerate both possible pair counts. Bound paired mean change by observed extrema and then by baseline variance. Calculate the missing-score mean needed to reach the design assumption. [Analysis and search log](2026-12-16-OPR-002-placebo-decline-bounds.md).",
+  "finding": "Only 19 or 20 placebo participants could have both scores. Range-based upper bounds on mean worsening are 6.48 and 4.006 points respectively. With the reported sample SD these tighten to about 5.50 and 3.86. For all 24 to average +7, the four missing final scores would have to average at least 55.72 using printed means. No cognitive benefit was demonstrated.",
+  "uncertainty": "Deterministic constraints on observed scores, without sampling confidence levels. With ±0.01 display error, the variance-based upper bound stays below 5.53. The population change and adjusted treatment effect remain uncertain.",
+  "harms": "Reported withdrawals for adverse events in six high-dose, two low-dose and three placebo participants. Gastrointestinal disorders reported by 10/22 high-dose participants. Missing cognition cannot be assigned to these events.",
+  "interpretation": "The paired placebo data cannot support the assumed seven-point mean worsening. Peripheral enzyme activity does not establish a cognitive benefit or disease modification.",
+  "challenge": "Publish aggregate paired means and change variances by arm and assess informative missingness against reasons for withdrawal. Test whether early enzyme change predicts later cognition.",
+  "limitations": "Assumes a single observation per participant per visit within the same placebo population. Missing outcomes, different score versions, selective follow-up and unverified amendment timing limit inference.",
+  "notices": "16 December 2026. Targeted searches for corrections, retractions, errata and expressions of concern found no material notice in accessible records. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funding. A trial investigator disclosed outside grants, Zywie Bio shareholding and a pending patent."
+}
