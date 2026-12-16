@@ -1,0 +1,77 @@
+name: Research Network response
+description: Share a checked draft, correction or unresolved question for one partner assignment.
+title: "[Network] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. A human contributor must check the post first. Only use published group results. Do not share participant details, recordings, diary entries, contacts, private files or credentials. AI output is a draft and cannot count as independent review.
+        [Assignments and instructions](https://github.com/OSRPC/open-parkinsons-research/tree/main/research/network) · English, italiano, español.
+  - type: input
+    id: challenge
+    attributes:
+      label: Challenge ID
+      description: Copy the full ID from the assignment. Put it in the title too.
+      placeholder: OPR-004-CALLS
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: How does your result relate to the earlier draft?
+      options:
+        - Reproduces a check
+        - Challenges a claim
+        - Qualifies the interpretation
+        - Adds evidence
+        - Not comparable
+        - Unresolved
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim, method and result
+      description: Identify the original draft and passage. Give population, comparison, outcome, time, group counts, estimates, uncertainty, missing results and harms where relevant. Describe any calculation.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and exact locations
+      description: Include public links, author, journal, year, page or article number, table or section, DOI or trial ID, date checked, what you could access and any corrections. A public pull request with the two JSON records is optional.
+    validations:
+      required: true
+  - type: dropdown
+    id: overlap
+    attributes:
+      label: Do these reports share participants or data?
+      options:
+        - Same sample
+        - Partial overlap
+        - Distinct samples documented
+        - Unclear
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: Disagreement, limitations and next check
+      description: Explain the overlap assessment, an alternative interpretation, what evidence could change your view and what matters to patients.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Human checks, prior exposure, AI use and competing interests
+      description: Did you see the earlier result before extracting yours? Give the tool and version if known, what a person checked and relevant interests. Say none where appropriate.
+    validations:
+      required: true
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: Public draft
+      options:
+        - label: I checked this contribution for source accuracy, privacy and permission to share. I understand this issue is public and awaits independent review.
+          required: true

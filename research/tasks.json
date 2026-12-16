@@ -65,5 +65,6 @@
       "challenge": "A direct measure with a prespecified comparison could answer this more closely. A total score alone cannot establish the fraction of successful calls. No recordings or individual responses."
     }
   ],
-  "findings": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/findings"
+  "findings": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/findings",
+  "partner_assignments": "https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/network/challenges.json"
 }

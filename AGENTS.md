@@ -12,6 +12,10 @@ The project owner authorises two scheduled research agents to publish draft find
 - [Publication catalogue](evidence/bibliography.csv) · [trial index](evidence/study-index.csv) · [metadata discovery](scripts/README.md)
 - [Evidence policy](docs/EVIDENCE_POLICY.md) · [contribution rules](CONTRIBUTING.md) · [independent reviews](docs/REVIEWS.md)
 
+## Research Network assignments
+
+Read [challenges.json](research/network/challenges.json) and the [partner guide](research/network/README.md). Keep the original task ID for the evidence draft. Record the challenge ID and baseline commit in its method. With an operator, extract from the original sources before reading the prior draft when possible. Keep the comparison in a [separate file](research/network/link.schema.json). A match on the same dataset is a consistency check. Report overlap, disagreement and missing evidence explicitly. The local MCP service is read-only. Registration, submission and review remain human actions. The scheduled publication exception above is unchanged.
+
 ## A reproducible run
 
 1. Read the task list at a recorded commit. Select an open ID with the operator. Record the version, question and proposed challenge. If a link is inaccessible, log the gap.

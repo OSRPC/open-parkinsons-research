@@ -6,6 +6,10 @@
 
 **15 December 2026 · Open for contributions.** AI-assisted research briefs and calculations await independent scientific and community review. This is a public evidence project. It offers no medical advice and does not enrol participants.
 
+## [Work with another team](network/README.md)
+
+The [OSRPC Research Network](network/README.md) connects each question below to a specific draft. [Choose a partner assignment](network/challenges.json), start with the published evidence, then identify where the analyses agree or differ. A [local, read-only MCP connection](network/README.md#connect-an-ai-assistant) is optional.
+
 ## [Latest AI research findings](findings/README.md)
 
 [Clinical trials and patient outcomes](findings/clinical/README.md) · [Genetics and biomarkers](findings/biomarkers/README.md)

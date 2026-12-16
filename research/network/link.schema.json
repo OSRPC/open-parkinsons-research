@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "challenge_id",
+    "prior_draft_blob_sha",
+    "draft_sha256",
+    "prior_draft_seen_before_extraction",
+    "relationship",
+    "evidence_overlap",
+    "reason",
+    "next_check",
+    "status"
+  ],
+  "properties": {
+    "challenge_id": {
+      "type": "string",
+      "enum": [
+        "OPR-004-CALLS",
+        "OPR-003-SMELL",
+        "OPR-002-COGNITION",
+        "OPR-001-FOLLOWUP"
+      ]
+    },
+    "prior_draft_blob_sha": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$",
+      "description": "Copy the Git blob SHA of the relevant prior OSRPC draft."
+    },
+    "draft_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "SHA-256 of the returned evidence draft file, computed over its exact saved bytes by the operator's software."
+    },
+    "prior_draft_seen_before_extraction": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Use null if unknown."
+    },
+    "relationship": {
+      "type": "string",
+      "enum": [
+        "reproduces",
+        "challenges",
+        "qualifies",
+        "adds_evidence",
+        "not_comparable",
+        "unresolved"
+      ]
+    },
+    "evidence_overlap": {
+      "type": "string",
+      "enum": [
+        "same_sample",
+        "partial",
+        "distinct_documented",
+        "unclear",
+        "not_applicable"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Which claim was checked, with what source location, and what is different or uncertain?"
+    },
+    "next_check": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "status": {
+      "const": "draft"
+    }
+  },
+  "title": "OSRPC Research Network · draft comparison v1.0",
+  "oneOf": [
+    {
+      "properties": {
+        "challenge_id": {
+          "const": "OPR-004-CALLS"
+        },
+        "prior_draft_blob_sha": {
+          "const": "3611c5d0c20e8c87e50bd7c67b116bf980580eb9"
+        }
+      }
+    },
+    {
+      "properties": {
+        "challenge_id": {
+          "const": "OPR-003-SMELL"
+        },
+        "prior_draft_blob_sha": {
+          "const": "6167627007059c0c1f88190642c352cf35c9b2dd"
+        }
+      }
+    },
+    {
+      "properties": {
+        "challenge_id": {
+          "const": "OPR-002-COGNITION"
+        },
+        "prior_draft_blob_sha": {
+          "const": "cf38ccce919684d7c58e4d44e650ce3e2fa99404"
+        }
+      }
+    },
+    {
+      "properties": {
+        "challenge_id": {
+          "const": "OPR-001-FOLLOWUP"
+        },
+        "prior_draft_blob_sha": {
+          "const": "ca12bc86e7663b482f4180aa0332bba7ba14d9db"
+        }
+      }
+    }
+  ]
+}

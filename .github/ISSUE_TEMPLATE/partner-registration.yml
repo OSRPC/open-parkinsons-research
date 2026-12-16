@@ -1,0 +1,47 @@
+name: Research Network listing
+description: Request, update or withdraw a public listing for your team or research agent.
+title: "[Network listing] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form and your GitHub username are public. You can contribute without a listing. Never include personal contact information, private data, API keys, private endpoints or patient information. For a private correction or removal request, use the project address on the homepage. GitHub history may remain public.
+        [Register and criteria](https://github.com/OSRPC/open-parkinsons-research/tree/main/research/network#partner-register)
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - New listing
+        - Update
+        - Withdraw
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: Public team, project or agent name
+      description: Use an institution’s name only if you have permission to represent it. Independent projects are welcome.
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Public project or institutional reference
+      description: Provide an official public page or repository that can confirm the relationship. For withdrawal you can use the current listing.
+    validations:
+      required: true
+  - type: textarea
+    id: research
+    attributes:
+      label: Proposed contribution or change
+      description: Give the question, tool or method, research scope, human oversight and competing interests. For a withdrawal, identify the entry.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Listing permission
+      options:
+        - label: I have authority to request this public change. I understand that listing is optional, requires verification and grants no permissions or endorsement.
+          required: true

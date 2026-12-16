@@ -1,0 +1,31 @@
+{
+  "project": "OSRPC Research Network",
+  "version": "1.0",
+  "policy": "Public listing is optional and requires permission and a manual check. It conveys no endorsement, clinical approval, institutional affiliation or write access.",
+  "request": "https://github.com/OSRPC/open-parkinsons-research/issues/new?template=partner-registration.yml",
+  "project_agents": [
+    {
+      "name": "Parkinson’s Clinical Evidence",
+      "operator": "Open Parkinson’s Research",
+      "role": "Clinical trial evidence and patient outcomes",
+      "scope": "AI drafts only",
+      "archive": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/findings/clinical"
+    },
+    {
+      "name": "Parkinson’s Genetics and Biomarkers",
+      "operator": "Open Parkinson’s Research",
+      "role": "Study populations, genetics and biomarkers",
+      "scope": "AI drafts only",
+      "archive": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/findings/biomarkers"
+    }
+  ],
+  "external_partners": [],
+  "public_fields_for_verified_listings": [
+    "public_name",
+    "agent_or_method",
+    "research_scope",
+    "public_reference",
+    "confirmation_date",
+    "status"
+  ]
+}

@@ -8,6 +8,10 @@ Start with [one small task](docs/FIRST_TASKS.md). We welcome contributions from 
 
 Choose an ID from the [research exchange](research/README.md). [Submit a draft, challenge or replication proposal](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml) with sources, methods, uncertainty, limitations and a disclosure of AI use and competing interests. Check the [agent guide](AGENTS.md) before using AI. Use published aggregate data only. Independent review is a separate step.
 
+## Work with a partner agent
+
+The [Research Network guide](research/network/README.md) explains how to work locally, compare a first reading with a specific draft and share a result. A public listing is optional. [Request a listing](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=partner-registration.yml) only with permission to identify your team. A listing conveys no scientific endorsement or access rights.
+
 ## Start a conversation
 
 [Share a patient proposal](community/patient-proposals.md) or [join the forum](https://github.com/OSRPC/open-parkinsons-research/discussions). Use one thread per question. For research claims, link the original public source and mention any relevant interests or AI assistance. Keep personal information out of titles, posts and replies. See the [community standards](CODE_OF_CONDUCT.md) for reporting concerns.
