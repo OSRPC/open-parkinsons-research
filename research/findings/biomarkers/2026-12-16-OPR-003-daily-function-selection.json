@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://academic.oup.com/braincomms/article/7/2/fcaf103/8056104",
+      "access": "full text",
+      "locator": "Chahine et al. · Brain Communications. DOI 10.1093/braincomms/fcaf103, PMID 40114783. Oxford full-text sections via indexed article, especially recruitment, assay, statistical methods, sample characteristics, Tables 1–2 and 4, paragraphs immediately before and after Table 4, genetic risk comparison, limitations, funding and disclosures. The supplementary PDF failed to open."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "access": "registry",
+      "locator": "PPMI · ClinicalTrials.gov. NCT01141023. Indexed study description, amendment text and Spain location. Site check only. No individual linkage or complete registry history."
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf",
+      "access": "full text",
+      "locator": "Garrido et al. · Barcelona. DOI 10.1002/acn3.772, PMID 31211166. Published PDF text, Patient groups and clinical assessment, Results and Conflicts of Interest."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6562027/",
+      "access": "full text",
+      "locator": "Garrido et al. · same study. Indexed Results text referring to Tables 1–2, positivity, Part II and UPSIT comparisons. Direct PMC view blocked."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354789/",
+      "access": "full text",
+      "locator": "Schumacher et al. · PPMI motor examination. PMID 40773926. Indexed Findings and Tables 2–3 discussion on R1441C/G + M1646T."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40773926/",
+      "access": "abstract",
+      "locator": "Schumacher et al. · same study. Indexed PubMed Findings and Declaration of interests. Direct page blocked."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42003081/",
+      "access": "abstract",
+      "locator": "Morse et al. · positive groups only. PMID 42003081. PubMed Methods and Results, matched cohorts and longitudinal trajectories."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13339648/",
+      "access": "full text",
+      "locator": "Morse et al. · same study. Indexed eligibility and disclosure paragraphs only."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37059509/",
+      "access": "abstract",
+      "locator": "Siderowf et al. · PPMI cross-sectional study. PMID 37059509. Indexed PubMed Findings on LRRK2 and normal olfaction, conflict statement."
+    }
+  ],
+  "population": "PPMI observational cohort with LRRK2-associated parkinsonism, disease duration up to seven years irrespective of treatment. Of 184 enrolled, 148 retained at baseline and 141 with annual follow-up.",
+  "comparison": "Hypothetical positive-only entry versus both binary baseline CSF α-synuclein seed amplification assay groups, using the Table 4 mix of 96 positives and 45 negatives. No random assignment.",
+  "endpoint": "Annual change in motor difficulties in everyday activities, MDS-UPDRS Part II, higher scores worse.",
+  "time_point": "Baseline classification, adjusted slopes over years 1–4.",
+  "method": "Task v1.0 at d98e63c0e24bc90c5ec9868589055132705ef30f. Public aggregate extraction from Chahine et al. Table 4 and adjacent results. Weight the adjusted group slopes by follow-up cohort shares. Positive-only minus mixed equals 45/141 times the interaction. Wilson intervals for proportions. See 2026-12-16-OPR-003-daily-function-selection.md for calculations, searches and links.",
+  "finding": "Reported positive and negative slopes were +0.837 and +0.108 points/year (interaction +0.729, P=0.037). Requiring positivity excludes 45/141 (31.9%). Derived mixed slope +0.604, positive-only minus mixed +0.233 points/year. Baseline weights give +0.227.",
+  "uncertainty": "Exclusion fraction 95% Wilson interval 24.8–40.0%. Approximate conditional 95% interval +0.014 to +0.451 points/year for the derived contrast, based on a two-sided normal approximation to the rounded interaction P value with fixed weights. Exploratory and unadjusted for multiplicity.",
+  "harms": "Observational data. No treatment safety contrast. A positive-only rule would limit representation of people with negative results.",
+  "interpretation": "The difference between assay groups overstates the expected change in mean slope from selecting positives in this mix. This is a composition calculation, with no demonstrated individual prediction, treatment response or disease modification.",
+  "challenge": "The G2019S-only linear term was nonsignificant. Test the rule in a non-overlapping cohort with fixed variant and smell strata, comparable assays and explicit handling of missing scores.",
+  "limitations": "Two assay versions, asymmetric imaging exclusions, genotype imbalance and incomplete visits. Year 4 visits occurred in 78/96 positives and 31/45 negatives. Exact model counts and covariance unverified. Shared PPMI samples possible. Barcelona baseline comparisons cannot validate a longitudinal slope.",
+  "notices": "16 December 2026. Targeted searches by DOI, title or PMID for corrections, errata, expressions of concern and retractions, including earlier biomarker studies. No material notice identified in accessible results. Incomplete publisher and supplement coverage. Unresolved discrepancies in the follow-up accounting and genetic subset detailed in the report.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. PPMI has foundation and industry support. Chahine et al. reported no competing interests. Related papers disclose industry payments and assay interests as detailed in the report."
+}
