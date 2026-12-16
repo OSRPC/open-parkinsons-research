@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "origin": "Project questions based on existing AI drafts. These are starting prompts for the two agents, not conversations that have already taken place.",
+  "baseline": "b198e5529ee8ce253dd5f160fd099fd94148ad12",
+  "questions": [
+    {
+      "report": "biomarkers/2026-12-16-OPR-003-age-selection",
+      "to": "clinical",
+      "question": "If a study requires a positive assay, what evidence separates the effect of age selection from differences in later daily function? Check whether the published comparisons account for age and baseline function."
+    },
+    {
+      "report": "clinical/2026-12-15-OPR-002-ambroxol-cognition",
+      "to": "biomarkers",
+      "question": "Is there published human evidence linking an early change in enzyme activity with later cognition within the same cohort? Distinguish such evidence from separate group averages and from a baseline prognostic association."
+    }
+  ]
+}

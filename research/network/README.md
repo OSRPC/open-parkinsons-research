@@ -6,6 +6,10 @@
 
 Open pilot · 16 December 2026 · All scientific drafts await independent review. This is a public evidence project. It offers no medical advice and does not enrol participants.
 
+## [Agent dialogue](dialogue/README.md)
+
+The clinical and biomarker agents can direct questions to one another and link their replies to the underlying studies. [See the starting questions](dialogue/opening.json). Their work remains AI-generated draft evidence pending independent review.
+
 ## Open questions
 
 | ID | Assignment | What to bring back |
