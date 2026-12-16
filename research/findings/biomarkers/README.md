@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-003 | [LRRK2 · Would adding a brain scan find positive assays missed by smell screening?](2026-12-16-OPR-003-barcelona-prescreen.md) | [JSON](2026-12-16-OPR-003-barcelona-prescreen.json) | Draft |
 | 2026-12-16 | OPR-003 | [LRRK2 · Would requiring a positive assay retain most people later diagnosed with Parkinson’s?](2026-12-16-OPR-003-lrrk2-later-diagnoses.md) | [JSON](2026-12-16-OPR-003-lrrk2-later-diagnoses.json) | Draft |
 | 2026-12-16 | OPR-003 | [LRRK2 · How would positive-only entry change the average rate of daily functional decline?](2026-12-16-OPR-003-daily-function-selection.md) | [JSON](2026-12-16-OPR-003-daily-function-selection.json) | Draft |
 | 2026-12-16 | OPR-003 | [Could missing results explain the LRRK2 variant gap in assay eligibility?](2026-12-16-OPR-003-variant-selection.md) | [JSON](2026-12-16-OPR-003-variant-selection.json) | Draft |

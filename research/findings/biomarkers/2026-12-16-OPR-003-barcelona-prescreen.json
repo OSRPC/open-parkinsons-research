@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf",
+      "access": "full text",
+      "locator": "Garrido et al. · Barcelona. PMID 31211166, DOI 10.1002/acn3.772. Published PDF, selected full-text passages on pp. 3–5 and 8 counting the cover. Methods on recruitment and assessment, Table 1, aggregate Results before Discussion, Discussion and conflicts."
+    },
+    {
+      "url": "https://escholarship.org/content/qt7nv0d8dw/qt7nv0d8dw_noSplash_5f78b954ecb2b3de64d4e4495ad531ec.pdf?t=s45rk0#page=10",
+      "access": "full text",
+      "locator": "Siderowf et al. · PPMI. PMID 37059509, DOI 10.1016/S1474-4422(23)00109-6. Author manuscript, Methods pp. 6–8, Results pp. 9–10, Discussion on variants, Figure 2 caption p. 19, Table 1, funding and declarations."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ana.78246",
+      "access": "full text",
+      "locator": "Brown et al. · PPMI enrolment. DOI 10.1002/ana.78246. Journal full-text sections, Table 1 eligibility row, non-manifesting carrier discussion, initial criteria under Current PPMI Enrollment, Potential Conflicts of Interest."
+    },
+    {
+      "url": "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-12.pdf",
+      "access": "protocol",
+      "locator": "PPMI study 001. Public protocol, Amendment 12, 1 June 2017, Figure 1B on assignment of unaffected participants. Selected PDF passages only."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "access": "registry",
+      "locator": "PPMI registry. ClinicalTrials.gov NCT01141023, indexed study details and Locations entry for Hospital Clinic de Barcelona. Direct record loaded a shell. Version history inaccessible."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13347577/",
+      "access": "full text",
+      "locator": "Fraser et al. · BEAT-PD. TLV-0204-16, PMID 41574889, DOI 10.1177/1877718X251392799. PMC full-text sections on recruitment, measurements, assay classification, Results under Participants and Table 1, LRRK2-NMC column."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1877718x251392799#page=1",
+      "access": "full text",
+      "locator": "BEAT-PD · publisher PDF. Same paper. Indexed PDF, baseline assay Results, Figure 1 caption, Funding and Declaration of conflicting interests."
+    }
+  ],
+  "population": "Barcelona family study, 16 LRRK2 G2019S carriers without signs of parkinsonism at inclusion. PPMI and BEAT-PD provide separate comparisons.",
+  "comparison": "Hypothetical CSF testing of everyone versus testing only those with a documented abnormal smell test, abnormal dopamine transporter scan, either or both.",
+  "endpoint": "Number selected for cerebrospinal fluid testing, proportion with positive α-synuclein RT-QuIC among those selected and number of the three observed positives missed.",
+  "time_point": "Cross-sectional at inclusion. Barcelona planned imaging less than 30 days from lumbar puncture. Reassessment after a mean 36.2 months provides context only.",
+  "method": "Task v1.0 at d4b2ee532b301350a1a5a6f47db79ecd4de15828. AI extraction of public aggregate counts. Among positives and negatives respectively let x and y be the counts with both abnormalities. Enumerated x in {1,2} and y in {0,1,2}. Both selects x positives among x+y. Either selects 4−x positives among 9−x−y. Rechecked by enumerating nonnegative tables with fixed margins. See [analysis and search log](2026-12-16-OPR-003-barcelona-prescreen.md).",
+  "finding": "Reported 3/16 positive, with an abnormal smell test in 2/3 positives and 3/13 negatives and an abnormal scan in 2/3 positives and 2/13 negatives. Derived yield is 2/5 for smell and 2/4 for imaging alone. Requiring both misses 1–2 positives. Accepting either misses 0–1 and can capture all three only by selecting 6–8 of the 16.",
+  "uncertainty": "The overlap bounds use only the published group counts. Each single screen retains 2/3 (illustrative Wilson 95% interval 20.8–93.9% assuming independence). Family clustering could invalidate nominal coverage. Zero positives among 11 LRRK2-only non-manifesting BEAT-PD carriers precludes estimating retention there.",
+  "harms": "No intervention or comparative harms assessed. The calculation does not measure the burden of scans, CSF collection or exclusion.",
+  "interpretation": "Higher positivity among those tested can coexist with missed positives. These data cannot establish prediction of Parkinson’s, disease modification or treatment benefit.",
+  "challenge": "Imaging may identify exactly the same two positives as smell testing. Seek a jointly tabulated, independent genetic cohort with both tests and CSF results regardless of screen status, then assess subsequent diagnosis and daily function separately.",
+  "limitations": "Only three Barcelona positives. Discussion gives 15 despite 16 in Methods, Table 1 and Results. Screening losses, exact smell threshold, missing screen details and overlap with PPMI remain unresolved. Assays and imaging definitions differ.",
+  "notices": "On 16 December 2026, PubMed-indexed and publisher searches by identifiers for corrections, errata, expressions of concern and retractions located no material notice affecting this analysis. Coverage incomplete. PMID 38365384 concerns PMID 38267191.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Garrido and Brown report no relevant competing interests. PPMI has foundation and industry support. Siderowf et al. disclose Amprion employment, stock options and patent interests. Biogen funded BEAT-PD. Authors disclose Biogen employment, possible stock ownership, Amprion affiliation and assay patents."
+}
