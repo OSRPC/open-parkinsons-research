@@ -21,6 +21,7 @@
 | Why can a step or a sound get stuck? | [Freezing of gait and speech blocks](Freezing-of-gait-and-speech-blocks.md#english) |
 | How do specialists reach a diagnosis? | [Clinical diagnosis](Clinical-diagnosis.md#english) · [Biomarkers and tests](Biomarkers-and-tests.md#english) |
 | What helps when symptoms fluctuate? | [Medicines and ON/OFF periods](Medicines-and-motor-fluctuations.md#english) · [Pumps and deep brain stimulation](Pumps-and-deep-brain-stimulation.md#english) |
+| How does DBS work and what are the risks? | [Deep brain stimulation and surgery](Deep-brain-stimulation.md#english) |
 | Can broad beans supply levodopa? | [Dietary levodopa and broad beans](Dietary-levodopa-and-broad-beans.md#english) |
 | How can daily activities get easier? | [Movement, communication and swallowing](Rehabilitation-and-daily-activities.md#english) |
 | Could onset be delayed? | [Prevention research](Prevention-research.md#english) |
@@ -56,6 +57,7 @@ La **malattia di Parkinson** è una patologia progressiva del sistema nervoso. P
 | Perché si bloccano un passo o un suono? | [Blocchi della marcia e balbuzie](Freezing-of-gait-and-speech-blocks.md#italiano) |
 | Come si arriva alla diagnosi? | [Diagnosi clinica](Clinical-diagnosis.md#italiano) · [Biomarcatori ed esami](Biomarkers-and-tests.md#italiano) |
 | Che cosa può aiutare quando i sintomi fluttuano? | [Farmaci e fasi ON/OFF](Medicines-and-motor-fluctuations.md#italiano) · [Pompe e stimolazione cerebrale profonda](Pumps-and-deep-brain-stimulation.md#italiano) |
+| Come funziona la DBS e quali rischi comporta? | [Stimolazione cerebrale profonda e chirurgia](Deep-brain-stimulation.md#italiano) |
 | Le fave possono fornire levodopa? | [Levodopa negli alimenti e fave](Dietary-levodopa-and-broad-beans.md#italiano) |
 | Come facilitare le attività quotidiane? | [Movimento, comunicazione e deglutizione](Rehabilitation-and-daily-activities.md#italiano) |
 | È possibile ritardare l’esordio? | [Ricerca sulla prevenzione](Prevention-research.md#italiano) |
@@ -91,6 +93,7 @@ La **enfermedad de Parkinson** es un trastorno progresivo del sistema nervioso. 
 | ¿Por qué se bloquean un paso o un sonido? | [Bloqueos de la marcha y tartamudez](Freezing-of-gait-and-speech-blocks.md#español) |
 | ¿Cómo se llega al diagnóstico? | [Diagnóstico clínico](Clinical-diagnosis.md#español) · [Biomarcadores y pruebas](Biomarkers-and-tests.md#español) |
 | ¿Qué ayuda cuando fluctúan los síntomas? | [Medicamentos y fases ON/OFF](Medicines-and-motor-fluctuations.md#español) · [Bombas y estimulación cerebral profunda](Pumps-and-deep-brain-stimulation.md#español) |
+| ¿Cómo funciona la estimulación y qué riesgos tiene? | [Estimulación cerebral profunda y cirugía](Deep-brain-stimulation.md#español) |
 | ¿Pueden las habas aportar levodopa? | [Levodopa en los alimentos y habas](Dietary-levodopa-and-broad-beans.md#español) |
 | ¿Cómo facilitar las actividades diarias? | [Movimiento, comunicación y deglución](Rehabilitation-and-daily-activities.md#español) |
 | ¿Se puede retrasar la aparición de la enfermedad? | [Investigación sobre prevención](Prevention-research.md#español) |

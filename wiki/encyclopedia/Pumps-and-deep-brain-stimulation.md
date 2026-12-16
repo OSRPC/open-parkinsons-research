@@ -8,6 +8,8 @@
 
 > AI-assisted educational draft. Independent scientific, community and translation reviews pending. For individual care, consult a qualified professional.
 
+**[Deep brain stimulation and surgery](Deep-brain-stimulation.md#english)** · 30 publications and a guide to targets, outcomes and safety
+
 **Which part of the day is hardest to manage?** Long OFF periods, disabling tremor and troublesome dyskinesia can prompt a specialist assessment when oral medication gives insufficient control. The options differ in what they can improve and the work involved at home.
 
 ### Two ways to deliver medicine
@@ -36,6 +38,8 @@ Consider two goals, being able to eat independently and speaking clearly on the 
 
 > Bozza informativa redatta con l’aiuto dell’IA. In attesa di revisioni indipendenti scientifiche, della comunità e delle traduzioni. Per le decisioni personali, rivolgersi a un professionista sanitario.
 
+**[Stimolazione cerebrale profonda e chirurgia](Deep-brain-stimulation.md#italiano)** · 30 pubblicazioni e una guida a bersagli, risultati e sicurezza
+
 **Qual è il momento più difficile della giornata?** Lunghi periodi OFF, tremore invalidante e discinesie fastidiose possono motivare una valutazione specialistica se i farmaci per bocca non bastano. Le alternative differiscono per gli effetti sui sintomi e l’impegno richiesto a casa.
 
 ### Due modalità di infusione
@@ -63,6 +67,8 @@ Mangiare autonomamente e parlare chiaramente al telefono sono due obiettivi dive
 **Bombas de infusión y estimulación cerebral profunda** · [Enciclopedia del párkinson](Parkinson-encyclopedia.md#español)
 
 > Borrador informativo elaborado con ayuda de IA. Pendientes las revisiones independientes de contenido científico, comunidad y traducciones. Para decisiones personales, consulte a un profesional sanitario.
+
+**[Estimulación cerebral profunda y cirugía](Deep-brain-stimulation.md#español)** · 30 publicaciones y una guía sobre dianas, resultados y seguridad
 
 **¿Qué momento del día resulta más difícil?** Los periodos OFF prolongados, el temblor incapacitante y las discinesias molestas pueden motivar una evaluación especializada si la medicación oral resulta insuficiente. Las opciones difieren tanto en los síntomas que pueden mejorar como en los cuidados necesarios en casa.
 
