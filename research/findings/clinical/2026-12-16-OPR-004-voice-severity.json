@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607778/?report=printable",
+      "access": "full text",
+      "locator": "PD COMM · HTA results. Sackley et al., DOI 10.3310/ADWP8001, PMID 39364774. NCBI Bookshelf chapter retrieved via indexed view after a browser check. Table 25, all four VHI rows, arm means, SDs, counts, interaction, adjusted estimates and footnote a."
+    },
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2046262#page=149",
+      "access": "full text",
+      "locator": "PD COMM · NIHR report. Same trial and report. PDF Table 25, VHI subgroup and Results subgroup discussion. Used to check transcription."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/",
+      "access": "full text",
+      "locator": "PD COMM · BMJ. DOI 10.1136/bmj-2023-078341, PMID 38986549. PMC Methods, randomisation, statistical analysis, Table 2, subgroup results, adverse events, discussion, funding and disclosures. Table 2 and abstract agree on the negative upper limit for LSVT versus control. The results prose drops its minus sign."
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=21",
+      "access": "supplement",
+      "locator": "PD COMM · appendix. Indexed PDF excerpts only, Table C sensitivity analyses and Table D heading. Used the HTA table for numeric subgroup results."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251680/pdf/#page=9",
+      "access": "protocol",
+      "locator": "PD COMM · protocol. DOI 10.1186/s13063-020-04354-7. PDF text, primary outcome, statistical analysis and Planned subgroup analyses, including power caveat."
+    },
+    {
+      "url": "https://www.isrctn.com/ISRCTN12421382",
+      "access": "registry",
+      "locator": "PD COMM · trial registration. ISRCTN12421382, indexed current primary outcome and PDQ-39 domains and schedule. Direct page redirected to a holding screen. Complete version history and registry results unverified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/",
+      "access": "full text",
+      "locator": "PERSPECTIVE · Maas et al.. DOI 10.1016/j.eclinm.2024.102823, PMID 39309726, NCT03963388. PMC Methods, Analysis of effectiveness, Results, Table 2 PDQ-39 counts, post hoc stage interaction, safety, funding and interests."
+    }
+  ],
+  "population": "UK PD COMM trial, 388 participants with Parkinson’s and dysarthria. Three-month Voice Handicap Index (VHI) available in 306, including 85 with moderate and 65 with severe baseline voice handicap.",
+  "comparison": "LSVT LOUD versus NHS speech and language therapy and versus no therapy, with NHS therapy versus no therapy as the third comparison. Severe baseline VHI >61 versus moderate 45–61.",
+  "endpoint": "Primary VHI total score (0–120, lower better). Baseline VHI subgroup analysis planned as exploratory. Adjacent-category contrasts are post hoc. Successful calls without repetition unverified.",
+  "time_point": "Three months after randomisation. PERSPECTIVE eight-week quality of life comparison used as context only.",
+  "method": "[Report](2026-12-16-OPR-004-voice-severity.md). Task v1.0 at 545c1d4f1ec62bea9cbddb8298ff134a1e54b50e. PD COMM, ISRCTN12421382, severity, interaction, telephone, VHI and PERSPECTIVE searches on 16 December 2026 including 9–16 December and unrestricted work. Subtract moderate from severe adjusted contrasts in HTA Table 25. Check using rounded means and four independent group variances with Welch–Satterthwaite degrees of freedom. Examine sensitivity to unknown covariance of adjusted estimates.",
+  "finding": "Reported baseline VHI interaction P=0.007. Severe minus moderate adjusted differences were −24.2 − (−8.6) = −15.6 points for LSVT versus NHS, −16.0 − (−10.0) = −6.0 for LSVT versus control and 8.2 − (−1.3) = +9.5 for NHS versus control. The latter two reproduce −15.5 after rounding.",
+  "uncertainty": "Assuming uncorrelated adjusted estimates gives an approximate 99% interval of −30.6 to −0.6 for the LSVT versus NHS contrast across strata. The covariance was unavailable. The unadjusted four-group contrast was −18.4 (approximate 99% CI −37.4 to +0.6). No multiplicity adjustment for the new comparisons.",
+  "harms": "Trial-wide adverse events affected 36/130 LSVT, 16/129 NHS and 0/129 controls, mainly vocal strain. No serious events reported under targeted surveillance. Severity-specific rates unverified.",
+  "interpretation": "The larger LSVT advantage in the severe category reflects both therapies’ estimates relative to control. A threshold for choosing therapy, call success and disease modification are not established.",
+  "challenge": "The pattern could reflect scale limits, dose, variable NHS delivery or selective follow-up. PERSPECTIVE found no clear disease-stage interaction on a different outcome. Test continuous baseline VHI by treatment and report phone-call success, avoidance and harms by arm.",
+  "limitations": "Unblinded self-report, rounded values, missing scores in 24, 27 and 31 participants respectively, unknown losses by baseline VHI category, shared controls and imprecise subgroup estimates.",
+  "notices": "16 December 2026. PubMed and publisher searches by title, PMID or trial number for corrections, errata, expressions of concern and retractions, including prior clinical sources. No material notice identified in accessible records. Incomplete publisher and registry histories.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. NIHR funded PD COMM. LSVT Global provided training. Authors declared no relevant financial relationships. PERSPECTIVE authors disclosed grants, advisory roles and institutional fees."
+}
