@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-003 | [Would a positive test requirement mainly exclude people whose diagnosis later changed?](2026-12-16-OPR-003-diagnostic-revisions.md) | [JSON](2026-12-16-OPR-003-diagnostic-revisions.json) | Draft |
 | 2026-12-16 | OPR-001 | [EMBARK · What can safety reports tell us about the two-hour prolactin response?](2026-12-16-OPR-001-embark-prolactin.md) | [JSON](2026-12-16-OPR-001-embark-prolactin.json) | Draft |
 | 2026-12-16 | OPR-003 | [S4 · What does a gland test add after a negative spinal-fluid test?](2026-12-16-OPR-003-s4-gland-eligibility.md) | [JSON](2026-12-16-OPR-003-s4-gland-eligibility.json) | Draft |
 | 2026-12-16 | OPR-003 | [BioFIND · How many people could meet a three-test positivity rule?](2026-12-16-OPR-003-biofind-assay-agreement.md) | [JSON](2026-12-16-OPR-003-biofind-assay-agreement.json) | Draft |
