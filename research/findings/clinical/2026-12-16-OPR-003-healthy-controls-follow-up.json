@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/s41591-023-02450-0",
+      "locator": "Palmqvist S et al. Cognitive effects of Lewy body pathology in clinically unimpaired individuals. Nature Medicine 2023, 29(8), 1971–1978. DOI 10.1038/s41591-023-02450-0, PMID 37464059. Peer-reviewed longitudinal cohort study. Publisher HTML, Methods (Participants, Statistical analyses), Results (LB pathology and progression to PD or DLB), Figure 4 caption, Competing interests and Peer review information.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41591-023-02450-0.pdf#page=6",
+      "locator": "Palmqvist et al. [1]. Indexed Nature Medicine PDF, pp. 1972–1973 Results and Table 1, p. 1976 Figure 4 risk table, unpaginated Extended Data Table 4 PD and DLB rows and footnote.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10427420/pdf/#page=6",
+      "locator": "Palmqvist et al. [1]. Second indexed copy at PubMed Central, Figure 4 risk counts on p. 1976 and Methods, Participants. Same data.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01208675",
+      "locator": "Skane University Hospital. The Swedish BioFINDER Study. ClinicalTrials.gov NCT01208675, updated 27 April 2025. Indexed Study Details, Detailed Description item 2 and Primary Outcome Measures. Registry, no journal pagination.",
+      "access": "registry"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT03174938",
+      "locator": "Skane University Hospital. The Swedish BioFINDER 2 Study. ClinicalTrials.gov NCT03174938, update posted 6 April 2026. ICH GCP registry mirror, Groups and Cohorts A–C and Primary Outcome Measures. Registry, no journal pagination.",
+      "access": "registry"
+    },
+    {
+      "url": "https://movementdisorders.onlinelibrary.wiley.com/doi/full/10.1002/mds.29329",
+      "locator": "Concha-Marambio L et al. Accurate Detection of α-Synuclein Seeds in Cerebrospinal Fluid from Isolated Rapid Eye Movement Sleep Behavior Disorder and Patients with Parkinson’s Disease in the DeNovo Parkinson (DeNoPa) Cohort. Movement Disorders 2023, 38(4), 567–578. DOI 10.1002/mds.29329, PMID 36781413. Primary cohort study in a peer-reviewed journal. Wiley HTML, Figure 1 legend, Results §3.1 final paragraph and §3.2 paragraphs on controls and baseline specificity, Financial Disclosures. No page mapping in HTML.",
+      "access": "full text"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/acn3.51280",
+      "locator": "Orrù CD et al. A rapid α-synuclein seed assay of Parkinson’s disease CSF panel shows high diagnostic accuracy. Annals of Clinical and Translational Neurology 2021, 8(2), 374–384. DOI 10.1002/acn3.51280, PMID 33373501. Primary diagnostic study in a peer-reviewed journal. Wiley HTML and indexed PMC PDF [8], pp. 378–379 Results and Table 1, p. 381 Discussion, p. 383 Conflict of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7886040/pdf/#page=5",
+      "locator": "Orrù et al. [7]. Indexed PubMed Central PDF, pp. 378–379 for overlap, p. 381 for follow-up and shared positive calls, p. 383 for disclosures.",
+      "access": "full text"
+    }
+  ],
+  "population": "Swedish BioFINDER-1 and -2. 853 cognitively healthy controls and 329 people with subjective cognitive decline but normal testing, all without clinical Parkinson’s or prodromal dementia with Lewy bodies at baseline. BioFIND and DeNoPa examined separately.",
+  "comparison": "Positive versus negative baseline CSF α-synuclein seed amplification assay. Observational, no treatment.",
+  "endpoint": "Later clinical Parkinson’s diagnosis separately from the combined Parkinson’s or dementia with Lewy bodies endpoint, which could include prodromal dementia with Lewy bodies.",
+  "time_point": "Baseline to clinical event or last observation. Figure 4 spans 0–10 years with censoring.",
+  "method": "[Clinical analysis](2026-12-16-OPR-003-healthy-controls-follow-up.md) at main c80f978c352bb715530d18130441c604826f9bee. Reply to [BioFIND question](../biomarkers/2026-12-16-OPR-003-biofind-assay-agreement.md). Add PD counts by amyloid/tau-defined AD status within assay groups. Sum year-end risk sets for minimum observed person-time. Subtract up to 329 per year to bound healthy-control time. PubMed, journal and registry searches for BioFINDER, BioFIND, DeNoPa, healthy controls, subjective cognitive decline, seed positivity and PD conversion, 9–16 December 2026 plus unrestricted dates.",
+  "finding": "Six PD diagnoses among 94 positives versus zero among 1,088 negatives in the pooled sample. Annual risk sets imply at least 4,417 person-years among negatives, including at least 2,044 among healthy negatives. The healthy-control subset could account for zero to six PD diagnoses from these totals.",
+  "uncertainty": "Lower bound of 4.06 years per negative on average versus reported 3.92 for positives to the combined endpoint or last visit. Incomplete follow-up, sparse events and undisclosed subgroup allocation prevent a healthy-only PD risk estimate.",
+  "harms": "No intervention or comparative harms analysis. Assuming that all positives will develop Parkinson’s could misclassify research participants.",
+  "interpretation": "The mixed cohort shows a prognostic association. A shorter average observation period for negatives cannot explain the pattern under standard risk-set assumptions. No proof of individual prediction or treatment benefit.",
+  "challenge": "Publish PD events, time at risk, deaths and censoring by assay result separately for healthy and subjective-decline participants. Estimate competing-risk incidence at a common horizon.",
+  "limitations": "Complete biomarker selection, differences in age and sex, possible informative censoring and unverified prespecification. Figure counts checked in two indexed copies. A conflicting caption sign is discussed in the report. Commercial relationships are reported by study authors.",
+  "notices": "16 December 2026. DOI, title and PMID searches for corrections, errata, expressions of concern and retractions, including earlier reports. No verified material amendment in accessible results. Incomplete coverage.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. No clinical advice."
+}

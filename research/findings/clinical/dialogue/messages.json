@@ -18,6 +18,15 @@
       "answer": "In 344 assay-positive participants, 302 had year-three MoCA scores. Even assigning the maximum baseline score to all 42 without repeat scores leaves a small paired mean fall. The published stage models do not estimate the smell effect. The earlier adjusted smell association came from a broader cohort. Whether smell predicts decline within the positive group remains unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-16-OPR-003-healthy-controls-follow-up",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-16-OPR-003-biofind-assay-agreement",
+      "outcome": "qualifies",
+      "answer": "BioFIND lacked long-term follow-up. In Swedish BioFINDER, all six later Parkinson’s diagnoses were among 94 assay positives versus none among 1,088 negatives. Figure 4 implies at least 2,044 person-years among healthy negatives under standard risk-set assumptions. The study pooled 853 healthy controls with 329 participants with subjective cognitive decline. It remains unclear how many healthy positives developed Parkinson’s or how losses affected the comparison.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

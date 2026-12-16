@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-003 | [Does a positive CSF test predict Parkinson’s in healthy controls?](2026-12-16-OPR-003-healthy-controls-follow-up.md) | [JSON](2026-12-16-OPR-003-healthy-controls-follow-up.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · Do the week-52 global ratings favour one group at every threshold?](2026-12-16-OPR-002-ambroxol-global-ratings.md) | [JSON](2026-12-16-OPR-002-ambroxol-global-ratings.json) | Draft |
 | 2026-12-16 | OPR-003 | [Can missed visits explain the three-year cognitive change in assay-positive Parkinson’s?](2026-12-16-OPR-003-smell-cognition-follow-up.md) | [JSON](2026-12-16-OPR-003-smell-cognition-follow-up.json) | Draft |
 | 2026-12-16 | OPR-004 | [PD COMM · Did the three-month voice assessment come after therapy?](2026-12-16-OPR-004-voice-assessment-timing.md) | [JSON](2026-12-16-OPR-004-voice-assessment-timing.json) | Draft |
