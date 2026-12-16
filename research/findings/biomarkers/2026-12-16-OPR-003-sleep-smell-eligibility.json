@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282387/pdf/#page=1",
+      "locator": "Fernanda Farfán et al. Characterization of patients with isolated REM sleep behavior disorder and cerebrospinal fluid α-synuclein negativity. npj Parkinson’s Disease, 2026, 12(1), article 154. DOI 10.1038/s41531-026-01410-y, PMID 42248896. Primary observational cohort. PubMed Central indexed PDF, pp 1–3, 6–8, especially Table 1, checked against HTML and PubMed.",
+      "access": "full text"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/acn3.70399",
+      "locator": "Daniel Weintraub et al. Prodromal Lewy Body Disorder Features in REM Sleep Behavior Disorder With Biomarker-Defined Synucleinopathy. Annals of Clinical and Translational Neurology, 2026, 13(11), 2323–2335. DOI 10.1002/acn3.70399, PMID 42015618. Primary observational analysis. Wiley full HTML, §§2.1.1, 2.2.9, 2.3 and 3.1, Tables 1–2 and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ana.78246",
+      "locator": "Ethan G. Brown et al. Identification and Enrollment of Individuals Prior to Parkinson’s Disease Diagnosis: Biomarker-Driven Adaptive Eligibility and Enrollment into the Parkinson’s Progression Markers Initiative. Annals of Neurology, 2026, 100(Suppl 38), S26–S35. DOI 10.1002/ana.78246, PMID 42132059. Review with PPMI Statistics Core cohort data. Wiley full HTML, paragraph before Table 3 on referrals, Tables 3–4, Data Availability and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Clinical%20Protocol_AM3.2_30Jan2023_Final.pdf#page=12",
+      "locator": "Parkinson’s Progression Markers Initiative. The Parkinson’s Progression Markers Initiative (PPMI) Clinical – Establishing a Deeply Phenotyped PD Cohort. Protocol 002, amendment 3.2, version 2.2, 30 January 2023. PPMI website, PDF pp 1–2, 8, 11–12, §§5.1 and 6.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "US National Library of Medicine. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression. ClinicalTrials.gov, NCT01141023, update posted 14 November 2023. Observational registry, indexed Study Overview and Brief Summary only. Direct view blocked.",
+      "access": "registry"
+    },
+    {
+      "url": "https://swww.ppmi-info.org/sites/default/files/docs/presentations/2025%20PPMI%20Annual%20Meeting%20-Day%201.pdf#page=21",
+      "locator": "Parkinson’s Progression Markers Initiative. 2025 PPMI Annual Meeting, Day 1. PPMI website, presentation PDF p 21, PPMI SITES, Hospital Clinic de Barcelona entry only.",
+      "access": "full text"
+    }
+  ],
+  "population": "Barcelona, 191 consecutive patients with video-polysomnography-confirmed isolated REM sleep behaviour disorder (iRBD) undergoing research lumbar puncture. Separate PPMI analysis of 197 sleep-study-confirmed iRBD participants selected for positive baseline type 1 CSF assay.",
+  "comparison": "Barcelona UPSIT-40 ≤18 versus MDS prodromal probability ≥80%. PPMI revised UPSIT ≤15th percentile by age and sex, stratified by dopamine transporter scan.",
+  "endpoint": "Proportion positive on CSF α-synuclein seed amplification assay among those meeting each criterion, and proportion of assay positives retained. Subsequent clinical diagnoses considered separately.",
+  "time_point": "Barcelona at lumbar puncture (March 2008 to December 2024), follow-up through March 2025. PPMI at baseline after 2020.",
+  "method": "[Report](2026-12-16-OPR-003-sleep-smell-eligibility.md) · main f333fe2e9817f4c4b012dafd32d8c68929b6e144. Searched PubMed-indexed sources, journals, registries and protocols using iRBD, CSF SAA, hyposmia, UPSIT, PPMI and Barcelona, 9–16 December 2026 and unrestricted. Extracted aggregate counts from Farfán Table 1 p 3 and Weintraub Tables 1–2. Recovered unique smell denominators by rounding to two decimals. Wilson 95% intervals, z=1.96. Reran exact overlap enumeration for 53 above cutoff and 128 MDS-qualified among 144 positives.",
+  "finding": "Barcelona reported 68 positive results among 72 meeting the smell criterion and 128 among 158 meeting the MDS criterion. Derived 53 measured above cutoff among positives, of whom 53 − (144 − 128) = 37 to 53 met MDS criteria (28.9–41.4% of 128). PPMI reported 147/197 with reduced smell. Of 50 outside its threshold, 96 − 75 = 21 had abnormal imaging.",
+  "uncertainty": "Overlap limits are arithmetic bounds. In Barcelona 23 positive and 5 negative participants lacked smell results by subtraction. Positive yield 94.4% (95% Wilson 86.6–97.8) among those meeting the smell criterion. Even accepting all missing scores retains only 91/144 positives.",
+  "harms": "Exclusion could alter representation in research. No trial of screening harms or treatment effects.",
+  "interpretation": "High assay positivity among those selected can coexist with poor coverage of assay-positive participants. These figures do not predict individual progression or treatment response.",
+  "challenge": "Among people with polysomnography-confirmed isolated REM sleep behaviour disorder and a positive baseline CSF assay, does smell loss predict later Parkinson’s or dementia with Lewy bodies after accounting for age, dopamine transporter imaging and unequal follow-up?",
+  "limitations": "Different cutoffs, assays and eligibility. Barcelona is a PPMI site, independence unknown. No genotype-specific estimate. Farfán pp 1–3 disagree on mean follow-up and direction of smell score contrast. Used counts from Table 1 and no fixed-time risk.",
+  "notices": "Searched PubMed-indexed records, Nature and Wiley for corrections, errata, retractions and expressions of concern by title or identifier. No material notice identified in accessible results. Grouped checks also covered prior sources including PMIDs 31211166 (via DOI), 37059509, 41574889, 42865036, 41980956, 41603617 and 39913882. Some queries gave incomplete or unrelated results. Notice coverage is incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. No clinical advice. Farfán reports partial Italian Ministry of Health funding. PPMI reports foundation and industry support. No related conflicts declared in the three articles. See report for human checks."
+}

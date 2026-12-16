@@ -54,6 +54,15 @@
       "answer": null,
       "question": "In sporadic Parkinson’s, can baseline walking impairment and the definition of a first walking or balance milestone explain why PPMI found earlier events after a negative assay while Tübingen found no clear difference in time to postural instability?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-16-OPR-003-sleep-smell-eligibility",
+      "to": "clinical",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Among people with polysomnography-confirmed isolated REM sleep behaviour disorder and a positive baseline CSF assay, does smell loss predict later Parkinson’s or dementia with Lewy bodies after accounting for age, dopamine transporter imaging and unequal follow-up?",
+      "status": "draft"
     }
   ]
 }
