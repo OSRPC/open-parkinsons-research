@@ -54,6 +54,15 @@
       "answer": "PPMI also found separation for Hoehn and Yahr stage ≥3, the threshold used in Tübingen. If two-year walking risks were identical within each starting stage, the PPMI stage mix could turn 3% into at most 4.12% in expectation, well below the reported 13%. This does not account for sampling or censoring. Tübingen’s sporadic subgroup had an imprecise adjusted hazard ratio of 0.54 (95% CI 0.23–1.27) with time-varying assay status. Baseline gait differences within stages remain unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-16-OPR-003-smell-later-parkinsons",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-16-OPR-003-sleep-smell-eligibility",
+      "outcome": "unresolved",
+      "answer": "Unresolved. In the 2024 Barcelona series, at most 12 of 24 later Parkinson’s cases could have documented UPSIT ≤18 given a median of 19. At least 8 of 20 assay-positive cases would therefore fail that rule, including at least 4 with abnormal imaging. Missing scores count as ineligible. The combined Cox model omitted smell, and the dementia model with smell omitted imaging and included both assay groups. This limits coverage without establishing independent prediction.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
