@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354789/pdf/#page=4",
+      "access": "full text",
+      "locator": "Schumacher et al. · PMID 40773926, DOI 10.1016/j.ebiom.2025.105866. Indexed PMC PDF, Methods (cohort, clinical and SAA data, statistics), Table 1, Results paragraphs around Figure 1 giving subgroup counts, Tables 2–3, Discussion, declarations and funding."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40773926/",
+      "access": "abstract",
+      "locator": "Schumacher et al. · Same study. Indexed PubMed Methods, overall and positive counts."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10627170/",
+      "access": "full text",
+      "locator": "Siderowf et al. · PMID 37059509, DOI 10.1016/S1474-4422(23)00109-6. PMC Results opening paragraphs, Tables 2–3 LRRK2 and smell rows, indexed disclosure section."
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf#page=2",
+      "access": "full text",
+      "locator": "Garrido et al. · PMID 31211166, DOI 10.1002/acn3.772. Published PDF, patient groups and clinical assessment, Results text for Tables 1–2 and conflicts of interest."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "access": "registry",
+      "locator": "PPMI registry · NCT01141023. Indexed study overview and Amendment 12 summary. Full change history unverified."
+    },
+    {
+      "url": "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-12.pdf#page=43",
+      "access": "protocol",
+      "locator": "PPMI protocol · Study 001, Amendment 12, 1 June 2017. Indexed PDF p. 43, Figure 1A caption and Genetic Registry closure note."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13347503/",
+      "access": "full text",
+      "locator": "Hadad et al. · PMID 40611668, DOI 10.1177/1877718X251354986. Indexed PMC Discussion, limitations and acknowledgements, with PubMed bibliographic check."
+    }
+  ],
+  "population": "162 PPMI participants with LRRK2 Parkinson’s disease and classified baseline CSF assays, including 120 G2019S, 27 N2081D/N14D and 15 R1441C/G plus M1646T.",
+  "comparison": "Positive versus negative within three variant groups, standardised to common variant proportions. Separate hypothetical positive-only selection calculation.",
+  "endpoint": "MDS-UPDRS III off medication, adjusted change in points per year. Representation after requiring a positive α-synuclein seed amplification assay.",
+  "time_point": "Baseline CSF classification and up to seven years of clinical data.",
+  "method": "Task v1.0 at b91c5093e3364d914212060fba287aa3bfc53452. AI extraction of published aggregates. Derive Wilson intervals and weight the three adjusted slope differences by baseline frequencies. Check by weighting slopes separately. [Analysis and search log](2026-12-16-OPR-003-motor-variant-mix.md).",
+  "finding": "Reported overall difference +0.63 points/year (95% CI −0.29 to +1.55). Derived common-mix difference +0.303. With both groups weighted like positives, +0.082. Weighted like negatives, +0.783. Requiring positivity retains 4/15 with R1441C/G plus M1646T, reducing their share from 9.3% to 3.6%.",
+  "uncertainty": "Approximate full-mix 95% interval −0.69 to +1.29 assuming uncorrelated contrasts and fixed weights. Covariance unverified. Only four positives in the smallest subgroup.",
+  "harms": "Observational data without a treatment safety comparison. A positive-only rule could underrepresent a small genetic subgroup.",
+  "interpretation": "The genetic composition matters for interpreting motor associations. The analysis cannot predict individual outcomes, treatment response or disease modification.",
+  "challenge": "Estimate the time by assay by variant interaction in an independent cohort, reporting covariance and retention by genotype and smell.",
+  "limitations": "Separate adjusted fits may target different covariate profiles. Incomplete follow-up detail, assay discordance exclusions and residual confounding. Barcelona studied G2019S cross-sectionally. PPMI reports can overlap.",
+  "notices": "16 December 2026. Targeted searches of PubMed-indexed records and journal pages for corrections, errata, expressions of concern and retractions identified no material notice in accessible results. Supplement and notice coverage was incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Primary study reports public and foundation funding and investigator industry relationships. Earlier PPMI report includes assay company interests."
+}
