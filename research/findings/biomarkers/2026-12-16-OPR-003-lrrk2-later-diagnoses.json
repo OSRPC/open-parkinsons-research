@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ana.78246",
+      "access": "full text",
+      "locator": "Brown et al. (2026) · PPMI enrolment and follow-up. DOI 10.1002/ana.78246, PMID 42132059. Publisher HTML, Pilot PPMI Prodromal Cohorts, Table 1 pre-2020 enrolment, assay rows and notes a–c, Table 2 LRRK2 and GBA columns, PD and DLB rows, years of enrolment and following text. Checked Acknowledgments, Potential Conflicts of Interest, Data Availability and supplement listing. The review presents aggregate analyses by the PPMI Statistics Core."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42132059/",
+      "access": "abstract",
+      "locator": "Brown et al. · bibliographic check. Indexed PubMed abstract and DOI. Same review as [1]."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "access": "registry",
+      "locator": "PPMI · registry. Indexed study record, summary of amendments, Genetic cohort – Unaffected Individuals inclusion criteria, separate prodromal criteria and Spain locations. Full version history and registry outcome tables unverified."
+    },
+    {
+      "url": "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-12.pdf#page=12",
+      "access": "protocol",
+      "locator": "PPMI · archived protocol. Study 001, amendment 12, 1 June 2017. Indexed PDF p. 12, Genetic Cohort, Unaffected Individuals. Eligibility only."
+    },
+    {
+      "url": "https://escholarship.org/content/qt7nv0d8dw/qt7nv0d8dw_noSplash_5f78b954ecb2b3de64d4e4495ad531ec.pdf?t=s45rk0#page=10",
+      "access": "full text",
+      "locator": "Siderowf et al. · PPMI cross-sectional study. PMID 37059509, DOI 10.1016/S1474-4422(23)00109-6. Author manuscript PDF recovered through indexed copy. Methods pp. 6–8, Results pp. 9–10, Figure 2 caption, Tables 1–2 and declarations."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803521/",
+      "access": "full text",
+      "locator": "Coughlin et al. · PPMI prodromal follow-up. PMID 39913882. Indexed article excerpts, Longitudinal Analysis, prodromal subgroup totals, PD or DLB outcome and disclosures. Direct PMC view unavailable."
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf",
+      "access": "full text",
+      "locator": "Garrido et al. · Barcelona LRRK2 study. DOI 10.1002/acn3.772, PMID 31211166. Published PDF pp. 2–5 and 8 including cover, Abstract, Methods, Table 1, aggregate Results before Discussion, Discussion and conflicts."
+    }
+  ],
+  "population": "PPMI pre-2020 non-manifesting LRRK2 carriers in Brown et al. Tables 1–2. Of 211 enrolled, 17 were positive and 162 negative. There were 31 missing results, one MSA-like pattern and zero inconclusive results. Multiple LRRK2 variants eligible.",
+  "comparison": "Hypothetical positive-only entry versus retaining all 179 with binary enrolment CSF α-synuclein seed amplification assay results.",
+  "endpoint": "Subsequent recorded clinical Parkinson’s disease diagnosis by baseline assay result and fraction of those diagnoses retained by a positive-only rule.",
+  "time_point": "CSF collected at enrolment. Mean years enrolled 6.9 (SD 2.4) for positives and 6.5 (SD 2.7) for negatives. Variable observation time.",
+  "method": "[Report](2026-12-16-OPR-003-lrrk2-later-diagnoses.md). Task v1.0 at 2b2dc0b9dca716cd362004940150172e14c6d4bf. Public aggregate searches on 16 December 2026 for LRRK2, PPMI, SAA, hyposmia, Garrido, DaT and phenoconversion, including 9–16 December and unrestricted studies. Reverse the conditioning in Brown Table 2. Calculate Wilson 95% intervals and a Newcombe difference. Enumerate possible contributions of dual carriers and bound the share of diagnoses retained with fixed classifications.",
+  "finding": "Reported 8/17 positives and 18/162 negatives later diagnosed. Derived difference +35.9 percentage points. Positive-only entry would retain 17/179 participants and 8/26 (30.8%) of observed diagnoses, excluding 18/26 (69.2%). Even all 17 positives could account for at most 17/(17+18) = 48.6% if existing diagnoses stand within this binary cohort.",
+  "uncertainty": "95% intervals for the unadjusted difference +14.3 to +58.3 points and for the retained fraction 16.5% to 50.0%. No common time horizon or censoring adjustment. The upper bound is cohort arithmetic, not a population estimate.",
+  "harms": "Hypothetical exclusion of participants later diagnosed with Parkinson’s. No intervention, treatment effect or treatment harms assessed.",
+  "interpretation": "Higher observed diagnosis frequency among positives coexists with low coverage of later diagnoses. These aggregate associations do not validate individual prognosis or show who would benefit from treatment.",
+  "challenge": "If all dual carriers appear in both columns with consistent classifications, at most nine of the 18 negative-group diagnoses can be shared with GBA, leaving at least nine versus at most eight positives. Test with prespecified time-to-event and daily function outcomes in a separate cohort.",
+  "limitations": "Variable follow-up, possible family clustering and ascertainment bias. No outcomes assigned to the 32 outside the binary comparison. Actual cross-study overlap, test version comparability, genotype-by-smell event counts and follow-up completeness unverified.",
+  "notices": "PubMed and journal searches on 16 December 2026 for corrections, errata, retractions and expressions of concern including prior biomarker sources. PMID 38365384 corrects PMID 38267191. No relevant material notice found in accessible results. Incomplete supplement and version history access.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Brown et al. report no manuscript-related conflicts and Garrido et al. no competing interests. PPMI has Michael J. Fox Foundation and industry funding. Siderowf and Coughlin papers disclose Amprion employment, stock options and patent interests."
+}
