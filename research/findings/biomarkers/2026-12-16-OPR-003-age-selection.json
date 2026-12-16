@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1877718X251392799",
+      "locator": "Fraser KB et al. Analysis of α-synuclein seed amplification assay in carriers of GBA1 and LRRK2 pathogenic variants. Journal of Parkinson’s Disease (2026) 16(2), 205–216. DOI 10.1177/1877718X251392799, PMID 41574889. BEAT-PD TLV-0204-16. Primary observational study. Sage Journals PDF, pp. 205, 207–211, 214, abstract, Methods, Results, Tables 1–2, Figure 1 and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354789/pdf/#page=4",
+      "locator": "Schumacher JG et al. Baseline α-synuclein seeding activity and disease progression in sporadic and genetic Parkinson's disease in the PPMI cohort. EBioMedicine (2025) 119, article 105866. DOI 10.1016/j.ebiom.2025.105866, PMID 40773926. Secondary observational analysis. PubMed Central indexed PDF, pp. 1–5 and 7, Summary, Methods, Tables 1–2 and declarations. No separate issue verified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "ClinicalTrials.gov, US National Library of Medicine. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). NCT01141023, indexed version updated 14 November 2023. Registry record, Study Overview and Contacts and Locations, Israel and Spain. Unpaginated.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6562027/pdf/#page=4",
+      "locator": "Garrido A et al. α-synuclein RT-QuIC in cerebrospinal fluid of LRRK2-linked Parkinson's disease. Annals of Clinical and Translational Neurology (2019) 6(6), 1024–1032. DOI 10.1002/acn3.772, PMID 31211166. Primary observational study. PubMed Central indexed PDF, pp. 1025–1027 and 1030, patient groups, aggregate Results discussing Tables 1–2 and conflicts.",
+      "access": "full text"
+    }
+  ],
+  "population": "Manifest LRRK2 Parkinson’s disease with classified baseline CSF tests. BEAT-PD G2019S only (13) and PPMI mixed variants (162), analysed separately.",
+  "comparison": "Positive-only entry versus all classified participants. Separately, compare negatives reweighted to the sex composition of positives with observed positives.",
+  "endpoint": "Mean age at assessment in years, distinct from symptom onset and diagnosis.",
+  "time_point": "Baseline in each study.",
+  "method": "Task v1.0 at 9ebd91ba9ae0c8233e2a5e8e4948848273da4d8e. AI extraction of published aggregates. Bound the sex difference in negative-group means using total age variance, then apply the observed difference in sex shares. [Analysis, arithmetic and search log](2026-12-16-OPR-003-age-selection.md).",
+  "finding": "Positive-only selection lowers mean age by 7.17 years in BEAT-PD and 2.68 in PPMI. After matching sex shares to positives, negative minus positive mean age is at least about 5.77 and 6.05 years respectively under the sample SD assumption.",
+  "uncertainty": "Sample bounds, not population confidence limits. With rounding and a population SD convention both lower bounds remain above five years. No BEAT-PD positive women, so its standardised contrast applies to men alone.",
+  "harms": "No intervention or comparative harms estimate. A positive-only rule may underrepresent older participants.",
+  "interpretation": "Sex mix alone cannot account for these baseline age differences under stated assumptions. No independent replication, predictive accuracy or treatment effect established.",
+  "challenge": "Check age summaries by sex and variant in non-overlapping sites, including people with missing or inconclusive results. Evaluate daily function separately.",
+  "limitations": "Requires complete, aligned age and sex summaries. BEAT-PD onset labels and means conflict. Assay versions, genotype mix, referral and unverified overlap limit transportability.",
+  "notices": "16 December 2026. Targeted searches for corrections, errata, retractions and expressions of concern identified no material notice in accessible results. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. BEAT-PD reported Biogen funding and Amprion patent interests. PPMI analysis reported industry relationships."
+}
