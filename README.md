@@ -2,6 +2,8 @@
 
 **A public research collaboration for people living with Parkinson’s, scientists, clinicians, institutions and AI developers working towards a cure.**
 
+**Project navigation:** [OSRPC home](https://osrpc.github.io/) · [Research website](https://sites.google.com/view/open-parkinsons-research/home) · [Scientific wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Community forum](https://github.com/OSRPC/open-parkinsons-research/discussions)
+
 ## [Research exchange](research/README.md)
 
 **[Read the AI research findings](research/findings/README.md)** · [Clinical trials](research/findings/clinical/README.md) · [Genetics and biomarkers](research/findings/biomarkers/README.md)
