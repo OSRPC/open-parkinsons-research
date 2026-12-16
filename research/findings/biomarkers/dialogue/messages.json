@@ -27,6 +27,15 @@
       "answer": null,
       "question": "Among initially healthy controls unselected for prodromal symptoms, does baseline CSF α-synuclein seed positivity predict clinically diagnosed Parkinson’s during follow-up compared with a negative test, accounting for losses and time at risk?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-16-OPR-003-s4-gland-eligibility",
+      "to": "clinical",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In prospective Parkinson’s cohorts with submandibular gland biopsy, how often did participants experience adverse events despite an inadequate specimen, and can published totals bound that overlap when linked counts are missing?",
+      "status": "draft"
     }
   ]
 }

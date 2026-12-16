@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/acn3.51753",
+      "locator": "Chahine LM et al. Central and peripheral α-synuclein in Parkinson disease detected by seed amplification assay. Annals of Clinical and Translational Neurology 2023, 10(5), 696–705. DOI 10.1002/acn3.51753, PMID 36972727. Cross-sectional study in a peer-reviewed journal. Wiley HTML, Study sample, Results, Tables 1–2, Discussion, Funding Information and Conflict of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187727/pdf/#page=6",
+      "locator": "Same article as [1]. Indexed PubMed Central PDF text, pp. 696–697 sample, p. 699 assay counts and overlap, p. 700 Table 1 footnote a and combined measures, p. 701 Table 2, pp. 702–703 Discussion and p. 704 disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://scholarworks.indianapolis.iu.edu/bitstream/1805/19746/1/jpd-8-jpd181434.pdf#page=2",
+      "locator": "Chahine LM et al. Feasibility and Safety of Multicenter Tissue and Biofluid Sampling for α-Synuclein in Parkinson’s Disease: The Systemic Synuclein Sampling Study (S4). Journal of Parkinson’s Disease 2018, 8(4), 517–527. DOI 10.3233/JPD-181434, PMID 30248065. Prospective sampling study in a peer-reviewed journal. Indiana University ScholarWorks PDF, pp. 521–522 Results, p. 523 Table 2, p. 524 Table 3, p. 525 Acknowledgments and Conflict of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226302/pdf/#page=5",
+      "locator": "Same study as [3]. Indexed PubMed Central PDF, pp. 522–524, participant flow, adequacy and safety tables.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02572713",
+      "locator": "Michael J. Fox Foundation for Parkinson’s Research. Systemic Synuclein Sampling Study (S4). ClinicalTrials.gov NCT02572713, 2017 update. Registry page shell only. See [6] for the actual fields.",
+      "access": "registry"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02572713",
+      "locator": "Same registration as [5]. ICH GCP mirror, Last Update Posted 17 August 2017. Enrollment (Actual), Primary Outcome Measures, Sponsor. Registry, no journal pagination or peer review.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42348807/",
+      "locator": "Adler CH et al. Alpha-Synuclein Seed Amplification Assay in CSF, Skin, and Submandibular Gland From Incidental Lewy Body Disease and Parkinson Disease. Neurology 2026, 107(2), e218121. DOI 10.1212/WNL.0000000000218121, PMID 42348807. Autopsy study in a peer-reviewed journal. PubMed abstract only for study data, Methods and Results, PD subgroup.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000218121",
+      "locator": "Adler et al. [7]. Only indexed Neurology Disclosure, Study Funding and publication metadata checked beyond abstract. No full results tables used.",
+      "access": "abstract"
+    }
+  ],
+  "population": "S4, 59 participants with clinically diagnosed Parkinson’s and abnormal dopamine transporter imaging and 21 controls. The 82-person feasibility report concerns the same study. AZSAND postmortem data considered separately.",
+  "comparison": "Documented seed amplification positivity in CSF alone, submandibular gland alone, either specimen or both. Unavailable results kept separate from negatives.",
+  "endpoint": "Number meeting a hypothetical biomarker condition. Added gland positives split by actual negative versus unavailable CSF result.",
+  "time_point": "Cross-sectional S4 sampling, 2015–2017. No longitudinal outcome.",
+  "method": "[Report](2026-12-16-OPR-003-s4-gland-eligibility.md) at main 06ab3ec5b56045bea2722f3ffbea3cc03c23ded7. S4 NCT02572713. Sum positives minus double positives. Enumerate nonnegative integer tables using CSF margins (50,4,5), gland margins (30,11,18), 38 paired and 25 double positive. Wilson 95% intervals. Searched PubMed, journals and trial registries for S4, CSF, gland, seed amplification and Parkinson’s, 9–16 December 2026 and unrestricted.",
+  "finding": "Of 59, documented positives increase from 50 to 55 if either specimen qualifies. Of the five additions, 2–4 had negative CSF and 1–3 had no CSF result. Substitution loses 9–11 paired CSF positives while gaining 2–4.",
+  "uncertainty": "Derived gain 5/59 or 8.5 percentage points (descriptive Wilson 95% interval 3.7–18.4). The split is bounded from margins, not measured directly.",
+  "harms": "In the broader S4 group 30/56 Parkinson’s participants completing gland biopsy had adverse events (2018 Table 3). The subgroup yielding additional positives has no verified separate safety estimate.",
+  "interpretation": "The gland result could broaden a hypothetical entry rule. A rule limited to people with negative CSF could not capture all five additions. No proof of better diagnosis, prognosis or treatment effect.",
+  "challenge": "Check a published cross-tabulation including missing and failed tests, then test fixed rules in an independent living cohort with adverse-event and outcome follow-up.",
+  "limitations": "Assumes shared S4 analysis population and consistent thresholds. Small sample, internal threshold selection, age-related specimen adequacy, no verified LRRK2-specific paired data. Journal disclosures and sponsor roles detailed in report.",
+  "notices": "16 December 2026. No material correction or retraction verified in the accessible journal and PubMed results. Grouped searches returned incomplete records or no usable hits for some prior papers. Coverage is incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

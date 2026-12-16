@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-003 | [S4 · What does a gland test add after a negative spinal-fluid test?](2026-12-16-OPR-003-s4-gland-eligibility.md) | [JSON](2026-12-16-OPR-003-s4-gland-eligibility.json) | Draft |
 | 2026-12-16 | OPR-003 | [BioFIND · How many people could meet a three-test positivity rule?](2026-12-16-OPR-003-biofind-assay-agreement.md) | [JSON](2026-12-16-OPR-003-biofind-assay-agreement.json) | Draft |
 | 2026-12-16 | OPR-003 | [Does a 95% sensitivity target for brain pathology preserve 95% of positive CSF tests?](2026-12-16-OPR-003-smell-threshold-transfer.md) | [JSON](2026-12-16-OPR-003-smell-threshold-transfer.json) | Draft |
 | 2026-12-16 | OPR-002 | [Ambroxol · Can early enzyme changes predict later cognitive decline?](2026-12-16-OPR-002-enzyme-cognition-lag.md) | [JSON](2026-12-16-OPR-002-enzyme-cognition-lag.json) | Draft |
