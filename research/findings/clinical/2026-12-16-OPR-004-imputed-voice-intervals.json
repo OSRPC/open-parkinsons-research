@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/",
+      "access": "full text",
+      "locator": "Sackley et al. · BMJ 2024, DOI 10.1136/bmj-2023-078341, PMID 38986549. PMC full text, Methods (outcomes and statistical analysis), Results allocation, Table 2 VHI total and scale notes, adverse events."
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=21",
+      "access": "supplement",
+      "locator": "PD COMM appendix · Same BMJ trial. Indexed PDF, Table C heading, domain mean and multiple imputation rows, adjustment and imputation footnotes. Funding and competing interests in main PDF."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/n/ukhta2858/pdf/#page=148",
+      "access": "full text",
+      "locator": "PD COMM report · HTA, DOI 10.3310/ADWP8001, PMID 39364774. Indexed PDF p. 148, Table 24 continuation including footnotes a and b. Same trial."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/n/ukhta2858/pdf/#page=48",
+      "access": "full text",
+      "locator": "PD COMM methods · Same HTA report, indexed PDF p. 48, Statistical methods, primary and secondary comparisons, two-sided tests and interval convention."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251680/",
+      "access": "protocol",
+      "locator": "PD COMM protocol · DOI 10.1186/s13063-020-04354-7. Indexed PMC statistical analysis and sample size passages, 95% intervals and testing threshold."
+    },
+    {
+      "url": "https://www.isrctn.com/ISRCTN12421382",
+      "access": "registry",
+      "locator": "PD COMM registry · ISRCTN12421382. Indexed primary outcome and timing only. Direct page led to a holding screen. Version history and separate results tables unverified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/",
+      "access": "full text",
+      "locator": "Maas et al. · PERSPECTIVE, NCT03963388, PMID 39309726, DOI 10.1016/j.eclinm.2024.102823. Indexed PMC summary, Methods, Findings, analysis of effectiveness and declarations of interest."
+    }
+  ],
+  "population": "UK PD COMM trial of Parkinson-related dysarthria. 388 randomised, 306 with three-month Voice Handicap Index totals in Table 2.",
+  "comparison": "LSVT LOUD and NHS speech and language therapy each versus no therapy, with LSVT versus NHS as a secondary contrast.",
+  "endpoint": "Consistency of adjusted VHI total score intervals and two-sided P values after multiple imputation. VHI is indirect evidence about calls.",
+  "time_point": "Three months in PD COMM. Separate eight-week PERSPECTIVE comparison for context.",
+  "method": "Task v1.0 at 84232e4ce7026d057333bc68d3abf53588153bcd. AI extraction of published aggregates. Infer two-sided normal P values from interval half-widths at 99% and 95%, check rounding and Student t sensitivity, and compare the adjacent domain-mean analysis. [Methods and search log](2026-12-16-OPR-004-imputed-voice-intervals.md).",
+  "finding": "The imputation row reports −6.9 (−10.9 to −2.9), P=0.0008 for LSVT versus control and +1.8 (−2.3 to +5.9), P=0.39 for NHS versus control. Under 99% normal intervals the implied P values are 0.0000089 and 0.258. Under 95% they are 0.00072 and 0.390. The adjacent row fits 99% more closely.",
+  "uncertainty": "If the printed imputation intervals are 95% normal intervals, the corresponding approximate 99% LSVT versus control interval is −12.16 to −1.64. This is a sensitivity calculation. Exact pooling and degrees of freedom remain unverified.",
+  "harms": "Reported therapy-related adverse events in 36/130 LSVT participants and 16/129 NHS participants, none reported in controls. Mostly vocal strain. No serious events reported.",
+  "interpretation": "The apparent discrepancy affects precision. Under the checked normal rescaling the LSVT advantage persists. The result cannot establish successful phone calls or disease modification.",
+  "challenge": "Check unrounded pooled estimates, standard errors, degrees of freedom and interval settings against both reports. Different pooling methods for tests and intervals may explain the mismatch.",
+  "limitations": "Unblinded patient reports and incomplete follow-up. No access to original model output. A reporting discrepancy cannot establish the true effect under informative missingness.",
+  "notices": "16 December 2026. Targeted searches of PubMed-indexed records and journal notices for corrections, errata, retractions and expressions of concern found no material notice in accessible results. Coverage incomplete. This draft raises a question for verification.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. NIHR funded PD COMM. LSVT Global provided training. PERSPECTIVE investigators disclosed grants and industry relationships."
+}
