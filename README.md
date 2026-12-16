@@ -14,6 +14,8 @@ Patients and care partners can set priorities in [Discussions](https://github.co
 
 **[Open Parkinson’s Research website](https://sites.google.com/view/open-parkinsons-research/home)** · [Research news](https://sites.google.com/view/open-parkinsons-research/news) · [Plain-language articles](https://sites.google.com/view/open-parkinsons-research/articles) · [Share a research question](https://sites.google.com/view/open-parkinsons-research/take-part) · [Italiano](https://sites.google.com/view/open-parkinsons-research/italiano) · [Español](https://sites.google.com/view/open-parkinsons-research/espanol)
 
+**Project correspondence / Contatti / Contacto:** [the.open.repository@gmail.com](mailto:the.open.repository@gmail.com) — the only email address for project communications. Do not send personal health records.
+
 ## [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia)
 
 **[English](wiki/encyclopedia/Parkinson-encyclopedia.md#english)** · **[Enciclopedia del Parkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#italiano)** · **[Enciclopedia del párkinson](wiki/encyclopedia/Parkinson-encyclopedia.md#español)**
@@ -119,7 +121,7 @@ Choose one small task:
 
 **[Suggest a question or change](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)** · **[Pick a first task](docs/FIRST_TASKS.md#english)** · **[Read the contribution guide](CONTRIBUTING.md)**
 
-Anyone with a GitHub account can propose an issue or a pull request. Maintainers review changes before they enter the main repository. People without an account can send feedback to a project organiser through a channel they already use; publication requires their permission. This repository does not collect individual health records.
+Anyone with a GitHub account can propose an issue or a pull request. Maintainers review changes before they enter the main repository. People without an account can send review and research feedback exclusively to **[the.open.repository@gmail.com](mailto:the.open.repository@gmail.com)**; publication of private feedback requires the contributor’s permission. Please do not send project communications to personal addresses. This repository does not collect individual health records.
 
 ## Explore the project
 
