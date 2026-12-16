@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40587145/",
+      "locator": "PMID 40587145, DOI 10.1001/jamaneurol.2025.1687. Indexed abstract, design, primary outcomes, adverse events, week-26 intervals and NCT02914366.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Same trial. Indexed full-text passages, efficacy analysis population, Table 2 ADAS-Cog-13 and CGIC rows, Pharmacokinetics and Pharmacodynamics, Figure 3B legend, supplement list and funding.",
+      "access": "full text"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Same trial. Indexed full-text extracts from Statistical Analysis, adverse events, pharmacodynamics, Conflict of Interest Disclosures and Funding/Support.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30738426/",
+      "locator": "Silveira et al. (2019), PMID 30738426. Protocol abstract, Methods and Trial registration, original three arms and clinical outcomes.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "NCT02914366, ICH GCP mirror updated 24 February 2024. Study overview, Arms and Interventions and Primary Outcome Measures. No registry result used.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "locator": "PMID 31930374, NCT02941822. Indexed abstract, design, primary analysis and day-186 cerebrospinal fluid findings.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "locator": "PMID 38027469, NCT05287503. Indexed protocol abstract, Methods and analysis and trial registration.",
+      "access": "protocol"
+    }
+  ],
+  "population": "Single-centre randomized trial NCT02914366 in mild to moderate Parkinson’s disease dementia. Of 55 randomized, one high-dose participant was excluded after diagnostic revision. Eight low-dose participants were outside the efficacy comparison.",
+  "comparison": "High-dose ambroxol (22) versus placebo (24). Figure 3B labels the blood enzyme series with 21 and 24 participants. Visit counts remain unverified.",
+  "endpoint": "Reproducibility of the reported arm confidence intervals for blood lymphocyte β-glucocerebrosidase (GCase) activity, in nmol/h/mg. Clinical checks use ADAS-Cog-13 and CGIC.",
+  "time_point": "Week 26 enzyme intervals, with week 52 enzyme and clinical observations as checks.",
+  "method": "[Report](2026-12-16-OPR-002-ambroxol-enzyme-intervals.md). Task list v1.0 at 3b6e2044064a072e48aebe09be48aad96b1cd6c6. Search on 16 December 2026 for NCT02914366, ambroxol, PDD, GCase and 91% CI, including 9–16 December and older evidence. Enumerate integer counts from 2 through each Figure 3B total. Test mean ± critical value × SD/√n against both limits at once, allowing ±0.005 rounding on every printed input and limit. Check algebra by linear programming.",
+  "finding": "Neither week-26 interval fits an ordinary two-sided 91% normal or Student t interval under these assumptions. A 95% normal calculation fits at 18 high-dose and 21 placebo observations and fits week 52 at 14 and 18. These are compatible counts only. Week-52 ADAS-Cog-13 and CGIC group-by-time P values were .73 and .76.",
+  "uncertainty": "If the 95% normal reconstruction holds, between 12 and 16 high-dose and 17 and 20 placebo participants could have both a week-26 enzyme result and week-52 ADAS-Cog-13 score. The joint association is unidentified.",
+  "harms": "Gastrointestinal events accounted for 23/193 events on combined doses versus 9/172 on placebo. Adverse-event withdrawals numbered 6 high dose, 2 low dose and 3 placebo.",
+  "interpretation": "The printed confidence level needs clarification before the enzyme data are used for precision weighting. No cognitive benefit was established. The audit cannot estimate change in disease course or symptom relief.",
+  "challenge": "A model-based interval or alternative variance estimator could explain the result. Check visit denominators, the arm interval method, the adjusted contrast and paired endpoint counts.",
+  "limitations": "This checks rounded descriptive summaries only. Unknown enzyme visit counts, missing outcomes and no joint distribution. The separate uncontrolled CSF study and the AMBITIOUS protocol cannot replicate this comparison.",
+  "notices": "Checked PubMed-indexed and journal results for corrections, errata, expressions of concern and retractions on 16 December 2026. No material notice identified in accessible records. Complete registry history and supplement PDFs were inaccessible. The original 91% label is retained.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6) using public aggregate reports. No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funding and investigator Zywie Bio interests disclosed in the primary report."
+}
