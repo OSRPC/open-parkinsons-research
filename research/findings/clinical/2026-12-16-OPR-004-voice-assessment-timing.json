@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/n/ukhta2858/pdf/#page=146",
+      "locator": "Sackley CM et al. The effect of two speech and language approaches on speech problems in people with Parkinson’s disease: the PD COMM RCT. Health Technology Assessment (2024) 28(58), 1–141. NIHR Journals Library. DOI 10.3310/ADWP8001, PMID 39364774. Indexed full report, p. 22 Table 3 and following text, p. 25 Per-protocol analyses, p. 113 Table 22 last-session bands and note c, p. 114 Table 23 three-month rows, p. 133 Table 35.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=8",
+      "locator": "Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ (2024) 386, e078341. Sackley CM et al. DOI 10.1136/bmj-2023-078341, PMID 38986549. Indexed PDF pp. 5–6 Results, p. 7 Table 2, Appendix 1 Table C supporting analyses.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.bmj.com/content/386/bmj-2023-078341.full",
+      "locator": "Sackley CM et al. PD COMM, The BMJ (2024) 386, e078341, DOI 10.1136/bmj-2023-078341. HTML of same trial. Methods on adverse events, abstract Results, Funding, Competing interests and Provenance and peer review.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251680/",
+      "locator": "Sackley CM et al. A multicentre, randomised controlled trial to compare the clinical and cost-effectiveness of Lee Silverman Voice Treatment versus standard NHS Speech and Language Therapy versus control in Parkinson’s disease: a study protocol for a randomised controlled trial. Trials (2020) 21(1), 436. DOI 10.1186/s13063-020-04354-7, PMID 32460885. PMC HTML, Identification, recruitment and randomisation, final paragraph, Primary outcome analysis, first paragraph and Competing interests.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382#page=5",
+      "locator": "University of Birmingham, sponsor. PD COMM Study. ISRCTN registry (2016). DOI 10.1186/ISRCTN12421382. Registry PDF, Primary outcome(s), current and previous fields, Sponsor.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5763537/pdf/#page=5",
+      "locator": "Sackley CM et al. Lee Silverman Voice Treatment versus standard speech and language therapy versus control in Parkinson’s disease: a pilot randomised controlled trial (PD COMM pilot). Pilot and Feasibility Studies (2018) 4, article 30. DOI 10.1186/s40814-017-0222-z, PMID 29344405. Indexed PDF pp. 7–8 Table 3 VHI total score and Competing interests section.",
+      "access": "full text"
+    }
+  ],
+  "population": "PD COMM, ISRCTN12421382, 388 participants with Parkinson’s disease and dysarthria at 41 UK centres. Timing comparison restricted to 91 NHS and 89 LSVT LOUD participants with in-window voice scores.",
+  "comparison": "Usual NHS speech and language therapy versus LSVT LOUD for timing. No therapy serves as the additional comparator for the published outcome.",
+  "endpoint": "Recorded final-session band among respondents with a usable Voice Handicap Index (VHI) total in the assessment window. VHI is indirect evidence for telephone communication.",
+  "time_point": "Three months after randomisation, allowing one month either side in the window analysis. No common interval after therapy.",
+  "method": "[Analysis](2026-12-16-OPR-004-voice-assessment-timing.md) based on 77a6d9b975d0fae4c7728c177210a157c44df23a. Searched PD COMM, ISRCTN12421382, VHI, adherence and last session. Cross-checked HTA Tables 3, 22 and 23 with BMJ Table 2 and Appendix 1 Table C. Of 59 NHS participants outside adherence, 91 − 52 = 39 had in-window scores and 13 + 5 + 17 = 35 finished in the 4–5 month band or later. Minimum overlap 39 + 35 − 59 = 15. LSVT upper bound 1 + 1 + 5 = 7. Enumerated feasible aggregate counts and reran.",
+  "finding": "Derived bounds for the 4–5 month or later bands are 15–35 of 91 NHS and 0–7 of 89 LSVT. At least 2 NHS scores preceded a final session in the 5–6 month or later bands under the published per-protocol definition.",
+  "uncertainty": "Logical limits conditional on matching analysis populations. Using only 58 scored NHS adherers as an upper limit on in-window adherers reduces the first lower bound to 9 and the second to zero. Published adjusted LSVT minus NHS VHI difference −9.6 points (99% CI −14.9 to −4.4).",
+  "harms": "HTA Table 35 and BMJ abstract report 93 LSVT, 46 NHS and zero control events, mostly vocal strain. No serious events under the study definitions. Timing-specific harms unavailable.",
+  "interpretation": "The pragmatic comparison captures service delivery and perceived voice problems at a common time from assignment. It cannot isolate benefit at a fixed interval after therapy, disease modification or call success.",
+  "challenge": "Check aggregate counts of scores before, on and after the last session by arm, keeping unconfirmed completion and missing outcomes separate. Compare successful calls at both time origins.",
+  "limitations": "Exploratory calculation. The published bands do not resolve exact ordering at month four. Selection, therapy intensity, expectation and incomplete follow-up could influence comparisons.",
+  "notices": "On 16 December 2026, grouped title, DOI and PMID searches for correction, erratum, retraction and expression of concern in PubMed-indexed results and journal notices yielded no verified material change to the claims checked. Coverage is incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}
