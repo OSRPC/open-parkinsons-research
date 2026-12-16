@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "locator": "PMID 36449420, DOI 10.1056/NEJMoa2209254. Indexed abstract, Methods and Results, NCT02655315, Comments and corrections.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "locator": "Same trial. Indexed full-text passages on oversight, MRI and DaT subgroup, outcome hierarchy and statistical analysis including the longitudinal model and multiple imputation.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?download=true#page=5",
+      "locator": "Indexed PDF p. 2049, Figure 1 and adjacent results on rescue, imputation, primary score and exploratory imaging.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?download=true#page=8",
+      "locator": "Indexed PDF p. 2052, Table 3 header, all six T2* rows, week-40 DaT rows and first footnote. Checked against a second rendering of the same table.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?listPDF=true#page=9",
+      "locator": "Indexed PDF p. 2053, Table 4, participants with serious events and serious blood and lymphatic disorders.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?a=6&tab=history",
+      "locator": "NCT02655315, indexed version 6 dated 8 November 2017, primary and secondary outcomes and timing.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?tab=results",
+      "locator": "NCT02655315, indexed results tab showing no results posted. All estimates come from publications.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "FAIRPARK-II, EudraCT 2015-003679-31. Indexed biomarker exclusions and E.5.1–E.5.2, including MRI and DaT imaging.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431100/",
+      "locator": "PMID 28469157, DOI 10.1038/s41598-017-01402-2. Indexed full-text excerpts, recruitment, randomisation, completers, regional results, Discussion, funding and competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-017-01402-2.pdf#page=5",
+      "locator": "Same pilot. Indexed publisher PDF p. 5, Table 2 putamen column at baseline and six months, Figure 3 legend on group sizes.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01539837",
+      "locator": "NCT01539837, indexed primary safety and secondary dentate MRI outcome fields. Direct page rendered only a shell. No registry estimates used.",
+      "access": "registry"
+    }
+  ],
+  "population": "FAIRPARK-II randomized 372 people with newly diagnosed Parkinson’s who had never used levodopa. Imaging involved 148 participants from 10 selected centres. Arm counts are reversed between text and Table 3.",
+  "comparison": "Deferiprone versus placebo, 186 per arm. Dopaminergic therapy was withheld unless needed. The separate six-month pilot enrolled people taking stable Parkinson’s medication.",
+  "endpoint": "Post hoc average of left and right standardized rank-based T2* contrasts per region. Primary clinical comparator is change in total MDS-UPDRS.",
+  "time_point": "Baseline to week 36 for MRI and clinical change, with week-40 dopamine transporter imaging as context.",
+  "method": "[Report](2026-12-16-OPR-001-bilateral-iron.md). Task list v1.0 at 9c17b19a265791d3ee7e679b2e876e733a127d5e. Searched FAIRPARK-II, NCT02655315, deferiprone, MRI, T2*, putamen and DaT on 16 December 2026 using 9–16 December and unrestricted searches. From Table 3 estimate each SE as 95% interval width divided by 3.91993. For each bilateral average use the maximum SE, the mean of both SEs. Bonferroni normal critical value 2.39398 for three regional averages.",
+  "finding": "Only the putamen average remained above zero for every possible left-right estimate correlation in this approximation. Its standardized average was (0.47 + 0.60)/2 = 0.535. The clinical score worsened more on deferiprone, 15.6 − 6.3 = 9.3 points (reported 95% CI 6.3 to 12.2).",
+  "uncertainty": "Approximate simultaneous 95% intervals at maximum variance were 0.147 to 0.923 for putamen, −0.018 to 0.708 for caudate and −0.059 to 0.699 for substantia nigra. The latter two exclude zero under zero correlation. Actual covariance unavailable.",
+  "harms": "Serious events in 18/186 versus 9/186, serious agranulocytosis in 2 versus 0 and serious neutropenia in 3 versus 1. Worsening warranting dopaminergic therapy led to 41 versus 5 withdrawals.",
+  "interpretation": "The imaging association with treatment can coexist with worse clinical outcomes. These data cannot validate a surrogate, link individual responses or separate symptomatic worsening from disease modification.",
+  "challenge": "The smaller randomized pilot found no significant putamen change in its treated groups. Test a prespecified bilateral contrast with paired scan counts and covariance, and compare clinical outcomes in the same subgroup including follow-up after rescue.",
+  "limitations": "Rounded marginal intervals, normal approximation, post hoc family, unequal follow-up, subgroup selection and unknown regional scan counts. Clinical results required imputation for 54 versus 11 participants. Pilot analyses used completers only.",
+  "notices": "Searched PubMed and journal records for corrections, retractions, errata and expressions of concern on 16 December 2026. No material notice identified in accessible results. Full NEJM supplements and complete registry histories unverified.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6) using public aggregate reports. No human verification. Independent scientific, community and translation review pending. EU Horizon 2020 supported FAIRPARK-II. ApoPharma and Chiesi supplied trial products. The pilot included ApoPharma employees."
+}
