@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/pdf/#page=7",
+      "access": "full text",
+      "locator": "Janna J L Maas et al. Effectiveness of remotely delivered speech therapy in persons with Parkinson’s disease – a randomised controlled trial. eClinicalMedicine, 2024, vol 76, article 102823. DOI 10.1016/j.eclinm.2024.102823, PMID 39309726. Primary trial publication, individual peer review history unverified. PMC PDF text, pp 2–3 Methods and Procedures, p 5 Outcomes, Analysis of effectiveness and Role of funding, p 6 Table 1 and Results, p 7 Table 2 including footnotes a–c, p 11 Declaration of interests and Acknowledgements."
+    },
+    {
+      "url": "https://trialsjournal.biomedcentral.com/counter/pdf/10.1186/s13063-022-06160-9.pdf",
+      "access": "protocol",
+      "locator": "J J L Maas et al. Design of the PERSPECTIVE study: PERsonalized SPEeCh Therapy for actIVE conversation in Parkinson’s disease (randomized controlled trial). Trials, 2022, 23(1), article 274. DOI 10.1186/s13063-022-06160-9, PMID 35395953. Published study protocol, peer review history unverified. Publisher PDF text, p 5 primary informal caregiver, p 6 Table 1, p 9 Table 2 and Trial status, p 10 Competing interests."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT03963388",
+      "access": "registry",
+      "locator": "Radboud University Medical Center. The PERSPECTIVE Study: PERsonalized SPEeCh Therapy for actIVE Conversation. ClinicalTrials.gov NCT03963388, 2019, update posted 30 May 2023. ICH GCP registry mirror, unpaginated, study description, Secondary Outcome Measures (caregiver complaint and burden rows) and Study Record Dates. Registry metadata, no peer review."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT03963388",
+      "access": "registry",
+      "locator": "US National Library of Medicine, ClinicalTrials.gov. NCT03963388, PERSPECTIVE, 2019 per [2–3]. Registry interface only. History and API did not yield usable fields. No original record version verified."
+    },
+    {
+      "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/232529943/bmj-2023-078341.full.pdf",
+      "access": "full text",
+      "locator": "Catherine M Sackley et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ, 2024, vol 386, e078341. DOI 10.1136/bmj-2023-078341, PMID 38986549, ISRCTN12421382. Externally peer-reviewed primary trial. University of Birmingham publisher PDF text, p 7 Table 2 VHI and PDQ-carer summary index, p 8 Table 3 and adverse events. Publisher footnotes checked separately [6]."
+    },
+    {
+      "url": "https://www.bmj.com/content/386/bmj-2023-078341.full.txt",
+      "access": "full text",
+      "locator": "Sackley et al., The BMJ, 2024, same article as [5]. Publisher text excerpts only, Funding and Provenance and peer review, and PubMed competing interests excerpt (PMID 38986549). No additional sample."
+    }
+  ],
+  "population": "PERSPECTIVE, Dutch trial of people with Parkinson’s and impaired speech intelligibility. Participating caregivers for 64/109 intervention and 62/105 control participants [1, p 6 Table 1].",
+  "comparison": "Personalised remote speech therapy versus waiting list to week 8. Only the original intervention group was measured at week 32 [1, p 3].",
+  "endpoint": "Secondary caregiver ratings of patient speech complaints (adapted ROMP) and own burden (ZBI-12). Primary patient outcome was PDQ-39 summary index [1, pp 6–7, 2, p 6].",
+  "time_point": "8 weeks after baseline, then week 32 minus week 8 within intervention only.",
+  "method": "[Report](2026-12-17-OPR-004-caregiver-speech-and-burden.md) · main ac8f0a5c3ebcd03d7c255d61659dc3707af1c799. Check Table 2 signs against footnote a. For two reported counts a,b within N caregivers, enumerate possible intersection counts from max(0,a+b−N) to min(a,b). Sum within-arm bounds across arms.",
+  "finding": "Reported at week 8, therapy minus control ROMP −2.1 (95% CI −3.3 to −1.0), ZBI-12 −0.7 (−2.1 to 0.8). Derived overlap 49–56 plus 56–59 = 105–115 of 115 speech respondents. Week 32 minus 8 ZBI-12 +1.8 (0.2 to 3.4) indicates higher burden by table direction despite ambiguous Results wording [1, pp 6–7].",
+  "uncertainty": "The burden interval at week 8 includes zero. Among 64 intervention caregivers, 57 and 49 burden scores allow 42–49 in common, conditional on stable membership. The exact paired analysis count is unknown.",
+  "harms": "Five serious events in each arm, judged unrelated directly to treatment or procedures [1, p 6]. An uncontrolled later increase in burden cannot establish harm.",
+  "interpretation": "Much of the same caregiver group rated both outcomes. The better speech rating does not demonstrate less work or stress, successful calls or altered disease course.",
+  "challenge": "Selection within the overlapping sample or different sensitivity of the scales may still matter. Compare both outcomes within the same responding pairs by randomised arm and obtain a concurrent longer-term comparison.",
+  "limitations": "Assumes a fixed caregiver per participating patient. No joint change distribution, imputation or control at week 32. The study protocol was published after enrolment. Registry version history unavailable. See report for searches, conflicts, PD COMM and translations.",
+  "notices": "17 December 2026. PubMed-indexed and journal searches for Maas 102823, s13063-022-06160-9 and Sackley e078341 with correction, erratum, corrigendum and retraction identified no applicable notice in accessible results. The wording issue is an interpretation check, not a formal correction.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}
