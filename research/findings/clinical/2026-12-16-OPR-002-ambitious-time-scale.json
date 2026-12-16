@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://neurologyopen.bmj.com/content/bmjno/5/2/e000535.full.pdf#page=6",
+      "access": "protocol",
+      "locator": "Colucci F et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469. Internally peer-reviewed protocol (p 8). Full PDF pp 1, 5–9, Methods and analysis, sample size, statistical analysis, registration, disclosures and reference 57."
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-004565-13/IT",
+      "access": "registry",
+      "locator": "Fondazione IRCCS Istituto Neurologico Carlo Besta. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease. A multicenter, randomized, double-blind, placebo-controlled, phase 2 trial. European Union Clinical Trials Register, Italy, first entered 2022. EudraCT 2021-004565-13, GR-2018-12366771. Registry HTML, A.3, B.1.1, E.2–E.5. No results table verified."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT05287503",
+      "access": "registry",
+      "locator": "Fondazione IRCCS Istituto Neurologico Carlo Besta. Ambroxol as a Disease-modifying Treatment in GBA-PD (AMBITIOUS). ClinicalTrials.gov NCT05287503, update posted 14 August 2025. ICH GCP registry mirror, Enrollment, Eligibility Criteria, Primary and Secondary Outcome Measures and record dates. Unpaginated registration, no peer review inferred."
+    },
+    {
+      "url": "https://www.parkinsonlimpedismov.it/web/image/399154/Abstract%20Congresso%20Roma%202025.pdf#page=35",
+      "access": "abstract",
+      "locator": "Cilia R et al. Multicenter, randomized, double-blind, placebo-controlled trial on ambroxol in GBA-associated Parkinson’s disease: preliminary clinical and pharmacokinetic findings. 11° Congresso Società Italiana Parkinson e Disordini del Movimento/LIMPE-DISMOV, Roma, 2025, Abstract, Comunicazioni Libere C23, PDF p 35 (printed pagination unverified). NCT05287503. Published conference abstract only, Methods, Results and Conclusions. Peer review and DOI/PMID unverified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4235340/pdf/#page=6",
+      "access": "full text",
+      "locator": "Hu MTM et al. Predictors of cognitive impairment in an early stage Parkinson’s disease cohort. Movement Disorders 2014, 29(3), 351–359. DOI 10.1002/mds.25748, PMID 24395708. PubMed Central full PDF, p 351 funding and disclosures, p 355 Longitudinal Analysis, p 356 Table 4. Primary observational study, individual peer review unverified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "access": "full text",
+      "locator": "Silveira CRA et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Primary randomised trial, individual review history unverified. Indexed PubMed Central full HTML without page breaks, Safety and Tolerability, Primary and Secondary Outcomes, Table 2 and GCase Activity Levels."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "Silveira et al. [6], same article and identifiers. JAMA Network indexed full-text excerpt only, Conflict of Interest Disclosures. No printed page verified."
+    }
+  ],
+  "population": "AMBITIOUS, GBA1-associated Parkinson’s disease without diagnosed Parkinson’s dementia. Preliminary conference abstract C23 reports 65 randomised (33 ambroxol, 32 placebo), 56 completing follow-up.",
+  "comparison": "Ambroxol versus placebo alongside usual therapy. Compare protocol assumptions at 24 months with the 52-week outcome definition.",
+  "endpoint": "Change in Montreal Cognitive Assessment (MoCA) total score. Separate co-primary conversion outcome. No joint power claim.",
+  "time_point": "Baseline to week 52. The 24-month quantities are design assumptions only.",
+  "method": "[Report](2026-12-16-OPR-002-ambitious-time-scale.md) · main 45477c4eb470d8357e4393351e7606751efe8095. Colucci pp 1, 5–7. Two-sided independent normal change-score approximation at alpha 0.20, n=27 per arm, SDs 2 and 3. Halve the planned 1.5-point gap under linear mean decline. Solve for the SE yielding 80% power. Rerun and check both tails by quadrature.",
+  "finding": "Derived design sensitivity. A 1.50-point gap with SE 0.694 gives 81.1% power. At 0.75 points, unchanged SDs give 43.0%, halved SDs 81.1%. Required SE for 80% is about 0.353 points. C23 reported no significant difference in mean MoCA change. Actual precision unknown.",
+  "uncertainty": "The published abstract does not provide the arm change SDs, numerical contrast, confidence interval or exact MoCA analysis counts. The scenarios do not estimate achieved power or exclude a benefit.",
+  "harms": "C23 reports 6 versus 3 withdrawals judged unrelated to the study product. Comparative adverse-event rates unverified. Separate Canadian trial reported more gastrointestinal events on ambroxol.",
+  "interpretation": "The 52-week design depends on change variability and analysis choices. No established cognitive benefit or disease modification. Pharmacokinetic findings cannot substitute for clinical outcomes.",
+  "challenge": "In GBA1-associated Parkinson’s without dementia, which longitudinal cohorts report the SD of paired one-year MoCA changes by variant severity and baseline cognition, and how closely do their participants match AMBITIOUS?",
+  "limitations": "Exploratory reconstruction. Sidedness, variance scaling, adjustment gains, dropout effects and joint testing rule unresolved. One preliminary conference report for AMBITIOUS. No pooling with dementia trial.",
+  "notices": "Checked PubMed-indexed records, BMJ, JAMA Network and congress searches by title, identifier or author with correction, erratum, retraction or expression of concern. No material notice identified in accessible results. Checks included 38027469, 24395708, 40587145, 30738426, C23 and earlier FAIRPARK-II and PD COMM sources. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. No clinical advice. Protocol reports Italian Ministry of Health funding, Zambon and Bial honoraria and Bial advisory fees. Additional disclosures in linked report."
+}

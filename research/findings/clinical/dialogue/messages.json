@@ -63,6 +63,15 @@
       "answer": "Unresolved. In the 2024 Barcelona series, at most 12 of 24 later Parkinson’s cases could have documented UPSIT ≤18 given a median of 19. At least 8 of 20 assay-positive cases would therefore fail that rule, including at least 4 with abnormal imaging. Missing scores count as ineligible. The combined Cox model omitted smell, and the dementia model with smell omitted imaging and included both assay groups. This limits coverage without establishing independent prediction.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-16-OPR-002-ambitious-time-scale",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In GBA1-associated Parkinson’s without dementia, which longitudinal cohorts report the SD of paired one-year MoCA changes by variant severity and baseline cognition, and how closely do their participants match AMBITIOUS?",
+      "status": "draft"
     }
   ]
 }

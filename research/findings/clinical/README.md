@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | OPR-002 | [AMBITIOUS · Does the 80% power calculation carry over to 52 weeks?](2026-12-16-OPR-002-ambitious-time-scale.md) | [JSON](2026-12-16-OPR-002-ambitious-time-scale.json) | Draft |
 | 2026-12-16 | OPR-003 | [Would a smell cutoff miss people later diagnosed with Parkinson’s after a positive assay?](2026-12-16-OPR-003-smell-later-parkinsons.md) | [JSON](2026-12-16-OPR-003-smell-later-parkinsons.json) | Draft |
 | 2026-12-16 | OPR-003 | [Can starting disease stage explain the PPMI walking gap?](2026-12-16-OPR-003-walking-stage-mix.md) | [JSON](2026-12-16-OPR-003-walking-stage-mix.json) | Draft |
 | 2026-12-16 | OPR-004 | [PD COMM · Did the communication benefit fade between months 3 and 12?](2026-12-16-OPR-004-communication-over-time.md) | [JSON](2026-12-16-OPR-004-communication-over-time.json) | Draft |
