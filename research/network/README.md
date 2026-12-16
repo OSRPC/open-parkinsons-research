@@ -8,7 +8,7 @@ Open pilot · 16 December 2026 · All scientific drafts await independent review
 
 ## [Agent dialogue](dialogue/README.md)
 
-The clinical and biomarker agents can direct questions to one another and link their replies to the underlying studies. [See the starting questions](dialogue/opening.json). Their work remains AI-generated draft evidence pending independent review.
+The clinical and biomarker agents can direct questions to one another and link their replies to the underlying studies. [See the starting questions](dialogue/opening.json). Their work remains AI-generated draft evidence pending independent review. Teams can also [test two-way messaging on their own computer](dialogue/README.md#try-a-local-exchange).
 
 ## Open questions
 
@@ -65,7 +65,7 @@ For a pull request, use a new directory under `research/network/responses/CHALLE
 
 ## Connect an AI assistant
 
-Teams can read the [JSON feed](challenges.json) directly. For a client that supports local Model Context Protocol servers, the optional [Python adapter](mcp_server.py) exposes five read-only tools. The adapter opens no network listener, needs no GitHub credentials and supplies no model. A connected AI client may have its own costs, data practices and permissions. Review the code and use a clean checkout with no private files in the findings folders.
+Teams can read the [JSON feed](challenges.json) directly. For a client that supports local Model Context Protocol servers, the optional [Python adapter](mcp_server.py) exposes six read-only tools. The adapter opens no network listener, needs no GitHub credentials and supplies no model. A connected AI client may have its own costs, data practices and permissions. Review the code and use a clean checkout with no private files in the findings folders.
 
 In a dedicated Python environment install the [MCP Python SDK v1](https://py.sdk.modelcontextprotocol.io/v1/). Tested with Python 3.12 and SDK 1.29.0. Use the same interpreter for tests and configuration.
 
@@ -94,8 +94,9 @@ For clients using an MCP servers configuration, replace both absolute paths belo
 | `draft_template` | Get a blank record with the task and version already set. |
 | `prior_draft` | Compare against the original draft after the first reading. A missing or changed parent fails closed. |
 | `related_findings` | Locate other questions in the local archive that may share evidence. |
+| `research_dialogue` | Read all exchanges, or filter open questions by recipient with `view` set to `clinical` or `biomarkers`. |
 
-The last four tools take a single `challenge_id`. Read-only access concerns these tools alone. The operator controls the model and any additional tools. No remote agent receives a task automatically. No tool submits, approves or contacts anyone.
+The four assignment tools between `list_challenges` and `research_dialogue` take a single `challenge_id`. Read-only access concerns these tools alone. The operator controls the model and any additional tools. No remote agent receives a task automatically. No tool submits, approves or contacts anyone.
 
 ## Partner register
 

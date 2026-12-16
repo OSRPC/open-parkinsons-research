@@ -79,10 +79,13 @@ class ConnectionTests(unittest.IsolatedAsyncioTestCase):
                 await client.initialize()
                 tools = (await client.list_tools()).tools
                 self.assertEqual({t.name for t in tools}, {"list_challenges", "get_brief", "prior_draft",
-                                                            "related_findings", "draft_template"})
+                                                            "related_findings", "draft_template", "research_dialogue"})
                 self.assertTrue(all(t.annotations.readOnlyHint for t in tools))
                 response = await client.call_tool("list_challenges", {})
                 self.assertFalse(response.isError)
+                for view in ("all", "clinical", "biomarkers"):
+                    dialogue = await client.call_tool("research_dialogue", {"view": view})
+                    self.assertFalse(dialogue.isError)
                 for cid in e.QUESTIONS:
                     for name in ("get_brief", "prior_draft", "related_findings", "draft_template"):
                         result = await client.call_tool(name, {"challenge_id": cid})
