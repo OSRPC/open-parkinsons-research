@@ -26,7 +26,7 @@ For initial treatment in early Parkinson’s, the [American Academy of Neurology
 
 Medication timing and changes require individual advice. Abrupt withdrawal of carbidopa–levodopa can be dangerous. A private note of timing and activities can help the clinical team interpret fluctuations.
 
-**Related** · [Continuous delivery and stimulation](Pumps-and-deep-brain-stimulation.md#english) · [Daily activities](Rehabilitation-and-daily-activities.md#english) · [Symptom relief and progression](Experimental-therapies.md#english)
+**Related** · [Dietary levodopa and broad beans](Dietary-levodopa-and-broad-beans.md#english) · [Continuous delivery and stimulation](Pumps-and-deep-brain-stimulation.md#english) · [Daily activities](Rehabilitation-and-daily-activities.md#english) · [Symptom relief and progression](Experimental-therapies.md#english)
 
 [Parkinson encyclopedia](Parkinson-encyclopedia.md#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -54,7 +54,7 @@ La [discinesia](Movement-symptoms.md#italiano) può comparire anche in fase ON. 
 
 Gli orari e le modifiche della terapia vanno concordati individualmente. Sospendere bruscamente carbidopa e levodopa può essere pericoloso. Appunti privati su orari e attività possono aiutare il medico a interpretare le fluttuazioni.
 
-**Voci correlate** · [Infusioni e stimolazione](Pumps-and-deep-brain-stimulation.md#italiano) · [Attività quotidiane](Rehabilitation-and-daily-activities.md#italiano) · [Sollievo dai sintomi e progressione](Experimental-therapies.md#italiano)
+**Voci correlate** · [Levodopa negli alimenti e fave](Dietary-levodopa-and-broad-beans.md#italiano) · [Infusioni e stimolazione](Pumps-and-deep-brain-stimulation.md#italiano) · [Attività quotidiane](Rehabilitation-and-daily-activities.md#italiano) · [Sollievo dai sintomi e progressione](Experimental-therapies.md#italiano)
 
 [Enciclopedia del Parkinson](Parkinson-encyclopedia.md#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -82,7 +82,7 @@ La [discinesia](Movement-symptoms.md#español) puede aparecer durante la fase ON
 
 Los horarios y los cambios de medicación requieren orientación individual. Suspender bruscamente la carbidopa con levodopa puede ser peligroso. Un registro privado de horarios y actividades puede ayudar al equipo clínico a interpretar las fluctuaciones.
 
-**Véase también** · [Infusiones y estimulación](Pumps-and-deep-brain-stimulation.md#español) · [Actividades cotidianas](Rehabilitation-and-daily-activities.md#español) · [Alivio de síntomas y progresión](Experimental-therapies.md#español)
+**Véase también** · [Levodopa en los alimentos y habas](Dietary-levodopa-and-broad-beans.md#español) · [Infusiones y estimulación](Pumps-and-deep-brain-stimulation.md#español) · [Actividades cotidianas](Rehabilitation-and-daily-activities.md#español) · [Alivio de síntomas y progresión](Experimental-therapies.md#español)
 
 [Enciclopedia del párkinson](Parkinson-encyclopedia.md#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
