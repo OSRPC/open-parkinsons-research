@@ -52,7 +52,7 @@ Together these findings leave open how sensory integration contributes to partic
 
 A study could compare **the same people** across spontaneous conversation, cued reading, starting to walk and turning. Score silent blocks separately from word searches and repetitions. Record the time from weight shift to foot lift separately from walking speed. Compare changes with and without rhythmic cues while accounting for medication state, attention, cognition and disease severity. If the two delays vary independently within individuals, that would weaken a single timing explanation. A useful outcome would include whether people can finish a phone call or cross a doorway safely. **This is a research proposal. No participants or personal recordings are being requested.**
 
-[Movement symptoms](Movement-symptoms.md#english) · [Communication and rehabilitation](Rehabilitation-and-daily-activities.md#english) · [Sources](#sources)
+[Movement symptoms](Movement-symptoms.md#english) · [Communication and rehabilitation](Rehabilitation-and-daily-activities.md#english) · [Neuroplasticity](Neuroplasticity.md#english) · [Sources](#sources)
 
 ## Italiano
 
@@ -104,7 +104,7 @@ Resta da chiarire come l’integrazione sensoriale contribuisca ai singoli episo
 
 Uno studio potrebbe confrontare **le stesse persone** durante conversazione spontanea, lettura con segnali esterni, avvio del cammino e svolte. Occorrerebbe distinguere i blocchi silenti dalle pause per cercare parole e dalle ripetizioni. Il tempo tra spostamento del peso e sollevamento del piede andrebbe misurato separatamente dalla velocità del cammino. Si potrebbero confrontare le prestazioni con e senza segnali ritmici tenendo conto dell’effetto dei farmaci, dell’attenzione, delle capacità cognitive e della gravità della malattia. Se nella stessa persona i due ritardi variassero indipendentemente, l’ipotesi di un unico meccanismo temporale si indebolirebbe. Sarebbe utile verificare anche se si riesce a concludere una telefonata o ad attraversare una porta in sicurezza. **È una proposta di ricerca. Non si richiedono partecipanti né registrazioni personali.**
 
-[Sintomi motori](Movement-symptoms.md#italiano) · [Comunicazione e riabilitazione](Rehabilitation-and-daily-activities.md#italiano) · [Fonti](#sources)
+[Sintomi motori](Movement-symptoms.md#italiano) · [Comunicazione e riabilitazione](Rehabilitation-and-daily-activities.md#italiano) · [Neuroplasticità](Neuroplasticity.md#italiano) · [Fonti](#sources)
 
 ## Español
 
@@ -156,7 +156,7 @@ Queda por aclarar cómo influye la integración sensorial en cada episodio. Los 
 
 Se podría observar a **las mismas personas** durante la conversación espontánea, la lectura con señales externas, el inicio de la marcha y los giros. Habría que separar los bloqueos silenciosos de las pausas para buscar palabras y las repeticiones. Se mediría el tiempo desde el desplazamiento del peso hasta que se levanta el pie por separado de la velocidad de la marcha. Se compararían tareas con y sin señales rítmicas teniendo en cuenta el efecto de la medicación, la atención, la cognición y la gravedad de la enfermedad. Si ambas demoras variaran de forma independiente en una misma persona, perdería fuerza la hipótesis de un mecanismo temporal único. También convendría evaluar si se logra terminar una llamada o cruzar una puerta con seguridad. **Es una propuesta de investigación. No se solicitan participantes ni grabaciones personales.**
 
-[Síntomas motores](Movement-symptoms.md#español) · [Comunicación y rehabilitación](Rehabilitation-and-daily-activities.md#español) · [Fuentes](#sources)
+[Síntomas motores](Movement-symptoms.md#español) · [Comunicación y rehabilitación](Rehabilitation-and-daily-activities.md#español) · [Neuroplasticidad](Neuroplasticity.md#español) · [Fuentes](#sources)
 
 ## Sources
 

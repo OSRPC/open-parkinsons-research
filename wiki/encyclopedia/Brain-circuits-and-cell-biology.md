@@ -26,7 +26,7 @@ Three lines of research meet in a single neuron.
 
 A model that joins these observations can guide experiments. To establish a treatment effect, researchers still need to show what changes for people over time. See [what a protein test measures](Biomarkers-and-tests.md#english) and [the rationale for replacing cells](Cell-replacement-and-gene-therapy.md#english).
 
-[Parkinson encyclopedia](Parkinson-encyclopedia.md#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
+[Parkinson encyclopedia](Parkinson-encyclopedia.md#english) · [Neuroplasticity](Neuroplasticity.md#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
 ## Italiano
 
@@ -52,7 +52,7 @@ Tre filoni di ricerca si incontrano nella stessa cellula.
 
 Un modello che colleghi queste osservazioni può guidare gli esperimenti. Per dimostrare un effetto terapeutico bisogna misurare che cosa cambia nel tempo per le persone. Vedi [i test sulle proteine](Biomarkers-and-tests.md#italiano) e [la sostituzione cellulare](Cell-replacement-and-gene-therapy.md#italiano).
 
-[Enciclopedia del Parkinson](Parkinson-encyclopedia.md#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
+[Enciclopedia del Parkinson](Parkinson-encyclopedia.md#italiano) · [Neuroplasticità](Neuroplasticity.md#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
 ## Español
 
@@ -78,7 +78,7 @@ Tres líneas de investigación coinciden en una misma neurona.
 
 Un modelo que conecte estas observaciones puede orientar los experimentos. Demostrar un efecto terapéutico exige medir qué cambia para las personas a lo largo del tiempo. Véanse [las pruebas de proteínas](Biomarkers-and-tests.md#español) y [el reemplazo celular](Cell-replacement-and-gene-therapy.md#español).
 
-[Enciclopedia del párkinson](Parkinson-encyclopedia.md#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
+[Enciclopedia del párkinson](Parkinson-encyclopedia.md#español) · [Neuroplasticidad](Neuroplasticity.md#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
 ## Sources
 

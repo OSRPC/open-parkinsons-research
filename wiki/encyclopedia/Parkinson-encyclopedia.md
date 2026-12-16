@@ -16,6 +16,7 @@
 | --- | --- |
 | Could Parkinson’s run in my family? | [Genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Inheritance](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#english) · [Genetic testing](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#english) |
 | Why does it develop? | [Causes and risk factors](Causes-and-risk-factors.md#english) · [Brain circuits and cell biology](Brain-circuits-and-cell-biology.md#english) |
+| Can the brain find another way to take a step? | [Neuroplasticity](Neuroplasticity.md#english) |
 | Can poisoning cause parkinsonism? | [Toxic parkinsonism](Toxic-parkinsonism.md#english) |
 | What can change besides a tremor? | [Movement symptoms](Movement-symptoms.md#english) · [Sleep, mood and other symptoms](Symptoms-beyond-movement.md#english) |
 | Why can a step or a sound get stuck? | [Freezing of gait and speech blocks](Freezing-of-gait-and-speech-blocks.md#english) |
@@ -52,6 +53,7 @@ La **malattia di Parkinson** è una patologia progressiva del sistema nervoso. P
 | --- | --- |
 | Il Parkinson può essere ereditario? | [Genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Ereditarietà](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#italiano) · [Test genetici](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano) |
 | Perché si sviluppa? | [Cause e fattori di rischio](Causes-and-risk-factors.md#italiano) · [Circuiti cerebrali e biologia cellulare](Brain-circuits-and-cell-biology.md#italiano) |
+| Il cervello può trovare un altro modo per fare un passo? | [Neuroplasticità](Neuroplasticity.md#italiano) |
 | Un’intossicazione può causare parkinsonismo? | [Parkinsonismo tossico](Toxic-parkinsonism.md#italiano) |
 | Che cosa può cambiare oltre al tremore? | [Sintomi motori](Movement-symptoms.md#italiano) · [Sonno, umore e altri sintomi](Symptoms-beyond-movement.md#italiano) |
 | Perché si bloccano un passo o un suono? | [Blocchi della marcia e balbuzie](Freezing-of-gait-and-speech-blocks.md#italiano) |
@@ -88,6 +90,7 @@ La **enfermedad de Parkinson** es un trastorno progresivo del sistema nervioso. 
 | --- | --- |
 | ¿El párkinson puede ser hereditario? | [Genética](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español) · [Herencia](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#español) · [Pruebas genéticas](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#español) |
 | ¿Por qué aparece? | [Causas y factores de riesgo](Causes-and-risk-factors.md#español) · [Circuitos cerebrales y biología celular](Brain-circuits-and-cell-biology.md#español) |
+| ¿Puede el cerebro encontrar otra forma de dar un paso? | [Neuroplasticidad](Neuroplasticity.md#español) |
 | ¿Puede una intoxicación causar parkinsonismo? | [Parkinsonismo tóxico](Toxic-parkinsonism.md#español) |
 | ¿Qué puede cambiar además del temblor? | [Síntomas motores](Movement-symptoms.md#español) · [Sueño, ánimo y otros síntomas](Symptoms-beyond-movement.md#español) |
 | ¿Por qué se bloquean un paso o un sonido? | [Bloqueos de la marcha y tartamudez](Freezing-of-gait-and-speech-blocks.md#español) |
