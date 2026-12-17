@@ -79,6 +79,39 @@
           "change": "Narrowed the primary prediction to uniformly assessed absence of both bodies and neurites. Added bounds for the effect of exclusions because selective re-examination can change who qualifies. Confidence stays low without linked G2019S counts."
         }
       ]
+    },
+    {
+      "id": "HYP-002",
+      "file": "HYP-002.md",
+      "updated": "2026-12-17",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [],
+      "question": "Can an electrical leak weaken signalling in living dopamine neurons before they die?",
+      "population": "A proposed subgroup of nigral dopamine neurons in Parkinson’s disease. Direct evidence here comes from laboratory models.",
+      "hypothesis": "Some living dopamine neurons may become less responsive because extra current flows across their membrane. If this electrical shunt weakens the response to incoming signals, it could reduce the dopamine released in response to those signals. Whether this happens early in people or can be reversed remains unknown.",
+      "rivals": [
+        "The change could be a protective response to energy stress. Other channels could maintain dopamine output even if the neuron fires less often.",
+        "How researchers introduce protein aggregates and group the cells could explain the effect."
+      ],
+      "prediction": "Among comparable living neurons, a larger early fall in electrical resistance should predict less dopamine released in response to the same incoming signal, before any difference in cell survival. Recovery of resistance should track recovery of that response.",
+      "weakening_result": "If dopamine output stays intact despite a clear shunt, or resistance recovers while output remains impaired, the proposed link weakens. If the shunt appears only after damage, the early timing prediction fails.",
+      "next_check": "Look for group results linking resistance, firing and evoked dopamine release in the same model and time window, with survival and initial firing rate reported.",
+      "sources": [
+        "10.1111/j.1460-9568.2010.07266.x",
+        "10.1523/ENEURO.0330-20.2020",
+        "10.1038/s41531-026-01478-6",
+        "10.1113/JP288914"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "base_commit": "7281ce8a17379f4bea2c5bc009a52bc395c5658c",
+          "change": "Opened at low confidence. Electrical changes in model systems are measurable. Their timing and functional effects in people remain unresolved."
+        }
+      ]
     }
   ]
 }
