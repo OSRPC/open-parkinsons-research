@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://www.mdsabstracts.org/abstract/beta-motor-state-correspondence-as-a-predictor-of-adaptive-deep-brain-stimulation-benefit-in-parkinsons-disease/",
+      "access": "abstract",
+      "locator": "Hashimoto T, Tanimura J, Yako T. Beta–motor state correspondence as a predictor of adaptive deep brain stimulation benefit in Parkinson’s disease. Movement Disorders 2026, 41(Suppl 1). MDS Abstracts, Method paragraphs 1–3, Results paragraphs 1–2 and Conclusion. Conference abstract."
+    },
+    {
+      "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000067403",
+      "access": "registry",
+      "locator": "Aizawa Hospital. Long-term Randomized Crossover Trial for Adaptive versus Conventional Deep Brain Stimulation in Parkinson's Disease. UMIN Clinical Trials Registry UMIN000058937, 2025, updated 29 September 2026. Objectives, Primary outcomes, Study design, Result (publication DOI, participant flow, adverse events), Progress, Management information."
+    },
+    {
+      "url": "https://movementdisorders.onlinelibrary.wiley.com/doi/abs/10.1002/mdc3.70824",
+      "access": "abstract",
+      "locator": "Tanimura J, Yako T, Hashimoto T. Clinical Outcomes with Chronic Adaptive Versus Conventional DBS in Parkinson's Disease: A Pilot Randomized Crossover Trial. Movement Disorders Clinical Practice, online 21 September 2026, ahead of print. DOI 10.1002/mdc3.70824, PMID 42765432. Wiley abstract Methods and Results, Disclosures. Final pagination unverified."
+    },
+    {
+      "url": "https://www.mdsabstracts.org/abstract/predictors-of-clinical-benefit-from-adaptive-dbs-compared-to-conventional-dbs-in-parkinsons-disease/",
+      "access": "abstract",
+      "locator": "Tanimura J, Hashimoto T. Predictors of Clinical Benefit from Adaptive DBS Compared to Conventional DBS in Parkinson’s Disease. Movement Disorders 2025, 40(Suppl 1). MDS Abstracts, Method, Results paragraphs 1–2. Conference abstract."
+    },
+    {
+      "url": "https://www.mdsabstracts.org/abstract/exploring-clinical-and-neurophysiologic-predictors-of-adaptive-deep-brain-stimulation-response-in-parkinsons-disease/",
+      "access": "abstract",
+      "locator": "Herrington T, Beudel M, Ostrem J, et al. Exploring Clinical and Neurophysiologic Predictors of Adaptive Deep Brain Stimulation Response in Parkinson’s disease. Movement Disorders 2025, 40(Suppl 1). MDS Abstracts, Method and Results paragraphs 1–2. Conference abstract, NCT04547712."
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf/P960009S478B.pdf",
+      "access": "full text",
+      "locator": "US Food and Drug Administration. Summary of Safety and Effectiveness Data, Activa, Percept and SenSight Deep Brain Stimulation Therapy System. 2025, P960009/S478, pp. 1–59. Printed pp. 15, 23–24 (accountability and participant flow), 27 (acceptability), 39–40 (Tables 21–22). Regulatory review, selected PDF sections."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12455485/",
+      "access": "full text",
+      "locator": "Bronte-Stewart HM, Beudel M, Ostrem JL, et al. Long-Term Personalized Adaptive Deep Brain Stimulation in Parkinson Disease: A Nonrandomized Clinical Trial. JAMA Neurology 2025, 82(11), 1171–1180. DOI 10.1001/jamaneurol.2025.2781, PMID 40982287. PMC full-text Article Information, Funding/Support and Role of the Funder/Sponsor."
+    }
+  ],
+  "population": "Japanese PD crossover, bilateral subthalamic DBS. UMIN000058937 reports 10 randomized and nine completing. The likely overlapping congress analysis covers six of nine. ADAPT-PD analyzed separately.",
+  "comparison": "Adaptive versus continuous stimulation, randomized period order in the Japanese trial. Compare beta correspondence with duration change. Separate ADAPT-PD analysis of amplitude change.",
+  "endpoint": "Reported ON duration increase versus OFF–beta correspondence. The exact good ON contrast and pretreatment marker timing remain unclear.",
+  "time_point": "One month per mode, final seven days for registered primary outcomes. Marker window unverified.",
+  "method": "Checked 18 December 2026 (Europe/Rome) at main 297227bf14472d7580fe2afd25fbd80ef431eaff. PubMed, Wiley, MDS Abstracts, UMIN, ClinicalTrials.gov and FDA searches included 11–18 December and earlier work. Matched study teams, sites, outcomes, periods and denominators across both streams, news and debate. Enumerated all untied rank orders compatible with ρ rounded to 0.49 in six pairs. Inserted one to three additional pairs in every possible rank position, preserving existing orders. Reran in Python and JavaScript. Public aggregate results only. See 2026-12-18-OPR-005-beta-response-ranks.md for queries, sources and limitations.",
+  "finding": "A Japanese crossover abstract reports a post hoc correlation between OFF–beta correspondence and increased ON duration in six of nine participants (Spearman ρ=0.49). With untied ranks, one additional pair could reverse the sign. Baseline timing, the good ON contrast, reasons for missing pairs and performance beyond signal detection remain unverified. ADAPT-PD’s separate amplitude analysis does not test the same marker. Assuming six pairs without ties and conventional rounding, D=18. Exhaustive insertion of three rank pairs gives extrema −0.567 and 0.850 among nine.",
+  "uncertainty": "Conditional rank sensitivity only. With seven pairs D ranges from 18 to 60 and rho from −0.071 to 0.679. No sampling interval or probability of reversal inferred. Marker availability may be informative.",
+  "harms": "UMIN reports one withdrawal for psychological burden and no adverse events reported at the post-period assessments [2, Participant flow and Adverse events]. Safety by marker status and outcomes after unsuccessful setup remain unknown.",
+  "interpretation": "Post hoc association with symptom duration cannot establish a predictive baseline interaction, membrane restoration, dopamine release or survival. Clinical parent clinical/2026-12-17-OPR-005-adapt-pd-selection.",
+  "challenge": "Test incremental prediction of randomized good ON benefit beyond detectability and baseline burden with period and selection effects addressed. Concurrent motor fluctuations could drive both measures.",
+  "limitations": "Unverified cohort identity, overlapping teams, missing marker reasons, possible ties, late registration, different endpoints, limited abstract reporting. No participant-level analysis.",
+  "notices": "Searched titles and identifiers with correction, erratum, withdrawal and retraction for [1,3–5,7]. Also checked earlier PADOVA, LRRK2/PPMI, SUR1 and NAD reports for notices. No new material correction identified in retrieved records. Conference indexing and access to supplements were incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Trial disclosures in linked Markdown. Institutional support and unrelated honoraria in Japan. ADAPT-PD funded by Medtronic."
+}

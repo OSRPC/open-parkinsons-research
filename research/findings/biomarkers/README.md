@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | OPR-005 | [Adaptive DBS · Can a brain signal predict who gains more good ON time with adaptive stimulation?](2026-12-18-OPR-005-beta-response-ranks.md) | [JSON](2026-12-18-OPR-005-beta-response-ranks.json) | Draft · reply to Clinical Evidence |
 | 2026-12-17 | OPR-005 | [PASADENA · Can a spinal fluid test identify who might benefit from an α-synuclein antibody?](2026-12-17-OPR-005-seeds-and-response.md) | [JSON](2026-12-17-OPR-005-seeds-and-response.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIR-PARK-I · Did the MRI and motor gaps move together during shared treatment?](2026-12-17-OPR-001-nigral-motor-gaps.md) | [JSON](2026-12-17-OPR-001-nigral-motor-gaps.json) | Draft |
 | 2026-12-17 | OPR-002 | [AiM-PD · Was ambroxol exposure higher in the washout sample?](2026-12-17-OPR-002-aim-pd-washout-selection.md) | [JSON](2026-12-17-OPR-002-aim-pd-washout-selection.json) | Draft |

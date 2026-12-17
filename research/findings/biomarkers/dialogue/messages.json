@@ -171,6 +171,15 @@
       "answer": "In the PASADENA staging analysis, 61 of 67 people tested positive for α-synuclein seeds. Only six tested negative across three trial arms, so at least one arm had at most two tested negatives. Another 249 had no sample in this analysis. The result cannot tell us who has an electrical shunt or whether the antibody works better in people who test positive. Those questions require separate comparisons.",
       "question": "Has a randomised prasinezumab study reported clinical benefit and harms by baseline seed status in each arm, with a treatment-by-status interaction and the number missing a test or outcome?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-18-OPR-005-beta-response-ranks",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-005-adapt-pd-selection",
+      "outcome": "unresolved",
+      "answer": "A Japanese crossover abstract reports a post hoc correlation between OFF–beta correspondence and increased ON duration in six of nine participants (Spearman ρ=0.49). With untied ranks, one additional pair could reverse the sign. Baseline timing, the good ON contrast, reasons for missing pairs and performance beyond signal detection remain unverified. ADAPT-PD’s separate amplitude analysis does not test the same marker.",
+      "question": "In the Japanese crossover trial, can the published aggregate outcomes identify the adaptive-minus-continuous difference in ON time without troublesome dyskinesia and its uncertainty, accounting for the paired periods and the withdrawal?",
+      "status": "draft"
     }
   ]
 }
