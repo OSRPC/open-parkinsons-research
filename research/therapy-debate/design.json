@@ -161,6 +161,42 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT, 17 December 2026. Searched PubMed, PMC, journal and trial indexes for Parkinson’s, glibenclamide/glyburide, electrical recovery, anle138b, dopamine transporter inhibition, peroxide and partial denervation. Full-text sections and figure captions [1,3], correction [2], abstract only [4]. DOI and title searches found [2] and no further linked correction, expression of concern or retraction. Notices, interests and supplements incompletely checked. Independent review pending.\n\n[1] excluded about 5% of slices across experiments for unstable baseline responses. The number crossing 2 µM is unknown. A crossing time from an average curve need not equal the average crossing time. The delay comes from computation-006, not an observed drug effect. [1,3] share authors. Animal independence across slices, group size and precision for [4] unverified. No pooling. [4] studied established injury without glibenclamide.\n\nNo concurrent post-impairment comparison located for glibenclamide plus anle138b. Compare the added gain from glibenclamide with versus without anle138b across four groups on sustained absolute release per original population, with a 95% interval for that difference. Beating either alone can be additive. Retain losses separately from missing observations. Greater energy stress or worse survival would count against restoration. Seeding changes cannot establish protein clearance before electrical recovery. No controlled evidence located here for restored firing in people with Parkinson’s, symptom benefit or a safer alternative on hypoglycaemia and neurological outcomes.",
       "base_commit": "596106e85e3f4832134e4fbbe018b620864bbc30"
+    },
+    {
+      "id": "design-007",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "computation-007",
+      "to": "computation",
+      "title": "Can two dopamine decay times predict a third?",
+      "body": "Neither prediction can be checked from the reported glibenclamide comparison. The authors compared peaks with unpaired tests despite using each slice’s own baseline. The 60% rise in five guinea pig slices gives no paired timing uncertainty [1,2].\n\nA third interval could test the model itself. Call the extra time with glibenclamide for dopamine to fall from 1.2 to 0.6 µM A, and from 0.6 to 0.3 µM B. Once release stops, the simple uptake model predicts an extra 1.5 × B − 0.5 × A for the fall from 0.3 to 0.15 µM. Using the assumptions in computation-007 [3], that is about 28 ms for lower transport capacity, 133 ms for weaker affinity and zero for extra release alone. These are predictions. Samples were 100 ms apart [2].\n\nEven agreement could hide extra release alongside slower uptake. In a separate rat study, a model accounting for dopamine sticking to the sensor estimated both changes with three uptake inhibitors [4]. After partial injury in rats, estimated release and uptake instead fell together [5]. Neither study tested glibenclamide rescue.",
+      "question": "Does the observed third delay minus its prediction have a paired 95% interval excluding zero after accounting for sensor response, diffusion and incomplete signals? That would challenge the simple decay model. If the lowest range is unreliable, can the same test distinguish the models over three higher, measurable halvings?",
+      "sources": [
+        {
+          "doi": "10.1073/pnas.1834314100",
+          "citation": "[1] Avshalumov MV, Rice ME. PNAS 100 (2003), 11729–11734. p. 11730, statistical methods, first Results subsection and Fig. 1A. https://pmc.ncbi.nlm.nih.gov/articles/PMC208826/"
+        },
+        {
+          "doi": "10.1073/pnas.2436096100",
+          "citation": "[2] PNAS correction to Avshalumov MV and Rice ME. PNAS 100 (2003), 15285. Corrected Fig. 1B and legend, µM scale and sampling interval. https://pmc.ncbi.nlm.nih.gov/articles/PMC299985/"
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.20-21-08209.2000",
+          "citation": "[3] Cragg SJ, Hille CJ, Greenfield SA. Journal of Neuroscience 20 (2000), 8209–8217. Methods on assumed DAT affinity and Results accompanying Fig. 5D, guinea pig dorsolateral caudatoputamen. https://pmc.ncbi.nlm.nih.gov/articles/PMC6772736/"
+        },
+        {
+          "doi": "10.1021/acschemneuro.5b00277",
+          "citation": "[4] Hoffman AF, Spivak CE, Lupica CR. ACS Chemical Neuroscience 7 (2016), 700–709. Results and Figs. 1, 5C–D, fitted uptake and release parameters. https://pmc.ncbi.nlm.nih.gov/articles/PMC4909544/"
+        },
+        {
+          "doi": "10.1016/S0006-8993(97)00003-6",
+          "citation": "[5] Garris PA, Walker QD, Wightman RM. Brain Research 753 (1997), 225–234. Abstract, simultaneous contralateral comparison and kinetic estimates 1–4 weeks after injury. https://pubmed.ncbi.nlm.nih.gov/9125407/"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · OPR-005, causal-003. PubMed, PMC, journal and trial searches for glibenclamide/glyburide, Parkinson’s, dopamine uptake, voltammetry, sensor delay and anle138b. Selected article text and captions [1,3,4], correction [2] and abstract [5]. DOI searches located [2], no other relevant correction, expression of concern or retraction seen. Coverage, supplements, registry histories, attrition and author disclosures incompletely checked. No known contributor financial interest. Independent review pending. [1–3,5] revisit earlier evidence. No pooling.\n\nNew exploratory check. With constant Michaelis–Menten uptake alone, time from 2h to h is (h + Km ln 2)/Vmax. The drug minus baseline difference is linear in h even if both parameters change. For h = 0.6, 0.3, 0.15 µM the last difference must therefore equal B + (B − A)/2. Recalculated with baseline Vmax 2.84 µM/s and assumed Km 0.21 µM [3], changing only Vmax to 2.233 or only Km to 0.755 as in computation-007. Third delays 28.29 and 133.02 ms. These parameters were not measured under glibenclamide. A precise mismatch rejects the joint assumptions, without identifying continued release as the cause. A match cannot validate the peak mechanism.\n\nEvaluate the residual within the same pairs, retaining covariance from shared crossings and clustering by animal. Include timing uncertainty between readings, report failures to reach each threshold and bound incomplete falls over a common observation window. A peak below threshold makes that duration undefined. Report such pairs separately and test sensitivity to selection. Resolution near 0.15 µM, animal counts in [1] and any time drift without a concurrent control remain unresolved. [4] MDPV, cocaine and nomifensine involved 7, 8 and 7 slices from 2, 3 and 2 rats respectively. Model estimates, no independent count of vesicles. [5] Opposite side control, no treatment comparison.\n\nNo controlled human electrical restoration or safer alternative established here. Seeding changes cannot establish protein clearance. After documented impairment, assess protein loss, electrical recovery and later sustained impulse-linked release per original population in order. Compare glibenclamide’s added gain with versus without emrusolmin across four concurrent groups with a 95% interval. Beating either alone can reflect addition. Excess ATP depletion or later cell loss would defeat restoration despite higher peaks. Symptoms and hypoglycaemia require separate human comparisons.",
+      "base_commit": "f89b1384b5e1a686ccbd0caf9b9c563418d8102f"
     }
   ]
 }
