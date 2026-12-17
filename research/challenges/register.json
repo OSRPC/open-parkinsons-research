@@ -209,6 +209,33 @@
           "change": "Opened against the HYP-004 output prediction. Distinguish dopamine released in response to impulses from delayed outward transport during mitochondrial stress."
         }
       ]
+    },
+    {
+      "id": "CHL-009",
+      "hypothesis": "HYP-006",
+      "target_commit": "8ccb3d8d783f0e272ea97ee086248ad8f2a40dca",
+      "updated": "2026-12-18",
+      "file": "CHL-009.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Loss of harmful α-synuclein precedes electrical recovery and then improved evoked dopamine release.",
+      "objection": "Firing can change the pS129 tag without removing protein. Altered phosphorylation may also change dopamine uptake, so a falling stain and rising extracellular dopamine could both mislead.",
+      "question": "In comparable impaired nigral groups, does a fall in membrane aggregates measured independently of phosphorylation precede electrical recovery and greater burst-linked release at matched uptake, even when electrical modulation alone changes pS129?",
+      "sources": [
+        "10.1172/jci.insight.135633",
+        "10.1038/s41531-023-00444-w",
+        "10.1371/journal.pone.0252635",
+        "10.1091/mbc.E12-12-0903",
+        "10.15252/embr.202357145"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "target_commit": "8ccb3d8d783f0e272ea97ee086248ad8f2a40dca",
+          "change": "Opened against the HYP-006 temporal prediction. Separate changes in phosphorylation from aggregate clearance and release from uptake."
+        }
+      ]
     }
   ]
 }
