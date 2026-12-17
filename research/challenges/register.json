@@ -124,6 +124,31 @@
           "change": "Opened. Separate the site where a signal starts from the site where dopamine is measured. The original prediction leaves the stimulus location unspecified."
         }
       ]
+    },
+    {
+      "id": "CHL-006",
+      "hypothesis": "HYP-002",
+      "target_commit": "04738c50b149befdb96c53fd2f278e9fa16ae154",
+      "updated": "2026-12-17",
+      "file": "CHL-006.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "HYP-002 predicts that the response to signals starting at the cell body improves as resistance and firing recover, while local release remains intact.",
+      "objection": "A channel can help a neuron group impulses into bursts. In a mouse study, silencing energy-sensitive potassium channels lowered the share of spikes in bursts from 22.1% to 9.1% despite similar average firing. Even if dopamine output recovers on average, the timing of the message could still suffer. Short-term stress tolerance and later survival can also diverge.",
+      "question": "At comparable recovery of input resistance, does reducing KATP current preserve the timing of dopamine bursts during energy stress and later neuron survival as well as an approach that leaves these channels responsive?",
+      "sources": [
+        "10.1038/s41531-026-01478-6",
+        "10.1038/nn.3185",
+        "10.1038/nn1570"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "target_commit": "04738c50b149befdb96c53fd2f278e9fa16ae154",
+          "change": "Opened. Separate recovery of mean output from recovery of burst timing, tolerance of brief stress and later survival. Preclinical findings differ by region, model and outcome."
+        }
+      ]
     }
   ]
 }
