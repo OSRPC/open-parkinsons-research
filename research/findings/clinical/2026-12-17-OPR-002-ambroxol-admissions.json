@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "access": "full text",
+      "locator": "Carolina R A Silveira, Kristy K L Coleman, Kathy Borron et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology, 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Primary trial. PubMed Central indexed article passages, Abstract (design through results), Procedures on randomisation, Limitations on low dose, Safety and Tolerability paragraphs 1–3, Table 2, GCase Activity Levels with Figure 3B reference, Conflict of Interest Disclosures and Funding/Support."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "Silveira et al. [1]. JAMA Network, same trial. Indexed publisher passages, Abstract Results, Safety and Tolerability paragraphs on withdrawals and hospitalisations, Primary and Secondary Outcomes and opening Discussion on attribution."
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1186/s12883-019-1252-3.pdf",
+      "access": "protocol",
+      "locator": "C R A Silveira, J MacKinley, K Coleman et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology, 2019, 19(1), 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426, NCT02914366. Published protocol. Springer Nature PDF, pp 3–4 randomisation, pp 6–7 Safety, p 8 Competing interests."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12883-019-1252-3",
+      "access": "protocol",
+      "locator": "Silveira et al. [3]. Springer Nature article page, Safety paragraph on monitoring at every visit, Competing interests and peer review reports link. Peer-reviewed protocol, review reports themselves not assessed."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "access": "registry",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Treatment for Parkinson’s Disease Dementia. ClinicalTrials.gov, NCT02914366, first posted 2016, ICH GCP mirror updated 24 February 2024. Unpaginated registry, Arms and Interventions, Primary Outcome Measures and secondary lymphocyte GCase and plasma ambroxol rows. Design only, no journal review."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "access": "abstract",
+      "locator": "Stephen Mullin et al. Ambroxol for the Treatment of Patients With Parkinson Disease With and Without Glucocerebrosidase Gene Mutations: A Nonrandomized, Noncontrolled Trial. JAMA Neurology, 2020, 77(4), 427–434. DOI 10.1001/jamaneurol.2019.4611, PMID 31930374. Primary uncontrolled study. PubMed indexed abstract only for clinical claims, Main Outcomes and Measures and Results."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2758317",
+      "access": "full text",
+      "locator": "Mullin et al. [6]. JAMA Network indexed publication metadata and Conflict of Interest Disclosures only."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "access": "abstract",
+      "locator": "Fabiana Colucci, Micol Avenali, Rosita De Micco et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open, 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469. Published protocol. PubMed indexed abstract only, Methods and analysis and Trial registration numbers, NCT05287503 and EudraCT 2021-004565-13."
+    }
+  ],
+  "population": "NCT02914366, single-centre Parkinson disease dementia trial, 55 randomised. Reported analysis groups after diagnostic exclusion comprise 22 high dose, 8 low dose and 24 placebo [1, Abstract, Results].",
+  "comparison": "High-dose ambroxol versus placebo for efficacy. Show low dose and pooled ambroxol separately for descriptive safety. No randomised dose trend inferred.",
+  "endpoint": "At least one recorded hospitalisation, adverse-event withdrawal and availability of ADAS-Cog-13 and CGIC. Overlap analysis devised after publication.",
+  "time_point": "Admissions and withdrawals during observed participation in a 52-week trial. Week 26 enzyme activity and week 52 clinical scores.",
+  "method": "[Report](2026-12-17-OPR-002-ambroxol-admissions.md) · main 1b3de195ec8c61a66f970cdc40416aa9ecaed970. Indexed public aggregate extraction. Count dose labels in [1,2] Safety and Tolerability paragraph 2, removing the repeat low-dose admission. Compare counts to Table 2. Bound missing without admission by max(0, missing minus admitted) to min(missing, N minus admitted). Reran in Python and cross-checked admission intervals in JavaScript. Search details in report.",
+  "finding": "High dose had 3/22 participants hospitalised and 16/22 with week-52 cognitive scores. At least 3 of 6 without scores had no recorded admission. Placebo had 3/24 admitted and 20/24 scored, leaving at least 1 of 4 missing without admission. Derived from [1,2] and [1] Table 2.",
+  "uncertainty": "High dose minus placebo +1.14 percentage points for recorded hospitalisation, approximate 95% Newcombe interval −19.39 to +22.46. Logical overlap bounds are separate from sampling uncertainty.",
+  "harms": "Reported 7 admissions in 6 on ambroxol versus 3 in 3 on placebo. Derived 3/8 admitted at low dose. Adverse events prompted 6 high-dose, 2 low-dose and 3 placebo withdrawals. Authors attributed no serious event to study drug [1,2].",
+  "interpretation": "Pooling doses changes the apparent admission contrast. Missing clinical assessments extend beyond recorded hospitalisations. Higher enzyme activity at week 26 does not establish symptom relief or slower disease progression.",
+  "challenge": "Early withdrawal can truncate event observation. Test with aggregate admission timing, observation time, withdrawal and outcome availability by arm, plus sensitivity to informative missingness.",
+  "limitations": "Small and demographically different groups, low-dose allocation stopped, diagnostic exclusion, unknown joint counts and follow-up after withdrawal. Indexed passages, no verified result PDF page breaks, supplement or registry history. No causal inference.",
+  "notices": "On 17 December 2026 I searched PubMed and journal indexes by title, PMID and DOI with correction, erratum, retraction and expression of concern, including a DOI screen of prior clinical findings. No verified notice changed this analysis or warranted a draft correction. Coverage is incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

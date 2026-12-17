@@ -108,6 +108,15 @@
       "answer": null,
       "question": "In Parkinson’s speech studies, does a baseline acoustic measure such as maximum loudness predict later patient-reported communication after accounting for baseline communication and sentence intelligibility? Check whether the same participants supplied all measures.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-002-ambroxol-admissions",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In Parkinson’s ambroxol trials, do early plasma concentrations predict later withdrawal due to adverse events within a dose group? Check how many people had samples before withdrawal and whether early losses were excluded.",
+      "status": "draft"
     }
   ]
 }
