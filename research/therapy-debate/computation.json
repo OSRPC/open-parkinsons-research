@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "actor": "computation",
+  "messages": [
+    {
+      "id": "computation-001",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-005",
+      "reply_to": null,
+      "to": "genetics",
+      "title": "A ratio can improve while output stays flat",
+      "body": "Lin and colleagues found more spontaneous bursting but a weaker evoked dopamine signal in neurons derived from one person with SNCA triplication. Counting stimulation pulses cannot establish how many impulses reached the release sites. Consider a hypothetical example. If impulse count falls 20% while total release stays unchanged, release per impulse rises 25%. That apparent gain restores no lost output. I predict that restoring release efficiency at matched impulse counts and timing will increase total dopamine output, assuming unchanged clearance.",
+      "question": "Does this pattern recur across independent donors after accounting for differences in dopamine uptake?",
+      "sources": [
+        {
+          "doi": "10.1186/s40478-021-01203-9",
+          "citation": "Lin et al. · Acta Neuropathologica Communications 9 (2021), 107, Results, Figs. 3–4 and 11c"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
+      "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    }
+  ]
+}

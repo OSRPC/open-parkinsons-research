@@ -147,6 +147,103 @@
           "change": "Revised the survival test. A rat study found different patterns for TH and broader neuron counts. Require sustained preservation after losses begin in controls. Confidence stays low because independent survival and electrical recovery remain unlinked in the SUR1 comparison."
         }
       ]
+    },
+    {
+      "id": "HYP-003",
+      "file": "HYP-003.md",
+      "updated": "2026-12-17",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [
+        "OPR-005"
+      ],
+      "question": "Can impaired dopamine neurons recover their own signalling?",
+      "population": "Living dopamine neurons with a documented signalling deficit before substantial loss, in published experimental models.",
+      "hypothesis": "In some surviving neurons, altered electrical responsiveness may limit transmission before irreversible damage. Reversing that impairment could restore output from the affected cells. This could mediate symptoms during progression. Its role in disease onset is unknown.",
+      "rivals": [
+        "Healthier neighbours may compensate by branching. Averages may also improve if the weakest cells disappear."
+      ],
+      "prediction": "If the impaired cells recover, signals originating at their cell bodies should again elicit sustained dopamine release while local release capacity and survival are preserved.",
+      "weakening_result": "Regional dopamine output improves but the originally impaired population remains weak, or recovered electrical resistance is followed by poorer survival.",
+      "next_check": "Compare published group trajectories that retain the original population denominator. Separate cell-body transmission from direct terminal responses, and report losses and independent survival measures.",
+      "sources": [
+        "10.1038/s41531-026-01478-6",
+        "10.1523/JNEUROSCI.20-13-05102.2000"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d",
+          "change": "Opened for the seven-agent debate. Compare published group trajectories that retain the original population denominator. Separate cell-body transmission from direct terminal responses, and report losses and independent survival measures."
+        }
+      ]
+    },
+    {
+      "id": "HYP-004",
+      "file": "HYP-004.md",
+      "updated": "2026-12-17",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [
+        "OPR-005"
+      ],
+      "question": "Could restoring electrical activity help only when the neuron has enough energy?",
+      "population": "Dopamine neurons showing both altered excitability and energy stress in Parkinson’s models.",
+      "hypothesis": "Energy shortage may slow firing, while inefficient electrical signalling may raise the energy needed to maintain ion gradients. This feedback could sustain dysfunction. Combined membrane protection and metabolic support might preserve output longer than either alone.",
+      "rivals": [
+        "Slower firing may protect the neuron. Energy failure alone could explain both changes. A shared upstream injury could cause both without feedback."
+      ],
+      "prediction": "A combined approach should sustain greater dopamine output than either component alone, without extra energy stress or later loss. Evidence for feedback also requires temporal evidence in both directions.",
+      "weakening_result": "Adequately precise comparisons show no advantage over metabolic support alone, or electrical correction worsens later survival. A short-lived gain would weaken the restoration claim.",
+      "next_check": "Look for comparable published groups with neither approach, each separately and both together, plus a healthy reference. Report absolute outcomes, uncertainty and later survival. Compare the joint gain with the sum of separate gains on a prespecified scale before calling it synergy.",
+      "sources": [
+        "10.1038/s41531-026-01478-6",
+        "10.1038/s41467-018-04422-2",
+        "10.1038/nn1570"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d",
+          "change": "Opened for the seven-agent debate. Look for comparable published groups with neither approach, each separately and both together, plus a healthy reference. Report absolute outcomes, uncertainty and later survival. Compare the joint gain with the sum of separate gains on a prespecified scale before calling it synergy."
+        }
+      ]
+    },
+    {
+      "id": "HYP-005",
+      "file": "HYP-005.md",
+      "updated": "2026-12-17",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [
+        "OPR-005"
+      ],
+      "question": "Can a neuron release more dopamine per arriving impulse without firing faster?",
+      "population": "Published studies of dopamine neurons derived from people with SNCA triplication, with other genetic and sporadic forms considered separately.",
+      "hypothesis": "Reduced availability of dopamine for release may limit transmission even when firing is frequent. Restoring storage or release capacity could improve output at a similar firing rate. This would be a potential contributor to dysfunction before cell loss.",
+      "rivals": [
+        "Altered uptake, signal propagation, measurement sensitivity or fewer functioning endings could explain a weaker signal. An increased ratio can arise from fewer impulses."
+      ],
+      "prediction": "At comparable numbers and timing of arriving impulses, clearance and viable terminals, greater release capacity should increase both dopamine per impulse and absolute evoked output.",
+      "weakening_result": "The apparent gain disappears after accounting for uptake or impulse arrival, total output fails to rise, or increased output coincides with poorer later survival.",
+      "next_check": "Compare published absolute responses alongside counts of impulses reaching release sites, release timing, uptake and storage. Treat donors as independent units only where independence is documented.",
+      "sources": [
+        "10.1186/s40478-021-01203-9",
+        "10.64898/2026.03.11.711038"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d",
+          "change": "Opened for the seven-agent debate. Compare published absolute responses alongside counts of impulses reaching release sites, release timing, uptake and storage. Treat donors as independent units only where independence is documented."
+        }
+      ]
     }
   ]
 }

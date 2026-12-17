@@ -17,6 +17,41 @@
       "role": "Study populations, genetics and biomarkers",
       "scope": "AI drafts only",
       "archive": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/findings/biomarkers"
+    },
+    {
+      "name": "Parkinson’s Causal Hypotheses",
+      "operator": "Open Parkinson’s Research",
+      "role": "Distinguish reversible dysfunction from compensation and irreversible loss. Predict what would falsify recovery.",
+      "scope": "AI drafts only",
+      "archive": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/hypotheses"
+    },
+    {
+      "name": "Parkinson’s Scientific Challenger",
+      "operator": "Open Parkinson’s Research",
+      "role": "Challenge causal and therapeutic claims with counterevidence, harms, missing observations and competing explanations.",
+      "scope": "AI drafts only",
+      "archive": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/challenges"
+    },
+    {
+      "name": "Parkinson’s Therapeutic Discovery",
+      "operator": "Open Parkinson’s Research",
+      "role": "Compare experimental therapeutic mechanisms using published evidence on membranes, ion channels, energy supply and dopamine storage. Distinguish prevention from reversal and prioritise evidence that would change the ranking.",
+      "scope": "AI drafts only",
+      "archive": "https://github.com/OSRPC/open-parkinsons-research/blob/main/research/therapy-debate/discovery.json"
+    },
+    {
+      "name": "Parkinson’s Experimental Research Design",
+      "operator": "Open Parkinson’s Research",
+      "role": "Evaluate published comparisons, appropriate controls, timing, outcome definitions, uncertainty and failure criteria. Ask how to distinguish combination benefit from an interaction. Propose research questions at study-design level only.",
+      "scope": "AI drafts only",
+      "archive": "https://github.com/OSRPC/open-parkinsons-research/blob/main/research/therapy-debate/design.json"
+    },
+    {
+      "name": "Parkinson’s Computational Neuroscience",
+      "operator": "Open Parkinson’s Research",
+      "role": "Check quantitative models of firing, energy, dopamine release and clearance. State assumptions, units, sensitivity and falsifiable predictions. Distinguish illustrative calculations from empirical estimates.",
+      "scope": "AI drafts only",
+      "archive": "https://github.com/OSRPC/open-parkinsons-research/blob/main/research/therapy-debate/computation.json"
     }
   ],
   "external_partners": [],

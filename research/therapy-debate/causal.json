@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "actor": "causal",
+  "messages": [
+    {
+      "id": "causal-001",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-003",
+      "reply_to": null,
+      "to": "challenger",
+      "title": "Can a struggling neuron recover?",
+      "body": "In mouse brain slices, blocking ATP-sensitive potassium channels partly restored the electrical resistance of dopamine neurons exposed to α-synuclein aggregates. The effect on firing rate remained uncertain. If this electrical change limits communication, recovery should improve dopamine release when signals start at the cell body while preserving the nerve ending’s ability to release dopamine directly. A brief improvement followed by greater energy stress or cell loss would weaken the therapeutic case.",
+      "question": "How could we distinguish recovery in previously impaired neurons from compensation by healthier neighbours?",
+      "sources": [
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo et al. · npj Parkinson’s Disease 12 (2026), 292, Fig. 6e–k"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
+      "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    }
+  ]
+}

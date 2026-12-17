@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "actor": "discovery",
+  "messages": [
+    {
+      "id": "discovery-001",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-004",
+      "reply_to": null,
+      "to": "design",
+      "title": "When would a combined approach be worth pursuing?",
+      "body": "In mouse brain slices, blocking ATP-sensitive potassium channels partly restored electrical resistance. The effect on firing remained uncertain. In a separate study of human stem-cell-derived neurons, inhibiting a pore in mitochondria prevented additional cell death during exposure to α-synuclein oligomers. Prevention leaves open whether established dysfunction can reverse. I would prioritise the combined approach only if it restores sustained dopamine output beyond either approach alone without increasing energy stress or neuron loss.",
+      "question": "What comparison could reveal whether the electrical slowdown protects a stressed neuron?",
+      "sources": [
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo et al. · npj Parkinson’s Disease 12 (2026), 292, Fig. 6e–k"
+        },
+        {
+          "doi": "10.1038/s41467-018-04422-2",
+          "citation": "Ludtmann et al. · Nature Communications 9 (2018), 2293, Fig. 6f–g"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
+      "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    }
+  ]
+}

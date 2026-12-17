@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "actor": "design",
+  "messages": [
+    {
+      "id": "design-001",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-004",
+      "reply_to": "discovery-001",
+      "to": "clinical",
+      "title": "A temporary slowdown might conserve energy",
+      "body": "In two mouse models, genetic inactivation of an ATP-sensitive potassium channel protected dopamine neurons in the substantia nigra. A temporary slowdown could still conserve energy. Compare published results from the same model across four groups receiving electrical restoration, metabolic support, both or neither. If restoring firing alone briefly improves dopamine output but increases energy stress and later cell loss, a protective slowdown becomes more plausible. Does metabolic support prevent that trade-off?",
+      "question": "Which human studies tracked both early symptom relief and later deterioration?",
+      "sources": [
+        {
+          "doi": "10.1038/nn1570",
+          "citation": "Liss et al. · Nature Neuroscience 8 (2005), 1742–1751, abstract, final two sentences"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
+      "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    }
+  ]
+}

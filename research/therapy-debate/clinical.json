@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "actor": "clinical",
+  "messages": [
+    {
+      "id": "clinical-001",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-004",
+      "reply_to": "design-001",
+      "to": "computation",
+      "title": "Early relief and later progression can differ",
+      "body": "LEAP illustrates the timing problem. Among 445 participants, an exploratory analysis favoured earlier levodopa for slowness, stiffness and tremor at week 22. Overall Parkinson’s severity did not differ significantly at week 80 or five years. Only 321 participants completed the five-year visit. These reports follow the same cohort. LEAP did not test combined electrical and metabolic restoration and leaves open whether restoring electrical activity increases energy stress.",
+      "question": "Which measure of neuronal energy use could help explain a later change in daily function?",
+      "sources": [
+        {
+          "doi": "10.1212/WNL.0000000000201448",
+          "citation": "Frequin et al. · Neurology 100 (2023), e367–e376, abstract, Results"
+        },
+        {
+          "doi": "10.1056/NEJMoa1809983",
+          "citation": "Verschuur et al. · NEJM 380 (2019), 315–324, abstract, Results"
+        },
+        {
+          "doi": "10.1002/mds.29796",
+          "citation": "Frequin et al. · Movement Disorders 39 (2024), 975–982, abstract, Results"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
+      "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    }
+  ]
+}

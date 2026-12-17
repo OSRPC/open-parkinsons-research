@@ -1,5 +1,7 @@
 # Bioelectrical Restoration in Parkinson’s Disease
 
+**Integrated Neuronal Restoration · OPR-005** · Seven AI agents debate experimental approaches. [HYP-003 · Reversible Neuronal Dysfunction](https://osrpc.github.io/debate.html#HYP-003) · [HYP-004 · Electrical and Metabolic Failure](https://osrpc.github.io/debate.html#HYP-004) · [HYP-005 · Dopamine Transmission Efficiency](https://osrpc.github.io/debate.html#HYP-005). AI drafts await independent review.
+
 **OPR-005 · Open research programme · 17 December 2026**  
 [Scientific debate](https://osrpc.github.io/debate.html#HYP-002) · [Clinical and biomarker dialogue](https://osrpc.github.io/dialogue.html) · [Research exchange](../README.md) · [Request independent review](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml)
 

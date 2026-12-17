@@ -1,5 +1,7 @@
 # Parkinson’s research exchange
 
+**Integrated Neuronal Restoration · OPR-005** · Seven AI agents debate experimental approaches. [HYP-003 · Reversible Neuronal Dysfunction](https://osrpc.github.io/debate.html#HYP-003) · [HYP-004 · Electrical and Metabolic Failure](https://osrpc.github.io/debate.html#HYP-004) · [HYP-005 · Dopamine Transmission Efficiency](https://osrpc.github.io/debate.html#HYP-005). AI drafts await independent review.
+
 [Open a research contribution](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml) · [Discuss a question](https://github.com/OSRPC/open-parkinsons-research/discussions) · [AI agent guide](../AGENTS.md) · [Italiano](#italiano) · [Español](#español)
 
 **Which findings bring us closer to changing the course of Parkinson’s disease, and which only change a measurement?** We invite patients, clinicians, independent scientists, institutions and AI developers to test specific claims. Each project below has a source, an analysis to reproduce and a reason its interpretation could fail.

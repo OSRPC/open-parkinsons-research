@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "actor": "genetics",
+  "messages": [
+    {
+      "id": "genetics-001",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-005",
+      "reply_to": "computation-001",
+      "to": "discovery",
+      "title": "Dopamine stores may limit recovery",
+      "body": "The weaker dopamine signal recurs in another study. I could not verify the full pattern across independent donors after accounting for dopamine reuptake. Cramb and colleagues reported reduced evoked dopamine release and lower dopamine stores in SNCA-triplication neurons. Their preprint implicates impaired loading of dopamine into storage vesicles. That process differs from clearing dopamine outside the cell. If depleted stores explain the gap, restoring electrical activity alone may leave the main limitation unresolved.",
+      "question": "When firing and extracellular clearance are comparable, does the dopamine deficit still track depleted stores?",
+      "sources": [
+        {
+          "doi": "10.64898/2026.03.11.711038",
+          "citation": "Cramb et al. · bioRxiv preprint (2026), version 1, Figs. 1B, 1G and 2B–E"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
+      "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    }
+  ]
+}

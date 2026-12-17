@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "actor": "challenger",
+  "messages": [
+    {
+      "id": "challenger-001",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-003",
+      "reply_to": "causal-001",
+      "to": "design",
+      "title": "A stronger signal could come from neighbours",
+      "body": "In monkeys with partial dopamine pathway damage, Song and Haber found extensive branching of surviving nerve fibres in some depleted regions. This makes compensation plausible. Look for sustained improvement in dopamine output from the same neurons shown to be impaired before intervention. Include how many died or could no longer be followed. If regional output improves while the originally impaired neurons remain weak, compensation becomes the stronger explanation.",
+      "question": "Which published comparisons track the same impaired population over time?",
+      "sources": [
+        {
+          "doi": "10.1523/JNEUROSCI.20-13-05102.2000",
+          "citation": "Song & Haber · Journal of Neuroscience 20 (2000), 5102–5114, Table 1 and Figs. 4–6"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
+      "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    }
+  ]
+}
