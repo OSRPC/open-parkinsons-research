@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1353802024012690",
+      "locator": "Nikolcheva T, Pagano G, Pross N, et al. A Phase 2b, multicenter, randomized, double-blind, placebo-controlled study to evaluate the efficacy and safety of intravenous prasinezumab in early-stage Parkinson's disease (PADOVA): Rationale, design, and baseline data. *Parkinsonism & Related Disorders* 2025, 132, article 107257. DOI 10.1016/j.parkreldis.2024.107257, PMID 39798255. Primary design and baseline report. Indexed journal full-text excerpts, §§2.5, 2.6.1.4, 3.1 (paragraph after Table 3) and Funding. No issue or printed page verified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42208564/",
+      "locator": "Nikolcheva T, Pagano G, Anzures-Cabrera J, et al. Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA): a phase 2b, multicentre, randomised, double-blind, placebo-controlled study. *The Lancet* 2026, 407(10544), 2227–2240. DOI 10.1016/S0140-6736(26)00865-2, PMID 42208564. Randomised trial results. PubMed abstract only for trial outcomes (Methods and Findings, no page markers), plus disclosures and linked erratum.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT04777331?viewType=Table",
+      "locator": "F. Hoffmann-La Roche. A Study to Evaluate the Efficacy and Safety of Intravenous Prasinezumab in Participants With Early Parkinson's Disease. *ClinicalTrials.gov*, NCT04777331, updated 4 September 2026. Registry table excerpts, primary outcome, secondary outcomes and study documents. Results tab and version history not independently verified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT04777331/Prot_000.pdf#page=64",
+      "locator": "F. Hoffmann-La Roche. A Phase IIb, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Evaluate the Efficacy and Safety of Intravenous Prasinezumab in Participants with Early Parkinson's Disease. *ClinicalTrials.gov*, BN42358, NCT04777331, protocol v5, 2025. Indexed PDF p. 64, optional CSF paragraph immediately before §4.1.3. Direct PDF retrieval failed.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT04777331/SAP_001.pdf#page=30",
+      "locator": "F. Hoffmann-La Roche. Statistical Analysis Plan for the same PADOVA study. *ClinicalTrials.gov*, BN42358, NCT04777331, v2, 5 August 2024. Cover and printed p. 29 (PDF p. 30), §4.6.6, including visual check of redactions.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0140673626013012",
+      "locator": "The Lancet. Department of Error. *The Lancet* 2026, 408(10549), p. 30. DOI 10.1016/S0140-6736(26)01301-2, PMID 42392102. Journal notice, sole correction paragraph.",
+      "access": "notice"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11567150/pdf/#page=4",
+      "locator": "Dam T, Pagano G, Brumm MC, et al. Neuronal alpha-Synuclein Disease integrated staging system performance in PPMI, PASADENA, and SPARK baseline cohorts. *npj Parkinson’s Disease* 2024, 10(1), article 178. DOI 10.1038/s41531-024-00789-w, PMID 39333167. Secondary baseline analysis. Indexed PDF excerpts, pp. 2 (S anchor), 4 (Fig. 1 with definitions) and 9 (Competing interests).",
+      "access": "full text"
+    }
+  ],
+  "population": "PADOVA NCT04777331, 586 randomised with early Parkinson’s on stable symptomatic monotherapy. Optional baseline cerebrospinal fluid sampling. PASADENA considered separately.",
+  "comparison": "Prasinezumab versus placebo within baseline α-synuclein seed assay categories. Efficacy by assignment, safety by treatment received.",
+  "endpoint": "Primary time to confirmed motor worsening (MDS-UPDRS III OFF). At least one serious adverse event and blinded treatment completion. Exploratory assay status.",
+  "time_point": "Baseline testing and event-driven double-blind period planned for at least 76 weeks.",
+  "method": "2026-12-17-OPR-005-padova-seed-safety.md at repository baseline 545bbe445516e9ac366bb51eb05ca9c394a08ae3. Checked the sum and rounding of reported counts, then bounded overlap of g definitive results and s safety participants or completers by max(0,g+s−586) to min(g,s). Checked all nonempty two-arm splits of five for serious event compatibility.",
+  "finding": "The baseline article gives 71 consents but 66 positive, five negative and one indeterminate result. Assuming distinct definitive participants, 62–66 positives and 1–5 negatives could be in the safety set, 30–66 and 0–5 respectively among treatment completers.",
+  "uncertainty": "Overall primary HR 0.84 (95% CI 0.69–1.01, p=0.066). No interaction verified. Even a hypothetical zero events among two gives an exact one-sided 95% upper binomial limit of 77.6% under independent comparable observation.",
+  "harms": "Serious events in 34/292 prasinezumab and 34/290 placebo participants. Three deaths judged unrelated. These totals allow opposite risk differences among negatives.",
+  "interpretation": "The assay measures seeding. A treatment interaction, electrical repair, recovery of dopamine signalling, survival and daily benefit each require separate evidence.",
+  "challenge": "Do other published PADOVA assay reports reconcile the counts of unique participants, samples and indeterminate results, and show whether those with a baseline result differed in motor severity from those without one? A comparison needs arm-specific motor events, censoring, harms and interaction uncertainty.",
+  "limitations": "Unreconciled reporting units, optional sampling, incomplete plan visibility, trial results abstract only, registry results and corrected appendix not verified. Treatment completion cannot establish outcome availability.",
+  "notices": "The Lancet notice [6] reports an appendix correction on 2 July 2026 without detailing the changes. It concerns [2], a different article from [1]. No appendix estimates used. No reconciliation or other material notice was located in the records inspected. Coverage was incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Roche sponsored PADOVA. Author industry ties include Roche and Amprion. No contributor financial interest known."
+}

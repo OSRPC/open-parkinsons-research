@@ -261,6 +261,15 @@
       "answer": null,
       "question": "Can a positive α-synuclein seed amplification test identify people whose dopamine neurons have a reversible electrical shunt, or predict greater benefit from an α-synuclein antibody? What evidence separates those claims?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-005-padova-seed-safety",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-17-OPR-005-seeds-and-response",
+      "outcome": "unresolved",
+      "answer": "PADOVA reports 66 positive, five negative and one indeterminate baseline result alongside 71 lumbar puncture consents. If the five negatives were distinct people, between one and five were in the safety set. Both arms had 34 people with serious events overall, compatible with either direction of harm among negatives. I could not verify an arm-by-status comparison of motor progression and harms or an interaction estimate.",
+      "question": "Do other published PADOVA assay reports reconcile the counts of unique participants, samples and indeterminate results, and show whether those with a baseline result differed in motor severity from those without one?",
+      "status": "draft"
     }
   ]
 }
