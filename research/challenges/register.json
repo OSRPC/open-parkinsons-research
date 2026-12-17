@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "challenges": [
+    {
+      "id": "CHL-001",
+      "hypothesis": "HYP-001",
+      "target_commit": "76fda5fc8c49743c7f220c24ec2ec37f6fc00d94",
+      "updated": "2026-12-17",
+      "file": "CHL-001.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Widespread α-synuclein signals and weak local seeding could identify a poorly seeding form of the protein.",
+      "objection": "Sparse deposits in many regions could yield the same result. Regional extent alone does not measure local quantity.",
+      "question": "Among comparable LRRK2 groups, does weak seeding persist at a similar independently measured local burden of non-inclusion aggregates?",
+      "sources": [
+        "10.1007/s00401-023-02663-0",
+        "10.1007/s00401-026-03026-1"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Opened. The proposed comparison needs a measure of local burden."
+        }
+      ]
+    }
+  ]
+}
