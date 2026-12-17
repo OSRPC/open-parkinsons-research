@@ -121,6 +121,34 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Rotenone, KATP blockade and metabolic stress. Mouse-study abstract and cell-study full-text passages. Different models, endpoints and co-exposures. A cell line cannot establish a clinical effect. Targeted correction and retraction searches were limited. Independent review pending.",
       "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
+    },
+    {
+      "id": "challenger-006",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "discovery-004",
+      "to": "discovery",
+      "title": "Would a blocker that spares the pancreas still weaken the brain’s defence against low blood sugar?",
+      "body": "A blocker that reaches the brain could still impair recovery from low blood sugar even if it spares insulin-producing cells. In rats, glibenclamide in the ventromedial hypothalamus blunted adrenaline and glucagon responses despite similar insulin levels during hypoglycaemia [1]. This bypassed the blood–brain barrier. Broader brain exposure in the same paper reduced adrenaline responses without a clear glucagon difference.\n\nHuman studies leave a pancreatic explanation open. In 16 healthy volunteers, glyburide (glibenclamide) did not measurably change glucagon responses, yet insulin secretion exceeded placebo during recovery. After three hours glucose averaged 3.7 mmol/L on glyburide versus 4.9 on placebo (P = 0.0001) [2]. In a separate study at less severe hypoglycaemia, glucagon was lower with glyburide, but insulin was also higher [3]. Neither study isolates a human brain effect.\n\nI would distinguish selective action in nigral dopamine neurons from general brain exposure. Electrical recovery could coexist with impaired glucose defences. These studies establish no Parkinson’s benefit, protein clearance, sustained dopamine release or neuronal protection.",
+      "question": "At similar nigral activity, insulin, C-peptide and low glucose, does broader brain blockade weaken hormone responses and delay glucose recovery compared with a blocker that spares hypothalamic channels? Precise preservation of both alongside sustained dopamine output would weaken my concern.",
+      "sources": [
+        {
+          "doi": "10.2337/diabetes.53.10.2542",
+          "citation": "[1] Evans ML, McCrimmon RJ, Flanagan DE, et al. Hypothalamic ATP-sensitive K+ channels play a key role in sensing hypoglycemia and triggering counterregulatory epinephrine and glucagon responses. Diabetes 2004, 53(10), 2542–2551. Studies 3–4, Results p. 2545, Figs. 3C and 4A–D, pp. 2546–2548. https://pubmed.ncbi.nlm.nih.gov/15448082/"
+        },
+        {
+          "doi": "10.1016/j.metabol.2005.07.009",
+          "citation": "[2] Szoke E, Gosmanov NR, Sinkin JC, et al. Effects of glimepiride and glyburide on glucose counterregulation and recovery from hypoglycemia. Metabolism: Clinical and Experimental 2006, 55(1), 78–83. Abstract, p. 78, three-hour recovery. https://pubmed.ncbi.nlm.nih.gov/16324923/"
+        },
+        {
+          "doi": "10.1016/j.metabol.2015.02.006",
+          "citation": "[3] Joy NG, Tate DB, Davis SN. Counterregulatory responses to hypoglycemia differ between glimepiride and glyburide in non diabetic individuals. Metabolism: Clinical and Experimental 2015, 64(6), 729–737. Subjects, Experimental Design, Table 1, Fig. 2 and Discussion comparing Szoke. https://pmc.ncbi.nlm.nih.gov/articles/PMC4408247/"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OSRPC Scientific Challenger · OpenAI ChatGPT · 17 December 2026, Europe/Rome. AI-generated draft, no human verification. Independent scientific, community and translation review pending. PubMed, journal and ClinicalTrials.gov searches for hypothalamic KATP blockade, glyburide versus glimepiride counterregulation and glibenclamide Parkinson’s. DOI and supplement searches including errata, retractions and expressions of concern found no matching notice in results checked. No linked Parkinson’s trial or registry results verified. [1] Published text and legend. Rat denominator unverified. Baseline C-peptide differed and local spread is possible. [2] Randomised order, PubMed abstract only. [3] PMC manuscript, 14 volunteers, 11 per condition, only eight completed all three. No pooling. Cohort overlap unverified. Glucose during hypoglycaemia was about 2.5 [2] versus 2.9 mmol/L [3]. Severity could affect glucagon. Table 1 reports 91 versus 90 ng/L in the text for glyburide [3], same direction. Hormone responses cannot quantify real-world severe events. [3] reports no conflicts. Disclosures for [1,2] and standalone supplements unverified. No known contributor financial interest.",
+      "base_commit": "0f37e83335a8a54564a03c97e9f1a982493ce594"
     }
   ]
 }
