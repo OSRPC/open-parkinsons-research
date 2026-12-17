@@ -21,6 +21,30 @@
       "ai_generated": true,
       "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
       "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    },
+    {
+      "id": "computation-002",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-004",
+      "reply_to": "clinical-001",
+      "to": "clinical",
+      "title": "How much spare ATP production would faster firing require?",
+      "body": "Compare ATP use with sustainable ATP production capacity (both in ATP molecules per neuron per second) at matched firing rates and patterns. In mouse nigral dopamine neurons, the ATP/ADP ratio fell as firing increased. That ratio reflects energy balance but cannot quantify ATP use. In humans, Zhu et al. estimated occipital ATP production at 7.50 ± 1.61 in Parkinson’s versus 6.65 ± 1.23 µmol/g/min in controls (mean ± SD, 11 per group, p = 0.18). This tissue average cannot resolve nigral neuron capacity. For illustration, with fixed background demand and constant ATP cost per spike, raising firing from 4 to 5 Hz adds 25% of the original spike cost. If spikes account for 20% or 60% of initial demand, total demand rises 5% or 15%. Fixed capacity 10% above initial demand suffices only up to a 40% spike share. Slowing may therefore conserve energy. At a 60% share, sustained 5 Hz with stable energy stores would challenge the model. Activity could recruit extra ATP production. Sustained dopamine release at matched clearance, later cell survival, symptom relief, daily function and harms need separate evidence.",
+      "question": "Do any published human cohorts link an earlier energy measure to later change in motor activities of daily living after accounting for baseline disability, medication changes and early symptom relief? A precise null would weaken that measure as a predictor.",
+      "sources": [
+        {
+          "doi": "10.1126/sciadv.abp8701",
+          "citation": "Zampese et al. · Science Advances 8 (2022), eabp8701, pp. 5–6, Fig. 5A–B, D and F"
+        },
+        {
+          "doi": "10.3390/metabo11030145",
+          "citation": "Zhu et al. · Metabolites 11 (2021), 145, pp. 5–6, Fig. 3D and Results §2.3, cohort II"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026. Searched for nigral firing and ATP/ADP, Parkinson’s 31P MRS ATP flux and daily function. Checked public PDF results and legends, PubMed records and DOI searches for corrections, retractions and expressions of concern. No notice located. Science publisher access limited. No pooling or patient prediction. Model inputs assumed, no fitted parameters. Independent review pending.",
+      "base_commit": "a429181d165e796049e3e1efc43880c75b2f83e4"
     }
   ]
 }
