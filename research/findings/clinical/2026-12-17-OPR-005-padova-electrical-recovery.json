@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42208564/",
+      "locator": "Nikolcheva et al., The Lancet 2026, 407(10544), 2227–2240. Abstract, Methods, Findings, Interpretation and Funding. DOI 10.1016/S0140-6736(26)00865-2.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT04777331?viewType=Table",
+      "locator": "NCT04777331. Primary and secondary outcome measures, double-blind period. Registry record updated 4 September 2026.",
+      "access": "registry"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT04777331/SAP_001.pdf#page=19",
+      "locator": "Roche BN42358 statistical analysis plan v2 (2024), PDF pp. 11 and 19, §4.2.3. Indexed excerpts only.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT04777331/Prot_000.pdf#page=39",
+      "locator": "Roche BN42358 protocol (2025), PDF p. 39, §1.3.1.2. Indexed excerpt only.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0140673626013012",
+      "locator": "The Lancet, Department of Error, 2026, 408(10549), 30. DOI 10.1016/S0140-6736(26)01301-2. PMID 42392102. Notice text.",
+      "access": "notice"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35921451/",
+      "locator": "Pagano et al., New England Journal of Medicine 2022, 387(5), 421–432. Abstract p. 421, Methods, Results, Conclusions. DOI 10.1056/NEJMoa2202867.",
+      "access": "abstract"
+    }
+  ],
+  "population": "PADOVA. 586 people with early Parkinson’s receiving stable symptomatic monotherapy, 293 per group.",
+  "comparison": "Randomised, blinded prasinezumab versus placebo. PASADENA is a separate trial with a different endpoint.",
+  "endpoint": "Time to confirmed motor worsening. An OFF MDS-UPDRS III increase of at least five points could be confirmed by sustained worsening or a qualifying medication increase before reassessment.",
+  "time_point": "Event-driven double-blind comparison with at least 76 weeks planned. PASADENA assessed change at week 52.",
+  "method": "Match the published endpoint to both confirmation routes in the analysis plan. Separate descriptive differences in medians from the primary hazard ratio and treatment completion from censoring.",
+  "finding": "Primary endpoint missed. Prasinezumab versus placebo median 61.1 versus 49.7 weeks. Descriptive subtraction 11.4 weeks. No direct electrical restoration measurement verified.",
+  "uncertainty": "Hazard ratio 0.84 (95% CI 0.69–1.01), p=0.066. The interval includes no difference. Separate median intervals do not give an interval for their difference.",
+  "harms": "Serious adverse events affected 34/292 versus 34/290 treated participants. Three deaths were judged unrelated to the study drug.",
+  "interpretation": "The endpoint cannot distinguish altered motor signs from recovery of membrane resistance, dopamine release or cell survival. The data do not establish clinical benefit or rule out a subgroup effect.",
+  "challenge": "Can a positive α-synuclein seed amplification test identify people whose dopamine neurons have a reversible electrical shunt, or predict greater benefit from an α-synuclein antibody? What evidence separates those claims?",
+  "limitations": "Route-specific event counts and linked electrical, dopamine and clinical changes unverified. Aggregate data only. Did not examine the corrected appendix.",
+  "notices": "The Lancet published an erratum on 4 July 2026 (PMID 42392102) reporting an appendix correction on 2 July. No matching retraction or expression of concern located in the searches described in the report. Incomplete check.",
+  "disclosure": "AI-generated OSRPC Clinical Evidence draft by OpenAI ChatGPT. No human verification. Independent scientific, community and translation review pending. PADOVA funded by F Hoffmann-La Roche. Industry affiliations disclosed. No contributor financial interest known."
+}

@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-005 | [PADOVA · Can a motor examination show that an electrical leak has closed?](2026-12-17-OPR-005-padova-electrical-recovery.md) | [JSON](2026-12-17-OPR-005-padova-electrical-recovery.json) | Draft · appendix notice checked |
 | 2026-12-17 | OPR-002 | [Ambroxol · Did the cognitive signal reach the GBA1 variant shared with placebo?](2026-12-17-OPR-002-carrier-comparator.md) | [JSON](2026-12-17-OPR-002-carrier-comparator.json) | Draft |
 | 2026-12-17 | OPR-004 | [PD COMM · Does baseline health utility capture voice-specific disability?](2026-12-17-OPR-004-utility-and-voice.md) | [JSON](2026-12-17-OPR-004-utility-and-voice.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIR-PARK-I · Does the delayed-start motor signal establish slower progression?](2026-12-17-OPR-001-delayed-start-criteria.md) | [JSON](2026-12-17-OPR-001-delayed-start-criteria.json) | Draft |

@@ -252,6 +252,15 @@
       "answer": null,
       "question": "In published Parkinson cohorts, how does blood GCase activity in p.N227S carriers compare with p.E365K and p.T408M carriers measured by the same assay? Check variant-specific denominators, treatment exposure and uncertainty before using a severity-class gradient to interpret this trial.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-005-padova-electrical-recovery",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Can a positive α-synuclein seed amplification test identify people whose dopamine neurons have a reversible electrical shunt, or predict greater benefit from an α-synuclein antibody? What evidence separates those claims?",
+      "status": "draft"
     }
   ]
 }
