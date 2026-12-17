@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "access": "full text",
+      "locator": "Carolina R A Silveira, Kristy K L Coleman, Kathy Borron et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology, 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Primary randomised trial, article-level peer review history unverified. Indexed PubMed Central full text. Abstract, Methods (Participants, Procedures, Primary Efficacy Outcomes, Statistical Analysis), Results (participant flow, Safety and Tolerability paragraphs 1–3, Primary and Secondary Outcomes, Table 2, GCase Activity Levels), Discussion on ADAS-Cog sensitivity, Funding/Support and Conflict of Interest Disclosures."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "Silveira et al. [1]. Indexed JAMA Network full text, same trial. Abstract including Trial Registration, Statistical Analysis, Results opening paragraph and Primary and Secondary Outcomes, Table 2 baseline and week 52 PD-CRS, ADAS-Cog-13 and CGIC rows, Safety and Tolerability and GCase Activity Levels. Both HTML versions lack printed page boundaries."
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1186/s12883-019-1252-3.pdf",
+      "access": "protocol",
+      "locator": "C R A Silveira, J MacKinley, K Coleman et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology, 2019, 19(1), 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426, NCT02914366. Published protocol. Springer Nature PDF, p 1 registration, pp 3–4 randomisation, p 5 secondary cognitive measures, p 6 Table 1, p 7 statistical analysis and p 8 Competing interests."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12883-019-1252-3",
+      "access": "protocol",
+      "locator": "Silveira et al. [3]. Springer Nature article page, article header with peer review reports link and Competing interests. Peer-reviewed protocol, review reports themselves not assessed."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "access": "registry",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Treatment for Parkinson’s Disease Dementia. ClinicalTrials.gov, NCT02914366, first posted 26 September 2016, last update posted 28 February 2024 in the ICH GCP mirror. Unpaginated registry, Study Record Dates, Arms and Interventions, Primary Outcome Measures and Secondary Outcome Measures, PD-CRS row. Design record, no journal review."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486826/pdf/#page=1",
+      "access": "full text",
+      "locator": "Ghorban Taghizadeh, Negin Eissazade, Javier Pagonabarraga et al. Minimal clinically important difference for cognitive scales in people with Parkinson’s disease with cognitive impairment. Scientific Reports, 2026, 16(1), article 26025. DOI 10.1038/s41598-026-56514-5, PMID 42251187. Primary measurement study, individual peer review history unverified. Indexed PMC final PDF, p 2 Study design and participants and Interventions, p 3 PD-CRS and MCID calculation, p 4 Results, p 5 Table 3, p 7 Funding and Declarations."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42251187/",
+      "access": "abstract",
+      "locator": "Taghizadeh et al. [6]. Indexed PubMed metadata and abstract only, issue and identifier check."
+    }
+  ],
+  "population": "Single-centre randomised trial NCT02914366 in Parkinson’s disease dementia. Of 55 randomised, 22 high-dose and 24 placebo participants entered the efficacy comparison [1–2, Participant Characteristics and Primary and Secondary Outcomes].",
+  "comparison": "High-dose ambroxol (1050 mg/day) versus placebo. Within each group, test how strongly baseline score must relate to follow-up availability for the paired mean to remain unchanged.",
+  "endpoint": "Secondary Parkinson’s Disease Cognitive Rating Scale, higher scores better [3, pp 5–6 and 6, p 3]. Contrast with co-primary ADAS-Cog-13 and global change. Separate measurement study [6, pp 2–5] examined a different population and comparison.",
+  "time_point": "Baseline to week 52. The PD-CRS schedule also included week 26 [5, Secondary Outcome Measures].",
+  "method": "[Report](2026-12-17-OPR-002-ambroxol-cognitive-follow-up.md) · main eaf7bfa29246fc562c1c0076fccd4e9bb5dabc97. Exploratory analysis of Table 2 [1–2]. Under zero mean paired change, subtract the final score sum from the baseline sum and divide by the number missing. Decompose baseline variance between and within availability groups. Recheck the point-biserial correlation algebraically and vary means and SDs by ±0.01. Search terms and access gaps in report.",
+  "finding": "Placebo and high-dose visit means rose by 10.04 and 9.32 points. Zero average change in repeat testers requires baseline averages of 44.50 among six without a final score versus 84.66 among 18 with one on placebo, and 52.87 versus 78.50 for eight versus 14 on high dose. Required correlations with availability are +0.897 and +0.707. Reported week-52 PD-CRS group-by-time P = .94 [1–2, Table 2].",
+  "uncertainty": "Hypothetical conditions only. A flat paired mean requires change SDs of at least about 11.25 and 5.69 points respectively at printed values. True paired means, SDs and associations remain unknown. The tests do not establish equivalence.",
+  "harms": "Six high-dose and three placebo withdrawals due to adverse events [1–2, Safety and Tolerability, paragraph 1]. Even complete overlap leaves at least two and three missing PD-CRS scores respectively unexplained by those withdrawals.",
+  "interpretation": "The ranges require some individual changes, even if they cancel on average. Neither the secondary scores nor the enzyme signal demonstrates cognitive benefit or disease modification.",
+  "challenge": "Obtain published group summaries of baseline PD-CRS split by final score availability, paired changes and uncertainty, plus a direct patient or caregiver assessment of function. Test selection by GBA1 status in other longitudinal cohorts.",
+  "limitations": "Assumes the same efficacy populations at both visits, observed scores, one per participant per visit, and sample SDs. Selection, practice and symptom fluctuation may coexist. No paired linkage. A training study without dementia cannot calibrate these visit averages.",
+  "notices": "PubMed-indexed and journal searches including prior clinical DOIs on 17 December 2026, recent window 10–17 December plus older work. No applicable material correction or retraction located. Direct registry, full histories and supplements not verified.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Trial funded by Weston Brain Institute. Disclosures include consulting, pending patent and shareholding [1]. Measurement study reports no competing interest [6, p 7]."
+}

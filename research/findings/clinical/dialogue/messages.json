@@ -135,6 +135,15 @@
       "answer": null,
       "question": "In EXPANd, can measurement or eligibility rules reconcile 20/34 reading responses inferred from the 2024 exact interval with 21/35 reported in the 2026 classifier cohort? Check recording exclusions, task definition, rounding before thresholding and whether imputation covered outcomes.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-002-ambroxol-cognitive-follow-up",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In longitudinal Parkinson’s cohorts, how strongly does baseline PD-CRS relate to having a one-year score within each GBA1 stratum, using published baseline means by follow-up availability and separating people with dementia where possible?",
+      "status": "draft"
     }
   ]
 }
