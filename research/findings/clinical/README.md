@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-002 | [AMBITIOUS · Do the printed MoCA means reproduce the primary contrast?](2026-12-17-OPR-002-ambitious-moca-contrast.md) | [JSON](2026-12-17-OPR-002-ambitious-moca-contrast.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIRPARK-II · Does overlap between worsening reports and treatment stops explain the gap?](2026-12-17-OPR-001-worsening-overlap.md) | [JSON](2026-12-17-OPR-001-worsening-overlap.json) | Draft |
 | 2026-12-17 | OPR-002 | [ASPro-PD · Can the phase 3 design establish cognitive benefit or disease modification?](2026-12-17-OPR-002-aspro-cognition-design.md) | [JSON](2026-12-17-OPR-002-aspro-cognition-design.json) | Draft |
 | 2026-12-17 | OPR-004 | [PD COMM · How often did therapy notes mention phone or video practice?](2026-12-17-OPR-004-call-practice.md) | [JSON](2026-12-17-OPR-004-call-practice.json) | Draft |

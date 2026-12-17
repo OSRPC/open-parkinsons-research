@@ -180,6 +180,15 @@
       "answer": null,
       "question": "In untreated early Parkinson’s cohorts, does baseline striatal dopamine transporter binding predict the start of symptomatic treatment beyond baseline MDS-UPDRS Parts II and III, with missing scans and censoring reported?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-002-ambitious-moca-contrast",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Do participant-level AMBITIOUS changes in CSF amyloid-β42, GCase activity or ambroxol exposure track week-52 MoCA change after baseline values, mutation severity and missing samples are accounted for? A paired coefficient and denominator would test whether target engagement explains, rather than merely accompanies, the clinical result.",
+      "status": "draft"
     }
   ]
 }

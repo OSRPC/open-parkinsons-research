@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.researchgate.net/publication/408565216_Safety_and_Efficacy_of_Ambroxol_in_GBA1-Associated_Parkinson%27s_Disease_A_Multicentre_Double-Blind_Randomised_Placebo-Controlled_Phase_2_Trial_AMBITIOUS",
+      "access": "abstract",
+      "locator": "Roberto Cilia, Fabiana Colucci, Micol Avenali et al. Safety and Efficacy of Ambroxol in GBA1-Associated Parkinson’s Disease: A Multicentre, Double-Blind, Randomised, Placebo-Controlled, Phase 2 Trial (AMBITIOUS). SSRN preprint, 2026. DOI 10.2139/ssrn.7064193; NCT05287503; EudraCT 2021-004565-13. Non-peer-reviewed primary report. Public abstract only: Methods, Findings and Interpretation. No journal volume, issue, pages or PMID."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s13760-026-03202-w",
+      "access": "full text",
+      "locator": "Patryk Lipiński, Aleksandra Jezela-Stanek, Anna Tylki-Szymańska. Ambroxol in Gaucher disease and GBA1-related Parkinson disease: an updated systematic review. Acta Neurologica Belgica, online 27 September 2026. DOI 10.1007/s13760-026-03202-w; PMID 42801449. Peer-reviewed systematic review; article-level reports not checked. Ahead of print with no volume, issue or pages in the retrieved record. Full HTML and indexed PDF: Methods, Randomised clinical effects and ongoing trials, Table 3, limitations and declarations."
+    },
+    {
+      "url": "https://iris.unife.it/retrieve/4a76d6eb-7b99-4c2e-a58f-78ed054ab94e/e000535.full.pdf#page=1",
+      "access": "protocol",
+      "locator": "Fabiana Colucci, Micol Avenali, Rosita De Micco et al. The AMBITIOUS study protocol. BMJ Neurology Open, 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535; PMID 38027469; PMCID PMC10679992. Published protocol. Full PDF and HTML: p 1 Abstract; p 3 Objectives and Study design; HTML Randomisation, Recruitment and participants, Primary outcome, Statistical analysis and Discussion; exact printed pages of the latter passages not mapped."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "access": "registry",
+      "locator": "Fondazione IRCCS Istituto Neurologico Carlo Besta. Ambroxol as a Disease-modifying Treatment in GBA-PD. ClinicalTrials.gov NCT05287503. Actual enrolment 65; primary completion 15 December 2024; completion 20 December 2024; update 14 August 2025. Registry protocol, not peer reviewed. Study Overview, Design Details, Arms and Interventions, Primary and Secondary Outcome Measures and dates. No posted results in the retrieved record."
+    },
+    {
+      "url": "https://www.parkinsonlimpedismov.it/web/image/399154/Abstract%20Congresso%20Roma%202025.pdf#page=35",
+      "access": "abstract",
+      "locator": "Roberto Cilia, Fabiana Colucci, Micol Avenali et al. Multicenter, randomized, double-blind, placebo-controlled trial on ambroxol in GBA-associated Parkinson’s disease: preliminary clinical and pharmacokinetic findings. Congresso LIMPE-DISMOV, Rome, 2025, abstract C23, PDF p 35. NCT05287503. Conference abstract; peer-review status, DOI, PMID, volume and issue unverified. Methods and Results."
+    }
+  ],
+  "population": "AMBITIOUS NCT05287503: 65 non-demented participants aged 21–80 with GBA1-associated Parkinson’s disease and at least five years from motor onset; 33 assigned ambroxol and 32 placebo [1, Abstract; 3, Recruitment].",
+  "comparison": "Ambroxol 1200 mg/day versus matched placebo, both with usual Parkinson’s therapy. Randomised, double-blind, three-centre phase 2 trial [1, Abstract].",
+  "endpoint": "Co-primary week-52 outcomes were change in Montreal Cognitive Assessment and change in cognitive-status category. The preprint abstract also reports adjusted MoCA, CSF amyloid-β42, levodopa-equivalent dose and adverse-event counts.",
+  "time_point": "Baseline to week 52 on treatment. A 26-week post-treatment assessment at week 78 was planned but is not reported in the accessible preprint abstract [1, Methods; 3, Study design].",
+  "method": "[Report](2026-12-17-OPR-002-ambitious-moca-contrast.md) · main 49e22ae9b07242777b5990e0f1712839971a1853. Recomputed raw mean difference and rounding bounds; checked interval midpoint, ordinary symmetric Wald compatibility, independent change-score approximation and analysis proportions. Compared preprint abstract with protocol, registry, conference abstract and a peer-reviewed systematic review. Calculations rerun in JavaScript and Python.",
+  "finding": "Printed mean changes imply −0.88 points (rounding range −0.89 to −0.87), not the reported −1.18. The reported 95% CI is centred on −1.18, but if the CI and P=.053 came from the same ordinary two-sided symmetric test they do not agree. The abstract does not disclose enough model detail to reconcile them. No cognitive benefit was shown; the adjusted estimate favoured placebo, while cognitive-status change was similar.",
+  "uncertainty": "Unadjusted reported contrast −1.18 (95% CI −2.63 to 0.27; P=.053); adjusted −1.05 (−2.17 to −0.06; P=.030). Only 28/33 ambroxol and 28/32 placebo participants were in the week-52 MoCA analysis. Full manuscript, statistical plan, missing-data method and week-78 results were unavailable.",
+  "harms": "The abstract reports 152 adverse-event reports, 76 per arm (P=.61), and one ambroxol-arm death judged unrelated. Person-level risks, serious-event counts, severity, discontinuations and exposure time are not reported in the abstract.",
+  "interpretation": "Randomised evidence does not show cognitive benefit or disease modification at 52 weeks. The adjusted disadvantage is not sufficient to establish clinically important harm without the prespecified model, complete reporting and replication. Lower levodopa dose and CSF biomarker change do not establish neuroprotection.",
+  "challenge": "Publish and reconcile the raw and model-based MoCA estimates, interval and P value; release the prespecified analysis plan, CONSORT flow, missing-data sensitivity analyses, multiplicity rule, participant-level safety denominators and week-78 post-washout comparison.",
+  "limitations": "Primary report checked only at abstract depth because SSRN full text was inaccessible. Aggregate rounded summaries only; no individual records. Independent change-score approximation ignores covariance and trial model. Conference and preprint analysis populations may differ. Registry results absent.",
+  "notices": "Searched 10–17 December 2026 plus older evidence by title, DOI, PMID and NCT identifier for corrections, errata, retractions and expressions of concern. No applicable material notice identified. A separate Movement Disorders commentary had an author-name correction only. Coverage incomplete.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-5). No human verification. Independent scientific, community and translation review pending. Protocol funding and speaking/advisory relationships are reported in the linked report; the preprint’s full disclosures were unavailable at abstract depth. Research discussion only, not clinical advice."
+}
