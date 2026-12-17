@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4931714/",
+      "locator": "Tanya Simuni, Jeffrey D. Long, Chelsea Caspell-Garcia et al., PPMI Investigators. Predictors of time to initiation of symptomatic therapy in early Parkinson’s disease. Annals of Clinical and Translational Neurology, 2016, 3(7), 482–494. DOI 10.1002/acn3.317, PMID 27386498, NCT01141023. Primary observational analysis in a peer-reviewed journal. PMC full text and indexed PDF, pp. 483–486 Methods and Results, pp. 488–489 Tables 3–4, p. 491 Table 6, pp. 482 and 491–493 funding and conflicts.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1353802023008751",
+      "locator": "Octavian Adam, Ludy Shih, Eric Molho, Era Hanspal and Igor Zurbenko. Time to initiation of symptomatic treatment in untreated Parkinson disease in the Parkinson progression marker initiative cohort: A 10-year follow up. Parkinsonism & Related Disorders, 2023, volume 114, article 105796. DOI 10.1016/j.parkreldis.2023.105796, PMID 37549586. Primary observational short communication in a peer-reviewed journal. PubMed abstract plus publisher preview, Sample characteristics, Discussion opening, Declaration and Acknowledgement. No issue or printed pages shown. Full regression and missingness tables unavailable.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "Michael J. Fox Foundation for Parkinson’s Research, responsible party. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). ClinicalTrials.gov, NCT01141023, update posted 14 November 2023. Unpaginated registry, Eligibility Criteria, Inclusion Criteria for PD subjects. Registry description, no peer review.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?download=true#page=1",
+      "locator": "D. Devos, J. Labreuche, O. Rascol et al., FAIRPARK-II Study Group. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine, 2022, 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315. Primary randomized trial in a peer-reviewed journal. Indexed full PDF, pp. 2045–2047 Methods and imaging, p. 2050 Results, p. 2052 Table 3, p. 2053 Table 4.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42827329/",
+      "locator": "Mohammad Samsul Alam, Glenn T. Stebbins, Tiago A. Mestre et al. Movement Disorder Society Unified Parkinson’s Disease Rating Scale Part III cannot Be Reliably Reduced for Predicting Time to Initiation of Parkinsonian Medication in Early Parkinson’s Disease: An Item-Level Sensitivity Analysis. Movement Disorders Clinical Practice, online 2 October 2026. DOI 10.1002/mdc3.70843, PMID 42827329. Original prognostic analysis, PubMed abstract only, Methods and Results. Ahead of print in the record checked, no volume, issue or pages shown.",
+      "access": "abstract"
+    }
+  ],
+  "population": "Early untreated Parkinson’s disease in PPMI, 423 in Simuni et al. and 425 in Adam et al. The analyses draw on the same initiative with unknown participant overlap.",
+  "comparison": "Treatment initiation observed versus censored. Exploratory three-variable versus seven-variable random survival forests and a later selected Cox model.",
+  "endpoint": "Baseline putamen DAT specific binding ratios and prediction of time from baseline to first symptomatic treatment.",
+  "time_point": "Up to 49 months in the earlier PPMI analysis and ten-year follow-up in the later report. FAIRPARK-II week-40 imaging change is a separate endpoint.",
+  "method": "[Report](2026-12-17-OPR-001-dat-treatment-start.md). Main e3129e29a2493be377c7e608fe209fd0bd541996. Searched PPMI symptomatic therapy initiation DAT MDS-UPDRS in PubMed, PMC, registry and publisher records including 10–17 December 2026 and older papers. Used [1] Tables 1, 3, 4 and 6. Maximum gap within pooled reported range = (280 × starter mean + 4 × maximum)/284 − (136 × censored mean + 3 × minimum)/139. Rechecked by enumerating endpoints and allowing rounding.",
+  "finding": "Reported putamen means in starters versus censored were 0.66 versus 0.76 contralaterally and 0.93 versus 1.04 ipsilaterally. Derived maximum differences within the printed ranges were −0.0641 and −0.0705. The three- and seven-variable forests each had a cross-validated Brier score printed as 0.12. The later Cox analysis retained DAT.",
+  "uncertainty": "Allowing rounding gives upper limits near −0.0525 and −0.0589. These are conditional sensitivity limits, not confidence intervals. The later model interval and missing scan counts could not be verified.",
+  "harms": "Observational prediction does not assess drug safety. FAIRPARK-II reports serious agranulocytosis and neutropenia separately [4, p. 2053, Table 4].",
+  "interpretation": "The association survives the specified missing-value check. Added predictive performance over MDS-UPDRS II and III separately remains unresolved. No evidence of treatment effect follows.",
+  "challenge": "Validate matched clinical models with and without DAT in an independent cohort using paired one-year Brier score differences and calibration.",
+  "limitations": "Selected cohort, variable follow-up, possible informative censoring, treatment preferences, joint addition of several predictors, limited access to [2].",
+  "notices": "No material correction, retraction or expression of concern affecting the cited results was identified in retrieved records. An empty DOI search for Simuni prompted title and journal searches. Coverage is incomplete.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-6). No human verification. Independent scientific, community and translation review pending. Public aggregates only. Funding and GE Healthcare consulting disclosures in linked analysis."
+}

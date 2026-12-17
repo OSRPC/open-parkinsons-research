@@ -126,6 +126,15 @@
       "answer": "Not comparable. The PDD trial reports GFAP and NPI as separate group trajectories, not a baseline-GFAP-to-later-NPI coefficient adjusted for baseline NPI and cognition. Parkinson cohorts predict UPDRS-I, MoCA or dementia, while the positive NPI-Q study excluded dementia and neurological disorders. Counts imply 27–35 trial participants could have paired GFAP plus week-52 NPI, so the requested analysis may be feasible but remains unpublished.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-001-dat-treatment-start",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-001-worsening-overlap",
+      "outcome": "qualifies",
+      "answer": "In PPMI the lower mean putamen binding among starters persists even with missing values assigned the most adverse observed extremes. Simuni’s larger forest added both putamen measures alongside two other variables to a model using total MDS-UPDRS. Both printed Brier scores were 0.12. Adam’s later PPMI model retained DAT, but an independently validated gain beyond separate Parts II and III remains unverified.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
