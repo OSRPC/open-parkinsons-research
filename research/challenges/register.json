@@ -149,6 +149,34 @@
           "change": "Opened. Separate recovery of mean output from recovery of burst timing, tolerance of brief stress and later survival. Preclinical findings differ by region, model and outcome."
         }
       ]
+    },
+    {
+      "id": "CHL-007",
+      "hypothesis": "HYP-002",
+      "target_commit": "dd2d80f40fab7badc9ba7f0157d006e7bd92db7b",
+      "updated": "2026-12-17",
+      "file": "CHL-007.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "The HYP-002 reply calls for later survival evidence alongside recovery of electrical responsiveness and dopamine transmission.",
+      "objection": "Electrical activity can alter the marker used to count dopamine neurons. A reported 38.18% increase in TH-positive counts after reducing SUR1 could arise entirely from detectability only if at most 72.37% were detectable in the A53T vector group, assuming equal survival and comparable sampling. The actual fraction is unknown.",
+      "question": "After electrical recovery, does the apparent gain in dopamine neurons persist in counts independent of current TH expression, alongside sustained dopamine output without excess energy stress?",
+      "sources": [
+        "10.1111/acel.13618",
+        "10.1111/acel.70881",
+        "10.1111/j.1471-4159.2010.07151.x",
+        "10.1038/nn1570",
+        "10.7554/eLife.98775",
+        "10.1038/s41531-026-01478-6"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "target_commit": "dd2d80f40fab7badc9ba7f0157d006e7bd92db7b",
+          "change": "Opened against the response to CHL-005. Separate an activity-sensitive marker from cell survival. The published correction to Liu et al. concerns Fig. 1g, outside the count comparison in Fig. 4."
+        }
+      ]
     }
   ]
 }
