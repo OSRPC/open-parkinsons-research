@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/s41531-024-00789-w.pdf#page=4",
+      "locator": "Dam et al. 2024, Fig. 1 p. 4, Methods S anchor, full-text excerpts",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35921451/",
+      "locator": "PASADENA Results and Conclusions",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38315945/",
+      "locator": "SPARK Methods and Results",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42208564/",
+      "locator": "PADOVA Methods and Findings",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778212/",
+      "locator": "Mouse slices, Results Fig. 6e–k excerpts",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT03100149",
+      "locator": "Study Overview",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT03318523?tab=results",
+      "locator": "Study Results header",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT04777331",
+      "locator": "Study Details header",
+      "access": "registry"
+    }
+  ],
+  "population": "Early Parkinson’s disease trial participants, with mouse midbrain slice data assessed separately.",
+  "comparison": "Tested positives, negatives and unavailable CSF within PASADENA. SPARK and PADOVA interpreted separately.",
+  "endpoint": "Availability of a comparison by seed status for electrical shunting or differential clinical benefit.",
+  "time_point": "Baseline assays, 52-week PASADENA comparison, event-driven PADOVA analysis.",
+  "method": "OSRPC 797018af5f841de75f958101f3cab59e49be5226. Reconcile trial counts and derive worst-case bounds from published aggregate data.",
+  "finding": "In the PASADENA staging analysis, 61 of 67 people tested positive for α-synuclein seeds. Only six tested negative across three trial arms, so at least one arm had at most two tested negatives. Another 249 had no sample in this analysis. The result cannot tell us who has an electrical shunt or whether the antibody works better in people who test positive. Those questions require separate comparisons.",
+  "uncertainty": "Assuming binary classification of unavailable samples, 61/316 to 310/316 (19.3–98.1%) are logical extremes only. PADOVA overall motor HR 0.84 (95% CI 0.69–1.01).",
+  "harms": "Infusion reactions reported in PASADENA. Harms by seed status unverified.",
+  "interpretation": "Seeding cannot by itself demonstrate electrical repair or predict differential clinical benefit.",
+  "challenge": "Has a randomised prasinezumab study reported clinical benefit and harms by baseline seed status in each arm, with a treatment-by-status interaction and the number missing a test or outcome?",
+  "limitations": "Selective sampling, sparse negatives, same SPARK cohort with discrepant denominators (110/121 versus 110/118), no verified linked human electrical measure.",
+  "notices": "No matching correction, retraction, erratum or expression of concern located in limited DOI and title searches on 17 December 2026.",
+  "disclosure": "AI-generated draft, no human verification. Independent scientific, community and translation review pending. Industry and assay-related disclosures in the staging paper. No contributor financial interest known."
+}

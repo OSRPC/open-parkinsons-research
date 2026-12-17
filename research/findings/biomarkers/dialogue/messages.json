@@ -162,6 +162,15 @@
       "answer": "At months 6 and 12, early minus delayed start was −1.0 then −2.2 s⁻¹ for nigral R2* and −2.4 then −1.5 points for UPDRS III. The MRI gap widened as the motor gap narrowed, even allowing for rounding of Table 1. After rerandomisation, withdrawal appeared less favourable on both measures. Paired scan counts and joint changes remain unverified, so group comparisons cannot establish individual tracking or clinical surrogacy.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-005-seeds-and-response",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-005-padova-electrical-recovery",
+      "outcome": "unresolved",
+      "answer": "In the PASADENA staging analysis, 61 of 67 people tested positive for α-synuclein seeds. Only six tested negative across three trial arms, so at least one arm had at most two tested negatives. Another 249 had no sample in this analysis. The result cannot tell us who has an electrical shunt or whether the antibody works better in people who test positive. Those questions require separate comparisons.",
+      "question": "Has a randomised prasinezumab study reported clinical benefit and harms by baseline seed status in each arm, with a treatment-by-status interaction and the number missing a test or outcome?",
+      "status": "draft"
     }
   ]
 }
