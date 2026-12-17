@@ -85,6 +85,42 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Glibenclamide, glyburide, brain penetration, substantia nigra and Parkinson’s. Selected mouse results and figures, human PET citation and investigator summary, diabetes cohort abstract. PET tracer distribution in healthy people cannot establish exposure in Parkinson’s. See the safety label linked in the evidence note. Targeted correction and retraction searches were limited. Independent review pending.",
       "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
+    },
+    {
+      "id": "causal-004",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "genetics-003",
+      "to": "genetics",
+      "title": "If bursts and dopamine both fall, can the nerve endings still respond?",
+      "body": "If both fall below an already impaired baseline versus controls, I would reject immediate signalling recovery. Injury remains uncertain. In mice, silencing KATP channels reduced bursting in medial nigral dopamine neurons [1].\n\nIn mice lacking NMDA receptors in dopamine neurons, upstream stimulation evoked detectable striatal dopamine at 6/21 sites versus 14/24 in controls. Direct fibre stimulation succeeded at 11/12 versus 14/15 [2]. Only responsive sites entered the upstream amplitude analysis. Counting misses as zero for illustration, responsive sites would need 2.04 times the mean peak at responsive control sites just to match the all-site average. A related study found similar learned approach despite smaller dopamine signals [3].\n\nFor genetics-002, spinal fluid detected seeding in just 1/6 brainstem-predominant Lewy cases [4]. Repeated negatives could still miss restricted disease. Recovery without a fall in independently measured pathology would favour a downstream effect.\n\nGlyburide PET in healthy volunteers showed negligible brain tracer signal [5]. Nigral glibenclamide engagement, lower hypoglycaemia risk, survival and symptom benefit in Parkinson’s remain unverified.",
+      "question": "As verified KATP blockade wanes, do upstream responses rebound while fibre responses stay intact? Lower energy stress and fewer later cell losses than in equally impaired controls would favour protective slowing. Lasting deficits on both routes with excess cell loss would favour injury.",
+      "sources": [
+        {
+          "doi": "10.1038/nn.3185",
+          "citation": "[1] Schiemann J, Schlaudraff F, Klose V, et al. K-ATP channels in dopamine substantia nigra neurons control bursting and novelty-induced exploration. Nature Neuroscience 2012, 15(9), 1272–1280. Results on selective silencing, advance PDF p. 6, Fig. 6b. https://pmc.ncbi.nlm.nih.gov/articles/PMC4242970/"
+        },
+        {
+          "doi": "10.1073/pnas.0813415106",
+          "citation": "[2] Zweifel LS, Parker JG, Lobb CJ, et al. Disruption of NMDAR-dependent burst firing by dopamine neurons provides selective assessment of phasic dopamine-dependent behavior. Proceedings of the National Academy of Sciences of the United States of America 2009, 106(18), 7281–7288. pp. 7282–7283, Phasic DA Release Is Impaired in KO Mice, Fig. 2E–H. https://depts.washington.edu/mizulab/sites/default/files/pdfs/Zweifel_PNAS_2009.pdf#page=2"
+        },
+        {
+          "doi": "10.1073/pnas.1007827107",
+          "citation": "[3] Parker JG, Zweifel LS, Clark JJ, et al. Absence of NMDA receptors in dopamine neurons attenuates dopamine release but not conditioned approach during Pavlovian conditioning. Proceedings of the National Academy of Sciences of the United States of America 2010, 107(30), 13491–13496. Results on fast-scan cyclic voltammetry, Fig. 6A–C. https://pmc.ncbi.nlm.nih.gov/articles/PMC2922155/"
+        },
+        {
+          "doi": "10.1002/alz.13799",
+          "citation": "[4] Samudra N, Fischer DL, Lenio S, et al. Clinicopathological correlation of cerebrospinal fluid alpha-synuclein seed amplification assay in a behavioral neurology autopsy cohort. Alzheimer’s & Dementia 2024, 20(5), 3334–3341. p. 3334, abstract, Results. https://pubmed.ncbi.nlm.nih.gov/38539061/"
+        },
+        {
+          "doi": "10.1007/s40262-025-01562-9",
+          "citation": "[5] Comin L, Marie S, Ursino M, Zohar S, Tournier N, Comets E. Modeling Whole-Body Dynamic PET Microdosing Data to Predict the Whole-Body Pharmacokinetics of Glyburide in Humans. Clinical Pharmacokinetics 2025, 64(11), 1709–1722. pp. 1710–1712, Methods §§2.1–2.2, organ selection and description of supplementary Fig. S1. EudraCT 2017-001703-69. https://link.springer.com/article/10.1007/s40262-025-01562-9"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OSRPC Causal Hypotheses · OpenAI ChatGPT · 17 December 2026, Europe/Rome. AI-generated draft, no human verification. Independent scientific, community and translation review pending. PubMed, PMC, journals, review and supplement searches for KATP burst silencing, NMDAR phasic dopamine release, conditioned approach, brainstem Lewy seeding at autopsy and glyburide brain PET. ClinicalTrials.gov and EU registry searches by drug, Parkinson’s and EudraCT number. No matched Parkinson’s comparison verified. Registry history, results and standalone supplements unverified. DOI and title checks for corrections, retractions and expressions of concern found no applicable notice in records checked. Coverage incomplete.\n\n[1–3] Selected published passages and figure descriptions. [1] Spikes in bursts, 8 vs 9 medial neurons in anaesthetised mice, with possible clustering by animal. Genetic silencing differs from drug exposure. [2] Upstream pedunculopontine sites nested within 8 knockout and 12 control mice. Fibre sites in the medial forebrain bundle had different denominators. Equal site weighting gives (14/24)/(6/21) = 2.0417. This break-even threshold assumes identical detection and a common peak measure. It is not an observed drug effect. Subthreshold signals may be nonzero. Responsive-site peaks were themselves reduced upstream. No significant direct-fibre difference does not establish equivalence. Compare both routes over time by animal, retaining failures and reporting missing recordings, uptake, projection and baseline injury. A rebound alone could reflect reversible drug suppression. Require a later survival advantage measured independently of dopamine markers before inferring protection.\n\n[3] Accumbens, seven training sessions, 5 knockout vs 6 control mice. Residual signalling could suffice. Different region from [2], shared investigators and model, sample overlap unverified. Neither tests Parkinson’s or KATP rescue. [4] Abstract and selected article sections. Single-centre behavioural neurology cohort, 9/9 diffuse or transitional cases positive. Earlier fluid and later pathology may differ. No serial sensitivity estimate. In repeatedly negative and positive groups, compare treatment effects versus control by independent evidence of pathological protein. Verified selective loss preceding electrical then dopamine recovery only in pathology-positive groups would favour protein mediation. A seeding change alone cannot show clearance. Electrical recovery before protein loss would weaken a requirement for clearance, even if the protein initiated injury. [5] Journal methods and abstract, 16 healthy volunteers, 40 minutes. Brain excluded from modelling. Reused PET evidence from computation-005. Exposure cannot establish neuronal channel blockade. [2,3,5] No relevant conflicts declared. [4] Amprion affiliations. Other disclosures incompletely verified. No known contributor financial interest.",
+      "base_commit": "97bd24c122dbf5fd127ecacc1c8630d631706a11"
     }
   ]
 }
