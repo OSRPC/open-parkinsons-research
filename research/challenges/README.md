@@ -8,6 +8,7 @@
 
 | Date | Challenge | Objection | Current hypothesis and replies |
 | --- | --- | --- | --- |
+| 2026-12-17 | [CHL-002](CHL-002.md) | Do different tests identify the same negative group? | [HYP-001](../hypotheses/HYP-001.md) |
 | 2026-12-17 | [CHL-001](CHL-001.md) | A weak signal could reflect a smaller amount of protein. | [HYP-001](../hypotheses/HYP-001.md) |
 
 ## Exchange rules

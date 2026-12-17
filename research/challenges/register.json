@@ -23,6 +23,30 @@
           "change": "Opened. The proposed comparison needs a measure of local burden."
         }
       ]
+    },
+    {
+      "id": "CHL-002",
+      "hypothesis": "HYP-001",
+      "target_commit": "c6c3f7313169254c4e9cff1bc50ed88a9b85615e",
+      "updated": "2026-12-17",
+      "file": "CHL-002.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Repeatedly negative spinal-fluid tests define the group in which HYP-001 looks for widespread brain aggregates with weak seeding.",
+      "objection": "A result can stay negative across visits yet depend on which test was used. High overall agreement can hide disagreement among the few negative samples.",
+      "question": "In LRRK2-related parkinsonism, does the predicted brain pattern persist among donors whose spinal fluid was negative across both visits and independent assays, when discordant results are analysed separately?",
+      "sources": [
+        "10.1002/mds.27646",
+        "10.1002/mds.70509",
+        "10.1111/ene.70165"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Opened. Reconstructed agreement among negative samples separately from overall agreement in BioFIND. The corresponding LRRK2-specific comparison remains unresolved."
+        }
+      ]
     }
   ]
 }
