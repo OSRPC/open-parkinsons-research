@@ -144,6 +144,15 @@
       "answer": "Plasma ambroxol fell from 7.48 to 5.21 µM on average. If at least 18 gave week-8 samples and all week-52 contributors came from that group, six withdrawals alone cannot explain the fall. Ordinary normal intervals suggest 20 early and 14 late samples, allowing 4–6 of the six withdrawals to overlap the early sample if all six were among the 22 analysed. Visit counts, timing before withdrawal and a within-dose predictive association remain unverified.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-002-aim-pd-washout-selection",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-002-ambroxol-motor-pairs",
+      "outcome": "unresolved",
+      "answer": "AiM-PD first repeated CSF at day 186. The six with usable washout CSF averaged 191 ng/mL at day 186 versus an estimated 136.9 in the other eleven. Both GBA1 strata show the same direction. Day-279 CSF is unnecessary for predicting later OFF motor change from day 186. The published exposure–enzyme correlation does not test that prediction, and a medication-adjusted motor association remains unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

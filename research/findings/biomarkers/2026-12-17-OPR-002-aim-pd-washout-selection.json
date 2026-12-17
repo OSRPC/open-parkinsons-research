@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pure.plymouth.ac.uk/ws/portalfiles/portal/38933011/jamaneurology_mullin_2020_oi_190109%20%281%29.pdf",
+      "access": "full text",
+      "locator": "Stephen Mullin, Laura Smith, Katherine Lee et al. Ambroxol for the Treatment of Patients With Parkinson Disease With and Without Glucocerebrosidase Gene Mutations: A Nonrandomized, Noncontrolled Trial. JAMA Neurology 2020, 77(4), 427–434. DOI 10.1001/jamaneurol.2019.4611, PMID 31930374, NCT02941822. Reprint pp. E2–E5 Methods, Results, Figure 1 and Table 2, E6 Figure 2A and motor paragraph, E7 Discussion and E8 disclosures."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2758317",
+      "access": "supplement",
+      "locator": "Mullin et al., same trial, Supplement 2 indexed text, eMethods 5 Further descriptive analysis, eFigure 5 caption, eTables 1–4, especially day-186 CSF ambroxol rows in eTables 2 and 4 and Part III in eTable 3."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02941822",
+      "access": "registry",
+      "locator": "University College, London. Ambroxol in Disease Modification in Parkinson Disease (AiM-PD), NCT02941822, 14 April 2020 ICH GCP mirror. Primary, Secondary and Other Outcome Measures."
+    }
+  ],
+  "population": "AiM-PD, London, moderate Parkinson disease. Of 23 entrants 18 completed, 17 had usable baseline and day-186 CSF and six had three usable CSF samples.",
+  "comparison": "Six with usable washout CSF versus the other eleven with day-186 CSF, overall and by GBA1. Uncontrolled cohort.",
+  "endpoint": "CSF ambroxol concentration by availability of later CSF. Exploratory relevance to subsequent OFF-state MDS-UPDRS Part III change.",
+  "time_point": "Day 186 end of treatment to day 279 washout. No day-93 CSF exposure measurement.",
+  "method": "Main e1590da94b399d5b3a712ecdcdd87dc14fce4c6e. 2026-12-17-OPR-002-aim-pd-washout-selection.md replies to clinical/2026-12-17-OPR-002-ambroxol-motor-pairs. Used (N M − k A)/(N − k) to remove repeat donors from the total, allowing ±0.5 ng/mL per printed mean. Checked in Python and JavaScript. Checked genotype weighting against eTable 3.",
+  "finding": "AiM-PD first repeated CSF at day 186. The six with usable washout CSF averaged 191 ng/mL at day 186 versus an estimated 136.9 in the other eleven. Both GBA1 strata show the same direction. Day-279 CSF is unnecessary for predicting later OFF motor change from day 186. The published exposure–enzyme correlation does not test that prediction, and a medication-adjusted motor association remains unresolved. Estimated gaps were +22.4 ng/mL in carriers and +82.5 in noncarriers. The day-186 Part III subgroup means weighted by the clinical roster give 24.02 versus 24.3 printed.",
+  "uncertainty": "Overall difference +54.1 ng/mL, rounding range +52.54 to +55.64, no sampling CI inferred. Three repeat donors per stratum. The motor denominator discrepancy needs clarification.",
+  "harms": "No serious adverse events reported. Gastrointestinal symptoms occurred. Seven of 18 increased dopaminergic therapy during the study.",
+  "interpretation": "Requiring washout fluid selects a higher mean exposure. The reported r of −0.161 (P=.52) concerns enzyme change versus concentration. Motor prediction, efficacy and disease modification remain unestablished.",
+  "challenge": "Compare day-279 motor outcomes conditional on day-186 motor score and CSF exposure in all eligible pairs versus repeat donors, with medication timing, paired counts and confidence intervals.",
+  "limitations": "Assumes nested samples and ordinary means. Sampling time, adherence, willingness to return and chance could influence selection. Registry history and full protocol unavailable.",
+  "notices": "Searched PubMed, journal and registry indexes including 10–17 December 2026 and older work by AiM-PD, 31930374 and DOI with erratum, correction, retraction and expression of concern. No applicable notice identified in retrieved sources. Coverage incomplete.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-6). No human verification. Independent scientific, community and translation review pending. Tablet donation, grants, industry advisory and biomarker-company interests detailed in the report."
+}
