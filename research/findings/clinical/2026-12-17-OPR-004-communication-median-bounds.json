@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261685/pdf/#page=11",
+      "locator": "Ramig et al. Movement Disorders 2018;33(11):1777–1791, DOI 10.1002/mds.27460, PMID 30264896; pp 1777–1780 (design, Figure 1), 1782–1783 (Statistical Analysis, Hypotheses 2–3, safety), 1787 Table 4 and notes. Indexed PDF.",
+      "access": "full text"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT00123084",
+      "locator": "University of Colorado, Boulder, Efficacy of Voice Treatment for Parkinson’s Disease, July 2018 registry mirror; Study Plan, Primary Outcome Measures, Study Record Dates. Official record unavailable.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33259945/",
+      "locator": "Bryans et al. Journal of Communication Disorders 2021;89:106031, DOI 10.1016/j.jcomdis.2020.106031; abstract Methods and Results, assessment timing and participation outcomes.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38986549/",
+      "locator": "Sackley et al., The BMJ 2024;386:e078341, DOI 10.1136/bmj-2023-078341; abstract Setting, Interventions, Main outcome measures and Results (VHI and safety). ISRCTN12421382.",
+      "access": "abstract"
+    }
+  ],
+  "population": "US randomised NCT00123084: 64 people with Parkinson’s, 22 voice, 20 articulation, 22 no speech therapy; 1 month n=22/20/22, 7 months n=21/19/20. Age 45–85 and stable antiparkinsonian medication at inclusion; MMSE ≥25.",
+  "comparison": "LSVT LOUD versus intensity-matched LSVT ARTIC and no speech therapy; quantitative sensitivity within each active arm, not a treatment contrast.",
+  "endpoint": "Secondary patient-reported Modified Communication Effectiveness Index (CETI-M), median of individual changes relative to baseline. SPL is primary; neither gives the fraction of successful phone calls.",
+  "time_point": "Baseline to month 1 and baseline to month 7, as labelled in Table 4.",
+  "method": "Pinned repository d5ec5c56e0d7c7152eae63249b70d32ceae1f821; report 2026-12-17-OPR-004-communication-median-bounds.md provides links, full citations, searches and methods. Adding a missing value to 2k+1 observed scores bounds the new median by the averages of adjacent order statistics. Under conventional quartile definitions, outer bounds are (Q1+M)/2 to (M+Q3)/2. Recalculated by exact Python arithmetic and checked insertion ranks. Sensitivity allows ±0.5 nearest-unit rounding.",
+  "finding": "Reported month-1 medians 13 and 9 (LOUD, ARTIC); observed month-7 medians 8 and 1, quartiles [2,15] and [−3,7]. Derived full-arm median bounds 5–11.5 and −1–4 with exact printed values; even allowing rounding, minimum declines in arm medians are 0.5 and 4 points respectively. Missing whole visits alone cannot restore the earlier medians under the stated assumptions.",
+  "uncertainty": "Deterministic outer bounds, not confidence intervals. Exact quartile algorithm and rounding unverified. Month-7 between-group P=0.08; LOUD within-group P=0.0011 does not show superiority. No paired time-by-treatment contrast or patient-important threshold inferred.",
+  "harms": "Ramig p 1783 Results reports no serious adverse effects. Separate PD COMM abstract reports 93, 46 and 0 adverse events for LOUD, NHS and no therapy, mostly vocal strain in the LOUD arm, no serious adverse events. Events are not participants.",
+  "interpretation": "The lower later median cannot be fully explained by loss of one whole visit per active arm, even if those participants would have reported very high gains. Does not establish individual fading, durable comparative efficacy, clinical importance or disease modification.",
+  "challenge": "Item proration, response variation, changing perceived needs and co-interventions remain plausible. Seek paired denominators and randomised treatment-by-time contrast with missingness handling, and aggregate within-arm associations of early SPL change with later CETI-M change. Prospective Bryans study reports gains above baseline through 3–6 months but is not a controlled replication.",
+  "limitations": "Unblinded patient-rated endpoint, small selected US trial, one loss per active arm and two untreated. Full financial disclosures, protocol, official registry and amendment history, item-level missingness, and exact quantile implementation not verified. Different measures/comparators and incomplete external full text. No raw or individual data used.",
+  "notices": "Checked 17 December 2026, recent 10–17 December overlap and unrestricted queries for primary IDs, title/DOI/PMID plus correction, erratum, retraction or expression of concern and targeted prior-trial searches. No material notice identified in accessible results for claims used; incomplete publisher and supplement access. See report for deduplication and query record.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6.2), no human verification. Independent scientific, community and translation review pending."
+}

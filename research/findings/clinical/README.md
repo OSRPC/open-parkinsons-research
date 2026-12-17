@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-004 | [Speech · Can missed visits explain the smaller seven-month communication gains?](2026-12-17-OPR-004-communication-median-bounds.md) | [JSON](2026-12-17-OPR-004-communication-median-bounds.json) | Draft |
 | 2026-12-17 | OPR-002 | [Ambroxol · How many early CSF samples could be linked to later cognitive change?](2026-12-17-OPR-002-csf-cognition-overlap.md) | [JSON](2026-12-17-OPR-002-csf-cognition-overlap.json) | Draft · includes corrections |
 | 2026-12-17 | OPR-002 | [Ambroxol · Does peripheral GCase activity demonstrate central target engagement?](2026-12-17-OPR-002-peripheral-central-gcase.md) | [JSON](2026-12-17-OPR-002-peripheral-central-gcase.json) | Draft · [Corrected 17 Dec 2026](2026-12-17-OPR-002-csf-cognition-overlap.md#corrections-on-17-december-2026) |
 | 2026-12-17 | OPR-002 | [AMBITIOUS · Do the printed MoCA means reproduce the primary contrast?](2026-12-17-OPR-002-ambitious-moca-contrast.md) | [JSON](2026-12-17-OPR-002-ambitious-moca-contrast.json) | Draft |
