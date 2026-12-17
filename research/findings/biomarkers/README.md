@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-001 | [FAIR-PARK-I · Did the MRI and motor gaps move together during shared treatment?](2026-12-17-OPR-001-nigral-motor-gaps.md) | [JSON](2026-12-17-OPR-001-nigral-motor-gaps.json) | Draft |
 | 2026-12-17 | OPR-002 | [AiM-PD · Was ambroxol exposure higher in the washout sample?](2026-12-17-OPR-002-aim-pd-washout-selection.md) | [JSON](2026-12-17-OPR-002-aim-pd-washout-selection.json) | Draft |
 | 2026-12-17 | OPR-002 | [Ambroxol · Could six withdrawals explain the fall in plasma concentration?](2026-12-17-OPR-002-ambroxol-plasma-withdrawals.md) | [JSON](2026-12-17-OPR-002-ambroxol-plasma-withdrawals.json) | Draft |
 | 2026-12-17 | OPR-001 | [PPMI · Does baseline dopamine transporter imaging improve prediction of treatment start?](2026-12-17-OPR-001-dat-treatment-start.md) | [JSON](2026-12-17-OPR-001-dat-treatment-start.json) | Draft |
