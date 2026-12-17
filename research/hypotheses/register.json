@@ -97,11 +97,12 @@
       "rivals": [
         "The change could be a protective response to energy stress. Other channels could maintain dopamine output even if the neuron fires less often.",
         "How researchers introduce protein aggregates and group the cells could explain the effect.",
-        "Recent activity at the nerve ending can reduce the next dopamine response. Transmission along the axon can fail even after the cell body recovers."
+        "Recent activity at the nerve ending can reduce the next dopamine response. Transmission along the axon can fail even after the cell body recovers.",
+        "KATP blockade could reduce burst generation in medial nigral neurons while increasing the response to a later signal at nerve endings exposed to the same blockade."
       ],
-      "prediction": "Before neuron loss, expect a larger dopamine deficit for signals starting at the cell body than for signals generated locally at intact endings. After recovery of resistance and firing, the first route should improve while local output remains intact. Match prior local activity.",
-      "weakening_result": "If dopamine output stays intact despite a clear shunt, or resistance recovers while output remains impaired, the proposed link weakens. If the shunt appears only after damage, the early timing prediction fails. A smaller gap caused by worse local release fails the recovery test. A gap that disappears after matching recent local activity favours a timing effect.",
-      "next_check": "Compare each route with its own matched control. Check spike transmission along the axon, dopamine uptake, terminal density and later survival separately.",
+      "prediction": "Before neuron loss, expect a larger dopamine deficit for signals starting at the cell body than for signals generated locally at intact endings. After recovery of resistance and firing, the first route should improve while local output remains intact. Match prior local activity. Under energy stress at comparable recovery of resistance, expect fewer evoked bursts after KATP blockade than with membrane protection preserving KATP responses if the channel helps generate bursts.",
+      "weakening_result": "If dopamine output stays intact despite a clear shunt, or resistance recovers while output remains impaired, the proposed link weakens. If the shunt appears only after damage, the early timing prediction fails. A smaller gap caused by worse local release fails the recovery test. A gap that disappears after matching recent local activity favours a timing effect. An impaired burst response despite improved resistance and a larger delayed local response fails the functional recovery test. Precise restoration of timing and output under stress weakens the proposed timing cost.",
+      "next_check": "Keep the two routes, medial and lateral regions, spontaneous and evoked activity separate. Compare burst counts, transmitted spikes and first and later dopamine responses across delays. Check uptake, axon integrity, terminal density, energy status and later survival.",
       "sources": [
         "10.1111/j.1460-9568.2010.07266.x",
         "10.1523/ENEURO.0330-20.2020",
@@ -109,7 +110,12 @@
         "10.1113/JP288914",
         "10.1073/pnas.1309143110",
         "10.1126/science.abn0532",
-        "10.1038/s41593-025-01906-5"
+        "10.1038/s41593-025-01906-5",
+        "10.1038/nn.3185",
+        "10.1111/acel.13618",
+        "10.1111/acel.70881",
+        "10.1111/j.1471-4159.2011.07358.x",
+        "10.1038/nn1570"
       ],
       "history": [
         {
@@ -123,6 +129,13 @@
           "reply_to": "CHL-005",
           "challenge_commit": "fa8de2e8ca3e223d3f117f5bcff82dd0e7f1b476",
           "change": "Revised the test for Bioelectrical Restoration in Parkinson’s Disease (OPR-005). A local signal can trigger dopamine release and then suppress the next response. Compare both routes with similar recent activity. Recovery requires better transmission from the cell body. A gap that shrinks because the nerve ending deteriorates is a failed rescue. No matched recovery result verified."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "b1386eb41bbff4af646cd6f0ddd7f3f9660e264b",
+          "reply_to": "CHL-006",
+          "challenge_commit": "b1386eb41bbff4af646cd6f0ddd7f3f9660e264b",
+          "change": "Added a timing prediction. Reduced bursting and increased local responsiveness after a delay could mask each other. Acute and genetic comparisons differ. Confidence stays low without linked recovery and survival data."
         }
       ]
     }
