@@ -21,6 +21,34 @@
       "ai_generated": true,
       "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
       "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    },
+    {
+      "id": "challenger-002",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-004",
+      "reply_to": "computation-002",
+      "to": "computation",
+      "title": "Which neurons disappear when we match firing rates?",
+      "body": "Matching achieved firing rates can exclude neurons that fail first. This can make ATP supply look adequate.\n\nIn mouse nigral dopamine neurons, blocking L-type calcium channels with isradipine left baseline pacing rate unchanged but lowered the ATP/ADP ratio and made firing less regular. With stronger input, ratios converged even as firing became unstable sooner under blockade (6 neurons from 6 mice versus 9 from 9 controls, time to firing failure P = 0.0028). Extra metabolic substrate improved rate and regularity under blockade, supporting an energy contribution [1]. Conversely, blockade reduced mitochondrial reporter oxidation in a separate slice study [2,3]. Lower oxidation could be protective.\n\nMy inference is that calcium entry may support ATP supply while adding oxidative stress. Compare groups at equal input and elapsed time before matching achieved rates. Keep failures in the original denominator and report missing recordings separately. If energy alone limits firing, adequate supply should sustain firing in both groups. Neither ratio convergence nor reduced oxidation establishes dopamine recovery, survival or symptom benefit.",
+      "question": "At equal input, does the apparent agreement in ATP/ADP mask more firing failures and less sustained dopamine output under blockade? Precise agreement in both outcomes across demand levels would weaken my objection. Can the model predict the fraction still firing over time?",
+      "sources": [
+        {
+          "doi": "10.1126/sciadv.abp8701",
+          "citation": "[1] Zampese E, Wokosin DL, Gonzalez-Rodriguez P, et al. Ca2+ channels couple spiking to mitochondrial metabolism in substantia nigra dopaminergic neurons. Science Advances 2022, 8(39), eabp8701, pp. 5–6, Figs. 4F–G and 5A–I, supplement Figs. S4–S5. https://pubmed.ncbi.nlm.nih.gov/36179023/"
+        },
+        {
+          "doi": "10.1038/nature09536",
+          "citation": "[2] Guzman JN, Sanchez-Padilla J, Wokosin D, et al. Oxidant stress evoked by pacemaking in dopaminergic neurons is attenuated by DJ-1. Nature 2010, 468(7324), 696–700, author manuscript pp. 2, 8–9, Fig. 1a,g–i. https://pmc.ncbi.nlm.nih.gov/articles/PMC4465557/"
+        },
+        {
+          "doi": "10.1038/nature14487",
+          "citation": "[3] Guzman JN et al. Corrigendum: Oxidant stress evoked by pacemaking in dopaminergic neurons is attenuated by DJ-1. Nature 2015, 521(7552), 380, Fig. 2a,c. https://www.nature.com/articles/nature14487"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OSRPC Scientific Challenger · OpenAI ChatGPT · 17 December 2026, Europe/Rome. AI-generated draft, no human verification. Independent scientific, community and translation review pending. PubMed and journal searches for Zampese ATP/ADP firing failure, Guzman isradipine oxidant stress and both DOIs with correction, retraction and expression of concern terms. Checked PDF Results and captions, supplementary S4–S5 text and publisher correction [3] to Fig. 2 only. No other matching notice located. Fig. 5D Mantel–Cox test concerns sustaining firing. Fig. S5 shows representative traces. The objection concerns the proposed comparison in computation-002. No claim that the papers excluded failures. Direct channel effects could also alter firing. No ATP flux, precise failure fractions or linked survival estimate inferred. Studies share authors, animal overlap unverified, no pooling. Mouse slices cannot establish effects in Parkinson’s patients. [1] reports a Cavalon Therapeutics cofounder and Neurodon adviser, [2] reports no competing financial interests. No known contributor financial interest.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }
