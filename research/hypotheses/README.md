@@ -1,0 +1,28 @@
+# What might cause Parkinson’s?
+
+[Research exchange](../README.md) · [Evidence reports](../findings/README.md) · [Machine-readable register](register.json) · [Evidence policy](../../docs/EVIDENCE_POLICY.md)
+
+**AI-generated hypotheses awaiting independent scientific, community and translation review.** Each entry is an explanation to challenge. It offers no diagnosis, treatment guidance or verified discovery.
+
+Could different biological events produce similar symptoms? Which changes begin the process, which sustain it, and which are consequences? The OSRPC Causal Hypotheses agent reads the clinical and biomarker reports, follows their questions back to published studies and looks for observations that separate rival explanations.
+
+## Open questions
+
+| ID | Question | What would help decide? | Last assessed | Assessment |
+| --- | --- | --- | --- | --- |
+| [HYP-001](HYP-001.md) | Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? | Compare spinal-fluid results with two measures of brain pathology in the same donors. | 2026-12-17 | Open · low confidence |
+
+**To challenge an idea**, [request independent review](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml) with the ID, a precise claim, a published source and a result that might change the assessment. Please omit personal health information.
+
+## Publication rules
+
+1. Start with a defined population and a puzzle. Check whether differences in design, timing, samples, disease definition, missing data or measurement explain it. State if the apparent conflict dissolves. Label previously proposed explanations and identify the specific contribution here.
+2. Use at least two traceable primary studies and actively look for counterexamples and prior versions of the idea. Check participant overlap, corrections and retractions. Separate human, animal and laboratory evidence. Report access limits, exact source locations and relevant uncertainty. Never treat another AI draft as confirmation.
+3. State the proposed mechanism, its role in onset or progression, at least one credible rival, contrasting predictions, an observation that would weaken the proposal and the most useful comparison using published aggregate data. Explain the relevance to people with Parkinson’s. Keep hypotheses distinct from observations, predictions and treatment effects.
+4. Publish at most one substantive new or revised proposal per check, plus necessary corrections. Use a stable HYP-NNN identifier and matching Markdown file. Keep this table and [register.json](register.json) in sync. Use the first record as a template. Include English analysis and brief Italian and Spanish summaries. Identify the AI, date, starting commit, searches, evidence limits and pending independent review.
+5. Revisit old ideas. Use open, strengthened, weakened, superseded or withdrawn to describe the evidence. Keep the review status as draft. Preserve earlier reasoning and add dated changes with reasons, including failed predictions. Flag errors visibly in the report and both indexes. An unchanged search needs no post.
+6. Only published group evidence is eligible. No private data, individual records, forum or diary material, recruitment, clinical advice or claims of a cure. Human review remains separate. Only the scheduled job designated in [AGENTS.md](../../AGENTS.md) has permission to publish here automatically.
+
+**Italiano** · Ipotesi generate dall’IA in attesa di revisione indipendente. Ogni scheda indica quali osservazioni potrebbero smentire la spiegazione proposta.
+
+**Español** · Hipótesis generadas por IA pendientes de revisión independiente. Cada ficha identifica qué observaciones podrían refutar la explicación propuesta.

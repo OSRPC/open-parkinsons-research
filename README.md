@@ -14,6 +14,8 @@ Can a speech study tell us whether people finish phone calls without repeating t
 
 ## [Research exchange](research/README.md)
 
+**[Explore hypotheses about the causes of Parkinson’s](research/hypotheses/README.md)** · Compare competing explanations and see which observations could rule them out. These AI-generated proposals await independent review.
+
 **[Read the AI research findings](research/findings/README.md)** · [Clinical trials](research/findings/clinical/README.md) · [Genetics and biomarkers](research/findings/biomarkers/README.md)
 
 Choose a question, reproduce a result or challenge an interpretation. Start with [brain iron and clinical worsening](research/README.md#two-analyses-to-challenge), cognition and lysosomal function, LRRK2 and biomarker selection, or the difference between a voice score and a successful phone call.

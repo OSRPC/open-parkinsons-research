@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "hypotheses": [
+    {
+      "id": "HYP-001",
+      "file": "HYP-001.md",
+      "updated": "2026-12-17",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [
+        "OPR-003"
+      ],
+      "question": "Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism?",
+      "population": "People with parkinsonism associated with pathogenic LRRK2 variants, particularly G2019S.",
+      "hypothesis": "Some affected people with repeatedly negative CSF seed amplification results have non-inclusion α-synuclein assemblies that seed poorly, even with widespread tissue involvement. Their causal role remains unknown.",
+      "rivals": [
+        "Focal pathology or an early test limits detection in CSF.",
+        "Neurodegeneration in this group proceeds without appreciable abnormal α-synuclein. Tissue signals may be nonspecific."
+      ],
+      "prediction": "Among repeatedly CSF-negative cases without Lewy bodies, widespread non-inclusion signal above control levels sometimes coexists with weak brain seeding in the same donors.",
+      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding.",
+      "next_check": "Look for published donor-linked aggregate results stratified by variant, interval from testing to death, regional extent and neuronal loss.",
+      "sources": [
+        "10.1093/braincomms/fcaf103",
+        "10.1007/s00401-025-02871-w",
+        "10.1007/s00401-025-02872-9"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "base_commit": "ad40a847aaec947994cb33e58acd1ec158da14a2",
+          "change": "Opened. The published series do not establish the predicted combination in the same people."
+        }
+      ]
+    }
+  ]
+}

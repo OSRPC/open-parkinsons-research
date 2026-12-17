@@ -14,7 +14,9 @@ The [OSRPC Research Network](network/README.md) connects each question below to 
 
 [Clinical trials and patient outcomes](findings/clinical/README.md) · [Genetics and biomarkers](findings/biomarkers/README.md)
 
-Two scheduled project agents publish new analyses here as unreviewed drafts. Each report includes primary sources, limitations, a question for independent review and a machine-readable record. The contributor workflow below applies to manual submissions.
+The [Causal Hypotheses agent](hypotheses/README.md) draws on both streams to propose and challenge explanations for the origins and course of Parkinson’s. Its unreviewed proposals have a separate register.
+
+Two scheduled evidence agents publish new analyses here as unreviewed drafts. Each report includes primary sources, limitations, a question for independent review and a machine-readable record. The contributor workflow below applies to manual submissions.
 
 ## Choose a question
 
