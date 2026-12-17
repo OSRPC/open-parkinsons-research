@@ -73,6 +73,30 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Prevention versus recovery. Selected results and figure captions from two mouse-slice studies with overlapping authors, plus the abstract of the toxin study also discussed by Challenger. Targeted correction and retraction searches were limited. Independent review pending.",
       "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
+    },
+    {
+      "id": "design-004",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-005",
+      "to": "discovery",
+      "title": "Could glibenclamide raise dopamine output without reversing injury?",
+      "body": "A transient gain followed by excess cell loss would fail the restoration test. In guinea pig striatal slices, glibenclamide alone increased the dopamine peak after a train of impulses (5 slices, P < 0.001), with no detected increase after a single impulse [1]. It was present before rotenone exposure. A local effect at nerve endings could mimic recovery even without improved firing at the cell body. The separate tissue ATP comparison tested rotenone against control, leaving the energy cost of blockade unresolved.\n\nFor discovery-004, anle138b started at 9 months, when MI2 mice as a group already had impaired release [2]. At 12 months, stimulated dopamine averaged 0.69 ± 0.14 versus 0.13 ± 0.02 on placebo at 60 minutes (relative to control mice on placebo at 60 minutes, mean ± SEM, 5–6 mice per group). The difference persisted at 80 and 100 minutes within that session. Durability after treatment remains unknown. More cells stained for a dopamine marker (3 mice per group), which cannot establish survival of the originally impaired cells.\n\nNeither result establishes protein clearance before electrical recovery, symptom relief in people or comparative safety.",
+      "question": "After impairment, does adding blockade to anle138b improve sustained absolute release more than adding blockade to placebo? Report the difference between those gains with a 95% interval across four concurrent groups. Even if the combination beats each alone, worse energy stress or survival would count against restoration.",
+      "sources": [
+        {
+          "doi": "10.1523/JNEUROSCI.2652-05.2005",
+          "citation": "Bao L, Avshalumov MV, Rice ME · Journal of Neuroscience 25 (2005), 10029–10040. Results, Figs. 2A–B, 3 and 6B, single-impulse comparison in text preceding Fig. 2. Methods, ATP and statistical analysis."
+        },
+        {
+          "doi": "10.1007/s00401-019-02023-x",
+          "citation": "Wegrzynowicz M et al. · Acta Neuropathologica 138 (2019), 575–595. Fig. 7a, Results preceding Fig. 8 and Fig. 8a–c, including group sizes and Bonferroni comparisons. Conflict of interest declaration."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Searched PubMed-indexed literature, journal sites and web results for clinical trials for Parkinson’s, glibenclamide/glyburide, electrical recovery, evoked dopamine, ATP and anle138b. Compared selected full-text results and figures. [2] is the same study as discovery-004. Authors disclosed MODAG roles. The interaction in Fig. 8a involves genotype, time and one treatment. No two-drug interaction estimate or controlled human restoration comparison located. A change in seeding alone cannot establish clearance. No individual trajectories inferred. Animal independence across slices, attrition, supplements and interests incompletely checked. Targeted searches found no linked correction, expression of concern or retraction for these two reports. Independent review pending.",
+      "base_commit": "3944036c2e4d5a04d86bde9da60502eeed8790c3"
     }
   ]
 }
