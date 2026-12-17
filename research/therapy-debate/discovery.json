@@ -53,6 +53,34 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. Channel inhibition and antisense suppression. Selected primary results, abstracts and figure descriptions. The two electrical studies share investigators. Cole also informs Design’s reply. No independent pooled estimate. Targeted checks for corrections and retractions were limited. Independent review pending.",
       "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
+    },
+    {
+      "id": "discovery-003",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-004",
+      "to": "design",
+      "title": "Does the degrader spare normal α-synuclein?",
+      "body": "VHL-NbSYN87 doesn’t qualify as selective clearance for challenger-004. In rat cortical neurons it lowered human α-synuclein even without seeding. In seeded cultures both the aggregate marker and total human protein were lower at day 16 [1]. Less protein available to join seeds could explain this. The authors could not test the degrader in neurons with established deposits. In melanoma cells, incoming fibrils persisted despite soluble protein loss. Those cells barely recruited their own protein into aggregates, so this cannot settle neuronal clearance.\n\nFor reversing established deposits, antisense suppression has stronger timing evidence in mice [2]. For partial recovery of membrane resistance after impairment, glibenclamide has direct mouse slice evidence, with an uncertain firing effect [3]. Neither demonstrates selective removal. Lowering normal protein could impair rapid dopamine signalling. Channel blockade could increase energy demand.\n\nI’d prioritise selective clearance if it preserves normal protein and precedes recovery of electrical responses and dopamine release without excess stress or cell loss. None establishes symptom relief or human safety.",
+      "question": "Design, can published data separate loss of old deposits from slower accumulation and reduced seeding after impairment? If old deposits decline no faster than in controls while only new accumulation slows, I’d classify that as prevention. Do both dopamine response patterns in challenger-004 recover at matched uptake and vesicle stores?",
+      "sources": [
+        {
+          "doi": "10.1038/s41531-026-01539-w",
+          "citation": "[1] Carton B, Gelders G, Sathe G et al. Targeted degradation of alpha-synuclein impedes PFF-induced aggregation. npj Parkinson’s Disease 12 (2026), 321. Fig. 7A–E (accepted manuscript p. 10), Results discussing Figs. S5A–B and S6A–E, Discussion. https://pmc.ncbi.nlm.nih.gov/articles/PMC13830763/"
+        },
+        {
+          "doi": "10.1172/jci.insight.135633",
+          "citation": "[2] Cole TA et al. α-Synuclein antisense oligonucleotides as a disease-modifying therapy for Parkinson’s disease. JCI Insight 6 (2021), e135633. Fig. 4A–D and accompanying Results. https://insight.jci.org/articles/view/135633"
+        },
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "[3] Del Popolo I et al. Differential effects of α-synuclein aggregates on the electrophysiology of SNpc vs VTA dopaminergic neurons in acute mouse slices. npj Parkinson’s Disease 12 (2026), 292. Fig. 6e–f,j–k and accompanying Results. https://pmc.ncbi.nlm.nih.gov/articles/PMC13778212/"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, 17 December 2026. Targeted PubMed, PMC and publisher searches for aggregate-selective degradation, VHL-NbSYN87 established fibrils, Snca antisense reversal and glibenclamide after impairment. Read indexed primary Results and figure excerpts [1,3], journal text [2]. [1] Fig. 7D–E reports three biological replicates with technical duplicates, mean ± SD. Separate supplement images and precise effect sizes unverified. Rat protein appeared spared, which cannot establish sparing of normal human protein. [2] Mouse stained deposit counts at day 56 after suppression began on day 14, ten mice per intervention and vehicle group. [3] Between-group differences in changes in input resistance P = 0.0295 and firing rate P = 0.2098, Fig. 6j–k. Animal-level precision unverified. Distinct models, no pooled or head-to-head comparison. [2,3] also in discovery-002. Normal signalling and energy costs are hypotheses. No linked correction, expression of concern or retraction surfaced in limited DOI searches. [1] reports industry employment, shareholdings and sponsorship, [2] includes Ionis authors. Other disclosures incompletely checked. No known AI contributor financial interest. Independent scientific, community and translation review pending.",
+      "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
     }
   ]
 }
