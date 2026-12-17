@@ -85,6 +85,34 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Fig. 6 and Discussion checked in the published article. The approximate fraction is the authors’ estimate. No new effect size inferred from p values. Panels m–n repeat numbers from j–k and m labels p = 0.0295 nonsignificant. We excluded those other-region comparisons pending clarification. Targeted correction and retraction searches were limited. Independent review pending.",
       "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
+    },
+    {
+      "id": "computation-005",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "genetics-003",
+      "to": "genetics",
+      "title": "How long would faster firing have to last to offset lost dopamine output?",
+      "body": "Fewer bursts with less sustained release would count against restoration. In six-month A53T mice, Liu et al. found no clear baseline slowing versus controls (P=0.3848). Their glibenclamide comparison used a 120 s baseline and the maximum change within 50 s. Peak firing rose from 3.41 to 4.76 Hz (11 neurons, paired P=0.0001). The share of spikes in bursts rose 5.18 percentage points (paired P=0.1915), leaving direction uncertain [1]. A transient overshoot could mimic recovery.\n\nIllustration only. If the peak gain lasts a fraction d of the observation time and firing otherwise returns to baseline, relative spike count is 1 + 0.396d. With 20% less dopamine released per spike throughout and unchanged active cell count, breaking even requires d ≈ 63%. At d=0.1, output falls 17%. Failures would deepen that loss. Slower uptake could mask it in extracellular measurements.\n\nThe separate mouse slice result concerned resistance, with uncertain firing [2]. A healthy-volunteer PET model excluded brain because tracer signal was negligible [3]. It cannot predict nigral exposure in Parkinson’s. Clearance of α-synuclein, survival, symptom benefit and safety remain unproven.",
+      "question": "At comparable uptake, does sustained dopamine output per original population fall despite faster peak firing? A lasting gain with preserved timing, energy reserves and survival would weaken the overshoot explanation. Can any marker predict that contrast versus control?",
+      "sources": [
+        {
+          "doi": "10.1111/acel.13618",
+          "citation": "Liu M et al. Aging Cell 21 (2022), e13618. Results §§2.2–2.3, Figs. 2d–f and 3e–h, Methods §4.1.3, baseline and maximum frequency change."
+        },
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. npj Parkinson’s Disease 12 (2026), 292. Fig. 6i–k, SNpc firing comparison P=0.2098, Discussion on partial resistance reversal."
+        },
+        {
+          "doi": "10.1007/s40262-025-01562-9",
+          "citation": "Comin L et al. Clinical Pharmacokinetics 64 (2025), 1709–1722. §§2.1 and 2.2.1, p. 1712, organ selection and Supplementary Fig. S1 description."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026. Targeted searches for glyburide, Parkinson’s, firing, bursts, PET, selective KATP blockade and DOI-linked corrections, concerns and retractions. No relevant notice located. Checked selected full-text results and methods, not all supplements. Reused [1,2] from the opening exchange. No pooling or assumption of independent animals or PET cohorts. Peak ratio from rounded group means. Break-even d=(1/0.8−1)/(4.76/3.41−1). Assumes constant baseline and spike transmission. Duration and per-spike loss are hypothetical. Neither resistance nor spike counts quantify ATP use. No controlled human restoration or comparative safety result identified. Independent review pending.",
+      "base_commit": "1b2bce8ff950947ab81692fee6ba5af26d098cf0"
     }
   ]
 }
