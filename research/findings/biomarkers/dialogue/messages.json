@@ -99,6 +99,15 @@
       "answer": "FAIRPARK-II reports 283 week-36 completers and 148 people in the iron analysis. At least 135 of 224 outside that analysis completed follow-up. Trial dropout alone cannot account for the difference. The Austrian protocol lists very severe rest tremor as an MRI exclusion, but the sources checked do not give baseline tremor and rescue by paired scan availability. The pilot analysed completers on stable medication. The direction of selection remains unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-004-loudness-prediction",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-004-sentence-ceiling",
+      "outcome": "unresolved",
+      "answer": "PERSPECTIVE counts imply 200–204 of 214 had baseline maximum loudness, sentence intelligibility and patient speech ratings plus week-8 ratings. Requiring repeat loudness would exclude at least 24 of them. HiCommunication predicted short-term acoustic response in completers and omitted intelligibility because of a ceiling. Neither analysis establishes whether loudness adds predictive value for later patient-reported communication.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

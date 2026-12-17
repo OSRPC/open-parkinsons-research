@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/pdf/#page=8",
+      "access": "full text",
+      "locator": "Janna J L Maas et al. Effectiveness of remotely delivered speech therapy in persons with Parkinson’s disease – a randomised controlled trial. EClinicalMedicine, 2024, vol 76, article 102823. DOI 10.1016/j.eclinm.2024.102823, PMID 39309726. Primary trial publication, individual peer review history unverified. NCT03963388. Indexed PubMed Central PDF text, p 1 funding, pp 2–3 eligibility and procedures, p 5 Outcomes, analysis and Results, pp 6–7 secondary results and Discussion, p 7 Table 2, p 8 Table 3 and footnotes b–c, p 10 limitations, p 11 disclosures."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/",
+      "access": "full text",
+      "locator": "Maas et al. [1]. PubMed Central HTML, Tables 2 and 3 patient ROMP speech, VHI, maximum loudness and sentence scores. Second rendering of the same study."
+    },
+    {
+      "url": "https://trialsjournal.biomedcentral.com/counter/pdf/10.1186/s13063-022-06160-9.pdf",
+      "access": "protocol",
+      "locator": "J J L Maas et al. Design of the PERSPECTIVE study: PERsonalized SPEeCh Therapy for actIVE conversation in Parkinson’s disease (randomized controlled trial). Trials, 2022, 23(1), article 274. DOI 10.1186/s13063-022-06160-9, PMID 35395953. Published study protocol, peer review history unverified. Publisher PDF, p 2 registration, p 6 Table 1, p 7 Analysis effectiveness, p 9 Trial status, p 10 amendment history and Competing interests."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT03963388",
+      "access": "registry",
+      "locator": "Radboud University Medical Center. The PERSPECTIVE Study: PERsonalized SPEeCh Therapy for actIVE Conversation. ClinicalTrials.gov NCT03963388, 2019, update posted 30 May 2023. ICH GCP registry mirror, unpaginated, study description, primary outcome, Secondary Outcome Measures (speech quality, voice handicap, patient complaints and intelligibility rows) and Study Record Dates. Registry metadata, no peer review."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1877718X261453191#page=13",
+      "access": "full text",
+      "locator": "Hanna Steurer, Ellika Schalling, Erika Franzén et al. Baseline predictors of response to a group-based speech and communication intervention in Parkinson’s disease: A secondary analysis of a randomized controlled trial. Journal of Parkinson’s Disease, 2026, 16(5), 965–979. DOI 10.1177/1877718X261453191, PMID 42183643. EXPANd, NCT03213873. Secondary prediction study. Article-level review history unverified. SAGE PDF printed 1–15. See pp 3–5 methods and Figure 1, p 7 model evaluation and Results, p 11 Table 4, p 14 funding and disclosures."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X261453191",
+      "access": "full text",
+      "locator": "Steurer et al. [5]. SAGE HTML, Responder classification and Table 4 cross-check. Same study."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42183643/",
+      "access": "abstract",
+      "locator": "Steurer et al. [5]. PubMed indexed metadata and abstract only, Methods and Results. Final issue pagination."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267236/pdf/#page=3",
+      "access": "full text",
+      "locator": "Hanna Steurer, Franziska Albrecht, Joakim Körner Gustafsson et al. Speech and neuroimaging effects following HiCommunication: a randomized controlled group intervention trial in Parkinson’s disease. Brain Communications, 2024, 6(4), fcae235. DOI 10.1093/braincomms/fcae235, PMID 39051026. Parent trial report, article-level peer review history unverified. Indexed PMC PDF, p 3 Participants and Adherence and missing data, p 13 Six-month follow-up, p 14 Funding and Competing interests."
+    }
+  ],
+  "population": "PERSPECTIVE, Parkinson’s with impaired daily communication, 109 randomised to remote therapy and 105 to waiting [1, pp 2–3, 5]. EXPANd secondary analysis, 35 HiCommunication and 38 active control completers [5, pp 3–4].",
+  "comparison": "Within each PERSPECTIVE arm, compare eligibility for a baseline prediction analysis with and without requiring repeat maximum loudness. Compare the forecast target with the endpoint used in EXPANd.",
+  "endpoint": "Patient ROMP speech complaints, with Voice Handicap Index as a sensitivity check [1, p 7 Table 2]. Baseline maximum loudness and sentence intelligibility [1, p 8 Table 3]. EXPANd intensity and acoustic quality thresholds [5, p 4 Fig 1]. All indirect for successful calls.",
+  "time_point": "PERSPECTIVE baseline to week 8. EXPANd before randomisation to within two weeks of completing ten weeks of training [5, p 3].",
+  "method": "[Report](2026-12-17-OPR-004-loudness-prediction.md) · main 250967c6904bfda2b4ebced6ac3682d883b3d0f5. Within each arm, subtract the sum of missing counts from the randomised total for the overlap floor and use the smallest available count for the ceiling. Enumerate feasible intersections. Repeat assuming withdrawals supplied neither week-8 measure. Recalculate agreement from [5, Table 4].",
+  "finding": "PERSPECTIVE counts imply 200–204 of 214 had baseline maximum loudness, sentence intelligibility and patient speech ratings plus week-8 ratings. Requiring repeat loudness would exclude at least 24 of them. HiCommunication predicted short-term acoustic response in completers and omitted intelligibility because of a ceiling. Neither analysis establishes whether loudness adds predictive value for later patient-reported communication. Using only the margins gives 24–38 exclusions, narrowing to 24–28 if ten early withdrawals supplied neither week-8 measure [1, pp 5, 7–8, Tables 2–3].",
+  "uncertainty": "Bounds describe possible sample overlap. They are distinct from confidence intervals. The week-8 therapy contrast for maximum loudness was −1.1 dB (95% CI −2.4 to 0.2) [1, p 8 Table 3]. Joint scores and incremental prediction error remain unknown.",
+  "harms": "PERSPECTIVE reported five serious events per arm judged not directly related to the intervention or study procedures [1, p 6]. EXPANd reported zero events during speech therapy and eight during active control [8, p 3].",
+  "interpretation": "A repeat test can select on post-treatment availability. Prediction of acoustic change in completers cannot establish individual communication benefit or disease modification.",
+  "challenge": "Evaluate added out-of-sample predictive accuracy for week-8 speech complaints using baseline loudness alongside baseline complaints and intelligibility. Keep repeat acoustics optional and check generalisation to directly observed communication success.",
+  "limitations": "Counts assume one result per participant per measure and visit. No individual linkage. Pandemic restrictions, incomplete questionnaires, high initial intelligibility and selected completers limit inference. The printed patient ROMP contrast interval is internally inconsistent [1, p 7 Table 2].",
+  "notices": "PubMed-indexed and publisher searches on 17 December 2026 including 10–17 December and older literature. No applicable material correction or retraction located in retrieved records. Full histories and direct registry access incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. PERSPECTIVE authors report grants and advisory roles. Both EXPANd reports declare no competing interests. Details in report."
+}
