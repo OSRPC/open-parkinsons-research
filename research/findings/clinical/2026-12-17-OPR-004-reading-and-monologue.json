@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267236/pdf/#page=7",
+      "access": "full text",
+      "locator": "Hanna Steurer, Franziska Albrecht, Joakim Körner Gustafsson et al. Speech and neuroimaging effects following HiCommunication: a randomized controlled group intervention trial in Parkinson’s disease. Brain Communications, 2024, 6(4), fcae235. DOI 10.1093/braincomms/fcae235, PMID 39051026. Parent trial report, article-level peer review history unverified. NCT03213873. Indexed PMC PDF, pp 3–4 Participants, Adherence and missing data, Figure 1 and Speech recordings, p 5 Table 2 and analysis, p 6 interval method, p 7 Results, p 10 Figure 3 caption, pp 12–14 Discussion, Funding and Competing interests."
+    },
+    {
+      "url": "https://bmcneurol.biomedcentral.com/counter/pdf/10.1186/s12883-019-1520-2.pdf",
+      "access": "protocol",
+      "locator": "Erika Franzén, Hanna Johansson, Malin Freidle et al. The EXPANd trial: effects of exercise and exploring neuroplastic changes in people with Parkinson’s disease: a study protocol for a double-blinded randomized controlled trial. BMC Neurology, 2019, 19(1), 280. DOI 10.1186/s12883-019-1520-2, PMID 31718583. Published protocol, review history unverified. Publisher PDF pp 5–6, primary and speech measures, p 8 competing interests."
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/73/NCT03213873/Prot_SAP_000.pdf#page=1",
+      "access": "protocol",
+      "locator": "Karolinska Institutet. Effects of the HiBalance-program: Linking Clinical Signs and Symptoms to Changes in the Brain in People With Parkinson´s Disease. ClinicalTrials.gov NCT03213873, 2017 protocol with EXPAND main-paper analysis plan dated 2 November 2020. Indexed study PDF, pp 10–13 hypotheses and p 16 Other information of importance. Registry document."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT03213873",
+      "access": "registry",
+      "locator": "Karolinska Institutet. Neuroplasticity in Parkinson´s Disease After Training (BETA-PD). ClinicalTrials.gov NCT03213873, 2017, update posted 25 March 2025. ICH GCP registry mirror, unpaginated, Arms and Interventions, Primary Outcome Measures, Other Outcome Measures, Sponsor and Study Record Dates. Registry metadata."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1877718X261453191#page=13",
+      "access": "full text",
+      "locator": "Hanna Steurer, Ellika Schalling, Erika Franzén et al. Baseline predictors of response to a group-based speech and communication intervention in Parkinson’s disease: A secondary analysis of a randomized controlled trial. Journal of Parkinson’s Disease, 2026, 16(5), 965–979. DOI 10.1177/1877718X261453191, PMID 42183643. EXPANd, NCT03213873. Secondary prediction study. Article-level review history unverified. SAGE PDF with printed pagination 1–15. See pp 3–4 for eligibility, predictor imputation, Figure 1 and responder criteria, p 9 Table 2 notes and p 14 funding and disclosures."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X261453191",
+      "access": "full text",
+      "locator": "Steurer et al. [5]. SAGE HTML, Responder classification, same secondary study."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261685/pdf/#page=7",
+      "access": "full text",
+      "locator": "Lorraine Ramig, Angela Halpern, Jennifer Spielman et al. Speech treatment in Parkinson’s disease: Randomized controlled trial (RCT). Movement Disorders, 2018, 33(11), 1777–1791. DOI 10.1002/mds.27460, PMID 30264896, NCT00123084. Primary randomised trial, article-level peer review history unverified. Indexed PMC PDF pp 1777–1779, 1783 Results, p 1786 Table 3, p 1787 Table 4."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261685/",
+      "access": "abstract",
+      "locator": "Ramig et al. [7]. Indexed PMC abstract and funding metadata, Funder entries after Keywords. Same paper."
+    }
+  ],
+  "population": "EXPANd (NCT03213873), 95 people aged 60 or older with Parkinson’s disease at Hoehn and Yahr stages 2–3. HiCommunication 47, HiBalance 48 [1, pp 3–4].",
+  "comparison": "Randomised speech versus active balance training. Contrast robustness to unobserved acoustic response for reading versus prompted monologue within the same trial. Do not pool with the US speech trial.",
+  "endpoint": "At least 2 dBC increase in voice sound level. Complementary responder analyses [1, pp 6–7]. Both are indirect measures for phone communication.",
+  "time_point": "Before to immediately after ten weeks. Six-month per-protocol follow-up considered separately.",
+  "method": "[Report](2026-12-17-OPR-004-reading-and-monologue.md) · main 3fd56d66ed0edd101dbe748727c75b338499db03. Enumerated all integer counts matching rounded proportions and equal-tailed 95% Clopper–Pearson limits by arm. Verified with direct binomial tails. Enumerated all response counts outside each reconstructed denominator among the 47 and 48 randomised.",
+  "finding": "Inferred reading counts 20/34 versus 5/38 imply a full-sample gap of +11.3 to +59.8 percentage points. For monologue, 17/35 versus 8/37 imply −3.4 to +45.0 points. Only extremely unequal unobserved responses can reverse the monologue comparison [1, p 7 and p 10 Fig 3 caption].",
+  "uncertainty": "Full-sample bounds are conditional on denominator reconstruction, not population confidence intervals. Published imputed group-by-time estimates in dBC were +2.3 (95% CI 0.8 to 3.8) reading and +2.1 (0.5 to 3.7) monologue [1, p 7].",
+  "harms": "No adverse events reported during speech training and eight during balance training [1, p 3]. Event counts may include repeats. The US trial reported no serious adverse effects [7, p 1783].",
+  "interpretation": "The direction of the reading responder difference survives all missing-response assignments under the stated assumptions. Greater loudness cannot establish successful calls, sustained benefit or disease modification.",
+  "challenge": "Reconcile reading denominators in the overlapping 2024 and 2026 reports and test whether the same people improve during conversation and on calls. Report attempts, repetitions and reasons for missing assessments.",
+  "limitations": "The speech-specific analysis plan and supplement were not fully verified. Rounded intervals, different eligibility rules, selected follow-up and unverified participant overlap by task limit inference. The 2 dBC cutoff lacks a patient anchor here.",
+  "notices": "PubMed-indexed, registry and journal searches 17 December 2026 including 10–17 December and older literature. No applicable material notice identified in retrieved results. Incomplete coverage and queries described in report.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Swedish public and foundation support. US comparison received NIH and LSVT Global funding and some authors had LSVT affiliations."
+}

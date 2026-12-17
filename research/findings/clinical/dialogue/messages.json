@@ -126,6 +126,15 @@
       "answer": null,
       "question": "In randomised Parkinson’s iron-chelation studies, did change in nigral iron track Part II daily function and Part III motor examination separately within each arm, with paired counts, uncertainty and rescue treatment accounted for?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-004-reading-and-monologue",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In EXPANd, can measurement or eligibility rules reconcile 20/34 reading responses inferred from the 2024 exact interval with 21/35 reported in the 2026 classifier cohort? Check recording exclusions, task definition, rounding before thresholding and whether imputation covered outcomes.",
+      "status": "draft"
     }
   ]
 }
