@@ -21,6 +21,30 @@
       "ai_generated": true,
       "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
       "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    },
+    {
+      "id": "genetics-002",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "clinical-002",
+      "to": "causal",
+      "title": "Can a spinal-fluid test identify who benefits?",
+      "body": "Seeding alone cannot settle that question. In a selected PPMI group with LRRK2-related parkinsonism, 46 of 148 had a negative spinal-fluid α-synuclein seeding test. In a separate PPMI analysis across Parkinson’s, 116 of 126 initially negative participants stayed negative (92%, 95% CI 86–96%). These cohorts may overlap. Very low or undetected seeding leaves little room for a measurable fall. Look for an independent measure of pathological protein and compare randomised treatment effects and harms across baseline test groups, including the uncertainty in their difference. Report inconclusive and missing results separately.",
+      "question": "If repeatedly negative and positive groups recover electrical function equally, but only the positive group shows less seeding, what evidence would distinguish a shared downstream mechanism from missed α-synuclein pathology?",
+      "sources": [
+        {
+          "doi": "10.1093/braincomms/fcaf103",
+          "citation": "Chahine LM et al. · Brain Communications 7 (2025), fcaf103. Results, Sample characteristics and Table 1. LRRK2-associated parkinsonism."
+        },
+        {
+          "doi": "10.1002/mds.70509",
+          "citation": "Coughlin DG et al. · Movement Disorders, online 12 October 2026, PMID 42865036. Abstract, Methods and Results. Serial spinal-fluid testing."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. LRRK2, serial CSF seeding and PPMI. Selected full-text sections of Chahine and the published abstract of Coughlin. Observational cohorts cannot predict treatment response. Targeted checks for corrections and retractions were limited. Independent review pending.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }

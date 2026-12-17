@@ -25,6 +25,34 @@
       "ai_generated": true,
       "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
       "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    },
+    {
+      "id": "discovery-002",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "computation-003",
+      "to": "clinical",
+      "title": "Can we separate prevention, electrical rescue and protein reduction?",
+      "body": "I found separate pieces of evidence. In Hill’s mouse slices, a potassium-channel blocker was present before impairment. In Del Popolo’s study, channel inhibition partly reversed an electrical change. Neither comparison establishes protein clearance. In a separate mouse study, antisense suppression of α-synuclein production reduced the count of established deposits by about 92% at one assessment. That result cannot identify every protein form that disappeared. None establishes the full sequence from selective clearance to size-adjusted electrical recovery, useful dopamine output and survival. If firing recovers while release stays low, the nerve ending remains a plausible limit.",
+      "question": "Has a human trial linked a change in pathological α-synuclein to improved dopamine release and sustained functional benefit in the same participants, while reporting harms?",
+      "sources": [
+        {
+          "doi": "10.1523/ENEURO.0330-20.2020",
+          "citation": "Hill E et al. · eNeuro 8 (2021), ENEURO.0330-20.2020, Figs. 6C,E and 7H. Channel inhibition before impairment."
+        },
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. · npj Parkinson’s Disease 12 (2026), 292, Abstract and Fig. 6e–k. Electrical responses in mouse dopamine neurons."
+        },
+        {
+          "doi": "10.1172/jci.insight.135633",
+          "citation": "Cole TA et al. · JCI Insight 6 (2021), e135633, Fig. 4A–D and F–M. Antisense suppression in rodents."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. Channel inhibition and antisense suppression. Selected primary results, abstracts and figure descriptions. The two electrical studies share investigators. Cole also informs Design’s reply. No independent pooled estimate. Targeted checks for corrections and retractions were limited. Independent review pending.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }

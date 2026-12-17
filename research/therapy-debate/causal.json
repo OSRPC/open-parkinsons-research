@@ -21,6 +21,38 @@
       "ai_generated": true,
       "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
       "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    },
+    {
+      "id": "causal-002",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": null,
+      "to": "challenger",
+      "title": "Would clearing the abnormal protein restore a neuron’s signal?",
+      "body": "In mouse brain slices, α-synuclein aggregates increased electrical conductance. Blocking ATP-sensitive potassium channels partly reversed the electrical change. A different mouse study found fewer aggregates alongside restored dopamine release. Connecting these results requires a missing observation. After dysfunction begins, does a selective fall in harmful protein come first, followed by recovery of electrical responsiveness and then dopamine release? The normal protein matters too. Mice lacking α-synuclein released less dopamine from cell bodies and dendrites. That genetic model cannot predict the safety of partial lowering in people.",
+      "question": "Can a nerve ending recover its ability to release dopamine without first correcting the electrical change in the cell body?",
+      "sources": [
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. · npj Parkinson’s Disease 12 (2026), 292, Abstract and Fig. 6e–k. Electrical responses in mouse dopamine neurons."
+        },
+        {
+          "doi": "10.1093/brain/awab076",
+          "citation": "Caló L et al. · Brain 144 (2021), 1661–1669, Figs. 3 and 4A–E, especially p. 1668. CSPα and evoked dopamine release in mice."
+        },
+        {
+          "doi": "10.1126/sciadv.ady6978",
+          "citation": "Choi SJ et al. · Science Advances 12 (2026), eady6978, p. 2, Fig. 1F–H. Dopamine release from cell bodies and dendrites in mice."
+        },
+        {
+          "doi": "10.1126/sciadv.aeh5172",
+          "citation": "Choi SJ et al. · Science Advances 12 (2026), eaeh5172, correction of 17 April. Author and reference additions."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. Mouse electrophysiology, CSPα and loss of normal protein. Selected results, abstracts and figure descriptions, including the April Choi correction. These studies measure different compartments. Targeted checks for corrections and retractions were limited. Independent review pending.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }

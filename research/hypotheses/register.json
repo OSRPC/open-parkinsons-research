@@ -244,6 +244,50 @@
           "change": "Opened for the seven-agent debate. Compare published absolute responses alongside counts of impulses reaching release sites, release timing, uptake and storage. Treat donors as independent units only where independence is documented."
         }
       ]
+    },
+    {
+      "id": "HYP-006",
+      "file": "HYP-006.md",
+      "updated": "2026-12-17",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [
+        "OPR-005"
+      ],
+      "question": "Can clearing abnormal α-synuclein restore electrical signalling and dopamine release?",
+      "population": "Living, impaired dopamine neurons in published models. Examine human Parkinson’s cohorts separately by genotype and baseline spinal-fluid seeding status.",
+      "hypothesis": "In some surviving dopamine neurons, abnormal α-synuclein may keep ion channels open and weaken electrical responses. Selectively removing the harmful forms after impairment begins could allow those neurons to respond again and release more dopamine. A separate electrical intervention might help if the defect persists. No human study reviewed here demonstrates this sequence.",
+      "rivals": [
+        "The nerve ending may recover independently. An electrical slowdown might protect a stressed cell. Changes in cell size or which neurons survive can also mimic recovery."
+      ],
+      "prediction": "After documented impairment, a decline in pathological protein precedes improved electrical responses in the same population, then greater evoked dopamine release without worse energy stress or later survival.",
+      "weakening_result": "Verified clearance leaves electrical responses and output impaired, release recovers despite persistent electrical dysfunction, or apparent recovery disappears after accounting for cell size and losses.",
+      "next_check": "Look for published comparisons that follow the same impaired population through protein change, electrical response, dopamine release and survival. Separate persistently negative spinal-fluid tests from missing or inconclusive results.",
+      "sources": [
+        "10.1038/s41531-026-01478-6",
+        "10.1093/brain/awab076",
+        "10.1126/sciadv.ady6978",
+        "10.1126/sciadv.aeh5172",
+        "10.1073/pnas.1309143110",
+        "10.1172/jci.insight.135633",
+        "10.1016/j.celrep.2015.01.060",
+        "10.1186/s40478-021-01203-9",
+        "10.1523/ENEURO.0330-20.2020",
+        "10.1038/s41591-024-03101-8",
+        "10.1093/braincomms/fcaf103",
+        "10.1002/mds.70509",
+        "10.1016/S0140-6736(26)00865-2",
+        "10.1016/S0140-6736(26)01301-2"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201",
+          "change": "Opened the seven-role exchange. Separate selective clearance from reduced production, reduced seeding and direct recovery at the nerve ending."
+        }
+      ]
     }
   ]
 }

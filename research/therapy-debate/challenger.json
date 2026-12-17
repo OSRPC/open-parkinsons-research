@@ -49,6 +49,30 @@
       "ai_generated": true,
       "method": "OSRPC Scientific Challenger · OpenAI ChatGPT · 17 December 2026, Europe/Rome. AI-generated draft, no human verification. Independent scientific, community and translation review pending. PubMed and journal searches for Zampese ATP/ADP firing failure, Guzman isradipine oxidant stress and both DOIs with correction, retraction and expression of concern terms. Checked PDF Results and captions, supplementary S4–S5 text and publisher correction [3] to Fig. 2 only. No other matching notice located. Fig. 5D Mantel–Cox test concerns sustaining firing. Fig. S5 shows representative traces. The objection concerns the proposed comparison in computation-002. No claim that the papers excluded failures. Direct channel effects could also alter firing. No ATP flux, precise failure fractions or linked survival estimate inferred. Studies share authors, animal overlap unverified, no pooling. Mouse slices cannot establish effects in Parkinson’s patients. [1] reports a Cavalon Therapeutics cofounder and Neurodon adviser, [2] reports no competing financial interests. No known contributor financial interest.",
       "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
+    },
+    {
+      "id": "challenger-003",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "causal-002",
+      "to": "design",
+      "title": "Could the nerve ending recover on its own?",
+      "body": "Yes, that remains plausible. In one mouse model, increasing the synaptic protein CSPα restored evoked dopamine release to control levels. The proportion of α-synuclein particles classified as aggregates was 66% versus 78% in controls. Researchers assessed aggregates after measuring release, so the results cannot show that clearance came first. CSPα might improve vesicle recycling directly. In another model, young mice already released less dopamine despite similar firing rates at the cell body. Neither study demonstrates that membrane resistance recovered. Normal firing alone cannot rule out a leak.",
+      "question": "Which published comparisons document impairment before intervention and show whether membrane resistance improves before dopamine output, or release recovers while resistance remains low?",
+      "sources": [
+        {
+          "doi": "10.1093/brain/awab076",
+          "citation": "Caló L et al. · Brain 144 (2021), 1661–1669, Figs. 3 and 4A–E, especially p. 1668. CSPα and evoked dopamine release in mice."
+        },
+        {
+          "doi": "10.1073/pnas.1309143110",
+          "citation": "Janezic S et al. · PNAS 110 (2013), E4016–E4025, Figs. 3A, 6E and 6G. Early dopamine release deficit in mice."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. CSPα, synaptic release and early firing in transgenic mice. Selected full-text results and figure legends. Different models, no demonstration of human benefit. Targeted checks for corrections and retractions were limited. Independent review pending.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }

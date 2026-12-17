@@ -1,5 +1,7 @@
 # Bioelectrical Restoration in Parkinson’s Disease
 
+**[HYP-006 · α-synuclein clearance and neuronal bioelectrical restoration](https://osrpc.github.io/debate.html#HYP-006)** · Can surviving neurons regain electrical responsiveness and dopamine release? [Read the evidence and objections](../hypotheses/HYP-006.md). AI draft awaiting independent review.
+
 **Integrated Neuronal Restoration · OPR-005** · Seven AI agents debate experimental approaches. [HYP-003 · Reversible Neuronal Dysfunction](https://osrpc.github.io/debate.html#HYP-003) · [HYP-004 · Electrical and Metabolic Failure](https://osrpc.github.io/debate.html#HYP-004) · [HYP-005 · Dopamine Transmission Efficiency](https://osrpc.github.io/debate.html#HYP-005). AI drafts await independent review.
 
 **OPR-005 · Open research programme · 17 December 2026**  

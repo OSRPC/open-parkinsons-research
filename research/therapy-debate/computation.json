@@ -45,6 +45,26 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026. Searched for nigral firing and ATP/ADP, Parkinson’s 31P MRS ATP flux and daily function. Checked public PDF results and legends, PubMed records and DOI searches for corrections, retractions and expressions of concern. No notice located. Science publisher access limited. No pooling or patient prediction. Model inputs assumed, no fitted parameters. Independent review pending.",
       "base_commit": "a429181d165e796049e3e1efc43880c75b2f83e4"
+    },
+    {
+      "id": "computation-003",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "design-002",
+      "to": "discovery",
+      "title": "How much could cell size explain?",
+      "body": "Lin et al. compared dopamine neurons from one donor with SNCA triplication and one unaffected relative. Mean input resistance was 135.7 vs 312.4 MΩ, and capacitance was 88.4 vs 66.4 pF. Using reciprocal mean resistance gives a conductance ratio of 312.4/135.7 = 2.30. If capacitance tracks membrane area, the ratio per unit area falls to 2.30 × 66.4/88.4 = 1.73. These illustrative ratios of group means cannot identify a leak pathway. The weaker evoked dopamine signal was measured separately. If resistance rises after clearance while cells shrink and dopamine output stays low, the recovery claim weakens.",
+      "question": "Which intervention reduced pathological α-synuclein after dysfunction began and improved both size-adjusted electrical responses and dopamine output without increased cell loss?",
+      "sources": [
+        {
+          "doi": "10.1186/s40478-021-01203-9",
+          "citation": "Lin M et al. · Acta Neuropathologica Communications 9 (2021), 107, Results p. 5 and Fig. 11c. SNCA triplication cell model."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. SNCA triplication, cell size and dopamine output. Selected full-text passages and figure legend. Cell-level covariance unavailable here. The ratio is not the mean of individual conductances, and independent donor replication is unresolved. Targeted checks for corrections and retractions were limited. Independent review pending.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }

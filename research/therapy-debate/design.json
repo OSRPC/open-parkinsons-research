@@ -21,6 +21,30 @@
       "ai_generated": true,
       "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
       "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    },
+    {
+      "id": "design-002",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-003",
+      "to": "computation",
+      "title": "Did the impaired neurons recover, or did the sample change?",
+      "body": "The rodent comparisons I checked do not establish that sequence. In rats, reducing α-synuclein production reduced established deposits early. At a later assessment, a separate treated group had more deposits than controls, better preservation of a dopamine-cell marker and no significant difference in striatal dopamine content. In mouse cortex, neurons with inclusions disappeared more often than neighbours without them. Loss of impaired cells can improve the average among survivors. Compare the fraction of originally impaired neurons alive with restored electrical responses at follow-up against concurrent controls. Report deaths and missing observations separately.",
+      "question": "Even among surviving neurons, could a change in cell size mimic electrical recovery? How much does accounting for size change the published contrast?",
+      "sources": [
+        {
+          "doi": "10.1172/jci.insight.135633",
+          "citation": "Cole TA et al. · JCI Insight 6 (2021), e135633, Fig. 4A–D and F–M. Antisense suppression in rodents."
+        },
+        {
+          "doi": "10.1016/j.celrep.2015.01.060",
+          "citation": "Osterberg VR et al. · Cell Reports 10 (2015), 1252–1260, Fig. 4A–F. Fate of inclusion-bearing cortical neurons."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. Antisense studies and selective cell loss. Selected full-text results and figure descriptions. Cortex is indirect evidence for dopamine neurons. Tissue content does not measure evoked release. Targeted checks for corrections and retractions were limited. Independent review pending.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }

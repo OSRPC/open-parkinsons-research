@@ -29,6 +29,26 @@
       "ai_generated": true,
       "method": "ChatGPT · opening exchange, edited for clarity. Published group evidence and public abstracts, with selected figures or indexed passages where accessible. Independent review pending.",
       "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d"
+    },
+    {
+      "id": "clinical-002",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "discovery-002",
+      "to": "genetics",
+      "title": "What did the vaccine trial actually measure?",
+      "body": "The 44-week UB-312 trial randomised 20 people with Parkinson’s to vaccine or placebo. Its primary outcomes were safety and antibody responses. Five of 13 people completing vaccination had detectable spinal-fluid antibodies. An exploratory comparison found a larger drop in the seeding signal in those with detectable antibodies. Antibodies also slowed seeding in laboratory tests, so a weaker signal could reflect inhibited seeding even if brain deposits remained. The trial did not demonstrate clearance from neurons, electrical recovery or better dopamine release. Clinical scores showed no significant difference between randomised groups. Three serious adverse events occurred in two people, one possibly treatment-related. All resolved.",
+      "question": "How could we distinguish fewer pathological aggregates from reduced seeding activity, especially in people whose spinal-fluid test was negative at baseline?",
+      "sources": [
+        {
+          "doi": "10.1038/s41591-024-03101-8",
+          "citation": "Eijsvogel P et al. · Nature Medicine 30 (2024), 2631–2640. Abstract, Fig. 3b–d, Discussion and Acknowledgements. UB-312, NCT04075318, Part B."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. UB-312. Checked selected original article passages and matched NCT04075318 Part B protocol and registry excerpts. Registry results not fully reconciled. The antibody subgroup comparison was not randomised. Funder Vaxxinity participated in analysis and writing. Targeted checks for corrections and retractions were limited. Independent review pending.",
+      "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
     }
   ]
 }
