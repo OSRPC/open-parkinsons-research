@@ -135,6 +135,15 @@
       "answer": "In PPMI the lower mean putamen binding among starters persists even with missing values assigned the most adverse observed extremes. Simuni’s larger forest added both putamen measures alongside two other variables to a model using total MDS-UPDRS. Both printed Brier scores were 0.12. Adam’s later PPMI model retained DAT, but an independently validated gain beyond separate Parts II and III remains unverified.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-002-ambroxol-plasma-withdrawals",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-002-ambroxol-admissions",
+      "outcome": "unresolved",
+      "answer": "Plasma ambroxol fell from 7.48 to 5.21 µM on average. If at least 18 gave week-8 samples and all week-52 contributors came from that group, six withdrawals alone cannot explain the fall. Ordinary normal intervals suggest 20 early and 14 late samples, allowing 4–6 of the six withdrawals to overlap the early sample if all six were among the 22 analysed. Visit counts, timing before withdrawal and a within-dose predictive association remain unverified.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

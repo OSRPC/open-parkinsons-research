@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Silveira et al., JAMA Neurology 2025, 82(8), 797–807, DOI 10.1001/jamaneurol.2025.1687, PMID 40587145. PMC HTML, Methods, Statistical Analysis, Results, Participant Characteristics, Table 1 note a, Safety and Tolerability, Table 2, Pharmacokinetics and Pharmacodynamics paragraph 1, Figure 3A legend, Discussion opening and disclosures. Supplement index only.",
+      "access": "full text"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12883-019-1252-3",
+      "locator": "Silveira et al., BMC Neurology 2019, 19(1), 20, DOI 10.1186/s12883-019-1252-3, PMID 30738426. Intervention paragraphs 1–2 and Pharmacokinetics and pharmacodynamics, HTML.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "Lawson Health Research Institute, NCT02914366. ICH GCP registry mirror, 24 February 2024, Detailed Description and Changes in Plasma Ambroxol levels.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "locator": "Mullin et al., JAMA Neurology 2020, 77(4), 427–434, DOI 10.1001/jamaneurol.2019.4611, PMID 31930374. Abstract only, Design, Setting, and Participants, Main Outcomes and Measures and Results.",
+      "access": "abstract"
+    }
+  ],
+  "population": "NCT02914366, mild to moderate Parkinson disease dementia. 55 randomised in Canada, 23 high dose, eight low dose and 24 placebo. One diagnosis revision left 22 high-dose participants.",
+  "comparison": "Within high-dose arm (1050 mg/day target), early versus late plasma ambroxol. Separate clinical comparison with placebo. No pooling with UK NCT02941822.",
+  "endpoint": "Mean plasma ambroxol and selective loss of samples in relation to withdrawal due to adverse events. Clinical primary measures ADAS-Cog-13 and CGIC.",
+  "time_point": "Week 8 end of titration and week 52. Timing of individual withdrawals in relation to draws unverified.",
+  "method": "2026-12-17-OPR-002-ambroxol-plasma-withdrawals.md at repository baseline 4dcba38bcee10df56e9b8c6972e1771ea068fbee. Checked aggregate primary sources and both streams. For n early observations and k retained, maximum selection shift is SD × sqrt((n−1)(n−k)/(n k)). Enumerated integer pairs up to 22 allowing ±0.005 µM rounding. Inverted normal and t 95% limits as a conditional check. Full arithmetic and search log in paired Markdown.",
+  "finding": "Means (SD) fell from 7.48 (3.17) to 5.21 (2.66) µM. Under nested sampling a selection-only explanation requires retaining at most 65% by integer enumeration. With at least 18 early samples, six losses leave at least 66.7%. Only under ordinary normal intervals do 20 early and 14 late fit, implying 12–14 paired and 4–6 early samples among six withdrawals if all six belong to the 22.",
+  "uncertainty": "Reported 95% CIs 6.08–8.87 and 3.82–6.61 µM. No conventional Student t match. The inferred sample sizes, complete nesting and timing remain unconfirmed. Bounds describe aggregate sample summaries only.",
+  "harms": "Reported adverse-event withdrawals were six high dose, two low dose and three placebo. Reasons varied. Investigators attributed no serious adverse event to treatment.",
+  "interpretation": "Early exposure as a predictor of later adverse-event withdrawal is unresolved. No clear week-52 cognitive or global advantage. No evidence of disease modification from this calculation.",
+  "challenge": "Check published counts still at risk before sampling, exposure by later withdrawal reason, timing since dose and sensitivity to missing specimens within dose.",
+  "limitations": "Assumes ordinary sample means and SDs, one measurement per participant per visit and no new late contributors for the selective loss test. Supplement 2 eTable 6 and official registry history inaccessible. Drug timing or interrupted treatment could also affect concentrations.",
+  "notices": "17 December 2026, PubMed and journal searches for correction, erratum, retraction and expression of concern, including the cited studies and prior LRRK2 reports. No relevant notice identified in accessible results. Incomplete coverage.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-6). No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funding and reported Zywie Bio interests in the primary trial. See Markdown for details."
+}
