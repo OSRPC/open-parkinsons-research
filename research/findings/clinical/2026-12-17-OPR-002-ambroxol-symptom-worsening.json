@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "Carolina R. A. Silveira et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology, 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Primary randomised trial. Journal HTML, Table 2, NPI total, ADAS-Cog-13 and CGIC rows, and Primary and Secondary Outcomes. No printed page breaks in the accessed HTML."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "access": "full text",
+      "locator": "PubMed Central, same Silveira et al. trial [1]. HTML full text through Figure 3 legend, including Abstract Results, Article Information, Secondary Outcomes, Pharmacokinetics and Pharmacodynamics, Statistical Analysis, Participant Characteristics, Safety and Tolerability, Figure 2 legend and Table 2. No independent replication. Supplementary analysis files unverified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/pdf/#page=3",
+      "access": "protocol",
+      "locator": "C. R. A. Silveira et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology, 2019, 19(1), article 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426. Published protocol, PubMed Central PDF text, p 1 Trial registration, p 5 Primary outcome measures and Mood and neuropsychiatric symptoms, p 6 Table 1 NPI row. Statistical analysis and Competing interests checked by section where page boundaries were unavailable."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "access": "registry",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Treatment for Parkinson’s Disease Dementia. ClinicalTrials.gov, NCT02914366, last update posted 28 February 2024. ICH GCP registry mirror, unpaginated Detailed Description, Secondary/Exploratory list item 1, Primary Outcome Measures and Study Record Updates. Registry, no journal peer review."
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa041470?articleTools=true#page=6",
+      "access": "full text",
+      "locator": "Murat Emre et al. Rivastigmine for Dementia Associated with Parkinson’s Disease. The New England Journal of Medicine, 2004, 351(24), 2509–2518. DOI 10.1056/NEJMoa041470, PMID 15590953. Separate randomised trial. Journal PDF text, pp 2509 and 2511 secondary outcomes, p 2512 imputation and sponsor role, p 2514 Table 2 NPI-10 rows."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "access": "abstract",
+      "locator": "Fabiana Colucci et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open, 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469, NCT05287503. Published protocol, PubMed abstract only, Methods and analysis and Trial registration numbers."
+    }
+  ],
+  "population": "Canadian Parkinson’s disease dementia trial NCT02914366. Of 55 randomised, 22 high-dose and 24 placebo participants entered the revised comparison. Week 52 NPI available for 17 and 21.",
+  "comparison": "High-dose ambroxol versus placebo. Also examined within-arm symptom changes with incomplete follow-up.",
+  "endpoint": "Neuropsychiatric Inventory (NPI) total, secondary. Derived lower bounds on worsening and missing-score sensitivity.",
+  "time_point": "Baseline to nominal week 52. Week 26 lymphocyte enzyme activity for context only.",
+  "method": "[Report](2026-12-17-OPR-002-ambroxol-symptom-worsening.md) · main 7a40d42e69e15b42c32c31238ed7623f72fcff2f. Searched ambroxol Parkinson dementia, NCT02914366, NPI, placebo, AMBITIOUS and correction terms. Used Table 2 counts, means, ranges and sample SDs to bound changes via totals and sums of squares. Repeated with ±0.01 perturbations. Solved for unobserved means producing equal changes.",
+  "finding": "Reported placebo NPI means 13.50 and 17.23, high dose 13.09 and 10.64. Group-by-time P=.07. Derived minimum mean increase among 21 placebo returnees about 1.80 points at printed values. The rise in summed squares exceeds 61 squared, so at least two placebo scores increased. The high-dose maximum also rose from 41 to 53, requiring at least one increase.",
+  "uncertainty": "Assumes raw nonnegative comparable totals, one score per person per visit and complete baseline coverage in the analysis arms. Bounds are descriptive. Unobserved high-dose mean of 28.36 plus 0.55 times unobserved placebo mean would equalise crude changes, approximately.",
+  "harms": "Reported adverse-event withdrawals numbered six high dose, two low dose and three placebo. Their overlap with missing NPI assessments is unverified.",
+  "interpretation": "Changing attendance alone cannot account for all placebo worsening. This does not demonstrate a clinically meaningful benefit, preservation of cognition or disease modification.",
+  "challenge": "Report paired changes and numbers worsening by arm, timing, reasons for missing scores and a sensitivity analysis allowing differential withdrawal.",
+  "limitations": "The exact scoring version, early-termination handling, paired covariance and missing outcomes were not established. Separate rivastigmine trial used NPI-10 at 24 weeks. No individual scores reconstructed.",
+  "notices": "17 December 2026. No material notice identified in accessible PubMed and publisher results for the Canadian reports, AMBITIOUS protocol or rivastigmine comparator. Registry history and journal notice coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

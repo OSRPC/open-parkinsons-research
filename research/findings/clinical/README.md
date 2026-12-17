@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-002 | [Ambroxol · Could one person or missed visits explain the rise in placebo symptom scores?](2026-12-17-OPR-002-ambroxol-symptom-worsening.md) | [JSON](2026-12-17-OPR-002-ambroxol-symptom-worsening.json) | Draft |
 | 2026-12-17 | OPR-003 | [LRRK2 · Can the published diagnosis changes be attributed to G2019S carriers?](2026-12-17-OPR-003-lrrk2-diagnostic-follow-up.md) | [JSON](2026-12-17-OPR-003-lrrk2-diagnostic-follow-up.json) | Draft |
 | 2026-12-17 | OPR-004 | [PERSPECTIVE · Did fewer speech complaints mean less caregiver burden?](2026-12-17-OPR-004-caregiver-speech-and-burden.md) | [JSON](2026-12-17-OPR-004-caregiver-speech-and-burden.json) | Draft |
 | 2026-12-16 | OPR-002 | [AMBITIOUS · Does the 80% power calculation carry over to 52 weeks?](2026-12-16-OPR-002-ambitious-time-scale.md) | [JSON](2026-12-16-OPR-002-ambitious-time-scale.json) | Draft |
