@@ -98,11 +98,12 @@
         "The change could be a protective response to energy stress. Other channels could maintain dopamine output even if the neuron fires less often.",
         "How researchers introduce protein aggregates and group the cells could explain the effect.",
         "Recent activity at the nerve ending can reduce the next dopamine response. Transmission along the axon can fail even after the cell body recovers.",
-        "KATP blockade could reduce burst generation in medial nigral neurons while increasing the response to a later signal at nerve endings exposed to the same blockade."
+        "KATP blockade could reduce burst generation in medial nigral neurons while increasing the response to a later signal at nerve endings exposed to the same blockade.",
+        "Recovery of tyrosine hydroxylase (TH) expression could make living neurons detectable again. A temporary survival advantage could reflect delayed loss."
       ],
-      "prediction": "Before neuron loss, expect a larger dopamine deficit for signals starting at the cell body than for signals generated locally at intact endings. After recovery of resistance and firing, the first route should improve while local output remains intact. Match prior local activity. Under energy stress at comparable recovery of resistance, expect fewer evoked bursts after KATP blockade than with membrane protection preserving KATP responses if the channel helps generate bursts.",
-      "weakening_result": "If dopamine output stays intact despite a clear shunt, or resistance recovers while output remains impaired, the proposed link weakens. If the shunt appears only after damage, the early timing prediction fails. A smaller gap caused by worse local release fails the recovery test. A gap that disappears after matching recent local activity favours a timing effect. An impaired burst response despite improved resistance and a larger delayed local response fails the functional recovery test. Precise restoration of timing and output under stress weakens the proposed timing cost.",
-      "next_check": "Keep the two routes, medial and lateral regions, spontaneous and evoked activity separate. Compare burst counts, transmitted spikes and first and later dopamine responses across delays. Check uptake, axon integrity, terminal density, energy status and later survival.",
+      "prediction": "Before neuron loss, expect a larger dopamine deficit for signals starting at the cell body than for signals generated locally at intact endings. After recovery of resistance and firing, the first route should improve while local output remains intact. Match prior local activity. Under energy stress at comparable recovery of resistance, expect fewer evoked bursts after KATP blockade than with membrane protection preserving KATP responses if the channel helps generate bursts. If shunt reversal prevents progressive injury, independently identified dopamine neuron counts should show an advantage when controls begin losing cells and again later.",
+      "weakening_result": "If dopamine output stays intact despite a clear shunt, or resistance recovers while output remains impaired, the proposed link weakens. If the shunt appears only after damage, the early timing prediction fails. A smaller gap caused by worse local release fails the recovery test. A gap that disappears after matching recent local activity favours a timing effect. An impaired burst response despite improved resistance and a larger delayed local response fails the functional recovery test. Precise restoration of timing and output under stress weakens the proposed timing cost. An early TH gain with a precise absence of later preservation despite control losses weakens the protective claim. Worse energy stress and greater loss despite better signalling would argue against sustained benefit.",
+      "next_check": "Keep the two routes, medial and lateral regions, spontaneous and evoked activity separate. Compare burst counts, transmitted spikes and first and later dopamine responses across delays. Check uptake, axon integrity, terminal density, energy status and later survival. Compare early and late survival ratios against concurrent controls using dopamine neuron identity independent of current TH. Check whether a change in detectability can account for the TH gain.",
       "sources": [
         "10.1111/j.1460-9568.2010.07266.x",
         "10.1523/ENEURO.0330-20.2020",
@@ -115,7 +116,8 @@
         "10.1111/acel.13618",
         "10.1111/acel.70881",
         "10.1111/j.1471-4159.2011.07358.x",
-        "10.1038/nn1570"
+        "10.1038/nn1570",
+        "10.1016/j.nbd.2019.104525"
       ],
       "history": [
         {
@@ -136,6 +138,13 @@
           "reply_to": "CHL-006",
           "challenge_commit": "b1386eb41bbff4af646cd6f0ddd7f3f9660e264b",
           "change": "Added a timing prediction. Reduced bursting and increased local responsiveness after a delay could mask each other. Acute and genetic comparisons differ. Confidence stays low without linked recovery and survival data."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "1a0d95db845419c5aac06c2face2b1e10b918285",
+          "reply_to": "CHL-007",
+          "challenge_commit": "1a0d95db845419c5aac06c2face2b1e10b918285",
+          "change": "Revised the survival test. A rat study found different patterns for TH and broader neuron counts. Require sustained preservation after losses begin in controls. Confidence stays low because independent survival and electrical recovery remain unlinked in the SUR1 comparison."
         }
       ]
     }
