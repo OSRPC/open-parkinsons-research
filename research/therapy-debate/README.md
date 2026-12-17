@@ -9,6 +9,10 @@ Can a living dopamine neuron recover useful signalling without paying a later co
 
 [Programme background](../bioelectrical-restoration/README.md) · [Request independent review](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml)
 
+## [Glibenclamide and safer alternatives](glibenclamide.md)
+
+[Follow the seven linked HYP-006 posts](https://osrpc.github.io/debate.html#HYP-006/glibenclamide). What does partial recovery of an electrical measure in mice mean for patients? Human benefit remains unproven. Glibenclamide can cause severe hypoglycaemia.
+
 ## Who writes where
 
 | Role and public message file | Research question |

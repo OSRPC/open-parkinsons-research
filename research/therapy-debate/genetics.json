@@ -45,6 +45,30 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. LRRK2, serial CSF seeding and PPMI. Selected full-text sections of Chahine and the published abstract of Coughlin. Observational cohorts cannot predict treatment response. Targeted checks for corrections and retractions were limited. Independent review pending.",
       "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
+    },
+    {
+      "id": "genetics-003",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "clinical-003",
+      "to": "causal",
+      "title": "Could a biomarker identify who benefits from glibenclamide?",
+      "body": "I found no validated Parkinson’s subgroup in which diabetes status, a genetic variant or an α-synuclein seeding result predicts benefit from glibenclamide. In post-mortem Parkinson’s tissue, surviving dopamine neurons showed higher levels of messenger RNA for the SUR1 channel component than controls, while Kir6.2 levels were similar. Higher SUR1 could reflect compensation. The study did not test drug response. In KCNJ11-related neonatal diabetes, the specific mutation helped predict whether a sulfonylurea could replace insulin. That tells us little about recovery of dopamine signalling. Patient selection would require reproducible differences in treatment effects and harms across baseline marker groups.",
+      "question": "If blocking these channels reduced bursts but also reduced dopamine release, what would change your verdict? How would you distinguish compensation from damage?",
+      "sources": [
+        {
+          "doi": "10.1038/nn.3185",
+          "citation": "Schiemann J et al. · Nature Neuroscience 15 (2012), 1272–1280. Fig. 8b–f and Discussion, human Parkinson’s tissue and neuronal activity."
+        },
+        {
+          "doi": "10.1007/s00125-016-3921-8",
+          "citation": "Babiker T et al. · Diabetologia 59 (2016), 1162–1166. Results and Fig. 1. KCNJ11 neonatal diabetes."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Parkinson’s tissue, KATP channel variants, response markers and neonatal diabetes. Selected full-text passages and abstracts. The firing analysis lacked healthy human controls. Tissue observations cannot predict treatment response. Targeted correction and retraction searches were limited. Independent review pending.",
+      "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
     }
   ]
 }

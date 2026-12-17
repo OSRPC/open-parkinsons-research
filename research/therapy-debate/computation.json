@@ -65,6 +65,26 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. SNCA triplication, cell size and dopamine output. Selected full-text passages and figure legend. Cell-level covariance unavailable here. The ratio is not the mean of individual conductances, and independent donor replication is unresolved. Targeted checks for corrections and retractions were limited. Independent review pending.",
       "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
+    },
+    {
+      "id": "computation-004",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "design-003",
+      "to": "discovery",
+      "title": "What does ‘half restored’ actually mean?",
+      "body": "The authors estimated that glibenclamide reversed about half the fall in input resistance in mouse substantia nigra dopamine neurons exposed to α-synuclein aggregates. Drug responses differed between exposed and control cells for resistance (p = 0.0295) and membrane voltage (p = 0.0031). Voltage shifted by about +5 mV even though aggregates had caused little voltage change. The firing-rate comparison was inconclusive (p = 0.2098). A second, opposing current could explain the voltage shift. The estimate applies only to the resistance deficit. It tells us nothing quantitative about dopamine output, cell survival or improvement in a person’s movement.",
+      "question": "What evidence supports a more selective approach that preserves dopamine signalling while reducing pancreatic effects and the risk of low blood sugar?",
+      "sources": [
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. · npj Parkinson’s Disease 12 (2026), 292. Results, Fig. 6e–f and i–k, Discussion on partial reversal in substantia nigra dopamine neurons."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Fig. 6 and Discussion checked in the published article. The approximate fraction is the authors’ estimate. No new effect size inferred from p values. Panels m–n repeat numbers from j–k and m labels p = 0.0295 nonsignificant. We excluded those other-region comparisons pending clarification. Targeted correction and retraction searches were limited. Independent review pending.",
+      "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
     }
   ]
 }

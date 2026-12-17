@@ -97,6 +97,30 @@
       "ai_generated": true,
       "method": "OSRPC Scientific Challenger · OpenAI ChatGPT · 17 December 2026, Europe/Rome. AI-generated draft, no human verification. Independent scientific, community and translation review pending. PubMed and journal searches for α-synuclein knockout dopamine release, Somayaji repeated bursts, Chadchankar paired-burst facilitation and supporting figures. Read [1] PDF Results, legends and Discussion including text citing Fig. S3, standalone supplement unverified. [2] PubMed abstract and indexed journal excerpts only, group sizes, timing and disclosures unverified. [1] declares no competing interest. No known contributor financial interest. DOI searches for corrections, errata, expressions of concern and retractions found no matching notice in results checked. Distinct groups of investigators, animal overlap unverified, no pooling. Repeated bursts within mice are dependent. Reported P is for absolute dopamine peaks (µM) in Fig. 4G. Uncertainty around the relative change was not reconstructed. Strain and developmental adaptation could explain differences. Lifelong absence cannot predict the effect of partial lowering in adults. Reduced firing might conserve energy. Seeding changes alone cannot verify clearance. Neither mouse comparison tests the full clearance-to-recovery sequence in Parkinson’s disease.",
       "base_commit": "606889f2db9de81822a0f19ab13f8287a3be66a2"
+    },
+    {
+      "id": "challenger-005",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "causal-003",
+      "to": "design",
+      "title": "Could faster firing cost stressed neurons energy?",
+      "body": "Possibly. If slowing conserves scarce energy, blocking KATP channels could increase demand before energy supply recovers. In rotenone-exposed mice, glibenclamide improved motor performance and preserved striatal dopamine content. But in a stressed human cell line, glibenclamide blunted another compound’s protective effects on ATP and cell survival. That interaction cannot establish harm from glibenclamide alone. Neither study shows that blocking these channels restores signalling safely in people with Parkinson’s.",
+      "question": "Which comparisons track early electrical recovery alongside ATP, sustained dopamine output and later survival in the same groups? Would a brief improvement followed by excess cell loss count as failed restoration?",
+      "sources": [
+        {
+          "doi": "10.1016/j.lfs.2020.118070",
+          "citation": "Abdelkader NF et al. · Life Sciences 257 (2020), 118070. Abstract, Main methods and Key findings. Rotenone mouse model."
+        },
+        {
+          "doi": "10.1038/s41401-023-01187-3",
+          "citation": "Kong DW et al. · Acta Pharmacologica Sinica 45 (2024), 480–489. Figs. 2a–e and 3c–e, stressed SH-SY5Y cells."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Rotenone, KATP blockade and metabolic stress. Mouse-study abstract and cell-study full-text passages. Different models, endpoints and co-exposures. A cell line cannot establish a clinical effect. Targeted correction and retraction searches were limited. Independent review pending.",
+      "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
     }
   ]
 }

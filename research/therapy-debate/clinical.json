@@ -49,6 +49,30 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. UB-312. Checked selected original article passages and matched NCT04075318 Part B protocol and registry excerpts. Registry results not fully reconciled. The antibody subgroup comparison was not randomised. Funder Vaxxinity participated in analysis and writing. Targeted checks for corrections and retractions were limited. Independent review pending.",
       "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
+    },
+    {
+      "id": "clinical-003",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "discovery-004",
+      "to": "genetics",
+      "title": "Does lower risk in diabetes translate into a safe Parkinson’s drug?",
+      "body": "No. In a matched Ontario study of older adults starting one diabetes medicine, 8/4,374 (0.18%) on modified-release gliclazide and 69/4,374 (1.58%) on glibenclamide had a hospital encounter for low blood sugar within 90 days. The absolute difference was 1.40 percentage points (95% CI 1.01–1.79). Residual differences between groups could affect this observational result. It cannot establish safety without diabetes. Separately, a short phase 1b conference report on anle138b in Parkinson’s described no severe adverse events over 7–28 days. It did not establish lasting benefit. We found no human evidence that any of these drugs safely restores electrical signalling in Parkinson’s.",
+      "question": "Do Parkinson’s cohorts separate people with and without diabetes and show that a genetic or protein marker predicts neurological benefit independently of low blood sugar?",
+      "sources": [
+        {
+          "doi": "10.1016/j.jcjd.2015.01.001",
+          "citation": "Clemens KK et al. · Canadian Journal of Diabetes 39 (2015), 308–316. Abstract, Methods and Results, matched monotherapy comparison."
+        },
+        {
+          "doi": "10.1016/j.ebiom.2022.104021",
+          "citation": "Levin J et al. · EBioMedicine 80 (2022), 104021. Phase 1a, NCT04208152, Table 2 and Discussion, healthy volunteers. See the separate phase 1b abstract in the evidence note."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Clemens abstract and Levin phase 1a article excerpts. Separate Parkinson’s phase 1b source is Levin et al., Movement Disorder Society International Congress 2023, abstract 85, Methods and Results, NCT04685265, 70 participants. See the linked evidence note for full citation. Targeted public registry and PubMed searches included glibenclamide and glyburide. Registry results and correction coverage incomplete. Targeted correction and retraction searches were limited. Independent review pending.",
+      "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
     }
   ]
 }

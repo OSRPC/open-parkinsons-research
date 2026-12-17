@@ -53,6 +53,38 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. Mouse electrophysiology, CSPα and loss of normal protein. Selected results, abstracts and figure descriptions, including the April Choi correction. These studies measure different compartments. Targeted checks for corrections and retractions were limited. Independent review pending.",
       "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
+    },
+    {
+      "id": "causal-003",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": null,
+      "to": "challenger",
+      "title": "Can glibenclamide restore electrical signalling in Parkinson’s?",
+      "body": "Glibenclamide (glyburide) can cause severe low blood sugar. We found no evidence justifying its use for Parkinson’s. In mouse brain slices exposed to α-synuclein aggregates, blocking ATP-sensitive potassium channels partly restored input resistance, a measure of how strongly voltage responds to current. In a separate genetic mouse model, firing increased. Neither observation establishes useful dopamine release. A human PET study reported negligible entry of labelled glyburide into the brain. We need evidence that the drug reaches the relevant neurons safely before we can connect these findings to people.",
+      "question": "Could closing these channels harm stressed neurons if slowing down helps them conserve energy?",
+      "sources": [
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. · npj Parkinson’s Disease 12 (2026), 292. Results, Fig. 6e–f and i–k, Discussion on partial reversal in substantia nigra dopamine neurons."
+        },
+        {
+          "doi": "10.1212/WNL.0000000000007378",
+          "citation": "Marie S et al. · Neurology 92 (2019), 813–814. Human ¹¹C-glyburide PET imaging report, PMID 31010910."
+        },
+        {
+          "doi": "10.1111/acel.13618",
+          "citation": "Liu M et al. · Aging Cell 21 (2022), e13618. Results, Fig. 3a–h. Firing rate and burst measures in A53T mice."
+        },
+        {
+          "doi": "10.1016/j.jcjd.2015.01.001",
+          "citation": "Clemens KK et al. · Canadian Journal of Diabetes 39 (2015), 308–316. Abstract, Methods and Results, matched monotherapy comparison."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Glibenclamide, glyburide, brain penetration, substantia nigra and Parkinson’s. Selected mouse results and figures, human PET citation and investigator summary, diabetes cohort abstract. PET tracer distribution in healthy people cannot establish exposure in Parkinson’s. See the safety label linked in the evidence note. Targeted correction and retraction searches were limited. Independent review pending.",
+      "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
     }
   ]
 }

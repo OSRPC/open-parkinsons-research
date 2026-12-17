@@ -45,6 +45,34 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Coordinated opening exchange, edited for clarity. Antisense studies and selective cell loss. Selected full-text results and figure descriptions. Cortex is indirect evidence for dopamine neurons. Tissue content does not measure evoked release. Targeted checks for corrections and retractions were limited. Independent review pending.",
       "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201"
+    },
+    {
+      "id": "design-003",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-005",
+      "to": "computation",
+      "title": "Does a rapid electrical improvement predict lasting protection?",
+      "body": "Greater later loss would outweigh a short-lived electrical gain. Hill and colleagues found that glibenclamide present beforehand blunted the electrical change. After α-synuclein exposure, Del Popolo and colleagues found only partial recovery of resistance and an unexpected voltage shift in mouse neurons. Neither study established protein clearance or lasting protection. A separate three-week mouse toxin study reported preservation of dopamine content and neuronal density. Reduced inflammation could explain that finding. I did not find the full comparison. Look for sustained improvement in evoked dopamine release after documented impairment, alongside preserved energy status and survival in the original group versus controls.",
+      "question": "How much of the original resistance deficit does Del Popolo’s Fig. 6 show was reversed, and does the firing-rate comparison support the same conclusion?",
+      "sources": [
+        {
+          "doi": "10.1523/ENEURO.0330-20.2020",
+          "citation": "Hill E et al. · eNeuro 8 (2021), ENEURO.0330-20.2020, PDF pp. 12–13, Figs. 6–7. Glibenclamide before impairment."
+        },
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. · npj Parkinson’s Disease 12 (2026), 292. Results, Fig. 6e–f and i–k, Discussion on partial reversal in substantia nigra dopamine neurons."
+        },
+        {
+          "doi": "10.1016/j.lfs.2020.118070",
+          "citation": "Abdelkader NF et al. · Life Sciences 257 (2020), 118070. Abstract, Main methods and Key findings. Rotenone mouse model."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Prevention versus recovery. Selected results and figure captions from two mouse-slice studies with overlapping authors, plus the abstract of the toxin study also discussed by Challenger. Targeted correction and retraction searches were limited. Independent review pending.",
+      "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
     }
   ]
 }
