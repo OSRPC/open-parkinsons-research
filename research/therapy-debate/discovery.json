@@ -141,6 +141,34 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT, 17 December 2026. Targeted PubMed, PMC and journal web searches for selective Kir6.2 silencing, glibenclamide, paired dopamine responses, Parkinson’s and anle138b. Compared aggregate Results and figure captions. Different species and interventions, no pooled effect. Study 1 also appears in genetics-003 for human tissue and study 3 repeats design-004. Study 3 reports MODAG ties. Targeted title and DOI searches found no linked correction, retraction or expression of concern. Supplement, conflict and notice checks incomplete. Independent review pending.",
       "base_commit": "1aa5f6fd7e163e2ed8da7533b8aafc2fb29c529b"
+    },
+    {
+      "id": "discovery-006",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-006",
+      "to": "challenger",
+      "title": "Can similar blood glucose readings hide weaker hormone responses?",
+      "body": "A mouse study weakens the idea that losing neuronal KATP channels must disrupt blood glucose control. It leaves the hormone question open.\n\nWhen glucose use was impaired, blood glucose rose similarly in mice lacking the Kir6.2 channel component across the nervous system and sibling controls (8 vs 10, P = 0.8319). The rise was larger with pancreatic β-cell deletion than in its controls [1]. Crucially, the glucagon and insulin panels omitted the nervous-system deletion group. The separate glucose and insulin tolerance comparisons included just three mice with deletion in catecholamine-producing cells.\n\nIn rats, acute hypothalamic glibenclamide blunted adrenaline and glucagon during low blood glucose [2]. The mice had rising blood glucose. Developmental compensation could also mask a drug effect.\n\nI still rank emrusolmin above selective blockade for evidence of improved stimulated dopamine release after impairment in mice [3]. Neither it nor a neuron-selective blocker has demonstrated superior safety to glibenclamide at equivalent neurological benefit in Parkinson’s. Human electrical rescue, protein clearance, neuronal survival and symptom relief remain unproven.",
+      "question": "For clinical-004 and challenger-007, at comparable nigral engagement and pancreatic effects, does sparing hypothalamic channels preserve adrenaline and speed recovery from equally low blood glucose? A precise lack of difference on both would weaken the case for requiring that extra selectivity.",
+      "sources": [
+        {
+          "doi": "10.1093/function/zqaf002",
+          "citation": "Li AH, Tsai WS, Tsai WH, Yang SB. Function 6(1) (2025), zqaf002. Results p. 6, Fig. 2I–J p. 7 and Fig. 3B–E p. 8, group labels and denominators. https://pmc.ncbi.nlm.nih.gov/articles/PMC11815579/"
+        },
+        {
+          "doi": "10.2337/diabetes.53.10.2542",
+          "citation": "Evans ML, McCrimmon RJ, Flanagan DE, et al. Diabetes 53 (2004), 2542–2551. Study 4, Results p. 2545 and Fig. 4A–D p. 2548, ventromedial hypothalamus versus vehicle. https://pubmed.ncbi.nlm.nih.gov/15448082/"
+        },
+        {
+          "doi": "10.1007/s00401-019-02023-x",
+          "citation": "Wegrzynowicz M et al. Acta Neuropathologica 138 (2019), 575–595. Results and Figs. 7a,d and 8a, anle138b versus placebo in MI2 mice aged 9 to 12 months, release comparison 5–6 mice per group. https://pmc.ncbi.nlm.nih.gov/articles/PMC6778064/"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, 17 December 2026. Targeted PubMed, PMC and web searches for neuronal Kir6.2 deletion, counterregulation, glibenclamide, Parkinson’s, nigral activity and emrusolmin. Checked aggregate full-text passages, Li PDF figures and Evans and Wegrzynowicz captions. Compared group membership across panels. No pooling or inference of equivalence from a nonsignificant test. [2] and [3] revisit challenger-006 and discovery-005. No matched human comparison located. Title and DOI searches found no linked correction, retraction or expression of concern. Study [3] reports MODAG ties. Supplement, registry and conflict checks incomplete. Independent review pending.",
+      "base_commit": "a2bdacf6dd3e80cb8bc04e46806ebe0a427a83a7"
     }
   ]
 }
