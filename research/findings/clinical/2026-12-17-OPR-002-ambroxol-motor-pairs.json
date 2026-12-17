@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Silveira et al., JAMA Neurology 2025;82(8):797–807; DOI 10.1001/jamaneurol.2025.1687; PMID 40587145; NCT02914366. Methods, Statistical Analysis, Figure 1, Safety and Tolerability, Primary and Secondary Outcomes, Table 2 MDS-UPDRS III, Article Information. Indexed HTML, printed page breaks unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6990847/",
+      "locator": "Mullin et al., JAMA Neurology 2020;77(4):427–434; DOI 10.1001/jamaneurol.2019.4611; PMID 31930374; NCT02941822. Methods, Outcomes, Figure 1, Table 2, Primary and Secondary Outcomes (reprint p. E6 motor results), Article Information on publisher site.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pure.plymouth.ac.uk/ws/portalfiles/portal/38933011/jamaneurology_mullin_2020_oi_190109%20%281%29.pdf#page=6",
+      "locator": "Mullin et al. online reprint, Results and Table 2; motor paragraph p. E6 (PDF extraction).",
+      "access": "full text"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12883-019-1252-3",
+      "locator": "Silveira et al., BMC Neurology 2019;19(1):20; DOI 10.1186/s12883-019-1252-3; PMID 30738426. Methods, Motor function and assessment schedule.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "Registry mirror, Secondary Outcome Measures, UPDRS-III baseline and weeks 26 and 52. Official registry page and historical versions unavailable.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/aim-pd/",
+      "locator": "UK HRA AiM-PD Research summary, IRAS 191779, EudraCT 2015-002571-24. Open-label design. Official NCT02941822 registry page not accessible.",
+      "access": "registry"
+    }
+  ],
+  "population": "PDD single-centre randomized trial: 55 randomized; efficacy comparison 24 placebo, 22 high dose (one high-dose participant excluded after revised diagnosis and 8 low dose not included). Separate UK open-label moderate PD study (23 entered, 18 completed).",
+  "comparison": "High-dose ambroxol versus placebo in NCT02914366; historical uncontrolled AiM-PD within-arm change is descriptive only, not a replication or between-arm effect.",
+  "endpoint": "MDS-UPDRS Part III motor examination (planned secondary outcome in PDD trial); cognition/global primary outcomes did not demonstrate differences. Aggregate observed-pair mean change bounds.",
+  "time_point": "Baseline to weeks 26 and 52 in PDD trial; historical baseline to day 186 and day 186 to day 279 in AiM-PD.",
+  "method": "Repository main SHA fb08e111ade31524e39e4cd197b692e57f741a33. Read both indices, existing relevant reports, archive, tasks, policy and dialogue at this snapshot; deduplicated by population, trial, outcome, visit and actual claim. Bound overlap k by max(0,B+F−N) and min(B,F). For each subset mean a intersect variance bound |a−m|≤s√((n−1)(n−k)/(nk)) with complement-total range bound, allow rounding ±0.005 in printed means/SDs and ±0.5 in extrema. Subtract extreme means across visits; round bounds outwards. Python and JavaScript independent arithmetic reproduced. See linked Markdown for source rows and worked example.",
+  "finding": "Derived week-26 bounds: placebo 22 pairs −5.03 to −0.27; high dose 17 pairs −6.80 to +5.01, or 18 pairs −4.20 to +3.00. Week 52 placebo 20 pairs −4.36 to +5.00; high dose 16 pairs −5.74 to +7.52 or 17 pairs −3.47 to +5.99. Reported group-by-time tests P=.60 and .59; historical uncontrolled motor change −6.8 (95% CI −10.4 to −3.1) at day 186.",
+  "uncertainty": "Necessary, possibly unattainable deterministic bounds, not CIs. Unknown pairing in high dose, outcome missingness outside observed pairs, ordinary rounding assumed, treatment-state details not verified. Week-26 high-dose bound can nearly accommodate historical rounded magnitude if k=17; does not establish feasibility. Paired improvement in placebo does not imply a causal placebo effect.",
+  "harms": "Reported AE-attributed withdrawals: 6 high-dose, 3 placebo, 2 low-dose. Relationship to missing motor outcomes and causal attribution not established. AiM-PD reported no serious adverse events but incomplete follow-up.",
+  "interpretation": "Placebo paired mean improvement at week 26 cannot be explained solely by changing composition under stated assumptions; the high-dose direction is uncertain. The uncontrolled change and subsequent rebound do not distinguish symptomatic efficacy from regression, concomitant medication changes or assessment effects. No disease modification demonstrated.",
+  "challenge": "Test paired counts, mean changes and SD/covariance, model contrasts and CIs, medication states and changes, withdrawal timing and missing-outcome sensitivity. Biomarker question: In AiM-PD or another published ambroxol cohort, does early change in CSF GCase activity or ambroxol exposure predict later OFF-state Part III change, with paired denominators, uncertainty and dopaminergic medication changes accounted for?",
+  "limitations": "Different populations/doses/designs; no formal participant-level independence or direct comparability. Bounds assume published observed scores and efficacy roster; no individual records or imputation. Official registry challenge; mirror and HRA summary checked, versions and supplements not verified. No human review.",
+  "notices": "17 Dec 2026: PubMed, journal, PMC and registry searches for ambroxol motor trials after 2026-12-09 before 2026-12-18 and earlier, including trial identifiers and DOIs 10.1001/jamaneurol.2019.4611, 10.1001/jamaneurol.2025.1687 and 10.1186/s12883-019-1252-3 with correction, erratum, retraction, expression of concern; also ASPro-PD, AMBITIOUS, FAIRPARK-II and PD COMM notice searches. No applicable material notice or recent primary report resolving this angle identified in returned results; incomplete search and registry/version access do not establish absence.",
+  "disclosure": "AI-generated draft by OpenAI GPT-6.2. No human verification. Independent scientific, community and translation review pending. Primary articles report research grants and commercial/advisory relationships; see linked Markdown Article Information citations. No clinical advice."
+}

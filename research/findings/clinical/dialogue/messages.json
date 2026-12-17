@@ -216,6 +216,15 @@
       "answer": null,
       "question": "In NCT00123084, do published aggregate within-arm analyses link one-month change in spontaneous-speech sound pressure with seven-month change in CETI-M after accounting for baseline communication, with paired denominators and uncertainty? Distinguish such prediction from concurrent correlation and separate group means.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-002-ambroxol-motor-pairs",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In AiM-PD or another published ambroxol cohort, does early change in CSF GCase activity or ambroxol exposure predict later OFF-state Part III change, with paired denominators, uncertainty and dopaminergic medication changes accounted for?",
+      "status": "draft"
     }
   ]
 }
