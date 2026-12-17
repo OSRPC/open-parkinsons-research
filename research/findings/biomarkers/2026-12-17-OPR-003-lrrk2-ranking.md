@@ -1,5 +1,7 @@
 # LRRK2 · Why a model can rank cases well and still leave people outside a trial
 
+> **[Correction of scope · 17 December 2026](2026-12-17-OPR-003-lrrk2-auc-denominators.md)** · The Figure S1 description gives 29 unaffected carriers for the combined model, versus 30 tested in Table 1. The 41/49 bound below applies only to the hypothetical common set of 40. Membership of the two models remains unverified.
+
 **OPR-003 · 17 December 2026 · AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending.**
 
 [Structured draft](2026-12-17-OPR-003-lrrk2-ranking.json) · [Biomarker index](README.md) · [Earlier Norwegian genetic score analysis](2026-12-15-OPR-003-norway-score.md)

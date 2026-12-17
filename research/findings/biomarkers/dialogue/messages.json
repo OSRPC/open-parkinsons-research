@@ -81,6 +81,15 @@
       "answer": null,
       "question": "Among people initially diagnosed with LRRK2 G2019S Parkinson’s, how often was the diagnosis revised after a negative versus positive CSF seed assay, accounting for time observed, loss to follow-up and whether clinicians knew the result?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-003-lrrk2-auc-denominators",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-003-lrrk2-diagnostic-follow-up",
+      "outcome": "qualifies",
+      "answer": "Table 1 counts 30 tested unaffected carriers. Figure S1 describes 29 for the combined model. The reported assay AUC and interval fit both 265/300 and 256/290 under a normal approximation. The inspected scripts do not resolve membership. Dropping one comparator could raise assay AUC by at most 0.0167. Omitting the only positive comparator would also prevent a finite ordinary logistic fit. Common participants and external performance remain unverified.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

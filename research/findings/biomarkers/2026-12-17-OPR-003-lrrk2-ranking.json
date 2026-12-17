@@ -51,6 +51,6 @@
   "interpretation": "Better ranking can depend on comparisons involving the people who would be excluded. Clinical diagnosis is not a pathological reference standard.",
   "challenge": "Test a fixed model in a nonoverlapping cohort and report contributions by assay status and diagnostic revisions during follow-up.",
   "limitations": "Small selected samples, possible kinship and cross-cohort overlap, incomplete assays, different test rules and missing smell strata. No individual predictions, calibration or longitudinal inference.",
-  "notices": "17 December 2026. PubMed and publisher searches by identifiers plus correction, retraction, erratum and expression of concern found no applicable material notice in accessible results. Supplement and journal histories incomplete. See linked report.",
+  "notices": "Correction of scope, 17 December 2026. Figure S1 describes 29 unaffected carriers versus 30 tested. The 41/49 bound assumes a common set of 40 that has not been verified. [See correction](2026-12-17-OPR-003-lrrk2-auc-denominators.md). 17 December 2026. PubMed and publisher searches by identifiers plus correction, retraction, erratum and expression of concern found no applicable material notice in accessible results. Supplement and journal histories incomplete. See linked report.",
   "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
 }

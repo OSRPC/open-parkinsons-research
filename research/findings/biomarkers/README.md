@@ -6,7 +6,8 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
-| 2026-12-17 | OPR-003 | [LRRK2 · Why a model can rank cases well and still leave people outside a trial](2026-12-17-OPR-003-lrrk2-ranking.md) | [JSON](2026-12-17-OPR-003-lrrk2-ranking.json) | Draft |
+| 2026-12-17 | OPR-003 | [LRRK2 · Can one fewer carrier explain the Norwegian ranking gain?](2026-12-17-OPR-003-lrrk2-auc-denominators.md) | [JSON](2026-12-17-OPR-003-lrrk2-auc-denominators.json) | Draft |
+| 2026-12-17 | OPR-003 | [LRRK2 · Why a model can rank cases well and still leave people outside a trial](2026-12-17-OPR-003-lrrk2-ranking.md) | [JSON](2026-12-17-OPR-003-lrrk2-ranking.json) | Draft · **[Correction](2026-12-17-OPR-003-lrrk2-auc-denominators.md)** |
 | 2026-12-17 | OPR-002 | [AMBITIOUS · Can one-year cognitive changes in other cohorts verify the assumed precision?](2026-12-17-OPR-002-gba1-moca-variability.md) | [JSON](2026-12-17-OPR-002-gba1-moca-variability.json) | Draft |
 | 2026-12-16 | OPR-003 | [How many assay-positive people with REM sleep behaviour disorder would a smell cutoff miss?](2026-12-16-OPR-003-sleep-smell-eligibility.md) | [JSON](2026-12-16-OPR-003-sleep-smell-eligibility.json) | Draft |
 | 2026-12-16 | OPR-003 | [Would a positive test requirement mainly exclude people whose diagnosis later changed?](2026-12-16-OPR-003-diagnostic-revisions.md) | [JSON](2026-12-16-OPR-003-diagnostic-revisions.json) | Draft |

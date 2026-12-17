@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mds.70553",
+      "locator": "Theresa Lüth et al. α-Synuclein Seeding Discriminates Between LRRK2 G2019S Variant Carriers with and Without Parkinson’s Disease. Movement Disorders, 28 September 2026, online ahead of print, DOI 10.1002/mds.70553, PMID 42806694. Original observational research. Wiley PDF text, pp 1–7 in the online version. See p 1 Funding Agencies, p 2 recruitment and assay, p 3 Table 1 and Statistical Analysis, p 4 Data Sharing and first Results subsection, p 6 Financial Disclosures and Conflicts of Interest. Final volume, issue and pagination unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/mds.70553",
+      "locator": "Lüth et al. [1], same paper. Wiley Supporting Information listing, mds70553-sup-0002-SupinfoS2.docx, Figure S1 description, sentence giving group counts and AUC. Indexed caption text only, unpaginated. Figure image and underlying file unverified.",
+      "access": "supplement"
+    },
+    {
+      "url": "https://github.com/LuethTheresa/MitochondrialPolygenicScoreAndAgeAtOnset/blob/52d2080af53578ea27100ba03eaae8b712173af1/README.md#L35-L58",
+      "locator": "LuethTheresa. MitochondrialPolygenicScoreAndAgeAtOnset. GitHub public software repository cited in [1], p 4. Snapshot 52d2080af53578ea27100ba03eaae8b712173af1 of 18 August 2026. Root file list, README lines 35–58 and static review of PCA.sh, PCA_visualize.R, MGS_HG19.sh and MGS_HG38.sh. Software documentation. The README lists Zenodo DOI 10.5281/zenodo.19664620. Archived contents unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "Michael J. Fox Foundation for Parkinson’s Research, responsible party affiliation. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). ClinicalTrials.gov, NCT01141023, update posted 14 November 2023. Registry record, unpaginated, Study Overview and Locations, Norway, Trondheim. Indexed record text, no history comparison.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42806694/",
+      "locator": "US National Library of Medicine. PubMed record for Lüth et al. [1], 2026, PMID 42806694. Indexed publication date, ahead-of-print status, identifiers and abstract excerpts only. Bibliographic cross-check.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12210625/",
+      "locator": "Georg Heinze and Michael Schemper. A solution to the problem of separation in logistic regression. Statistics in Medicine, 2002, 21(16), 2409–2419. DOI 10.1002/sim.1047, PMID 12210625. Methodological study. PubMed abstract only, opening four sentences on diverging estimates and penalisation. No Norwegian data.",
+      "access": "abstract"
+    }
+  ],
+  "population": "Norway, LRRK2 G2019S. Of 22 with Parkinson’s and 54 unaffected, Table 1 includes 10 and 30 with CSF assay results, respectively. Figure S1 description gives 10 and 29.",
+  "comparison": "Binary seed amplification assay versus assay plus age at examination and sex. Common analysis set unverified.",
+  "endpoint": "Area under the ROC curve (AUC) for current clinical status. Sensitivity to the analysis denominator and logistic separation.",
+  "time_point": "Cross-sectional examination, no prediction horizon.",
+  "method": "[Report](2026-12-17-OPR-003-lrrk2-auc-denominators.md) · [Clinical parent](../clinical/2026-12-17-OPR-003-lrrk2-diagnostic-follow-up.md) · [Earlier draft](2026-12-17-OPR-003-lrrk2-ranking.md) · ad8bd71ae7d4d98a42369473bb61054fff1a458d. Searched LRRK2 G2019S seeding Norway, mds.70553, Figure S1 and notices. Checked article, caption and cited GitHub code. Recalculated binary AUC and approximate intervals from group counts. Enumerated both possible omission categories and half-point totals.",
+  "finding": "Reported AUC 0.883 (CI 0.75–1.00) and 0.97 (0.92–1.00). Derived 265/300 and 256/290 both reproduce the first rounded estimate and interval under a 95% normal approximation. Omitting one unaffected carrier raises binary AUC by at most 1/60. The combined model still gains at least 280/290 − 261/290 = 19/290 under the stated assumptions. If all positives were cases, ordinary unpenalised logistic maximum likelihood would have no finite solution.",
+  "uncertainty": "The published interval method and membership of both models were not verified. The lower bound is descriptive, not a confidence limit or test of improvement.",
+  "harms": "A positive-only entry rule would miss 2/10 tested cases. Actual exclusion, adverse events and treatment effects were not measured in this comparison.",
+  "interpretation": "Correction of scope. The earlier 41/49 share requires both curves to include all 40. A change of denominator alone cannot explain the apparent improvement under a nested subset assumption.",
+  "challenge": "Check aggregate model-specific counts, reasons for omission, convergence and penalisation. Repeat both curves on identical participants and validate a fixed model in a nonoverlapping cohort.",
+  "limitations": "Assumes a subset of the Table 1 sample with the same ten cases, ordinary unweighted empirical ranking and nearest rounding. Referral, possible sample overlap and model optimism limit interpretation. No prediction of conversion or treatment response.",
+  "notices": "17 December 2026. No material correction, retraction or expression of concern identified in the accessible PubMed and publisher results for the studies checked. Journal histories, figure files and Zenodo archive remain incomplete. This note corrects the scope of the OSRPC draft.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}
