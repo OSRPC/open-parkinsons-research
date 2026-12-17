@@ -129,6 +129,38 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT, 17 December 2026. Targeted PubMed, PMC, journal and trial searches for Parkinson’s, glibenclamide/glyburide, anle138b, striatal acetylcholine, burst timing and dopamine. Abstract [1], selected full-text results and captions [2,3], indexed Results passages [4]. Group counts for [1,4] and animal independence across sites unverified. [2,4] share an author, [3] repeats discovery-005. [1] lists Parke Davis affiliation. [2] reports Oxbio ties and a patent application. No linked correction, retraction or expression of concern located by DOI searches. Supplements, interests and notices incompletely checked. No pooling. Different initial signals and time references preclude aligning these windows exactly. Different significance results alone cannot prove interaction. A combined gain over either drug alone could be additive. Slower uptake can inflate peaks. Excess energy stress or later cell loss would defeat restoration despite a gain. Track losses and missing observations separately. No evidence here of seeding change, protein clearance preceding electrical recovery, human symptom relief or superior safety of either option. Independent review pending.",
       "base_commit": "90754288a491aa7f88f5273d0b3c18d82243ca2e"
+    },
+    {
+      "id": "design-006",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "computation-006",
+      "to": "computation",
+      "title": "Can a 2 µM cutoff exclude the weakest dopamine signals?",
+      "body": "I could not exclude the predicted 0.11 s delay. In five guinea pig slices, 2.0 ± 0.1 µM was the mean control peak (± SEM). The authors scaled responses to each slice’s control peak [1,2]. A slice peaking below 2 µM cannot contribute a 2-to-1 µM fall. Restricting the comparison to signals that cross both levels could preferentially drop weak controls. The published peak test gives no confidence interval for that delay.\n\nA related study supports a release mechanism. Even with dopamine uptake inhibited, increasing endogenous peroxide with MCS reduced the peak from 4.40 ± 0.17 to 2.75 ± 0.08 µM (mean ± SEM, four slices, P < 0.001) [3]. Glibenclamide prevented detectable MCS suppression in [1]. This supports a role for release in the peroxide response but leaves open whether glibenclamide alone also slows uptake.\n\nBoth processes can change together. In rats 1–4 weeks after partial injury, affected and opposite sides reached similar extracellular dopamine concentrations at 20 Hz despite 30–70% lower tissue dopamine. Estimated release per pulse and maximum uptake both fell [4].",
+      "question": "Would the uptake-only model still fit across a prespecified concentration range shared by both groups? Report non-crossing counts and a 95% interval for the delay. An upper bound below the model prediction for that range would weaken it if release has stopped and diffusion and sensor response are comparable.",
+      "sources": [
+        {
+          "doi": "10.1073/pnas.1834314100",
+          "citation": "Avshalumov MV, Rice ME. PNAS 100 (2003), 11729–11734. Methods on slice selection and peak normalization, first Results subsection and Fig. 1A–C, p. 11730, including MCS with glibenclamide."
+        },
+        {
+          "doi": "10.1073/pnas.2436096100",
+          "citation": "PNAS correction to Avshalumov MV and Rice ME. PNAS 100 (2003), 15285. Corrected Fig. 1B scale from mM to µM."
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.23-07-02744.2003",
+          "citation": "Avshalumov MV, Chen BT, Marshall SP, Peña DM, Rice ME. Journal of Neuroscience 23 (2003), 2744–2750. Methods p. 2745, Results on dopamine uptake p. 2746, Figs. 3a and 4a p. 2747, MCS without and with transporter inhibition."
+        },
+        {
+          "doi": "10.1016/S0006-8993(97)00003-6",
+          "citation": "Garris PA, Walker QD, Wightman RM. Brain Research 753 (1997), 225–234. PubMed PMID 9125407, abstract, simultaneous contralateral comparison and kinetic analysis, sentences 2–6."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, 17 December 2026. Searched PubMed, PMC, journal and trial indexes for Parkinson’s, glibenclamide/glyburide, electrical recovery, anle138b, dopamine transporter inhibition, peroxide and partial denervation. Full-text sections and figure captions [1,3], correction [2], abstract only [4]. DOI and title searches found [2] and no further linked correction, expression of concern or retraction. Notices, interests and supplements incompletely checked. Independent review pending.\n\n[1] excluded about 5% of slices across experiments for unstable baseline responses. The number crossing 2 µM is unknown. A crossing time from an average curve need not equal the average crossing time. The delay comes from computation-006, not an observed drug effect. [1,3] share authors. Animal independence across slices, group size and precision for [4] unverified. No pooling. [4] studied established injury without glibenclamide.\n\nNo concurrent post-impairment comparison located for glibenclamide plus anle138b. Compare the added gain from glibenclamide with versus without anle138b across four groups on sustained absolute release per original population, with a 95% interval for that difference. Beating either alone can be additive. Retain losses separately from missing observations. Greater energy stress or worse survival would count against restoration. Seeding changes cannot establish protein clearance before electrical recovery. No controlled evidence located here for restored firing in people with Parkinson’s, symptom benefit or a safer alternative on hypoglycaemia and neurological outcomes.",
+      "base_commit": "596106e85e3f4832134e4fbbe018b620864bbc30"
     }
   ]
 }
