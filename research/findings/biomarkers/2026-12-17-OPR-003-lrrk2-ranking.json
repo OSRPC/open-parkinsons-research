@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mds.70553",
+      "locator": "Theresa Lüth et al. α-Synuclein Seeding Discriminates Between LRRK2 G2019S Variant Carriers with and Without Parkinson’s Disease. Movement Disorders, 2026, published online 28 September, DOI 10.1002/mds.70553, PMID 42806694. Original cohort research. Wiley PDF text, pp 1–2 funding and Norwegian Study Cohort, p 3 Table 1 and Statistical Analysis, p 4 Results (first two subsections), p 6 Financial Disclosures. Figure S1 itself unavailable. Article-level peer review history unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42806694/",
+      "locator": "US National Library of Medicine, PubMed. Lüth et al. [1], 2026. Metadata and abstract, Results. Indexed ahead of print without volume, issue or final page range. The abstract gives the combined AUC. The full Results distinguish the two models.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/89495257/Garrido_et_al_2019_Annals_of_Clinical_and_Translational_Neurology.pdf",
+      "locator": "Alicia Garrido et al. α-synuclein RT-QuIC in cerebrospinal fluid of LRRK2-linked Parkinson’s disease. Annals of Clinical and Translational Neurology, 2019, 6(6), 1024–1032. DOI 10.1002/acn3.772, PMID 31211166. Peer-reviewed primary cohort article [4]. University of Edinburgh archived PDF text, using printed numbering within that copy, p 2 patient groups, p 3 assay classification and Results, p 4 Table 1 and smell comparison, p 7 Discussion and Conflicts of Interest.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.research.ed.ac.uk/en/publications/%CE%B1-synuclein-rt-quic-in-cerebrospinal-fluid-of-lrrk2-linked-parkin/",
+      "locator": "University of Edinburgh Research Explorer. Garrido et al. [3], 2019. Research output classification and abstract, unpaginated. Same study.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://mytohealth.net/wp-content/uploads/2023/05/Siderowf_Lancet-Nerology_2023.pdf",
+      "locator": "Andrew Siderowf et al. Assessment of heterogeneity among participants in the Parkinson’s Progression Markers Initiative cohort using α-synuclein seed amplification: a cross-sectional study. The Lancet Neurology, 2023, 22(5), 407–417. DOI 10.1016/S1474-4422(23)00109-6, PMID 37059509. Primary cross-sectional analysis, individual review history unverified. Journal PDF text via MyToHealth, p 407 Summary, pp 409–410 Methods, p 411 Table 2 and Results, p 412 Figure 1, p 413 carrier results and p 415 genotype limitation.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37059509/",
+      "locator": "US National Library of Medicine, PubMed. Siderowf et al. [5], 2023. Indexed citation and conflict of interest excerpts, LC-M disclosure. Direct page access limited.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "locator": "Michael J. Fox Foundation for Parkinson’s Research, Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). ClinicalTrials.gov, NCT01141023, 2010, update posted 14 November 2023. Registry, unpaginated, Study Overview, Locations for Norway and Spain and Study Record Dates. Site list only, no peer review.",
+      "access": "registry"
+    }
+  ],
+  "population": "LRRK2 G2019S carriers with and without manifest Parkinson’s disease (PD). Norway 10 and 30, Barcelona 15 and 16, PPMI 123 and 159 with classified tests [1,3,5].",
+  "comparison": "Binary CSF α-synuclein seed assay alone versus adding age at examination and sex in Norway. Separate binary benchmarks in Barcelona and PPMI.",
+  "endpoint": "Area under the ROC curve (AUC) for current clinical status and the fraction of clinically affected carriers excluded by a hypothetical positive-only rule.",
+  "time_point": "Cross-sectional assay assessment. No prospective risk horizon.",
+  "method": "[Report](2026-12-17-OPR-003-lrrk2-ranking.md) · main 39831f7cfc512d31bf59ad970a7772cd211e6627. Equal weight per case–nonmanifest pair, ties worth half. Bound contribution by case assay status using a two-decimal rounding interval. Check against mean of case positivity and nonmanifest negativity. Wilson 95% intervals for proportions.",
+  "finding": "Norway [1, pp 3–4] reported AUC 0.883 for assay alone and 0.97 with age and sex. Derived binary credit 265/300. At least 20.5 of the minimum 24.5 additional points must involve the two negative cases if all 40 contributed to both empirical AUCs. Their share of net gain is at least 41/49. Positive-only eligibility still excludes 2/10. Binary AUCs reconstructed for Barcelona and PPMI are 0.606 and 0.793.",
+  "uncertainty": "Reported Norway CIs 0.75–1.00 and 0.92–1.00. No paired interval for improvement derived. Identical complete cases and empirical AUC assumed. No independent prediction validation verified.",
+  "harms": "A positive-only rule could exclude clinically diagnosed people. Actual recruitment losses, adverse events and treatment effects were not estimated.",
+  "interpretation": "Better ranking can depend on comparisons involving the people who would be excluded. Clinical diagnosis is not a pathological reference standard.",
+  "challenge": "Test a fixed model in a nonoverlapping cohort and report contributions by assay status and diagnostic revisions during follow-up.",
+  "limitations": "Small selected samples, possible kinship and cross-cohort overlap, incomplete assays, different test rules and missing smell strata. No individual predictions, calibration or longitudinal inference.",
+  "notices": "17 December 2026. PubMed and publisher searches by identifiers plus correction, retraction, erratum and expression of concern found no applicable material notice in accessible results. Supplement and journal histories incomplete. See linked report.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

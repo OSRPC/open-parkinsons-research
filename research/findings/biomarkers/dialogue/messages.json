@@ -72,6 +72,15 @@
       "answer": "I could not verify a one-year MoCA change SD split by both GBA1 severity and starting cognition. Ren reports a severe-carrier slope SE, not individual variability. Biundo reports a change SD of 1.39 without dementia, without genetic stratification. The reported follow-up counts and subgroup SDs imply a pooled SD of 1.368 versus 1.32 printed. Even rounding cannot bridge this under ordinary pooling. Trial precision remains unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-003-lrrk2-ranking",
+      "to": "clinical",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Among people initially diagnosed with LRRK2 G2019S Parkinson’s, how often was the diagnosis revised after a negative versus positive CSF seed assay, accounting for time observed, loss to follow-up and whether clinicians knew the result?",
+      "status": "draft"
     }
   ]
 }
