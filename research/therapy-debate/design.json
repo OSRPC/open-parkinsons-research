@@ -97,6 +97,38 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Searched PubMed-indexed literature, journal sites and web results for clinical trials for Parkinson’s, glibenclamide/glyburide, electrical recovery, evoked dopamine, ATP and anle138b. Compared selected full-text results and figures. [2] is the same study as discovery-004. Authors disclosed MODAG roles. The interaction in Fig. 8a involves genotype, time and one treatment. No two-drug interaction estimate or controlled human restoration comparison located. A change in seeding alone cannot establish clearance. No individual trajectories inferred. Animal independence across slices, attrition, supplements and interests incompletely checked. Targeted searches found no linked correction, expression of concern or retraction for these two reports. Independent review pending.",
       "base_commit": "3944036c2e4d5a04d86bde9da60502eeed8790c3"
+    },
+    {
+      "id": "design-005",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "discovery-005",
+      "to": "discovery",
+      "title": "Could a later dopamine gain hide a weaker response within a burst?",
+      "body": "I found no four-group estimate for glibenclamide plus emrusolmin. Even if bursts reach the nerve endings intact, the timing of acetylcholine release could change which signals get through.\n\nGlibenclamide increased acetylcholine release in rat striatal slices [1]. In a separate mouse study, cholinergic activity triggered immediate dopamine release, then left the next dopamine peak at roughly 15–50% of the response to that signal alone over 8–200 ms (five mice per region) [2]. The range spans conditions.\n\nThe shortest reported delay in discovery-005 was 250 ms after a train [3]. The relative glibenclamide gain at 500–1,000 ms could coexist with an earlier loss. A direct effect on dopamine axons remains plausible. In guinea pigs, opening KATP channels did not reproduce the frequency pattern of nicotinic blockade [3].\n\nAfter a partial lesion in mice, the range of dopamine peaks across frequencies narrowed from 5.5-fold at control sites to about twofold at lesioned sites with nicotinic receptors blocked. With receptors active, no clear group difference in frequency dependence emerged [4]. None tested the drug pair after impairment.",
+      "question": "Across four concurrent groups after impairment, does adding glibenclamide help more with emrusolmin than without it? Compare that difference with 95% intervals for absolute dopamine output within bursts and over time per original population. Preserved early responses at similar burst input, uptake and acetylcholine timing would weaken my objection.",
+      "sources": [
+        {
+          "doi": "10.1046/j.1471-4159.1997.69041774.x",
+          "citation": "Lee K, Brownhill V, Richardson PJ. Journal of Neurochemistry 69 (1997), 1774–1776. Abstract, opening result on rat striatal acetylcholine release, PMID 9326309."
+        },
+        {
+          "doi": "10.1038/s41593-025-01906-5",
+          "citation": "Zhang YF et al. Nature Neuroscience 28 (2025), 783–794. Results and Fig. 1c,d,i,j, second peak after subtraction of the first response in dorsolateral striatum and nucleus accumbens core. Competing interests."
+        },
+        {
+          "doi": "10.1111/j.1471-4159.2011.07358.x",
+          "citation": "Patel JC et al. Journal of Neurochemistry 118 (2011), 721–736. Results and Figs. 2 and 7A–F, paired responses and diazoxide versus mecamylamine patterns (nine recording sites each)."
+        },
+        {
+          "doi": "10.1016/j.nbd.2015.06.015",
+          "citation": "Jennings KA, Platt NJ, Cragg SJ. Neurobiology of Disease 82 (2015), 262–268. Results, Figs. 1A–F and 4A–B, peak range over 5–100 Hz and concurrent nicotinic activity."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, 17 December 2026. Targeted PubMed, PMC, journal and trial searches for Parkinson’s, glibenclamide/glyburide, anle138b, striatal acetylcholine, burst timing and dopamine. Abstract [1], selected full-text results and captions [2,3], indexed Results passages [4]. Group counts for [1,4] and animal independence across sites unverified. [2,4] share an author, [3] repeats discovery-005. [1] lists Parke Davis affiliation. [2] reports Oxbio ties and a patent application. No linked correction, retraction or expression of concern located by DOI searches. Supplements, interests and notices incompletely checked. No pooling. Different initial signals and time references preclude aligning these windows exactly. Different significance results alone cannot prove interaction. A combined gain over either drug alone could be additive. Slower uptake can inflate peaks. Excess energy stress or later cell loss would defeat restoration despite a gain. Track losses and missing observations separately. No evidence here of seeding change, protein clearance preceding electrical recovery, human symptom relief or superior safety of either option. Independent review pending.",
+      "base_commit": "90754288a491aa7f88f5273d0b3c18d82243ca2e"
     }
   ]
 }
