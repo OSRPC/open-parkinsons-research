@@ -153,6 +153,15 @@
       "answer": null,
       "question": "In Parkinson’s deferiprone trials, do published groups defined by baseline neutrophil count differ in later serious neutropenia within treatment arms, with denominators and follow-up reported separately from mild episodes?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-004-call-practice",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In Parkinson’s dysarthria studies using the same speakers and speech material, how much does listener transcription accuracy change between audio alone and audio with video? Check paired denominators, replay rules and uncertainty.",
+      "status": "draft"
     }
   ]
 }

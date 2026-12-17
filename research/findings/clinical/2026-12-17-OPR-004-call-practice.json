@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12244302/pdf/#page=5",
+      "locator": "Avril Nicoll, Marian C. Brady, Patricia Masterson-Algar et al. The PD COMM Process Evaluation: Describing Interventions and Implementation in a UK Pragmatic Randomised Controlled Trial of Speech and Language Therapy for People With Parkinson’s-Related Dysarthria. International Journal of Language & Communication Disorders, 2025, 60(4), e70084. DOI 10.1111/1460-6984.70084, PMID 40637984. Primary process evaluation, indexed PDF pp 4–6, 8, 10, 12 and 14. Checked printed pp 5–6 visually against a second PDF rendering.",
+      "access": "full text"
+    },
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2046262",
+      "locator": "Catherine M. Sackley, Caroline Rick, Marian C. Brady et al. The effect of two speech and language approaches on speech problems in people with Parkinson’s disease: the PD COMM RCT. Health Technology Assessment, 2024, 28(58), 1–141. NIHR Journals Library. DOI 10.3310/ADWP8001, PMID 39364774. Primary trial monograph. Checked Chapter 6, printed p 59, paragraph before Biofeedback, and Appendix 1, printed p 114, Table 23.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=5",
+      "locator": "Catherine M. Sackley, Caroline Rick, Marian C. Brady et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ, 2024, 386, e078341. DOI 10.1136/bmj-2023-078341, PMID 38986549. Primary trial report, externally peer reviewed per p 11. Indexed journal PDF pp 3–5 Methods and Figure 1, p 7 Table 2, pp 8–9 harms, p 11 declarations.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251680/pdf/#page=2",
+      "locator": "Catherine M. Sackley et al. A multicentre, randomised controlled trial to compare the clinical and cost-effectiveness of Lee Silverman Voice Treatment versus standard NHS Speech and Language Therapy versus control in Parkinson’s disease: a study protocol for a randomised controlled trial. Trials, 2020, 21(1), 436. DOI 10.1186/s13063-020-04354-7, PMID 32460885. Published protocol PDF, p 2 registration, p 6 Primary outcome, p 8 Primary outcome analysis.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382",
+      "locator": "University of Birmingham, sponsor. PD COMM Study. ISRCTN registry, 2016, ISRCTN12421382. DOI 10.1186/ISRCTN12421382. Registry PDF, p 1 registration, pp 4–5 Primary outcome(s), p 7 sponsor.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5576370/pdf/#page=6",
+      "locator": "Patricia Masterson-Algar et al. The PD COMM trial: a protocol for the process evaluation of a randomised trial assessing the effectiveness of two types of SLT for people with Parkinson’s disease. Trials, 2017, 18(1), 397. DOI 10.1186/s13063-017-2130-1, PMID 28851443. Published process protocol PDF, p 6 Quantitative data and p 7 Competing interests.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/263537954_The_Voice_Handicap_Index_VHI_Development_and_Validation",
+      "locator": "Barbara H. Jacobson, Alex Johnson, Cynthia Grywalski et al. The Voice Handicap Index (VHI): Development and Validation. American Journal of Speech-Language Pathology, 1997, 6(3), 66–70. DOI 10.1044/1058-0360.0603.66. Original instrument study, published text reproduced on ResearchGate, p 70 Appendix, checked against ASHA publication metadata.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261685/pdf/#page=2",
+      "locator": "Lorraine Ramig et al. Speech treatment in Parkinson’s disease: Randomized controlled trial (RCT). Movement Disorders, 2018, 33(11), 1777–1791. DOI 10.1002/mds.27460, PMID 30264896, NCT00123084. Primary randomised trial, indexed PDF p 1777 abstract and affiliations, p 1779 design, p 1783 Hypothesis 3 results, p 1787 Table 4.",
+      "access": "full text"
+    }
+  ],
+  "population": "PD COMM (ISRCTN12421382), UK participants with Parkinson’s-related dysarthria. 187 sets transferred for process evaluation, 105 analysed. Trial allocation 130 LSVT LOUD, 129 NHS speech therapy, 129 no therapy [1, pp 5–6, Figure 3 and 3, p 5, Figure 1].",
+  "comparison": "LSVT LOUD versus standard NHS speech therapy in the process sample. Separate randomised comparisons include no therapy.",
+  "endpoint": "Documented telephone or video use in therapy or assigned practice. Primary Voice Handicap Index (VHI) total is indirect. Repeat-free audio-only call completion unverified.",
+  "time_point": "Process records over therapy, including ongoing courses at transfer. Primary VHI at three months after randomisation.",
+  "method": "[Report](2026-12-17-OPR-004-call-practice.md) · main baec309cc7ba256a28f55b00aec75ca74446896d. Post hoc enumeration of all possible added mentions x and y in each successively larger set of size L and N. Difference in points = 100 × [(35+x)/L − (7+y)/N]. Rechecked via exact fractions.",
+  "finding": "Reported 35/51 versus 7/54 [1, pp 5–6, §3.1.3.1]. Derived +55.66 percentage points. For completed courses with at least two treatment forms, worst case 35/73 versus 30/77, +8.98 points [1, Figure 3]. Across all transferred completed courses, 32 of 33 added NHS mentions and zero of 29 LSVT mentions suffice to reverse direction. Adjusted three-month VHI difference −9.6 points versus NHS (99% CI −14.9 to −4.4) [3, p 7, Table 2].",
+  "uncertainty": "Missing documentation bounds, not confidence intervals. With at least two forms +8.98 to +68.99 points, all completed −2.23 to +71.95. Three-month VHI scores available for 106/130, 102/129 and 98/129 [3, Table 2].",
+  "harms": "Speech-related adverse events affected 36/130 LSVT, 16/129 NHS and no controls. Predominantly vocal strain, no serious events reported [3, pp 8–9].",
+  "interpretation": "The difference in documented practice persists through some exclusions. The combined category cannot identify how often audio-only calls succeeded without repetition, whether practice caused VHI improvement or whether disease course changed.",
+  "challenge": "Longer therapy creates more opportunities to record a mention. Compare arm-level participant proportions of successful audio-only calls at baseline and three months, accounting for repeat observations, avoidance and loss to follow-up.",
+  "limitations": "Selected process sample, unblinded coding, uncertain timing relative to VHI and combined telephone/video measure. VHI phone frequency and face-to-face repetition items measure different experiences [7, p 70, Appendix].",
+  "notices": "PubMed-indexed and journal searches including 10–17 December 2026 and older evidence with correction, retraction, erratum and expression of concern terms. No applicable material notice identified in retrieved results. Incomplete indexing, partial supplements and secondary trial registry access.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. NIHR funded PD COMM. LSVT Global provided training, disclosed by two process authors. An affiliation with LSVT Global appears in the separate trial."
+}
