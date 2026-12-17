@@ -108,6 +108,15 @@
       "answer": "PERSPECTIVE counts imply 200–204 of 214 had baseline maximum loudness, sentence intelligibility and patient speech ratings plus week-8 ratings. Requiring repeat loudness would exclude at least 24 of them. HiCommunication predicted short-term acoustic response in completers and omitted intelligibility because of a ceiling. Neither analysis establishes whether loudness adds predictive value for later patient-reported communication.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-004-expand-response-sets",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-004-reading-and-monologue",
+      "outcome": "unresolved",
+      "answer": "A filter alone cannot explain the published counts. The 2024 exact intervals imply 34 paired speech-arm reading tests but 36 voice-quality pairs. A subset with both could contain at most 34, yet the 2026 classifier assigns both outcomes to 35. Rounding a change can alter a label but cannot add a pair. Only predictor imputation is explicit in the later methods. Recovered measurements, other handling or a reporting difference remain unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

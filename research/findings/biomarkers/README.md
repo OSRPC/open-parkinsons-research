@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-004 | [HiCommunication · Can the prediction study be a subset of the earlier recordings?](2026-12-17-OPR-004-expand-response-sets.md) | [JSON](2026-12-17-OPR-004-expand-response-sets.json) | Draft |
 | 2026-12-17 | OPR-004 | [Speech · Who would a repeat loudness test leave out of a prediction study?](2026-12-17-OPR-004-loudness-prediction.md) | [JSON](2026-12-17-OPR-004-loudness-prediction.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIRPARK-II · How many people completed follow-up outside the MRI analysis?](2026-12-17-OPR-001-mri-follow-up.md) | [JSON](2026-12-17-OPR-001-mri-follow-up.json) | Draft |
 | 2026-12-17 | OPR-003 | [LRRK2 · Can one fewer carrier explain the Norwegian ranking gain?](2026-12-17-OPR-003-lrrk2-auc-denominators.md) | [JSON](2026-12-17-OPR-003-lrrk2-auc-denominators.json) | Draft |

@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267236/pdf/#page=3",
+      "access": "full text",
+      "locator": "Hanna Steurer, Franziska Albrecht, Joakim Körner Gustafsson et al. Speech and neuroimaging effects following HiCommunication: a randomized controlled group intervention trial in Parkinson’s disease. Brain Communications, 2024, 6(4), fcae235. DOI 10.1093/braincomms/fcae235, PMID 39051026. Parent trial report, article-level peer review history unverified. NCT03213873. Indexed PubMed Central PDF, pp 3–4 Participants, Adherence and missing data, Figure 1 and Speech recordings, p 5 Table 2 and Statistical analyses, p 6 interval method, p 7 acoustic results, pp 10–11 Figures 3–4 captions, p 14 funding and disclosures. Aggregate results only."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6849188/pdf/#page=4",
+      "access": "protocol",
+      "locator": "Erika Franzén, Hanna Johansson, Malin Freidle et al. The EXPANd trial: effects of exercise and exploring neuroplastic changes in people with Parkinson’s disease: a study protocol for a double-blinded randomized controlled trial. BMC Neurology, 2019, 19(1), 280. DOI 10.1186/s12883-019-1520-2, PMID 31718583. Published protocol, review history unverified. Indexed PMC PDF p 3 Recruitment and screening, pp 5–6, primary and speech measures, p 8 funding and competing interests."
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/73/NCT03213873/Prot_SAP_000.pdf#page=1",
+      "access": "protocol",
+      "locator": "Karolinska Institutet. Effects of the HiBalance-program: Linking Clinical Signs and Symptoms to Changes in the Brain in People With Parkinson´s Disease. ClinicalTrials.gov NCT03213873, 2017 protocol with EXPAND main-paper analysis plan dated 2 November 2020. Indexed study PDF, pp 10–13 hypotheses and p 16 Other information of importance. Registry document."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT03213873",
+      "access": "registry",
+      "locator": "Karolinska Institutet. Neuroplasticity in Parkinson´s Disease After Training (BETA-PD). ClinicalTrials.gov NCT03213873, 2017, update posted 25 March 2025. ICH GCP registry mirror, unpaginated, Arms and Interventions, Primary Outcome Measures, Other Outcome Measures, Sponsor and Study Record Dates. Registry metadata."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1877718X261453191#page=13",
+      "access": "full text",
+      "locator": "Hanna Steurer, Ellika Schalling, Erika Franzén et al. Baseline predictors of response to a group-based speech and communication intervention in Parkinson’s disease: A secondary analysis of a randomized controlled trial. Journal of Parkinson’s Disease, 2026, 16(5), 965–979. DOI 10.1177/1877718X261453191, PMID 42183643. EXPANd, NCT03213873. Secondary prediction study. Article-level review history unverified. SAGE PDF with printed pagination 1–15. See pp 3–4 for eligibility, predictor imputation, Figure 1 and responder criteria, pp 5–7 measurements, Table 1 and evaluation, p 9 Table 2 notes, p 11 Table 4 and p 14 funding and disclosures."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X261453191",
+      "access": "full text",
+      "locator": "Steurer et al. [5]. SAGE HTML, Participants, Responder classification, Tables 1 and 4 and supplemental listing, same secondary study."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267236/",
+      "locator": "Steurer et al. [1]. Indexed PMC HTML of the same article, issue metadata, Results on clinically relevant change and reliable change, Figures 3 and 4 captions and supplementary material listing.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42183643/",
+      "locator": "Steurer et al. [5]. PubMed citation header and abstract only. Final volume, issue, pages and identifiers.",
+      "access": "abstract"
+    }
+  ],
+  "population": "EXPANd NCT03213873, 47 people assigned to HiCommunication, 48 to HiBalance. Parkinson’s disease at Hoehn and Yahr stages 2–3, age ≥60. Same trial in both reports [1, pp 3–4, 5, p 3].",
+  "comparison": "Within each arm, compare earlier paired acoustic measurements with the 2026 prediction study restricted to participants with at least 60% attendance. Test whether retaining only complete pairs could produce the later counts.",
+  "endpoint": "Reading loudness gain ≥2 dBC and Acoustic Voice Quality Index decrease ≥0.54 [1, p 6, 5, p 4]. Secondary analysis of internal reading prediction accuracy [5, p 11, Table 4].",
+  "time_point": "Before and immediately after ten weeks of training. The later paper specifies within two weeks of completion [5, p 3].",
+  "method": "[Report](2026-12-17-OPR-004-expand-response-sets.md) · main f5a8a32aaf74629fb59cd261d84e52396caa5d40. Enumerated fractions matching all rounded percentages and exact 95% limits [1, p 7] using beta quantiles and binomial inversion. Checked totals against Figures 3 and 4. Compared the maximum possible overlap with [5, p 4, Figure 1]. Removed one actual responder from the fixed confusion matrix in each possible prediction category.",
+  "finding": "A filter alone cannot explain the published counts. The 2024 exact intervals imply 34 paired speech-arm reading tests but 36 voice-quality pairs. A subset with both could contain at most 34, yet the 2026 classifier assigns both outcomes to 35. Rounding a change can alter a label but cannot add a pair. Only predictor imputation is explicit in the later methods. Recovered measurements, other handling or a reporting difference remain unresolved. Voice quality counts inferred as 14/36 and 8/39 in 2024 versus 14/35 and 8/38 reported in 2026. Reading counts inferred as 20/34 and 5/38 versus 21/35 and 5/38.",
+  "uncertainty": "If one responder was added and all other labels and predictions stayed fixed, its removal gives 27/34 or 28/34 correct versus 20/34 for predicting response in everyone. Conditional arithmetic only. Reading group-by-time estimate 2.3 dBC (95% CI 0.8 to 3.8) [1, p 7].",
+  "harms": "No events reported during speech training and eight during balance training [1, p 3, Adherence and missing data]. Events may repeat within people.",
+  "interpretation": "Selecting a subset alone cannot reconcile the counts. Internal acoustic prediction cannot establish external accuracy, everyday communication benefit or disease modification.",
+  "challenge": "Publish attendance and paired measurement availability by arm with reprocessed or imputed outcomes separated. Compare threshold labels before and after rounding, then test on common observed pairs and an independent cohort.",
+  "limitations": "Assumes exact binomial intervals and nearest whole percentages. Same trial, unlinked aggregate sets. Overlap, handling of borderline changes, recording exclusions and refitted predictions remain uncertain. Registry history, OSF and supplements incompletely accessible.",
+  "notices": "PubMed-indexed and publisher searches on 17 December 2026, recent window 10–17 December plus older work. No applicable material correction or retraction identified in retrieved results. Checks incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Swedish public and foundation support. Both speech reports declare no competing interests [1,5, p 14 in each]."
+}
