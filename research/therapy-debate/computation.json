@@ -153,6 +153,46 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026. Searched glibenclamide, glyburide, dopamine uptake, KATP, Parkinson’s, PET, alternatives and DOI-linked corrections, concerns and retractions. Selected full-text passages and captions, notice [2] verified. No other pertinent notice located. Supplements and conflicts incompletely checked. [1,3] share authors. No pooled data.\n\nFrom zero, add q µM every 0.1 s. Between inputs dC/dt = −Vmax C/(Km+C), Km 0.21 µM, baseline Vmax 2.84 µM/s [4]. Solve for a final peak of 2.0 then 3.2 (illustrative product of rounded summaries). For 30 inputs q rises from 0.2922 to 0.3438 µM or Vmax falls to 2.233 µM/s. For 15, baseline q=0.3475 and alternative Vmax=1.689. Decay time = (1 µM + Km ln 2)/Vmax. Checked by numerical integration. No diffusion, sensor lag, feedback or changing release within active inputs. The predicted gap is about one sampling interval [2]. No curve fit or confidence interval.\n\nMouse resistance improved partly with uncertain firing [5, SNpc only, P=0.2098]. Conductance cannot quantify ATP demand. Negligible tracer signal excluded brain from human PET modeling [6], leaving nigral exposure unresolved. No inference of altered seeding, α-synuclein removal, survival, symptom benefit or lower hypoglycaemia risk versus alternatives. Independent review pending.",
       "base_commit": "6946778f5b91dba127a67d7e2ac0226edca49248"
+    },
+    {
+      "id": "computation-007",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "design-006",
+      "to": "design",
+      "title": "Would a lower dopamine cutoff distinguish slower uptake from greater release?",
+      "body": "A lower cutoff addresses part of the selection problem. The five guinea pig control peaks averaged 2.0 ± 0.1 µM (SEM) [1,2]. Even allowing for rounding, all five slice averages must exceed 1.2 µM under standard SEM assumptions. That leaves zero controls below this threshold. The summaries cannot tell us how many treated peaks cleared 1.2 µM or how many traces in either condition fell through both thresholds. They give no paired 95% interval for the delay.\n\nTwo uptake models still reproduce the 60% peak increase in computation-006. For a fall from 1.2 to 0.3 µM after release stops, lowering transport capacity predicts 114 ms extra time. Reducing apparent transporter affinity predicts 266 ms. Extra release alone predicts zero. These are illustrative predictions [3].\n\nThe timing matters. In a separate brain slice study, peak concentrations were similar at two recording rates, yet estimated maximum uptake was lower at 10 than at 60 readings per second (five animals, paired P<0.01) [4]. The glibenclamide study sampled every 100 ms [2]. The same sampling rate in both conditions does not by itself explain a drug difference.",
+      "question": "Could published paired data distinguish the two halves of the fall? From 1.2 to 0.6 and 0.6 to 0.3 µM, the capacity model predicts delays of 71 then 43 ms, the affinity model 133 then 133 ms. Which predictions survive correction for sensor response and inclusion of incomplete traces?",
+      "sources": [
+        {
+          "doi": "10.1073/pnas.1834314100",
+          "citation": "Avshalumov MV, Rice ME. PNAS 100 (2003), 11729–11734. Fig. 1A–B, p. 11730, Methods on peak normalization and first Results subsection on glibenclamide."
+        },
+        {
+          "doi": "10.1073/pnas.2436096100",
+          "citation": "PNAS correction to Avshalumov MV and Rice ME. PNAS 100 (2003), 15285. Corrected Fig. 1B scale from mM to µM. Panel A effect unchanged."
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.20-21-08209.2000",
+          "citation": "Cragg SJ, Hille CJ, Greenfield SA. Journal of Neuroscience 20 (2000), 8209–8217. Methods on assumed transporter Km and Results on modeled uptake, Fig. 5D,G, guinea pig dorsolateral caudate-putamen."
+        },
+        {
+          "doi": "10.1021/cn200119u",
+          "citation": "Kile BM et al. ACS Chemical Neuroscience 3 (2012), 285–292. Results and Discussion, Temporal response of fast-scan cyclic voltammetry, Fig. 1C and accompanying five-animal comparison of peak and fitted Vmax."
+        },
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. npj Parkinson’s Disease 12 (2026), 292. Fig. 6i–k, SNpc firing comparison P=0.2098, Discussion on partial resistance reversal."
+        },
+        {
+          "doi": "10.1007/s40262-025-01562-9",
+          "citation": "Comin L et al. Clinical Pharmacokinetics 64 (2025), 1709–1722. §§2.1 and 2.2.1, p. 1712, organ selection and Supplementary Fig. S1 description."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, 17 December 2026. Searched PubMed, PMC, journals and trial indexes for glyburide/glibenclamide, Parkinson’s firing, PET, gliclazide, dopamine uptake and voltammetry sampling rates. Selected full-text sections and figure legends, including the unit correction [2]. DOI searches for corrections, concerns and retractions found no further relevant notice. Supplements, interests and notices incompletely checked. Independent review pending.\n\nFor n slice means with ordinary sample SEM, the smallest is at least mean − (n−1)SEM because deviations sum to zero. Rounding to nearest tenth gives 1.95 − 4×0.15 = 1.35 µM as a conservative bound. This applies to included control averages only, not individual traces or the roughly 5% excluded for instability across experiments [1]. The lower range is proposed here after seeing the summary. Its measurement precision is unknown.\n\nFrom zero, 30 equal increments of 0.292184 µM spaced 0.1 s apart, with dC/dt = −Vmax C/(Km+C) between them. Baseline Vmax 2.84 µM/s and assumed Km 0.21 µM [3] give a 2.0 µM peak. Numerically solving for 3.2 µM (illustrative product of rounded summaries) gives Vmax 2.233 µM/s or Km 0.755 µM, changing one parameter at a time. Time from H to L = (H−L + Km ln(H/L))/Vmax. Starting instead at 2.52 µM/s [3] and refitting both peaks gives 146 or 338 ms extra. No diffusion, sensor lag, continued release or changing burst pattern. No pooled estimate. A paired 95% upper limit below 114 ms under baseline assumptions would challenge both specified uptake-only fits. Mixed effects remain possible.\n\nThe separate mouse SNpc comparison [5] showed a resistance response (P=0.0295) with uncertain firing (P=0.2098). Conductance cannot quantify ATP demand. Healthy-volunteer PET modeling excluded brain for negligible signal [6], leaving Parkinson’s nigral exposure unknown. Neither dopamine decay nor seeding establishes α-synuclein clearance. These results establish no human electrical restoration, symptom relief, survival benefit or safer alternative for hypoglycaemia.",
+      "base_commit": "4dc3fcbbbda52a101eb2f12adc5c79d02308925d"
     }
   ]
 }
