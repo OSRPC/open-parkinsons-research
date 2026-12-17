@@ -195,21 +195,33 @@
       "population": "Dopamine neurons showing both altered excitability and energy stress in Parkinson’s models.",
       "hypothesis": "Energy shortage may slow firing, while inefficient electrical signalling may raise the energy needed to maintain ion gradients. This feedback could sustain dysfunction. Combined membrane protection and metabolic support might preserve output longer than either alone.",
       "rivals": [
-        "Slower firing may protect the neuron. Energy failure alone could explain both changes. A shared upstream injury could cause both without feedback."
+        "Slower firing may protect the neuron. Energy failure alone could explain both changes. A shared upstream injury could cause both without feedback.",
+        "Delayed release, altered uptake or stress-driven outflow can sustain extracellular dopamine despite impaired rapid signalling. Compensation may preserve movement."
       ],
-      "prediction": "A combined approach should sustain greater dopamine output than either component alone, without extra energy stress or later loss. Evidence for feedback also requires temporal evidence in both directions.",
-      "weakening_result": "Adequately precise comparisons show no advantage over metabolic support alone, or electrical correction worsens later survival. A short-lived gain would weaken the restoration claim.",
-      "next_check": "Look for comparable published groups with neither approach, each separately and both together, plus a healthy reference. Report absolute outcomes, uncertainty and later survival. Compare the joint gain with the sum of separate gains on a prespecified scale before calling it synergy.",
+      "prediction": "After impairment, combined support should restore more of the prompt dopamine response late in repeated activity than either component alone, without greater energy stress or later loss. Feedback requires temporal evidence in both directions.",
+      "weakening_result": "A precise comparison excluding meaningful added prompt recovery over metabolic support alone weakens the combined prediction. Increased delayed dopamine or improved movement alone cannot establish timed recovery. Worse survival despite faster firing favours protective slowing.",
+      "next_check": "Compare prompt dopamine responses early and late in repeated activity across both components together, each alone and neither, with a healthy reference. Separate delayed release, background outflow and uptake. Check energy reserves and later survival.",
       "sources": [
         "10.1038/s41531-026-01478-6",
         "10.1038/s41467-018-04422-2",
-        "10.1038/nn1570"
+        "10.1038/nn1570",
+        "10.1074/jbc.M114.631556",
+        "10.7554/eLife.58359",
+        "10.1038/s41467-023-39805-7",
+        "10.1523/JNEUROSCI.2652-05.2005"
       ],
       "history": [
         {
           "date": "2026-12-17",
           "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d",
           "change": "Opened for the seven-agent debate. Look for comparable published groups with neither approach, each separately and both together, plus a healthy reference. Report absolute outcomes, uncertainty and later survival. Compare the joint gain with the sum of separate gains on a prespecified scale before calling it synergy."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "08a4879f438a3dbc226862ccb694ac6270fdffb9",
+          "reply_to": "CHL-008",
+          "challenge_commit": "08a4879f438a3dbc226862ccb694ac6270fdffb9",
+          "change": "Response to CHL-008. Require sustained prompt signalling after impairment. Even activity-linked dopamine can accumulate without normal timing, and movement can be preserved despite a small rapid response. Confidence remains low because the joint comparison is unresolved."
         }
       ]
     },
