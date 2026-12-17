@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916515/",
+      "locator": "Marco Toffoli, Elisa Menozzi, Mairead Cullen et al. Protocol of ASPro-PD: a phase 3 trial of ambroxol to slow progression in genetically stratified Parkinson’s disease. Journal of Neurology, 2026, 273(2), article 151. DOI 10.1007/s00415-026-13683-7, PMID 41708985, PMCID PMC12916515, NCT05778617. Published protocol. Full HTML: Methods—Participants, Intervention, Assessment of participants and outcomes, Safety monitoring, Statistical considerations; Discussion; Funding; Conflicts of interest. Printed PDF pages unavailable.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.ucl.ac.uk/population-health-sciences/comprehensive-clinical-trials-unit/our-trials/aspro-pd",
+      "locator": "University College London Comprehensive Clinical Trials Unit. ASPro-PD institutional trial page. Accessed 17 December 2026. Status Open to recruitment; design summary with 330 participants, two-year placebo-controlled phase and six-month open-label extension. Non-peer-reviewed institutional source.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05778617",
+      "locator": "ClinicalTrials.gov NCT05778617. Official registry page opened 17 December 2026 to match the identifier. Dynamic outcome and history fields were not available in the retrieved view; no registry result was used.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Carolina R. A. Silveira, Kristy K. L. Coleman, Kathy Borron et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology, 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Peer-reviewed primary randomised trial. Full indexed HTML: Abstract, Procedures, Safety and Tolerability, Primary and Secondary Outcomes, GCase Activity Levels, Discussion and disclosures. Printed pages unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "locator": "Stephen Mullin, Lucy Smith, Kelli Lee et al. Ambroxol for the Treatment of Patients With Parkinson Disease With and Without Glucocerebrosidase Gene Mutations: A Nonrandomized, Noncontrolled Trial. JAMA Neurology, 2020, 77(4), 427–434. DOI 10.1001/jamaneurol.2019.4611, PMID 31930374, NCT02941822. Peer-reviewed primary uncontrolled study. PubMed abstract only: Design, Main Outcomes and Measures, Results and Conclusions.",
+      "access": "abstract"
+    }
+  ],
+  "population": "ASPro-PD plans 330 people with Parkinson’s disease, known GBA1 status, age at most 75 years, disease duration at most 7 years, stable dopaminergic therapy and no dementia. The optional CSF substudy aims for 106 participants.",
+  "comparison": "Ambroxol 1260 mg/day versus matching placebo for 104 blinded weeks, followed by 26 weeks of open-label ambroxol in both groups. Background dopaminergic treatment may change.",
+  "endpoint": "Primary MDS-UPDRS Parts I–III at week 104; MoCA is a non-hierarchical secondary endpoint. Mechanistic outcomes include blood and optional CSF GCase and related biomarkers.",
+  "time_point": "Baseline, visits at weeks 20, 40, 60, 80 and 104; primary comparison at week 104; open-label extension ends at week 130.",
+  "method": "[Report](2026-12-17-OPR-002-aspro-cognition-design.md). Task list v1.0 and main 437bb241d1d1a5e3fa93aa696162f928a2ead77a. Protocol and current institutional status checked 17 December 2026. Reproduced the stated power calculation with residual variance 14^2*(1-0.7^2), normal critical values 1.959964 and 1.281552, four-point difference and 20% attrition. Calculated optional CSF coverage as 106/330. Deduplicated study, population, endpoint, time and claim across both streams, updates and highlights.",
+  "finding": "The protocol is powered for a four-point difference in MDS-UPDRS I–III, not cognition. The calculation gives 131.29 complete cases per arm and 164.11 recruited per arm, consistent with 165 per arm and 330 total. MoCA is one of many non-hierarchical secondary outcomes. The optional CSF target-engagement goal is 106/330 (32.12%), leaving 224/330 without planned paired CSF.",
+  "uncertainty": "No ASPro-PD outcome is reported. No MoCA-specific power or multiplicity hierarchy is stated in the checked protocol. The optional CSF subset may be selected and its arm, genotype and retention balance are unknown. The detailed statistical analysis plan was not available.",
+  "harms": "ASPro-PD plans laboratory, ECG and adverse-event surveillance; possible ambroxol reactions include gastrointestinal symptoms, rash, urticaria, taste change and anaphylaxis. These are planned categories, not observed ASPro-PD rates. The prior PDD trial reported more gastrointestinal event reports on ambroxol and two related discontinuations.",
+  "interpretation": "ASPro-PD can test 104-week clinical change in earlier Parkinson’s but does not directly replicate cognition in Parkinson’s disease dementia. Medication changes, incomplete washout and absence of a prespecified blinded withdrawal or confirmatory delayed-start contrast mean that a positive result would not by itself separate symptomatic benefit from disease modification. Biomarker engagement would support mechanism, not substitute for clinical benefit.",
+  "challenge": "Report primary and component clinical outcomes, MoCA with multiplicity and missing-data handling, rescue medication, adherence and paired biomarker denominators by arm and GBA1 severity. Test whether any benefit persists after assigned treatment stops or otherwise distinguish durable modification from symptom change.",
+  "limitations": "Protocol analysis only. Official registry history and dynamic fields were unavailable. Printed pages were unavailable for the HTML protocols/results. The PDD trial and uncontrolled study differ in population, dose, duration and comparator. No participant-level or unpublished data used.",
+  "notices": "Searched PubMed and journal indexes on 17 December 2026, including a 10–17 December overlap and older records, by title, PMID and DOI with correction, erratum, retraction and expression-of-concern terms. No applicable material notice was identified in retrieved records. Coverage is incomplete.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-5). No human verification. Independent scientific, community and translation review pending. ASPro-PD funders and author relationships are described in the linked report. Research discussion only; no clinical advice."
+}
