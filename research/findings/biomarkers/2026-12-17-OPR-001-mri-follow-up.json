@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=5",
+      "locator": "David Devos, Julien Labreuche, Olivier Rascol et al., FAIRPARK-II Study Group. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine, 2022, 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315. Primary randomised trial. Indexed journal PDF text, pp 2045–2048, p 2049 Figure 1 and imaging paragraph, pp 2051–2053 Tables 2–4 and footnotes.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "locator": "Devos et al. [1], same primary report. Journal HTML, Trial Participants, exploratory imaging results and Table 3 header checked independently of PDF extraction.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "Centre Hospitalier Régional et Universitaire de Lille. Conservative iron chelation as a disease-modifying strategy in Parkinson’s disease. European Union Clinical Trials Register, Austria, first entered 2016, EudraCT 2015-003679-31. Unpaginated protocol record, A.3, B.1.1 and E.4, biomarker and ancillary exclusions, item (i) MRI.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-017-01402-2.pdf#page=3",
+      "locator": "Antonio Martin-Bastida, Roberta J Ward, Rexford Newbould et al. Brain iron chelation by deferiprone in a phase 2 randomised double-blinded placebo controlled clinical trial in Parkinson’s disease. Scientific Reports, 2017, 7(1), article 1398. DOI 10.1038/s41598-017-01402-2, PMID 28469157, NCT01539837. Primary randomised pilot. Indexed journal PDF text, p 2 Figure 1, p 3 Table 1 and methods, pp 4–5 clinical and imaging results, p 7 Discussion, p 9 Acknowledgements and Competing Interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431100/",
+      "locator": "Martin-Bastida et al. [4], same report. PubMed Central HTML, Patients and Methods, Neurological measures, Side effects, Figure 3 legend, Table 2, Discussion and competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "locator": "Devos et al. [1]. PubMed citation, abstract and linked publication listings only at this link.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28469157/",
+      "locator": "Martin-Bastida et al. [4]. PubMed citation, abstract and conflicts only at this link.",
+      "access": "abstract"
+    }
+  ],
+  "population": "FAIRPARK-II, early Parkinson’s disease without prior dopaminergic therapy, 186 per arm at 23 sites. Separate 22-person pilot on stable therapy.",
+  "comparison": "Deferiprone versus placebo. Compare follow-up with inclusion in the reported brain iron analysis under both published arm assignments.",
+  "endpoint": "Primary MDS-UPDRS total change and exploratory nigral T2* MRI. Derived lower bound on completers outside the imaging analysis.",
+  "time_point": "FAIRPARK-II baseline to week 36, safety through week 40. Pilot baseline to six months.",
+  "method": "[Report](2026-12-17-OPR-001-mri-follow-up.md) · [Clinical question](../clinical/2026-12-17-OPR-001-tremor-and-rescue.md) · main c775b796f99ca10609c750bff62ec267f1eb8a11. Searched FAIRPARK-II, deferiprone, MRI, paired scans, tremor and rescue. Subtracted imaging membership from completions and enumerated possible overlaps of imaging with noncompletion within each arm.",
+  "finding": "118 + 165 = 283 completed week 36. Of 372 randomised, 148 were in the reported imaging analysis. At least 283 − 148 = 135 of 224 outside that analysis completed follow-up (60.3%). Primary change difference +9.3 points (95% CI +6.3 to +12.2), worse with deferiprone.",
+  "uncertainty": "If the MRI group consisted entirely of completers, its share of completers would be 12.0 or 23.7 percentage points higher on deferiprone. Arm labels conflict. Nigral standardised contrasts were +0.41 (95% CI +0.10 to +0.72) right and +0.23 (−0.08 to +0.54) left.",
+  "harms": "Withdrawals for progression warranting dopaminergic therapy by week 36 were 41 versus 5. Serious agranulocytosis 2 versus 0 and neutropenia 3 versus 1 by week 40. Two pilot drug withdrawals for neutrophil decline.",
+  "interpretation": "Trial noncompletion alone cannot explain imaging coverage. Clinical deterioration despite evidence of lower iron leaves the imaging measure unvalidated as a clinical surrogate.",
+  "challenge": "Cross-tabulate baseline rest tremor and timed rescue by MRI eligibility, paired regional scan availability and clinical completion within each arm and site group.",
+  "limitations": "Reported subgroup membership need not equal usable paired scans. No joint table verified. Centre, eligibility and follow-up effects cannot be separated. Pilot background medication differed.",
+  "notices": "17 December 2026. No material correction or retraction for either trial identified in the PubMed records and publisher searches checked. Coverage of notices and supplements is incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}
