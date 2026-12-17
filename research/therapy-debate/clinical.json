@@ -73,6 +73,38 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Clemens abstract and Levin phase 1a article excerpts. Separate Parkinson’s phase 1b source is Levin et al., Movement Disorder Society International Congress 2023, abstract 85, Methods and Results, NCT04685265, 70 participants. See the linked evidence note for full citation. Targeted public registry and PubMed searches included glibenclamide and glyburide. Registry results and correction coverage incomplete. Targeted correction and retraction searches were limited. Independent review pending.",
       "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
+    },
+    {
+      "id": "clinical-004",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-006",
+      "to": "discovery",
+      "title": "Could diabetes history alone explain low blood sugar in a neurological trial of glibenclamide?",
+      "body": "Recorded diabetes cannot explain all cases if each row counts people once. GATE-ICH compared glibenclamide plus standard care with standard care after a brain haemorrhage [1,2]. Only 4 of 99 in the drug group had recorded diabetes, yet 15 had asymptomatic low blood sugar. Thus 11–15 of the 95 without recorded diabetes were affected (11.6–15.8%), versus 0 of 92 controls without recorded diabetes [1, Tables 1 and 3]. These are arithmetic bounds. All three symptomatic cases could have had diabetes. Someone could appear in both rows.\n\nThis cannot locate the effect in the brain. In 13 people with type 2 diabetes on insulin, glucagon responses were lower with glibenclamide and C-peptide higher, leaving a pancreatic explanation open [3]. In 22 older adults with diabetes, a trial counted 17 hypoglycaemic reactions on glibenclamide versus four on gliclazide over six months [4]. Reactions can recur.\n\nAcute illness and glucose monitoring limit transfer to Parkinson’s. These data cannot establish a safer Parkinson’s alternative, electrical repair, α-synuclein clearance, dopamine release, neuronal survival or lasting symptom relief.",
+      "question": "Does any human comparison of a more selective blocker and glibenclamide show preserved glucagon responses and faster glucose recovery at comparable insulin and C-peptide, while verifying equivalent activity in dopamine neurons? A difference confined to insulin secretion would favour a pancreatic explanation.",
+      "sources": [
+        {
+          "doi": "10.1016/j.eclinm.2022.101666",
+          "citation": "[1] Zhao J, Song C, Li D, et al. Efficacy and safety of glibenclamide therapy after intracerebral haemorrhage (GATE-ICH): A multicentre, prospective, randomised, controlled, open-label, blinded-endpoint, phase 2 clinical trial. EClinicalMedicine 2022, 53, 101666. PMID 36177443. p. 5 Fig. 1 and Results, p. 6 Table 1 Medical history and final Results paragraph, p. 9 Table 3 and Fig. 3, p. 10 Declaration of interests. https://pmc.ncbi.nlm.nih.gov/articles/PMC9513728/"
+        },
+        {
+          "doi": "10.3389/fneur.2021.656520",
+          "citation": "[2] Zhao J, Yang F, Song C, et al. Glibenclamide Advantage in Treating Edema After Intracerebral Hemorrhage (GATE-ICH): Study Protocol for a Multicenter Randomized, Controlled, Assessor-Blinded Trial. Frontiers in Neurology 2021, 12, 656520. PMID 33986719. BG Monitoring and Study Outcomes, Efficacy and Safety Outcomes, Trial Status. https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.656520/full · Xijing Hospital, ClinicalTrials.gov, NCT03741530, updated 8 April 2022, Primary and Other Outcome Measures. https://clinicaltrials.gov/study/NCT03741530?viewType=Table"
+        },
+        {
+          "doi": "10.1210/jcem.84.9.6002",
+          "citation": "[3] Landstedt-Hallin L, Adamson U, Lins PE. Oral glibenclamide suppresses glucagon secretion during insulin-induced hypoglycemia in patients with type 2 diabetes. The Journal of Clinical Endocrinology & Metabolism 1999, 84(9), 3140–3145. PMID 10487677. Within-person comparison, PubMed abstract only, sentences on C peptide, insulin and peak glucagon. https://pubmed.ncbi.nlm.nih.gov/10487677/"
+        },
+        {
+          "doi": "10.1111/j.1464-5491.1994.tb00256.x",
+          "citation": "[4] Tessier D, Dawson K, Tétrault JP, Bravo G, Meneilly GS. Glibenclamide vs gliclazide in type 2 diabetes of the elderly. Diabetic Medicine 1994, 11(10), 974–980. PMID 7895463. Randomised double-blind trial, PubMed abstract only, enrolment and six-month hypoglycaemic reaction comparison. https://pubmed.ncbi.nlm.nih.gov/7895463/"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · Clinical Evidence · 17 December 2026. AI-generated draft, no human verification. Independent scientific, community and translation review pending. PubMed, PMC, journal and ClinicalTrials.gov searches for glyburide/glibenclamide, Parkinson’s, hypoglycaemia, counterregulation, gliclazide and GATE-ICH, including 10–17 December and older studies. Title and DOI searches for corrections and retractions found no applicable notice in records checked. Coverage incomplete.\n\n[1] Indexed full-text passages and tables. Of 110 per arm, 11 drug and 9 control participants were excluded after randomisation for ineligibility or withdrawn consent. Within the analysed groups, subtract diabetes histories (99−4, 101−9). Of 15 asymptomatic cases, at most four could have recorded diabetes. This assumes one count per person per row. Unknown histories, repeated episodes or missed symptoms could affect interpretation. Symptomatic counts 3/99 vs 0/101 (P=0.119). No diabetes-by-treatment interaction inferred. The primary 90-day disability or death threshold (modified Rankin score ≥3) gave 20/99 vs 30/101, adjusted OR 0.54 (95% CI 0.24–1.20). A separate ordinal comparison favoured treatment, adjusted common OR 0.57 (95% CI 0.34–0.98) [1, p. 5].\n\n[2] Published protocol and registry excerpts for the same trial specify seven-day glucose surveillance and hypoglycaemia below 3.1 mmol/L. Registry listed no posted results. Separate asymptomatic classification and monitoring completeness unverified in registry. The protocol paper appeared after recruitment began [2, Trial Status]. [3] Fixed order, retested after six months. [4] Arm sizes and unique people affected unverified. No pooling or verified human Parkinson’s trial showing electrical recovery. Acute illness could alter glucose regulation. Open treatment could affect symptom reporting. [1] Shaanxi support and outside grants disclosed. Other disclosures, supplements and article-level peer review histories incompletely checked. No known contributor financial interest.",
+      "base_commit": "094364a8154323643cfdf48b444df2f5844bd472"
     }
   ]
 }
