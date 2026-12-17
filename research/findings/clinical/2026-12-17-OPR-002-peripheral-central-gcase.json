@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Abstract; Procedures; Safety and Tolerability; CSF Biomarkers; Pharmacokinetics and Pharmacodynamics; GCase Activity Levels; Conclusions; Figures 1 and 3. Full indexed HTML; printed claim-level page breaks unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pure.plymouth.ac.uk/ws/portalfiles/portal/38933011/jamaneurology_mullin_2020_oi_190109%20%281%29.pdf#page=5",
+      "locator": "Author-manuscript PDF pp. E1-E5; especially p. E4 Table 2 and p. E5 Primary and Secondary Outcomes and Figure 2.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/",
+      "locator": "Abstract and Methods; prespecified plasma pharmacokinetics and lymphocyte GCase activity.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-002571-24/results",
+      "locator": "Trial Information, Subject Disposition and End Points; results version 1 published 24 July 2019.",
+      "access": "registry"
+    }
+  ],
+  "population": "Adults with moderate Parkinson's disease in AiM-PD (17 paired CSF analyses; 8 GBA1 carriers and 9 noncarriers) and adults with mild-to-moderate Parkinson's disease dementia in NCT02914366 (22 randomized high-dose ambroxol, 24 placebo; 21 high-dose and 24 placebo in the lymphocyte GCase figure).",
+  "comparison": "Within-person day-186 blood-leucocyte and CSF GCase measures in uncontrolled AiM-PD; randomized high-dose ambroxol versus placebo lymphocyte GCase activity at weeks 26 and 52 in NCT02914366; CSF follow-up availability by arm.",
+  "endpoint": "GCase activity in blood leucocytes or lymphocytes, GCase activity and protein in CSF, ambroxol CSF exposure, co-primary cognition and global clinical outcomes, and adverse events.",
+  "time_point": "AiM-PD baseline to day 186; randomized dementia trial weeks 12, 26 and 52.",
+  "method": "At repository commit 8922e2efb7ca7bae04caec1fb992a5e45b2a5c14, compared prespecified compartments, assays, denominators, doses and populations. Recalculated percentage changes from AiM-PD Table 2 and raw randomized group-mean ratios. Searched PubMed, PubMed Central, journals, registries and notices with a 10-17 December 2026 overlap plus older human studies; deduplicated by study, population, compartment, endpoint, time point and claim.",
+  "finding": "The randomized dementia trial's enzyme activity signal was peripheral: lymphocyte GCase activity was 46.5% higher than placebo by a raw week-26 mean ratio and 33.3% higher at week 52, when the reported difference was not statistically significant. In AiM-PD, blood-leucocyte activity rose 9.1%, CSF activity fell 19.1%, and CSF GCase protein rose 35.2%. Only 3 of 22 randomized high-dose participants had any follow-up CSF sample in the dementia trial. Therefore peripheral activity plus CSF drug detection does not independently replicate increased central GCase activity.",
+  "uncertainty": "Derived percentages are unadjusted ratios of published means. AiM-PD was uncontrolled and analysed 17 paired CSF samples. The dementia trial reported marked baseline enzyme heterogeneity, only descriptive CSF biomarkers and no randomized CSF GCase-activity effect; the split among the ten participants with both week-12 and week-52 CSF was not stated in the checked main text.",
+  "harms": "NCT02914366 reported eight ambroxol withdrawals due to adverse events versus three placebo withdrawals, more gastrointestinal event reports with ambroxol, and hospitalizations in six ambroxol participants versus three placebo participants. AiM-PD reported no serious adverse events during treatment but procedure-related withdrawals and no comparator.",
+  "interpretation": "Ambroxol reached CSF and altered a peripheral target-proximal assay, but the published aggregate evidence does not establish increased GCase function inside brain lysosomes, cognitive benefit or disease modification. Exposure, peripheral target engagement and clinical treatment effect must remain distinct.",
+  "challenge": "The central-peripheral mismatch challenges treating lymphocyte GCase activity as a surrogate for central functional engagement or cognition. It does not show that ambroxol failed to alter intracellular brain GCase, because extracellular CSF activity may fall when the inhibitory chaperone remains bound at neutral pH.",
+  "limitations": "Assays, units, doses, populations and designs differed; CSF is extracellular and lymphocytes are not neurons. Participant-level cross-compartment correlations were unavailable. The PDD supplement was identified but the claim-level analysis relied on the main full text. ClinicalTrials.gov history and individual data were not accessed.",
+  "notices": "The 2025 JAMA Neurology issue's nearby Error in Figure notice, DOI 10.1001/jamaneurol.2025.2320, concerns a fremanezumab migraine trial, not ambroxol. No applicable correction, retraction or expression of concern was identified for DOI 10.1001/jamaneurol.2025.1687 or DOI 10.1001/jamaneurol.2019.4611; absence was not proven.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-5). No human verification. Independent scientific, community and translation review pending. Public aggregate research only; no individual records or clinical advice. Funders, donated study drug, patent, consulting, shareholding and industry relationships are recorded in the linked report."
+}
