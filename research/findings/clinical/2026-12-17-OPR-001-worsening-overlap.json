@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?download=true#page=1",
+      "locator": "David Devos et al., FAIRPARK-II Study Group. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine, 2022, 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315. Methods pp. 2045–2048, p. 2049 Fig. 1 and imaging text, p. 2051 Table 2 and Safety, p. 2052 Table 3, pp. 2051–2052 Discussion, p. 2053 Table 4. Selected full-text passages and tables. EU funding and trial products from ApoPharma and Chiesi, p. 2046.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "Centre Hospitalier Régional et Universitaire de Lille. Conservative iron chelation as a disease-modifying strategy in Parkinson’s disease. European Union Clinical Trials Register, first entered 2016, EudraCT 2015-003679-31, Austria, protocol 2015_22. A.2–4, B.1.1, E.2.2 item 7, E.3–4, E.5.1–2. Registry protocol fields only.",
+      "access": "registry"
+    },
+    {
+      "url": "https://research-management.mq.edu.au/ws/portalfiles/portal/426624196/Publisher_version_open_access_.pdf#page=1",
+      "locator": "David Devos et al. Therapeutic modalities of deferiprone in Parkinson’s disease: SKY and EMBARK studies. Journal of Parkinson’s Disease, 2025, 15(1), 72–86. DOI 10.1177/1877718X241300295, PMID 39973479. SKY NCT02728843. Abstract p. 73, Outcomes, Role of the funding source and Baseline demographics p. 76, Efficacy (SKY) p. 80, funding and conflicts p. 85. Selected full-text sections. Sponsor involved in analysis and reporting. Chiesi Canada funded the studies and employed authors.",
+      "access": "full text"
+    }
+  ],
+  "population": "FAIRPARK-II, recent Parkinson’s diagnosis without prior dopaminergic therapy. Randomised 186 per group [1, pp. 2046, 2048–2049].",
+  "comparison": "Deferiprone versus matched placebo, double blind for 36 weeks with four further weeks of observation [1, pp. 2045–2047].",
+  "endpoint": "Post hoc count of distinct participants with Parkinson’s worsening coded as an adverse event (A), serious adverse event (S) or a stop for progression (D). Separate from the registered score and dropout objective [2, E.2.2 item 7].",
+  "time_point": "Through week 40 for recorded events and stops. Week 36 for primary score and exploratory MRI.",
+  "method": "Main 54e4d11b4dab41cda948243c9a2b0260354dae18. See 2026-12-17-OPR-001-worsening-overlap.md. From [1, p. 2053 Table 4] apply max(A,S,D) to min(186,A+S+D) per arm. Combine opposite extremes and divide by 186. Reran in Python and JavaScript. Checked incomplete ascertainment using Fig. 1, p. 2049.",
+  "finding": "A, S, D were 45, 2, 42 versus 13, 0, 5 [1, pp. 2051, 2053]. Distinct totals bounded by 45–89 versus 13–18, a derived excess of 27–76 or 14.52–40.86 percentage points. A without D spans 3–45 versus 8–13. If D is nested in A, that comparison is 3 versus 8.",
+  "uncertainty": "Conservative exploratory 95% sampling interval for the recorded composite +1.82 to +52.87 percentage points. Use two-sided 97.5% Clopper–Pearson limits per arm, L(45) minus U(18) to U(89) minus L(13). Binomial model without site or question-selection adjustment. No coverage for unrecorded outcomes.",
+  "harms": "Serious agranulocytosis 2 versus 0 and neutropenia 3 versus 1 [1, p. 2053 Table 4]. Week-36 withdrawals warranting dopaminergic therapy 41 versus 5, imputed primary outcomes 54 versus 11 [1, p. 2049].",
+  "interpretation": "Week-36 MDS-UPDRS total worsened by 15.6 versus 6.3, difference +9.3 (95% CI 6.3 to 12.2). Right nigral T2* rank contrast +0.41 (0.10 to 0.72), left +0.23 (−0.08 to 0.54) [1, pp. 2051–2052 Tables 2–3]. Imaging cannot establish benefit here. Distinguishing symptomatic worsening from faster progression requires further evidence.",
+  "challenge": "Even adding all 21 placebo noncompleters to 18 gives 39, below 45. If the five stops match the five progression withdrawals, the ceiling is 34. SKY reported no significant rescue difference on background therapy [3, pp. 73, 76, 80], a different context.",
+  "limitations": "The safety rows have unknown overlap. Underreporting in completers and differences in stopping thresholds remain possible. Imaging arm sizes conflict between text and table. Seek arm-level joint counts with follow-up and verified rescue starts. In untreated early Parkinson’s cohorts, does baseline striatal dopamine transporter binding predict the start of symptomatic treatment beyond baseline MDS-UPDRS Parts II and III, with missing scans and censoring reported?",
+  "notices": "Searched PubMed-indexed records, NEJM, SAGE, ClinicalTrials.gov, ISRCTN and the EU register for combinations of FAIRPARK-II, NCT02655315, deferiprone, Parkinson, worsening, progression, adverse event, discontinuation, rescue, SKY and EMBARK, including 10–17 December 2026 and unrestricted older work. Screened clinical draft identifiers in groups with correction, erratum, retraction and expression of concern terms and checked the two journal records. No material notice identified in retrieved results. Indexing and recent coverage may be incomplete. NEJM protocol and appendix files were inaccessible. The EU protocol record and published methods do not resolve coding overlap. Direct PubMed access for SKY met a browser check, so the publisher PDF and SAGE text were used.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

@@ -171,6 +171,15 @@
       "answer": null,
       "question": "In published ambroxol cohorts, does change in blood GCase activity track change in CSF GCase activity within the same participants, with paired coefficients and denominators reported by GBA1 status?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-001-worsening-overlap",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In untreated early Parkinson’s cohorts, does baseline striatal dopamine transporter binding predict the start of symptomatic treatment beyond baseline MDS-UPDRS Parts II and III, with missing scans and censoring reported?",
+      "status": "draft"
     }
   ]
 }
