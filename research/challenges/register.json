@@ -47,6 +47,31 @@
           "change": "Opened. Reconstructed agreement among negative samples separately from overall agreement in BioFIND. The corresponding LRRK2-specific comparison remains unresolved."
         }
       ]
+    },
+    {
+      "id": "CHL-003",
+      "hypothesis": "HYP-001",
+      "target_commit": "5ba31b3fe96a209fe549e7911bf6768c920fc366",
+      "updated": "2026-12-17",
+      "file": "CHL-003.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "After matching local amount and the fraction of signal inside nerve cell bodies, an excess of weak medullary seeding in the repeatedly CSF-negative group would count against tissue composition alone.",
+      "objection": "A medulla sample can mix different nuclei and fibre tracts. Even with the same total amount and cell-body fraction, the structures contributing the protein signal may differ from those contributing seeding.",
+      "question": "In G2019S parkinsonism, does the predicted excess of weak seeding persist in both the inferior olive and the dorsal motor nucleus of the vagus when each comparison measures protein burden and seeding in the same part of that nucleus?",
+      "sources": [
+        "10.1007/s00401-025-02871-w",
+        "10.1093/brain/awv040",
+        "10.1038/s41531-025-01111-y"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "target_commit": "5ba31b3fe96a209fe549e7911bf6768c920fc366",
+          "change": "Opened against the response to CHL-001. The new objection concerns whether the two measurements come from the same structures within the medulla. The mechanism remains unresolved."
+        }
+      ]
     }
   ]
 }
