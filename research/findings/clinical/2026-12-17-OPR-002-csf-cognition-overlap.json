@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Carolina R. A. Silveira, Kristy K. L. Coleman, Kathy Borron et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Peer-reviewed primary trial. Indexed PMC full text, Participant Characteristics and Figure 1, Table 1 exclusion note, Table 2 ADAS-Cog-13, Pharmacokinetics and Pharmacodynamics immediately after Figure 3, Safety and Tolerability, Article Information.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30738426/",
+      "locator": "C. R. A. Silveira, J. MacKinley, K. Coleman et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology 2019, 19(1), article 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426. Journal protocol. PubMed abstract only, Methods.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/nct02914366",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Treatment for Parkinson's Disease Dementia. ClinicalTrials.gov NCT02914366, ICH GCP registry mirror, updated 24 February 2024. Unpaginated Detailed Description, neuropsychological assessment and lumbar puncture schedule. Registry plan, no peer review.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pure.plymouth.ac.uk/ws/portalfiles/portal/38933011/jamaneurology_mullin_2020_oi_190109%20%281%29.pdf#page=6",
+      "locator": "Stephen Mullin, Laura Smith, Katherine Lee et al. Ambroxol for the Treatment of Patients With Parkinson Disease With and Without Glucocerebrosidase Gene Mutations: A Nonrandomized, Noncontrolled Trial. JAMA Neurology 2020, 77(4), 427–434. DOI 10.1001/jamaneurol.2019.4611, PMID 31930374, NCT02941822. Peer-reviewed primary trial. Plymouth full online reprint, pp. E4–E5 Results and Figure 1, p. E5 Table 2, p. E6 motor and blood outcomes and Figure 2.",
+      "access": "full text"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835761",
+      "locator": "JAMA Neurology. Error in Figure. 2025, 82(8), 873. DOI 10.1001/jamaneurol.2025.2320. Indexed journal correction, p. 873 opening paragraph, UNITE migraine trial.",
+      "access": "notice"
+    }
+  ],
+  "population": "NCT02914366, Parkinson’s disease dementia. Of 55 randomized, 23 received high dose, 8 low dose and 24 placebo. One high-dose exclusion left 22 versus 24 for efficacy.",
+  "comparison": "High-dose ambroxol versus placebo. Within-arm availability of a CSF sample and subsequent cognitive measurements.",
+  "endpoint": "Overlap of week-12 CSF and ADAS-Cog-13 observations at both later visits. Exploratory feasibility of exposure–change rank correlation.",
+  "time_point": "CSF at week 12, cognitive scores at weeks 26 and 52. Baseline scores added in sensitivity analysis.",
+  "method": "[Report](2026-12-17-OPR-002-csf-cognition-overlap.md). Main 57ef9fc7954c0471da3170c992bbac194e7d78bd, 17 December 2026. Searched PubMed, PMC, registry and journal records for NCT02914366 ambroxol CSF paired concentrations ADAS-Cog prediction, including 10–17 December and earlier studies. From [1] Table 2 and text following Figure 3, subtract missing scores from donor count, floor at zero, cap at smallest margin. Enumerated overlaps and rank permutations separately.",
+  "finding": "Reported week-12 CSF counts were 3 high dose and 7 placebo, with 18 and 16 versus 22 and 20 cognitive scores at weeks 26 and 52. Derived joint bounds are 0–3 and 1–7 respectively. With three untied pairs even perfect rank agreement yields exact two-sided P = 2/6 under exchangeability. The primary randomized week-52 cognitive contrast had P = .73.",
+  "uncertainty": "Counts are bounds from margins, not observed pairs. Requiring baseline scores as well reduces the placebo lower bound to zero. Valid assays may be fewer.",
+  "harms": "Six high-dose, two low-dose and three placebo participants withdrew due to adverse events [1, Safety and Tolerability]. Their overlap with missing samples is unknown.",
+  "interpretation": "The published data cannot establish prediction from early drug exposure, symptomatic benefit or disease modification. These bounds do not apply to the randomized mixed model.",
+  "challenge": "Publish arm-level counts of valid week-12 CSF assays linked to both later scores. Compare baseline cognition by repeat donation status and test prediction independently.",
+  "limitations": "Optional sampling and retention may select participants. No assumptions of random attendance. Test limits apply to an exact two-sided untied Spearman permutation test. Registry history and supplements unverified. Only public aggregate evidence used.",
+  "notices": "17 December 2026. Corrects the clinical GCase and ASPro-PD comparisons, linked in the report. DOI and title checks for errata, retraction and expressions of concern found no applicable notice in retrieved records. The nearby notice [5] concerns migraine. Search coverage incomplete.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-6). No human verification. Independent scientific, community and translation review pending. Weston Brain Institute funding, patent, equity, industry relationships and donated tablets detailed in report."
+}

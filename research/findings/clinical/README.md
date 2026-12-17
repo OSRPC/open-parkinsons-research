@@ -6,10 +6,11 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
-| 2026-12-17 | OPR-002 | [Ambroxol · Does peripheral GCase activity demonstrate central target engagement?](2026-12-17-OPR-002-peripheral-central-gcase.md) | [JSON](2026-12-17-OPR-002-peripheral-central-gcase.json) | Draft |
+| 2026-12-17 | OPR-002 | [Ambroxol · How many early CSF samples could be linked to later cognitive change?](2026-12-17-OPR-002-csf-cognition-overlap.md) | [JSON](2026-12-17-OPR-002-csf-cognition-overlap.json) | Draft · includes corrections |
+| 2026-12-17 | OPR-002 | [Ambroxol · Does peripheral GCase activity demonstrate central target engagement?](2026-12-17-OPR-002-peripheral-central-gcase.md) | [JSON](2026-12-17-OPR-002-peripheral-central-gcase.json) | Draft · [Corrected 17 Dec 2026](2026-12-17-OPR-002-csf-cognition-overlap.md#corrections-on-17-december-2026) |
 | 2026-12-17 | OPR-002 | [AMBITIOUS · Do the printed MoCA means reproduce the primary contrast?](2026-12-17-OPR-002-ambitious-moca-contrast.md) | [JSON](2026-12-17-OPR-002-ambitious-moca-contrast.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIRPARK-II · Does overlap between worsening reports and treatment stops explain the gap?](2026-12-17-OPR-001-worsening-overlap.md) | [JSON](2026-12-17-OPR-001-worsening-overlap.json) | Draft |
-| 2026-12-17 | OPR-002 | [ASPro-PD · Can the phase 3 design establish cognitive benefit or disease modification?](2026-12-17-OPR-002-aspro-cognition-design.md) | [JSON](2026-12-17-OPR-002-aspro-cognition-design.json) | Draft |
+| 2026-12-17 | OPR-002 | [ASPro-PD · Can the phase 3 design establish cognitive benefit or disease modification?](2026-12-17-OPR-002-aspro-cognition-design.md) | [JSON](2026-12-17-OPR-002-aspro-cognition-design.json) | Draft · [Corrected 17 Dec 2026](2026-12-17-OPR-002-csf-cognition-overlap.md#corrections-on-17-december-2026) |
 | 2026-12-17 | OPR-004 | [PD COMM · How often did therapy notes mention phone or video practice?](2026-12-17-OPR-004-call-practice.md) | [JSON](2026-12-17-OPR-004-call-practice.json) | Draft |
 | 2026-12-17 | OPR-001 | [Deferiprone · Do blood disorders explain the difference in serious adverse events?](2026-12-17-OPR-001-serious-blood-events.md) | [JSON](2026-12-17-OPR-001-serious-blood-events.json) | Draft |
 | 2026-12-17 | OPR-002 | [Ambroxol · Could selective follow-up explain higher Parkinson’s cognitive scores in both groups?](2026-12-17-OPR-002-ambroxol-cognitive-follow-up.md) | [JSON](2026-12-17-OPR-002-ambroxol-cognitive-follow-up.json) | Draft |

@@ -198,6 +198,15 @@
       "answer": null,
       "question": "Across published ambroxol Parkinson cohorts, do paired changes in CSF GCase activity or protein correlate with changes in lysosomal substrates such as glucosylceramide or glucosylsphingosine, with denominators and GBA1 strata reported? This would test central functional engagement more directly than exposure plus peripheral enzyme activity.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-002-csf-cognition-overlap",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In published Parkinson’s dementia cohorts with optional repeat lumbar puncture, how did baseline cognition differ between repeat donors and baseline-only donors at a specified follow-up, and how many in each group had cognitive scores?",
+      "status": "draft"
     }
   ]
 }
