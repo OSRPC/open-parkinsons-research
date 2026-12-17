@@ -243,6 +243,15 @@
       "answer": null,
       "question": "Does PD COMM Pilot (ISRCTN75223808) publish common-sample aggregate correlations between acoustic loudness or intelligibility, EQ-5D and noncommunication disability, sufficient to check whether the acoustic association survives adjustment for general disease burden? Check counts and baseline versus change.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-002-carrier-comparator",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In published Parkinson cohorts, how does blood GCase activity in p.N227S carriers compare with p.E365K and p.T408M carriers measured by the same assay? Check variant-specific denominators, treatment exposure and uncertainty before using a severity-class gradient to interpret this trial.",
+      "status": "draft"
     }
   ]
 }

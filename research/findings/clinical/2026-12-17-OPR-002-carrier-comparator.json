@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Carolina R. A. Silveira, Kristy K. L. Coleman, Kathy Borron et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology, 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Randomised trial in a peer-reviewed journal. PMC full-text HTML through Table 2, indexed full-text passages for Discussion and GCase Activity Levels. Participant Characteristics, Table 1, Primary and Secondary Outcomes and Safety and Tolerability. Printed page breaks unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1186/s12883-019-1252-3.pdf",
+      "locator": "C. R. A. Silveira, J. MacKinley, K. Coleman et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology, 2019, 19, article 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426. Peer-reviewed protocol, publisher PDF pp. 1, 5, 7–8, Trial registration, Genetics, statistical analysis, funding and declarations.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Novel Disease Modifying Treatment for Parkinson's Disease Dementia. ClinicalTrials.gov, NCT02914366, 2016, update posted 28 February 2024. ICH GCP registry mirror, no peer review assumed. Enrollment (Actual), Arms and Interventions, Primary Outcome Measures and record dates.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32540937/",
+      "locator": "Young Eun Huh, Ming Sum Ruby Chiang, Joseph J. Locascio et al. β-Glucocerebrosidase activity in GBA-linked Parkinson disease: The type of mutation matters. Neurology, 2020, 95(6), e685–e696. DOI 10.1212/WNL.0000000000009989, PMID 32540937. Observational study. PubMed abstract only, Methods and Results. Article-specific review and full disclosures unverified.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38027469/",
+      "locator": "Fabiana Colucci, Micol Avenali, Rosita De Micco et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson's disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open, 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469, NCT05287503. Protocol, PubMed abstract only for methods and trial registration, plus listed disclosures. Article-specific review unverified.",
+      "access": "protocol"
+    }
+  ],
+  "population": "NCT02914366. Mild to moderate Parkinson disease dementia. Of 55 randomised, 22 high-dose and 24 placebo participants entered efficacy analyses. Five and two respectively were GBA1 carriers. See [1] Participant Characteristics and Table 1.",
+  "comparison": "High-dose ambroxol versus placebo. Low dose outside the reported efficacy contrast. Only p.N227S was represented among carriers in both arms.",
+  "endpoint": "Reported improvements beyond the authors’ three-point ADAS-Cog threshold, interpreted alongside ADAS-Cog-13, CGIC and lymphocyte GCase. Variant overlap analysis exploratory.",
+  "time_point": "Baseline variant counts, any follow-up distinguished from end of study, week 26 peripheral enzyme activity, week 52 primary contrast.",
+  "method": "Main 46e282305b75932711332b342d3428454358fa8e. Linked report 2026-12-17-OPR-002-carrier-comparator.md. From [1] Table 1, Participant Characteristics and Primary and Secondary Outcomes, intersect the three reported improvements with the two high-dose carriers of the shared variant among five. Minimum max(0,3−3), maximum min(3,2). Enumerate allocations. Illustrate exact-test resolution separately under complete separation. See linked report for searches and arithmetic.",
+  "finding": "Zero, one or two of the three reported improvements could fall in the only variant also present on placebo. At week 52, high-dose versus placebo ADAS-Cog-13 means were 23.18 versus 20.90 (16 versus 20 scores, model P=.73) and CGIC means −1.00 versus −1.14 (16 versus 21, P=.76). See [1] Table 2.",
+  "uncertainty": "The range is logical, not a confidence interval. Under hypothetical complete separation with two per arm and two improvements, two-sided Fisher probability would be 2/6. This is not an observed test. The arm intervals and the reported 91% week-26 enzyme intervals are in the report.",
+  "harms": "[1] Safety and Tolerability. Six high-dose and three placebo withdrawals due to adverse events. Gastrointestinal reports accounted for 23/193 events on pooled ambroxol versus 9/172 on placebo. Carrier-specific effects on follow-up are unknown.",
+  "interpretation": "The higher peripheral enzyme mean does not establish a variant-specific cognitive benefit, treatment interaction, prediction or disease modification.",
+  "challenge": "A true heterogeneous treatment response, chance and selective follow-up remain possible. Test a prespecified interaction with comparator coverage and joint follow-up counts by variant. Compare the same assay across variants before inferring an enzyme pathway.",
+  "limitations": "The published margins do not link variant, observation time and response. Four of five high-dose carriers had any follow-up. Score threshold validity in Parkinson dementia is uncertain. AMBITIOUS is used here as a protocol only. No individual records used.",
+  "notices": "PubMed and journal title, PMID and DOI checks on 2026-12-17 for correction, erratum, retraction and expression of concern found no relevant notice in retrieved records. Incomplete coverage. Supplement 2 and registry history unverified. Protocol, PMC and registry mirror checked.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Trial disclosures include Zywie Bio shareholding, pending patent and research support. See linked report for funding and conflicts."
+}
