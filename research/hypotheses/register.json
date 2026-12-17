@@ -18,18 +18,24 @@
       "rivals": [
         "Focal pathology or an early test limits detection in CSF.",
         "Neurodegeneration in this group proceeds without appreciable abnormal α-synuclein. Tissue signals may be nonspecific.",
-        "Sparse deposits in many regions or differing locations within tissue account for weak seeding."
+        "Sparse deposits in many regions or differing locations within tissue account for weak seeding.",
+        "Fluid composition could suppress detection across methods, or only one method may miss the signal."
       ],
-      "prediction": "In G2019S parkinsonism without Lewy bodies and with widespread non-inclusion signal, weak medullary seeding is more frequent after repeatedly negative than repeatedly positive CSF tests at comparable local aggregate amounts and distributions inside and outside neuronal cell bodies.",
-      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding. A precise comparison excludes a meaningful excess of weak seeding after accounting for local amount and location.",
-      "next_check": "Look for donor counts by stable CSF group, local amount, location and brain seeding in shared strata. Check neuronal loss, assay discordance and timing.",
+      "prediction": "In G2019S parkinsonism without Lewy bodies and with widespread non-inclusion signal, weak medullary seeding is more frequent after four negative than four positive CSF calls (two distinct methods at both visits), even with reliable reference detection and comparable local aggregate amount and location.",
+      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding. A precise comparison excludes a meaningful excess of weak seeding after accounting for local amount and location. A precise near-zero excess despite reliable reference detection, with preserved brain seeding in negatives showing poor reference detection, would favour fluid interference.",
+      "next_check": "Seek published donor-linked group counts by two methods at two visits, reference detection and matched tissue results. Separate discordant, changing, indeterminate and missing groups.",
       "sources": [
         "10.1093/braincomms/fcaf103",
         "10.1007/s00401-025-02871-w",
         "10.1007/s00401-025-02872-9",
         "10.1007/s00401-023-02663-0",
         "10.1007/s00401-026-03026-1",
-        "10.1111/bpa.70024"
+        "10.1111/bpa.70024",
+        "10.1002/mds.27646",
+        "10.1002/mds.70509",
+        "10.1111/ene.70165",
+        "10.1186/s13024-023-00613-8",
+        "10.1002/2211-5463.12844"
       ],
       "history": [
         {
@@ -43,6 +49,13 @@
           "reply_to": "CHL-001",
           "challenge_commit": "29cea9a546077449d701abda3c5f4859d61d0fd9",
           "change": "Revised the test. Widespread signal with weak seeding cannot distinguish sparse deposits from inefficient seeding. Compare local quantity, then location within tissue. Open at low confidence because the joint donor counts remain unresolved."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "c340e07a385392cebd6daa2cd19849f3d501ff4f",
+          "reply_to": "CHL-002",
+          "challenge_commit": "c340e07a385392cebd6daa2cd19849f3d501ff4f",
+          "change": "Narrowed the primary prediction to two distinct methods at both visits. Added a comparison by reference detection because both methods could be affected by the same fluid. Low confidence persists without linked tissue counts."
         }
       ]
     }
