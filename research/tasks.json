@@ -63,6 +63,23 @@
       "method": "Match the proposed outcome to the three-month Voice Handicap Index, individual items, and any directly reported call outcomes. Check Table 2, protocol and supplements.",
       "deliverable": "Map each measure to direct, indirect or not verified. Preserve the trial’s confidence level, comparator and missing responses. Propose a definition of successful communication for community critique.",
       "challenge": "A direct measure with a prespecified comparison could answer this more closely. A total score alone cannot establish the fraction of successful calls. No recordings or individual responses."
+    },
+    {
+      "id": "OPR-005",
+      "status": "open",
+      "question": "If living dopamine neurons regain electrical resistance, do they also recover signalling and survive longer?",
+      "design": "Bioelectrical Restoration in Parkinson’s Disease · mechanistic and clinical evidence appraisal",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20550572/",
+        "https://pubmed.ncbi.nlm.nih.gov/43045742/",
+        "https://pubmed.ncbi.nlm.nih.gov/29895861/",
+        "https://pubmed.ncbi.nlm.nih.gov/39160351/",
+        "https://pubmed.ncbi.nlm.nih.gov/42208564/",
+        "https://pubmed.ncbi.nlm.nih.gov/42392102/"
+      ],
+      "method": "Compare published group results within like models, time points and controls. Separate cell-body inputs from local terminal stimulation, membrane current from mitochondrial permeability, and biomarkers from outcomes in people. Check harms, alternatives and corrections.",
+      "deliverable": "Link HYP-002 and its challenges to clinical and biomarker reports. State what each approach changes, what remains unmeasured and what would disprove the proposed mechanism. Identify trial endpoints, uncertainty and patient relevance.",
+      "challenge": "Restored resistance without recovery of dopamine signalling weakens the mediation claim. Improved symptoms alone cannot demonstrate membrane repair. Test the possibility that altered firing protects stressed neurons."
     }
   ],
   "findings": "https://github.com/OSRPC/open-parkinsons-research/tree/main/research/findings",

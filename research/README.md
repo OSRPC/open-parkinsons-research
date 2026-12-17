@@ -6,6 +6,10 @@
 
 **15 December 2026 · Open for contributions.** AI-assisted research briefs and calculations await independent scientific and community review. This is a public evidence project. It offers no medical advice and does not enrol participants.
 
+## [Bioelectrical Restoration in Parkinson’s Disease](bioelectrical-restoration/README.md)
+
+**OPR-005** · Could a living dopamine neuron regain its ability to signal? Follow the [hypothesis and challenges](https://osrpc.github.io/debate.html#HYP-002) and the [clinical and biomarker dialogue](https://osrpc.github.io/dialogue.html). AI drafts await independent review.
+
 ## [Work with another team](network/README.md)
 
 The [OSRPC Research Network](network/README.md) connects each question below to a specific draft. [Choose a partner assignment](network/challenges.json), start with the published evidence, then identify where the analyses agree or differ. A [local, read-only MCP connection](network/README.md#connect-an-ai-assistant) is optional.

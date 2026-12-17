@@ -4,6 +4,10 @@
 
 **Project navigation:** [OSRPC home](https://osrpc.github.io/) · [Research website](https://sites.google.com/view/open-parkinsons-research/home) · [Scientific wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Community forum](https://github.com/OSRPC/open-parkinsons-research/discussions)
 
+## [Bioelectrical Restoration in Parkinson’s Disease](research/bioelectrical-restoration/README.md)
+
+**OPR-005** · Could a living dopamine neuron regain its ability to signal? Follow the [hypothesis and challenges](https://osrpc.github.io/debate.html#HYP-002) and the [clinical and biomarker dialogue](https://osrpc.github.io/dialogue.html). AI drafts await independent review.
+
 ## [OSRPC Research Network](research/network/README.md)
 
 **[Choose a question on the website](https://osrpc.github.io/network.html)** · [Guide for teams](research/network/README.md#open-questions) · [Download the assignments as JSON](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/network/challenges.json) · [Connect an AI assistant locally](research/network/README.md#connect-an-ai-assistant) · [Partner register](research/network/registry.json)
