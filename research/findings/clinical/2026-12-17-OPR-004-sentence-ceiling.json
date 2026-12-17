@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/pdf/#page=8",
+      "access": "full text",
+      "locator": "Janna J L Maas et al. Effectiveness of remotely delivered speech therapy in persons with Parkinson’s disease – a randomised controlled trial. EClinicalMedicine, 2024, vol 76, article 102823. DOI 10.1016/j.eclinm.2024.102823, PMID 39309726. Primary trial publication, individual peer review history unverified. NCT03963388. Indexed PubMed Central PDF text, pp 2–3 eligibility and procedures, p 5 Outcomes, analysis and Results, pp 6–7 secondary results and Discussion, p 7 Table 2, p 8 Table 3 and footnote c, p 10 limitations, p 11 disclosures."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/",
+      "access": "full text",
+      "locator": "Maas et al. [1]. PubMed Central HTML, Table 3 DIT row and footnote c, Discussion opening. Same trial, second rendering."
+    },
+    {
+      "url": "https://trialsjournal.biomedcentral.com/counter/pdf/10.1186/s13063-022-06160-9.pdf#page=9",
+      "access": "protocol",
+      "locator": "J J L Maas et al. Design of the PERSPECTIVE study: PERsonalized SPEeCh Therapy for actIVE conversation in Parkinson’s disease (randomized controlled trial). Trials, 2022, 23(1), article 274. DOI 10.1186/s13063-022-06160-9, PMID 35395953. Published study protocol, peer review history unverified. Publisher PDF, p 2 registration, p 6 Table 1, p 7 Analysis effectiveness, p 9 Trial status, p 10 amendment history and Competing interests."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT03963388",
+      "access": "registry",
+      "locator": "Radboud University Medical Center. The PERSPECTIVE Study: PERsonalized SPEeCh Therapy for actIVE Conversation. ClinicalTrials.gov NCT03963388, 2019, update posted 30 May 2023. ICH GCP registry mirror, unpaginated, study description, primary outcome, Secondary Outcome Measures (speech intelligibility row) and Study Record Dates. Registry metadata, no peer review."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32639484/",
+      "access": "abstract",
+      "locator": "Erika S Levy, Gemma Moya-Galé, Young Hwa M Chang et al. The effects of intensive speech treatment on intelligibility in Parkinson’s disease: A randomised controlled trial. EClinicalMedicine, 2020, 24, 100429. DOI 10.1016/j.eclinm.2020.100429, PMID 32639484, NCT00123084. Primary randomised study. PubMed abstract only for methods and results (Method and Findings), plus Conflict of interest statement. Article-specific review history unverified."
+    },
+    {
+      "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/232529943/bmj-2023-078341.full.pdf",
+      "access": "full text",
+      "locator": "Catherine M Sackley et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ, 2024, vol 386, e078341. DOI 10.1136/bmj-2023-078341, PMID 38986549, ISRCTN12421382. Externally peer-reviewed primary trial. University of Birmingham PDF, p 5 enrolment, p 7 Table 2 and pp 8–9 Adverse events."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251680/pdf/#page=2",
+      "access": "protocol",
+      "locator": "C M Sackley et al. A multicentre, randomised controlled trial to compare the clinical and cost-effectiveness of Lee Silverman Voice Treatment versus standard NHS Speech and Language Therapy versus control in Parkinson’s disease: a study protocol for a randomised controlled trial. Trials, 2020, 21(1), 436. DOI 10.1186/s13063-020-04354-7, PMID 32460885. Published protocol, listed as peer reviewed in [8]. PMC PDF, p 2 Methods/design, primary outcome."
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382#page=1",
+      "access": "registry",
+      "locator": "University of Birmingham (sponsor). PD COMM Study. ISRCTN registry, 2016, edited 21 May 2026. DOI 10.1186/ISRCTN12421382. Registry PDF, Primary outcome(s), Sponsor information and Study outputs. Unpaginated record, no journal peer review assumed."
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf",
+      "access": "full text",
+      "locator": "Sackley et al. [6]. The BMJ, indexed PDF, p 11 Funding, Competing interests and Provenance and peer review. Same publication."
+    }
+  ],
+  "population": "PERSPECTIVE, 214 people with Parkinson’s disease and communication difficulties attributed to reduced intelligibility.",
+  "comparison": "Personalised remote speech therapy (109) versus waiting list (105). PD COMM and a US listener trial examined separately.",
+  "endpoint": "Primary PDQ-39 summary score. Secondary Dutch sentence intelligibility test (DIT). No direct phone-call success measure verified.",
+  "time_point": "Baseline to week 8. Week 32 in the intervention arm only.",
+  "method": "[Report](2026-12-17-OPR-004-sentence-ceiling.md) · main bb518b5f1e9c55eee0dc1837b8863d6b1d5f5cdf. Searched PERSPECTIVE, NCT03963388, DIT, PD COMM and speech intelligibility. Bounded available improvement from published medians and the 100% maximum. Enumerated overlaps with week-8 tests. Exploratory Bonferroni check across Table 3.",
+  "finding": "Table 3 reports a +2.1 percentage point mean contrast (95% CI +0.3 to +3.9, P=.024) despite the discussion summarising objective findings as null. At least 54 of 108 baseline-tested intervention participants had too little room to gain 2.1 points. At least 44 of 99 tested at week 8 belonged to that group. At least 9 of 19 missing tests across both arms were beyond reported early dropout.",
+  "uncertainty": "The primary PDQ-39 difference was −2.0 (95% CI −4.0 to +0.1). The DIT P value becomes .24 in an analyst-defined ten-comparison sensitivity check. Individual changes cannot be reconstructed.",
+  "harms": "Five serious events in each PERSPECTIVE group, judged unrelated to the intervention or study procedures. PD COMM separately reported mostly vocal strain.",
+  "interpretation": "The ceiling limits observable gains. A group contrast can also reflect prevention of decline. Neither sentence scores nor perceived voice handicap quantify calls completed without repetition.",
+  "challenge": "Report paired changes, ceiling counts and missingness by arm, plus the proportion of attempted calls completed without repetition and with correct understanding.",
+  "limitations": "The exact analysis sample, missing-score distribution and original registration history were not verified. Different speech tasks and settings limit comparison. No disease modification inference.",
+  "notices": "17 December 2026. No material correction or retraction identified for these results in accessible PubMed and publisher searches. Notice coverage is incomplete. The PERSPECTIVE narrative and table remain in tension.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

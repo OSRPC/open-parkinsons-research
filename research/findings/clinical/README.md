@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-004 | [PERSPECTIVE · How much room was there to improve sentence intelligibility?](2026-12-17-OPR-004-sentence-ceiling.md) | [JSON](2026-12-17-OPR-004-sentence-ceiling.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIRPARK-II · Could recorded tremor worsening account for the excess withdrawals?](2026-12-17-OPR-001-tremor-and-rescue.md) | [JSON](2026-12-17-OPR-001-tremor-and-rescue.json) | Draft |
 | 2026-12-17 | OPR-002 | [Ambroxol · Could one person or missed visits explain the rise in placebo symptom scores?](2026-12-17-OPR-002-ambroxol-symptom-worsening.md) | [JSON](2026-12-17-OPR-002-ambroxol-symptom-worsening.json) | Draft |
 | 2026-12-17 | OPR-003 | [LRRK2 · Can the published diagnosis changes be attributed to G2019S carriers?](2026-12-17-OPR-003-lrrk2-diagnostic-follow-up.md) | [JSON](2026-12-17-OPR-003-lrrk2-diagnostic-follow-up.json) | Draft |

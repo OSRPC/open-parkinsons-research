@@ -99,6 +99,15 @@
       "answer": null,
       "question": "In FAIRPARK-II or another randomised iron-chelation study in Parkinson’s, are baseline tremor severity and subsequent rescue rates reported by availability of paired nigral MRI scans, so that selection into the imaging analysis can be assessed?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-004-sentence-ceiling",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In Parkinson’s speech studies, does a baseline acoustic measure such as maximum loudness predict later patient-reported communication after accounting for baseline communication and sentence intelligibility? Check whether the same participants supplied all measures.",
+      "status": "draft"
     }
   ]
 }
