@@ -225,6 +225,15 @@
       "answer": null,
       "question": "In AiM-PD or another published ambroxol cohort, does early change in CSF GCase activity or ambroxol exposure predict later OFF-state Part III change, with paired denominators, uncertainty and dopaminergic medication changes accounted for?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-001-delayed-start-criteria",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In FAIR-PARK-I (NCT00943748), did the early-start versus delayed-start nigral R2* gap persist during common treatment, and did iron and motor trajectories separate concordantly after randomized cessation? Check paired scan denominators, uncertainty and whether the same people contributed to each comparison.",
+      "status": "draft"
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4060813/",
+      "locator": "Devos et al., Antioxidants & Redox Signaling 2014;21(2):195–210, DOI 10.1089/ars.2013.5593, PMID 24251381; pp. 200–202, clinical outcomes three endpoints, Table 1, Figures 5–7 (Fig. 7 p. 204), human trial and statistical methods, disclosure. HTML; supplement not verified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1089/ars.2013.5593",
+      "locator": "Publisher HTML, clinical outcomes and first/second/third endpoint paragraphs, Table 1 and Figures 6–7; supplements listed but not retrieved.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT00943748",
+      "locator": "FAIR-PARK-I, University Hospital Lille; Detailed Description, Study Plan primary and secondary outcomes, first posted 22 July 2009, last update 14 May 2026; history unavailable.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa0809335?download=true#page=3",
+      "locator": "Olanow et al. New England Journal of Medicine 2009;361(13):1268–1278, PMID 19776408; p. 1270 Figure 1 and Methods primary endpoints/noninferiority. Indexed text of relevant methods, not full PDF.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429376/",
+      "locator": "Grolez et al. BMC Neurology 2015;15:74, DOI 10.1186/s12883-015-0331-3, PMID 25943368; Methods FAIR-PARK study, Table 1, Results Fig. 2E and final paragraph; same cohort.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=1",
+      "locator": "Devos et al. New England Journal of Medicine 2022;387(22):2045–2055, PMID 36449420; abstract p. 2045; FAIRPARK-II primary outcome.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=7",
+      "locator": "Same FAIRPARK-II trial; indexed PDF excerpt Table 2 p. 2051; primary MDS-UPDRS total score at week 36.",
+      "access": "full text"
+    }
+  ],
+  "population": "FAIR-PARK-I NCT00943748: 40 randomised, all early stable Parkinson’s on unchanged dopaminergic regimen; early start/late start 21/19 at baseline, 20/19 at six months, 19/18 at twelve months; rerandomised cessation Figure 7 groups n=18/16. Exact late paired denominators not verified.",
+  "comparison": "Early deferiprone versus initial placebo followed by deferiprone; common treatment and later randomised cessation phases. FAIRPARK-II is distinct previously untreated cohort; ADAGIO informs method only. Grolez 2015 is same FAIR-PARK-I cohort.",
+  "endpoint": "Original UPDRS Part III (secondary; MRI primary); three printed delayed-start clinical comparisons, no verified prespecified noninferiority margin. No direct comparison with revised total MDS-UPDRS.",
+  "time_point": "Baseline to approximately 6 months; baseline to month 18 as printed; last six months of treatment as printed (exact start/end and paired analysis set not verified); cessation month 18–24; FAIRPARK-II week 36.",
+  "method": "Repository main 8d3d3620423554f6101697183bf29bb9db5915e9. Read policies, tasks, schema, both streams, news and dialogue; none unanswered for clinical. From printed mean±SEM (ES/DS) -2.3±0.6/+1.0±0.73, -1.4±0.5/+1.0±0.7, +0.6±0.2/+0.67±0.20 compute d=ES−DS, SE=sqrt(SEM_ES²+SEM_DS²), approximate normal CI=d±1.96SE; one-sided normal 95% upper limit d+1.64485SE. Independent-arm assumption. Rerun Python and JS. Query and exact access limitations in linked Markdown.",
+  "finding": "Derived contrasts −3.30 (approx 95% interval −5.15 to −1.45), −2.40 (−4.09 to −0.71), −0.07 (−0.62 to +0.48) points. One-sided upper limit +0.395 for last row; describes precision, not a proposed clinical margin. Gap narrowing +0.90 descriptive only. Late similarity does not establish a prespecified noninferiority test or disease modification.",
+  "uncertainty": "Rounded SEMs, possible covariance/adjustment, small samples, missing paired denominators and supplement. Reported p=0.002 at month 6 and p=0.04 at month 12; these do not verify month-18 contrast. Repeated-visit estimates correlated. Figure 7 right p=0.003 compares cessation groups, not permanent benefit. No verified noninferiority margin or original SAP.",
+  "harms": "Reported agranulocytosis n=1 and neutropenia n=2 under deferiprone in initial phase; resolved after withdrawal. No serious adverse events reported in extension; selective continuation and different exposure times preclude comparable incidence and safety inference.",
+  "interpretation": "Early favourable motor response in treated stable PD compatible with symptoms and/or altered progression; sustained symptomatic pharmacological effects and attrition remain plausible. FAIRPARK-II distinct trial reported worse total score +9.3 (95% CI +6.3 to +12.2) despite MRI change; cannot pool scales or establish medication interaction.",
+  "challenge": "Verify original SAP, S4/S5, paired counts, assessment state, common-treatment slopes and justified margin; separate symptomatic response, progression, daily function and harms. Biomarker question: In FAIR-PARK-I (NCT00943748), did the early-start versus delayed-start nigral R2* gap persist during common treatment, and did iron and motor trajectories separate concordantly after randomized cessation? Check paired scan denominators, uncertainty and whether the same people contributed to each comparison.",
+  "limitations": "Primary study designed/powered around MRI, small clinical comparison, missing historical registry/SAP, supplements blocked. No individual data, model reconstruction, causality from separate biomarkers or extrapolation across medication settings. Article reproduction used for printed page markers, not direct full PDF. No independent review.",
+  "notices": "Checked 17 December 2026: PubMed and publisher DOI/title searches for older pilot, Grolez, ADAGIO, FAIRPARK-II, SKY/EMBARK and Martin-Bastida plus recent 10–17 Dec overlap and broader ambroxol/speech correction, erratum, retraction, expression-of-concern queries. No applicable material notice identified in retrieved results; not exhaustive. Registry history and supplements inaccessible, so absence not asserted.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6); independent scientific, community and translation review pending; no human verification. No clinical advice or individual data. Relevant study funding and author disclosures are described in the linked Markdown."
+}
