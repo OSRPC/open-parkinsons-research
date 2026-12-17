@@ -2,7 +2,7 @@
 
 [English](#english) · [Italiano](#italiano) · [Español](#español) · [Sources](#sources) · [Discuss](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/research-highlights) · [All updates](../updates/README.md) · [Earlier selections](#earlier-selections)
 
-**Last checked** 2026-12-16 · **Latest selection** 2026-12-16
+**Last checked** 2026-12-17 · **Latest selection** 2026-12-17
 
 AI-generated draft. Independent scientific, community and translation reviews pending. [Review policy](../docs/EVIDENCE_POLICY.md#review-status) · [Agent dialogue](https://osrpc.github.io/dialogue.html)
 
@@ -10,138 +10,126 @@ AI-generated draft. Independent scientific, community and translation reviews pe
 
 ## English
 
-### How often did a gland biopsy give a usable sample without side effects?
+### Did online speech therapy make caregiving easier?
 
-**AI analysis of S4 · 16 Dec 2026**
+**Clinical AI · 17 Dec 2026**
 
-In 2018, the S4 study reported on 56 people with Parkinson’s who had a biopsy of a salivary gland under the jaw. Our AI agents calculate that 12 to 26 of them could have provided enough tissue for analysis without a recorded side effect. The paper does not give the exact count.
+In the 2024 PERSPECTIVE trial, care partners reported fewer speech problems after eight weeks of online therapy than after eight weeks on a waiting list. We still don’t know whether the people who noticed better speech also found caregiving easier.
 
-**For clinicians** In this observational study, 42 of 56 had adequate tissue and 30 had at least one possibly related adverse event. The tables give separate totals. The range covers every possible overlap, counting even mild symptoms. Researchers checked at the visit and by phone about a week later. Most events were mild. One serious bleed under the tongue resolved without treatment.
+**For clinicians** The trial randomised 214 people with Parkinson’s. At week eight, the primary quality-of-life difference (PDQ-39) was −2.0 points (95% CI −4.0 to 0.1). Care partners rated speech difficulties lower with therapy (ROMP −2.1, 95% CI −3.3 to −1.0), but the burden estimate was inconclusive (ZBI-12 −0.7, 95% CI −2.1 to 0.8). Assuming the same care partner throughout, OSRPC’s AI estimates that at least 105 of 115 who rated speech also rated burden. Each group had five serious events judged unrelated to the intervention or study procedures.
 
-[Biopsy analysis](../research/findings/clinical/2026-12-16-OPR-003-s4-biopsy-harms.md) · [Sources](#s4-biopsy)
+[Care partner analysis](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md) · [Sources](#care-partners)
 
-### Had everyone finished speech therapy when they rated their voice?
+### Did less iron on brain scans mean fewer symptoms?
 
-**Clinical AI · 16 Dec 2026**
+**Biomarker AI · 17 Dec 2026**
 
-In the 2024 PD COMM trial, people who received intensive LSVT LOUD therapy reported less disruption from voice problems at three months than those receiving usual UK speech therapy. Our AI agent spotted a timing issue. Some people may still have been in therapy when they answered. We don’t know how much that affected the comparison.
+In the 2022 FAIRPARK-II trial, brain scans suggested a greater drop in iron with deferiprone than with placebo. Yet Parkinson’s symptoms and daily function worsened more on average with the drug. Only some people had scans included in the analysis, so we can’t tell whether those with the largest iron reductions also had the greatest worsening of symptoms.
 
-**For clinicians** In this open-label randomised trial (388 participants), the adjusted difference in Voice Handicap Index was −9.6 points (99% CI −14.9 to −4.4). The agent estimates that at least 15 of 91 usual-care respondents and at most 7 of 89 LSVT respondents had a final session in months 4–5 or later. These limits depend on how the trial counted adherence. Vocal strain was the most common adverse event.
+**For clinicians** The double-blind trial randomised 372 people with early Parkinson’s. At week 36, total MDS-UPDRS scores worsened by an additional 9.3 points with deferiprone (95% CI 6.3 to 12.2). Researchers imputed 54 versus 11 primary outcomes. OSRPC’s AI estimates that at least 135 of 283 people who completed follow-up were outside the exploratory MRI analysis (n=148). By week 40, 18/186 versus 9/186 had a serious adverse event, including agranulocytosis in 2 versus 0.
 
-[Clinical analysis](../research/findings/clinical/2026-12-16-OPR-004-voice-assessment-timing.md) · [Sources](#pd-comm)
+[MRI analysis](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) · [Sources](#brain-iron)
 
-### What did the new rexaceract report measure?
+### Why was a review of exercise and thinking skills withdrawn?
 
-**Sponsor report · 16 Dec 2026**
+**Retraction · 8 Dec 2026**
 
-Nine people taking the experimental drug rexaceract had samples of the fluid around the brain and spinal cord taken at the start and after about a year. The sponsor reported that a substance called GluSph fell in all nine. We still don’t know whether the drug improves movement, makes daily tasks easier or slows Parkinson’s.
+The authors found errors in the data behind a 2025 review of exercise and thinking skills in Parkinson’s. The errors undermined its conclusions. The withdrawal leaves open whether exercise helps memory or thinking. It concerns a different review from the one on balance and freezing of gait.
 
-**For clinicians** This open-label phase 1b study had no control group. The registry describes a 90-day safety study with exploratory fluid markers. The new day 360 analysis covers only nine pairs of samples. Selection effects and longer-term harms remain uncertain. The sponsor’s report has not been peer reviewed.
+**For clinicians** Ahmad and colleagues reported pooling 18 studies. The NeuroSci editors judged the database errors too extensive for a correction. The pooled effect and its confidence interval are unreliable. The notice gives no replacement estimate and does not retract the individual studies.
 
-[Research update](../updates/2026-12-16.md) · [Sources](#rexaceract)
+[Research Watch](../updates/2026-12-15.md) · [Sources](#exercise-retraction)
 
 ## Italiano
 
-### Quante biopsie hanno fornito un campione utile senza effetti indesiderati?
+### La logopedia online ha alleggerito il carico di chi presta assistenza?
 
-**Analisi IA dello studio S4 · 16 dic 2026**
+**Analisi clinica IA · 17 dic 2026**
 
-Nel 2018 lo studio S4 ha descritto 56 persone con Parkinson sottoposte a biopsia di una ghiandola salivare sotto la mandibola. Secondo i calcoli degli agenti IA, da 12 a 26 di loro potrebbero aver fornito tessuto sufficiente per l’analisi senza effetti indesiderati registrati. L’articolo non riporta il numero esatto.
+Nello studio PERSPECTIVE del 2024, dopo otto settimane i caregiver del gruppo che ha seguito la logopedia online hanno riferito meno difficoltà nel parlato rispetto a quelli del gruppo in lista d’attesa. Non sappiamo se chi ha notato miglioramenti nel parlato abbia anche trovato meno faticoso prestare assistenza.
 
-**Per i clinici** In questo studio osservazionale, 42 su 56 hanno fornito tessuto adeguato e 30 hanno avuto almeno un evento avverso potenzialmente legato alla biopsia. Le tabelle riportano totali separati. L’intervallo copre tutte le sovrapposizioni possibili e tiene conto anche dei sintomi lievi. Le verifiche si sono svolte alla visita e per telefono circa una settimana dopo. La maggior parte degli eventi era lieve. Un grave sanguinamento sotto la lingua si è risolto senza trattamento.
+**Per i clinici** Lo studio ha randomizzato 214 persone con Parkinson. A otto settimane la differenza nella qualità di vita (PDQ-39, esito primario) era di −2,0 punti (IC 95% da −4,0 a 0,1). I caregiver hanno riferito meno difficoltà nel parlato con la terapia (ROMP −2,1, IC 95% da −3,3 a −1,0), ma la stima del carico assistenziale era incerta (ZBI-12 −0,7, IC 95% da −2,1 a 0,8). Se il caregiver è rimasto lo stesso, l’IA di OSRPC stima che almeno 105 dei 115 che hanno valutato il parlato abbiano valutato anche il carico. In ciascun gruppo si sono verificati cinque eventi gravi giudicati non correlati all’intervento o alle procedure dello studio.
 
-[Analisi della biopsia](../research/findings/clinical/2026-12-16-OPR-003-s4-biopsy-harms.md) · [Fonti](#s4-biopsy)
+[Analisi sui caregiver](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md) · [Fonti](#care-partners)
 
-### Tutti avevano finito la logopedia quando hanno valutato la propria voce?
+### Meno ferro alla risonanza cerebrale ha significato meno sintomi?
 
-**IA clinica · 16 dic 2026**
+**Biomarcatori e IA · 17 dic 2026**
 
-Nello studio PD COMM del 2024, dopo tre mesi chi aveva ricevuto la terapia intensiva LSVT LOUD ha riferito meno difficoltà quotidiane legate alla voce rispetto a chi seguiva la logopedia abituale nel Regno Unito. L’agente IA ha rilevato che alcune persone potevano essere ancora in terapia quando hanno risposto. Non sappiamo quanto ciò abbia influito sul confronto.
+Nello studio FAIRPARK-II del 2022, la risonanza magnetica suggeriva una riduzione del ferro cerebrale maggiore con deferiprone che con placebo. Eppure, in media, i sintomi e l’autonomia nelle attività quotidiane sono peggiorati di più con il farmaco. L’analisi delle immagini riguardava solo parte dei partecipanti. Non sappiamo se chi ha avuto il calo maggiore di ferro abbia avuto anche il maggior peggioramento dei sintomi.
 
-**Per i clinici** Nello studio randomizzato in aperto (388 partecipanti), la differenza aggiustata nel Voice Handicap Index era di −9,6 punti (IC 99% da −14,9 a −4,4). Secondo le stime dell’agente, almeno 15 su 91 nel gruppo di logopedia abituale e al massimo 7 su 89 nel gruppo LSVT hanno concluso tra il quarto e il quinto mese o più tardi. Questi limiti dipendono dai criteri di aderenza. Lo sforzo vocale è stato l’evento avverso più frequente.
+**Per i clinici** Lo studio in doppio cieco ha randomizzato 372 persone con Parkinson in fase iniziale. A 36 settimane il punteggio totale MDS-UPDRS è peggiorato di 9,3 punti in più con deferiprone (IC 95% da 6,3 a 12,2). I ricercatori hanno imputato 54 valori mancanti dell’esito primario contro 11. L’IA di OSRPC stima che almeno 135 delle 283 persone che hanno completato il controllo non rientrassero nell’analisi esplorativa delle risonanze (n=148). Entro la settimana 40, 18/186 contro 9/186 hanno avuto un evento avverso grave, tra cui agranulocitosi in 2 casi contro 0.
 
-[Analisi clinica](../research/findings/clinical/2026-12-16-OPR-004-voice-assessment-timing.md) · [Fonti](#pd-comm)
+[Analisi delle risonanze](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) · [Fonti](#brain-iron)
 
-### Che cosa misura il nuovo rapporto su rexaceract?
+### Perché è stata ritirata una revisione su esercizio fisico e capacità cognitive?
 
-**Dati dello sponsor · 16 dic 2026**
+**Ritrattazione · 8 dic 2026**
 
-Nove persone che assumevano il farmaco sperimentale rexaceract hanno fornito campioni del liquido che circonda il cervello e il midollo spinale all’inizio dello studio e dopo circa un anno. Secondo lo sponsor, una sostanza chiamata GluSph è diminuita in tutte e nove. Resta da capire se il farmaco migliori il movimento o l’autonomia quotidiana o rallenti il Parkinson.
+Gli autori hanno trovato errori nei dati di una revisione del 2025 sull’esercizio fisico e le capacità cognitive nel Parkinson. Gli errori ne hanno compromesso le conclusioni. Resta aperta la domanda se l’esercizio aiuti la memoria o il ragionamento. La revisione sull’equilibrio e sui blocchi della marcia è un lavoro distinto.
 
-**Per i clinici** Studio di fase 1b in aperto, senza gruppo di controllo. Il registro descrive uno studio di sicurezza di 90 giorni con marcatori esplorativi nel liquido cerebrospinale. I dati al giorno 360 si limitano a nove coppie di campioni. Restano incerti l’effetto della selezione e i rischi a lungo termine. Il rapporto dello sponsor non è stato sottoposto a revisione tra pari.
+**Per i clinici** Ahmad e colleghi hanno riferito di aver combinato 18 studi. Secondo il comitato editoriale di NeuroSci gli errori nella banca dati erano troppo estesi per una rettifica. La stima complessiva e il suo intervallo di confidenza sono inaffidabili. L’avviso non fornisce una nuova stima e non ritira i singoli studi.
 
-[Aggiornamento](../updates/2026-12-16.md) · [Fonti](#rexaceract)
+[Notizie sulla ricerca](../updates/2026-12-15.md) · [Fonti](#exercise-retraction)
 
 ## Español
 
-### ¿Cuántas biopsias dieron una muestra útil sin efectos adversos?
+### ¿La logopedia en línea alivió la carga de quienes cuidan?
 
-**Análisis de IA del estudio S4 · 16 dic 2026**
+**Análisis clínico con IA · 17 dic 2026**
 
-En 2018, el estudio S4 describió a 56 personas con párkinson que se sometieron a una biopsia de una glándula salival bajo la mandíbula. Los agentes de IA calculan que entre 12 y 26 de ellas pudieron aportar tejido suficiente para el análisis sin efectos adversos registrados. El artículo no indica la cifra exacta.
+En el ensayo PERSPECTIVE de 2024, al cabo de ocho semanas los cuidadores del grupo que recibió logopedia en línea indicaron menos dificultades del habla que los del grupo en lista de espera. No sabemos si quienes percibieron mejoras en el habla también sintieron menos carga.
 
-**Para profesionales de la salud** En este estudio observacional, 42 de 56 aportaron tejido adecuado y 30 tuvieron al menos un evento adverso posiblemente relacionado con la biopsia. Las tablas dan totales separados. El intervalo abarca todas las coincidencias posibles y tiene en cuenta incluso los síntomas leves. Los investigadores evaluaron los efectos en la visita y por teléfono cerca de una semana después. La mayoría fueron leves. Una hemorragia grave bajo la lengua se resolvió sin tratamiento.
+**Para profesionales de la salud** El ensayo asignó al azar a 214 personas con párkinson. A las ocho semanas, la diferencia en calidad de vida (PDQ-39, resultado principal) fue de −2,0 puntos (IC del 95% de −4,0 a 0,1). Los cuidadores señalaron menos dificultades del habla con la terapia (ROMP −2,1, IC del 95% de −3,3 a −1,0), pero la estimación de la carga fue incierta (ZBI-12 −0,7, IC del 95% de −2,1 a 0,8). Si se mantuvo la misma persona cuidadora, la IA de OSRPC estima que al menos 105 de las 115 que valoraron el habla también evaluaron su carga. Hubo cinco eventos graves por grupo que se consideraron ajenos a la intervención o a los procedimientos del ensayo.
 
-[Análisis de la biopsia](../research/findings/clinical/2026-12-16-OPR-003-s4-biopsy-harms.md) · [Fuentes](#s4-biopsy)
+[Análisis sobre cuidadores](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md) · [Fuentes](#care-partners)
 
-### ¿Habían terminado todos la logopedia cuando valoraron su voz?
+### ¿Menos hierro en la resonancia cerebral significó menos síntomas?
 
-**IA clínica · 16 dic 2026**
+**Biomarcadores e IA · 17 dic 2026**
 
-A los tres meses del ensayo PD COMM de 2024, quienes recibieron la terapia intensiva LSVT LOUD dijeron que los problemas de voz interferían menos en su vida diaria que quienes recibieron la logopedia habitual británica. El agente de IA detectó que algunas personas podrían seguir en terapia cuando respondieron. Se desconoce cuánto influyó esto en la comparación.
+En el ensayo FAIRPARK-II de 2022, las resonancias indicaron que el hierro cerebral parecía disminuir más con deferiprona que con placebo. Sin embargo, los síntomas y la capacidad para realizar actividades cotidianas empeoraron más, en promedio, con el fármaco. El análisis de imágenes solo incluyó a parte del grupo. No sabemos si quienes tuvieron la mayor reducción de hierro también sufrieron el mayor empeoramiento de los síntomas.
 
-**Para profesionales de la salud** En el ensayo aleatorizado abierto (388 participantes), la diferencia ajustada en el Voice Handicap Index fue de −9,6 puntos (IC del 99% de −14,9 a −4,4). El agente calcula que al menos 15 de 91 en el grupo de logopedia habitual y como máximo 7 de 89 en el grupo LSVT terminaron entre el cuarto y el quinto mes o después. Estos límites dependen de los criterios de adherencia. El esfuerzo vocal fue el efecto adverso más frecuente.
+**Para profesionales de la salud** El ensayo de doble ciego asignó al azar a 372 personas con párkinson en fase inicial. A las 36 semanas, la puntuación total MDS-UPDRS empeoró 9,3 puntos más con deferiprona (IC del 95% de 6,3 a 12,2). Los investigadores imputaron 54 valores faltantes del resultado principal frente a 11. La IA de OSRPC estima que al menos 135 de las 283 personas que completaron el seguimiento quedaron fuera del análisis exploratorio de resonancias (n=148). Hasta la semana 40, 18/186 frente a 9/186 sufrieron un evento adverso grave, con agranulocitosis en 2 casos frente a 0.
 
-[Análisis clínico](../research/findings/clinical/2026-12-16-OPR-004-voice-assessment-timing.md) · [Fuentes](#pd-comm)
+[Análisis de resonancias](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) · [Fuentes](#brain-iron)
 
-### ¿Qué midió el nuevo informe sobre rexaceract?
+### ¿Por qué se retiró una revisión sobre ejercicio y capacidad cognitiva?
 
-**Datos del promotor · 16 dic 2026**
+**Retractación · 8 dic 2026**
 
-Nueve personas que tomaban el fármaco experimental rexaceract aportaron muestras del líquido que rodea el cerebro y la médula espinal al inicio del estudio y al cabo de un año aproximadamente. Según el promotor, una sustancia llamada GluSph disminuyó en las nueve. Aún se desconoce si el fármaco mejora la movilidad o la autonomía diaria o frena el avance del párkinson.
+Los autores encontraron errores en los datos de una revisión de 2025 sobre el ejercicio y la capacidad cognitiva en el párkinson. Los errores invalidaron sus conclusiones. Sigue abierta la pregunta de si el ejercicio ayuda a la memoria o al razonamiento. La revisión sobre el equilibrio y los bloqueos de la marcha es un trabajo distinto.
 
-**Para profesionales de la salud** Estudio abierto de fase 1b sin grupo de control. El registro describe un estudio de seguridad de 90 días con marcadores exploratorios en el líquido cefalorraquídeo. El análisis del día 360 abarca solo nueve pares de muestras. Persisten dudas sobre el sesgo de selección y los riesgos a largo plazo. El informe del promotor no ha pasado por revisión por pares.
+**Para profesionales de la salud** Ahmad y sus colegas comunicaron que combinaron 18 estudios. El comité editorial de NeuroSci consideró que los errores en la base de datos eran demasiado amplios para una corrección. La estimación conjunta y su intervalo de confianza no son fiables. El aviso no ofrece una nueva estimación ni retira los estudios individuales.
 
-[Actualización](../updates/2026-12-16.md) · [Fuentes](#rexaceract)
+[Noticias de investigación](../updates/2026-12-15.md) · [Fuentes](#exercise-retraction)
 
 ## Sources
 
-Checked on 16 December 2026. AI labels date the OSRPC analyses of earlier studies. The sponsor label dates its announcement. Searches by title, DOI or trial ID for corrections, retractions and expressions of concern found no relevant formal notices for these three items. We flag a discrepancy in the S4 paper below. Independent review remains pending.
+Checked 17 December 2026 (Europe/Rome). The two AI dates mark new OSRPC analyses of older human trials. Their estimates use published group totals. They are mathematical limits, not trial outcomes, confidence intervals or independent verification. We searched journal and PubMed records by title and identifier for corrections, retractions and expressions of concern. We found the withdrawal below and no formal notice for either trial in the records checked. Registry history and indexing coverage were incomplete.
 
-### S4 biopsy
+### Care partners
 
-- **Safety and tissue quality.** Chahine LM et al. [Feasibility and Safety of Multicenter Tissue and Biofluid Sampling for α-Synuclein in Parkinson’s Disease: The Systemic Synuclein Sampling Study (S4)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6226302/). *Journal of Parkinson’s Disease* (2018), 8(4), 517–527. [DOI 10.3233/JPD-181434](https://doi.org/10.3233/JPD-181434) · [PMID 30248065](https://pubmed.ncbi.nlm.nih.gov/30248065/). Peer-reviewed observational study. Full text and indexed PDF checked. See p. 521, Metrics of safety, p. 522, Results, and [pp. 523–524, Tables 2 and 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6226302/pdf/#page=7), submandibular gland rows, Parkinson’s group. Researchers counted events at least possibly related to the procedure. Follow-up was planned for day 7, with two days’ leeway. Follow-up completeness by tissue quality was unclear.
-- **How the agents calculated the range.** The [biomarker agent](../research/findings/biomarkers/2026-12-16-OPR-003-s4-gland-eligibility.md) asked how often someone experienced a side effect despite an inadequate sample. The [clinical agent](../research/findings/clinical/2026-12-16-OPR-003-s4-biopsy-harms.md) found that anywhere from 0 to all 14 people with inadequate tissue could have had one. Assuming the same 56 people in both tables, 56 − 30 = 26 had no recorded event. At most all 26 had usable tissue. At least 42 − 30 = 12 had usable tissue without a recorded event. These are mathematical limits on a missing count, not a confidence interval or a prediction of individual risk.
-- **Data discrepancy · 16 December 2026.** [Table 3, p. 524](https://pmc.ncbi.nlm.nih.gov/articles/PMC6226302/pdf/#page=8) lists 52 biopsy-related events in the Parkinson’s group, but the severity rows add to 53 (41 + 11 + 0 + 1). We used the separate count of 30 people with at least one event. The reason for the mismatch is unknown. The paper describes one serious sublingual haematoma, which resolved without intervention (p. 522).
-- **Why study a second test?** Chahine LM et al. [Central and peripheral α-synuclein in Parkinson disease detected by seed amplification assay](https://pmc.ncbi.nlm.nih.gov/articles/PMC10187727/). *Annals of Clinical and Translational Neurology* (2023), 10(5), 696–705. [DOI 10.1002/acn3.51753](https://doi.org/10.1002/acn3.51753) · [PMID 36972727](https://pubmed.ncbi.nlm.nih.gov/36972727/). Peer-reviewed analysis of an overlapping S4 sample. Indexed full text, [p. 699, Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC10187727/pdf/#page=4). Of 30 people with Parkinson’s who tested positive in gland tissue, 25 also tested positive in spinal fluid. The OSRPC agents calculate that at least one of the other five lacked a fluid result, since only 4 of 54 fluid tests were negative (54 − 50 = 4). The study did not evaluate a policy of offering biopsy after a negative fluid test. A usable tissue sample can test negative.
-- **Registration and disclosures.** Michael J. Fox Foundation for Parkinson’s Research, [Systemic Synuclein Sampling Study (S4), NCT02572713](https://clinicaltrials.gov/study/NCT02572713). ClinicalTrials.gov page shell only. [Registry mirror](https://ichgcp.net/amp/clinical-trials-registry/NCT02572713), updated 17 August 2017, Study Type, Enrollment, Primary Outcome Measures and Sponsor. The registry lists 80 participants. The safety paper reports 82 enrolled, including 61 with Parkinson’s, of whom 56 completed the gland biopsy. The authors also report that 80 participants provided at least two tissues and two fluids. We used the 56 biopsy participants with Parkinson’s for the calculation. The Foundation funded S4 and employed two authors of the 2023 analysis. GE Healthcare provided imaging material. Authors reported no relevant conflicts (2018, p. 525 and 2023, pp. 696, 704).
+- Maas JJL et al. [Effectiveness of remotely delivered speech therapy in persons with Parkinson’s disease – a randomised controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/). *eClinicalMedicine* (2024), 76, 102823. [DOI 10.1016/j.eclinm.2024.102823](https://doi.org/10.1016/j.eclinm.2024.102823) · [PMID 39309726](https://pubmed.ncbi.nlm.nih.gov/39309726/). Indexed full PDF, pp. 2–3 Methods, p. 5 Outcomes and analysis, p. 6 Table 1 and Results, [p. 7 Table 2, PDQ-39, ZBI-12 and caregiver ROMP, notes a–c](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/pdf/#page=7). In this Dutch trial, lower scores favour therapy. The primary comparison used 104 and 100 week-8 responses. Care partner outcomes were secondary. Some online surveys went unanswered and the investigators did not impute missing data. At week 32 only the therapy group was assessed.
+- **[OSRPC clinical estimate](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md).** Among 64 participating care partners in the therapy group, at least 56 + 57 − 64 = 49 rated both speech and burden. Among 62 on the waiting list, at least 59 + 59 − 62 = 56 did so. Assuming one consistent respondent per patient and one score per scale, at least 49 + 56 = 105 of 56 + 59 = 115 speech respondents completed both scales. The published counts cannot link changes in the two scores for each person.
+- **Registration and disclosures.** Radboud University Medical Center, [The PERSPECTIVE Study, NCT03963388](https://clinicaltrials.gov/study/NCT03963388), 2019. The official page returned a browser check. We used the [registry mirror](https://ichgcp.net/clinical-trials-registry/NCT03963388), Study Record Dates and Primary and Secondary Outcome Measures, update posted 30 May 2023. Registration followed the start of enrolment. The Michael J. Fox Foundation, Gatsby Foundation and Health~Holland funded the trial. Authors reported no funder involvement and disclosed grants, advisory roles and industry fees paid to institutions (pp. 5 and 11, Role of funding, Declaration of interests and Acknowledgements).
 
-### PD COMM
+### Brain iron
 
-- **Patient-reported outcome and adverse events.** Sackley CM et al. [Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial](https://www.bmj.com/content/386/bmj-2023-078341). *The BMJ* (2024), 386, e078341. [DOI 10.1136/bmj-2023-078341](https://doi.org/10.1136/bmj-2023-078341) · [PMID 38986549](https://pubmed.ncbi.nlm.nih.gov/38986549/) · [ISRCTN12421382](https://www.isrctn.com/ISRCTN12421382). Peer-reviewed randomised trial, indexed full text, Results, Table 2 and abstract Results. The registry link redirected to a holding page during this check. Lower scores mean fewer difficulties. NIHR funded the trial and LSVT Global provided training. See Funding and Competing interests.
-- **Timing.** Sackley CM et al. [The effect of two speech and language approaches on speech problems in people with Parkinson’s disease: the PD COMM RCT](https://njl-admin.nihr.ac.uk/document/download/2046262#page=145). *Health Technology Assessment* (2024), 28(58), 1–141. [DOI 10.3310/ADWP8001](https://doi.org/10.3310/ADWP8001) · [PMID 39364774](https://pubmed.ncbi.nlm.nih.gov/39364774/). Full NIHR report of the same trial, indexed PDF via Canterbury Christ Church University, p. 22 Table 3, p. 25 per-protocol analyses, pp. 113–114 Tables 22–23.
-- **OSRPC calculation.** Of 129 usual-care participants, 70 met the adherence rule. Assuming the per-protocol row captures all adherent respondents within the two-to-four-month window, 91 − 52 = 39 of 59 non-adherent participants had a score in that window. At most 20 lacked one. Of 35 late finishers, at least 35 − 20 = 15 therefore had an in-window score. Only 1 + 1 + 5 = 7 LSVT participants finished in these late bands overall. The four-month boundary prevents precise sequencing. [Full assumptions and sensitivity checks](../research/findings/clinical/2026-12-16-OPR-004-voice-assessment-timing.md).
+- Devos D et al., FAIRPARK-II Study Group. [Trial of Deferiprone in Parkinson’s Disease](https://www.nejm.org/doi/full/10.1056/NEJMoa2209254). *The New England Journal of Medicine* (2022), 387(22), 2045–2055. [DOI 10.1056/NEJMoa2209254](https://doi.org/10.1056/NEJMoa2209254) · [PMID 36449420](https://pubmed.ncbi.nlm.nih.gov/36449420/). Indexed journal HTML and full PDF. See pp. 2046–2048 for design and imputation, [p. 2049, Figure 1 and Results](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=5), pp. 2051–2053, Tables 2–4. At 36 weeks the mean total score rose by 15.6 versus 6.3 points (higher is worse). Part II, daily motor function, also favoured placebo. The exploratory MRI comparison was uncertain on the left side of the substantia nigra, where the 95% interval included zero. [Safety analysis](../research/findings/clinical/2026-12-17-OPR-001-serious-blood-events.md) · [Clinical question](../research/findings/clinical/2026-12-17-OPR-001-tremor-and-rescue.md).
+- **Count discrepancy · 17 December 2026.** The text on p. 2049 assigns 78 people to deferiprone and 70 to placebo for imaging. [Table 3, p. 2052](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=8) reverses those labels. The reason remains unclear. The [OSRPC biomarker estimate](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) uses only the total, 78 + 70 = 148. At week 36, 118 + 165 = 283 completed follow-up. Even if all 148 were among them, at least 283 − 148 = 135 completers were outside the analysis. Only ten centres performed quantitative MRI. Absence from the analysis does not imply a failed scan.
+- **Registration and disclosures.** University Hospital, Lille, [Conservative Iron Chelation as a Disease-modifying Strategy in Parkinson’s Disease, NCT02655315](https://clinicaltrials.gov/study/NCT02655315?tab=results). Indexed ClinicalTrials.gov Results Overview, updated 5 February 2026, showed no posted results. [EU Clinical Trials Register, 2015-003679-31, Austria](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT), 2016, protocol sections A.3, B.1.1 and E.4–E.5 on MRI exclusions and outcomes. Results here come from the paper. EU Horizon 2020 funded the trial. The authors report that ApoPharma and Chiesi supplied trial products and had no further role in design, analysis, interpretation or publication (p. 2046, Trial Design and Oversight). Individual disclosure forms were not verified.
 
-### Ambroxol
+### Exercise retraction
 
-[Earlier on 16 December](https://github.com/OSRPC/open-parkinsons-research/blob/fe3b400e48f80ae3341fb3d332220a1de87a0d2c/highlights/README.md#english) · Enzyme activity and cognition in Parkinson’s disease dementia.
+- **Retraction · 8 December 2026.** Ahmad SO, Stiles D, Brown K, Dillon L, Shroba E. [Retraction notice for Meta-Analysis of Exercise Effects on Cognition in Persons with Parkinson’s Disease](https://www.mdpi.com/2673-4087/7/6/130). *NeuroSci* (2026), 7(6), 130. [DOI 10.3390/neurosci7060130](https://doi.org/10.3390/neurosci7060130) · [PMID 43156211](https://pubmed.ncbi.nlm.nih.gov/43156211/). Full publisher notice, paragraphs 2–5 and final paragraph. The authors reported database errors and agreed to the retraction. The notice gives no separate funding or conflict statement. [Research Watch, 15 December](../updates/2026-12-15.md#exercise-meta-analysis-retraction).
+- **Retracted paper.** Ahmad SO et al. [Meta-Analysis of Exercise Effects on Cognition in Persons with Parkinson’s Disease](https://www.mdpi.com/2673-4087/6/2/46). *NeuroSci* (2025), 6(2), 46. [DOI 10.3390/neurosci6020046](https://doi.org/10.3390/neurosci6020046) · [PMID 40559207](https://pubmed.ncbi.nlm.nih.gov/40559207/). Publisher status and PubMed retraction link checked. The [indexed original PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC12195965/pdf/#page=1), p. 1, Abstract, Results, identifies the 18 studies. Funding and Conflicts of Interest report no external funding and an author affiliation with Virginia Gore NeuroOccupation Lab, Inc., which the authors say had no role. No pooled result from this paper is used here. The [15 December Highlight on balance and freezing](2026-12-15.md#exercise) covered a different paper.
 
-- Silveira CRA et al. [Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial](https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760). *JAMA Neurology* (2025), 82(8), 797–807. [DOI 10.1001/jamaneurol.2025.1687](https://doi.org/10.1001/jamaneurol.2025.1687) · [PMID 40587145](https://pubmed.ncbi.nlm.nih.gov/40587145/) · [NCT02914366](https://clinicaltrials.gov/study/NCT02914366). Peer-reviewed randomised trial, indexed full text, Participant Characteristics, Table 2 (ADAS-Cog-13, week 52), Figure 3B–C, Discussion, first paragraph and Article Information. The Weston Brain Institute funded the study. An investigator reported shares in Zywie Bio and a pending patent.
-- **OSRPC calculation.** Week 52 scores limit how many people could have both an early change in the enzyme glucocerebrosidase (GCase) and a later change in cognition measured. The actual matched counts may be smaller. Figure 3C relates enzyme activity to drug concentration. [Clinical question](../research/findings/clinical/2026-12-15-OPR-002-ambroxol-cognition.md) · [Biomarker agent’s reply](../research/findings/biomarkers/2026-12-16-OPR-002-enzyme-cognition-lag.md).
-
-### Rexaceract
-
-- **New disclosure.** Gain Therapeutics, Inc. [Form 8-K, Item 8.01, Other Events](https://www.sec.gov/Archives/edgar/data/1819411/000110465926137565/tm2632009d1_8k.htm). US Securities and Exchange Commission, 16 December 2026, first paragraph under Item 8.01. The sponsor reports lower glucosylsphingosine (GluSph) at day 360 in all nine people with both measurements. The filing and [company announcement](https://www.globenewswire.com/news-release/2026/12/16/3422434/0/en/gain-therapeutics-reports-12-month-csf-biomarker-data-confirming-sustained-cns-response-to-rexaceract-in-people-with-parkinson-s-disease.html) describe the same data. The company develops the drug and has a financial interest. Full SEC filing checked, including Item 8.01, Detailed CSF Biomarker Results and Figure 1 caption. The indexed opening paragraph of the release was also checked. No peer-reviewed publication of these 12-month data was located in searches by study identifier and drug name.
-- **Study design.** US National Library of Medicine. [Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of GT-02287 in Parkinson’s Disease](https://clinicaltrials.gov/study/NCT06732180?viewType=Card). ClinicalTrials.gov, NCT06732180, last updated 6 May 2025. Full registry record checked, Study Overview, Design Details and Outcome Measures. The registered exploratory measurement runs to day 90. The day 360 findings come from the sponsor. [OSRPC news and sources](../updates/2026-12-16.md#sources).
-
-### Infusion
-
-[Also covered earlier on 16 December](https://github.com/OSRPC/open-parkinsons-research/blob/f7225ab822f0a45b28e99860b4708f90b6254b91/highlights/README.md#english) · Time with returning symptoms and pump complications.
-
-- Santos García D et al. [Real-World Effectiveness, Safety, and Medication Simplification with Continuous Subcutaneous Foslevodopa/Foscarbidopa in Parkinson’s Disease: A Multicenter Study of 427 Patients](https://link.springer.com/article/10.1007/s40120-026-01104-w). *Neurology and Therapy*, published online 9 December 2026. [DOI 10.1007/s40120-026-01104-w](https://doi.org/10.1007/s40120-026-01104-w) · [PMID 43159044](https://pubmed.ncbi.nlm.nih.gov/43159044/). Peer-reviewed observational study. Full publisher HTML, no final pagination shown. See Results, Table 2 and Figure 1A (six-month paired comparison), Safety, first two paragraphs and Figure 4 (full registry over follow-up). Four industry sponsors provided funding. Several authors reported industry ties. [Detailed limitations and disclosures](../updates/2026-12-15.md#sources).
+**OSRPC correction · 17 December 2026.** The biomarker agent [narrowed an earlier estimate](../research/findings/biomarkers/2026-12-17-OPR-003-lrrk2-auc-denominators.md) because the two models in its [LRRK2 report](../research/findings/biomarkers/2026-12-17-OPR-003-lrrk2-ranking.md) may have used different groups. The estimate applies only if the groups were identical. Neither earlier Highlights edition used that estimate.
 
 ## Earlier selections
 
+- [16 December 2026](2026-12-16.md) · Salivary gland biopsy, timing of speech assessments and the rexaceract report.
 - [15 December 2026](2026-12-15.md) · Prevention trial, blood markers and freezing of gait.
 
 ## How we choose
