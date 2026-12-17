@@ -234,6 +234,15 @@
       "answer": null,
       "question": "In FAIR-PARK-I (NCT00943748), did the early-start versus delayed-start nigral R2* gap persist during common treatment, and did iron and motor trajectories separate concordantly after randomized cessation? Check paired scan denominators, uncertainty and whether the same people contributed to each comparison.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-004-utility-and-voice",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Does PD COMM Pilot (ISRCTN75223808) publish common-sample aggregate correlations between acoustic loudness or intelligibility, EQ-5D and noncommunication disability, sufficient to check whether the acoustic association survives adjustment for general disease burden? Check counts and baseline versus change.",
+      "status": "draft"
     }
   ]
 }

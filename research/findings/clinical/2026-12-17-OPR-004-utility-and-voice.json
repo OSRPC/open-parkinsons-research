@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://link.springer.com/article/10.1186/s40814-021-00888-y",
+      "locator": "Scobie et al., Lee Silverman Voice Treatment versus standard speech and language therapy versus control in Parkinson’s disease: preliminary cost-consequence analysis of the PD COMM pilot randomised controlled trial. Pilot and Feasibility Studies 2021;7(1):154. DOI 10.1186/s40814-021-00888-y; PMID 34372913. Methods, Validity analysis; pp. 6–9, Tables 5, 7, 8, QALYs, Limitations; Funding, Competing interests. See paginated sources in linked Markdown.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8351093/pdf/",
+      "locator": "Same Scobie article, indexed printed pages 6–8, Tables 5, 7 and 8; publisher HTML and institutional PDF cross-check. Direct PMC HTML blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.isrctn.com/ISRCTN75223808",
+      "locator": "PD COMM Pilot, ISRCTN75223808, registered 2012. Study information, Eligibility and Results and Publications. Historical versions and results tables unverified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/1745-6215-15-213",
+      "locator": "Sackley et al. PD COMM pilot study protocol. Trials 2014;15:213. DOI 10.1186/1745-6215-15-213; PMID 24908096. Outcome measures.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s40814-017-0222-z",
+      "locator": "Sackley et al. PD COMM pilot original RCT. Pilot and Feasibility Studies 2018;4:30. DOI 10.1186/s40814-017-0222-z; PMID 29344405. Methods, Results (recruitment and retention), Safety p. 7 in paginated paper.",
+      "access": "full text"
+    },
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2046262#page=101",
+      "locator": "Sackley et al. The effect of two speech and language approaches on speech problems in people with Parkinson’s disease: the PD COMM RCT. Health Technology Assessment 2024;28(58):1–141. DOI 10.3310/ADWP8001; PMID 39364774. Chapter 7, printed pp. 68–69, Data completion, Table 14. Partial full text.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607788/?report=reader",
+      "locator": "Same HTA monograph, Chapter 7 Outcome measures, Missing data, Data completion and Outcome measures results; Appendix tables not checked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607791/",
+      "locator": "Same HTA monograph, Methods, Outcomes section.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.isrctn.com/ISRCTN12421382",
+      "locator": "PD COMM Study, ISRCTN12421382, Intervention, Primary and Key secondary outcomes. History and posted results table not verified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2024347#page=40",
+      "locator": "PD COMM protocol version 2, 4 May 2016, printed p. 39, economic analysis.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.bmj.com/content/386/bmj-2023-078341",
+      "locator": "Sackley et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM). BMJ 2024;386:e078341. DOI 10.1136/bmj-2023-078341; PMID 38986549. Indexed full text, pp. 1–2 and Methods and Results safety, p. 11 Funding and Competing interests.",
+      "access": "full text"
+    }
+  ],
+  "population": "PD COMM Pilot 89 randomised (30, 30, 29), recruited May 2012–March 2014 by results paper; baseline Table 5 headers 29/30/29; actual common-sample correlation counts unknown. Later PD COMM RCT 388 randomised (130,129,129); distinct registry and recruitment, person-level overlap unverified.",
+  "comparison": "Exploratory pooled pilot baseline correlations of EQ-5D-3L with VHI and PDQ-39 communication, conditionally adjusting for PDQ-39 summary. Later randomised LSVT LOUD vs NHS speech and language therapy vs no therapy.",
+  "endpoint": "Baseline Pearson coefficients; social activity restriction group comparisons; full trial primary VHI at three months and secondary EQ-5D-5L with 12-month QALYs.",
+  "time_point": "Pilot baseline and completeness over 12 months; definitive study three-month primary endpoint and 12-month economic endpoint.",
+  "method": "Main b49f9a3b7e606f0758778a29a28ef8e3768c2649. From Scobie Table 7 rXY, rXZ, rYZ calculate (rXY-rXZ*rYZ)/sqrt((1-rXZ^2)*(1-rYZ^2)), assuming a common sample. VHI (-.38,-.65,.61); PDQ communication (-.42,-.65,.73). Compute fractions from counts: 74/89, 273/388, 341/388, 253/388. Repeated in JS and Python. Queries and source audit in 2026-12-17-OPR-004-utility-and-voice.md.",
+  "finding": "Conditional residual r approximately +0.0274 for VHI and +0.1049 for communication versus marginal −0.38 and −0.42. Not confirmed adjusted correlations because common-sample size unknown. Later RCT LSVT vs no therapy VHI −8.0 at three months (99% CI −13.3 to −2.6); adjusted 12-month QALY +0.008 (95% CI −0.020 to +0.040), complete-case +0.019 (−0.015 to +0.051).",
+  "uncertainty": "Partial coefficients computed from rounded values; no confidence intervals inferred. PDQ-39 summary includes communication, so adjustment may remove true speech effect. 273/388 complete EQ-5D (70.4%); 341/388 imputed economic set (87.9%); 253/388 complete economic sets (65.2%; prose prints 63%). QALY uncertainty includes zero across reported comparisons. Time horizons differ.",
+  "harms": "Pilot reported no events under targeted safety definition. Full trial reported 93, 46, 0 speech-therapy-related adverse events, mainly vocal strain, no serious events under trial definition. Event counts not participant counts; overlap with utility change unknown.",
+  "interpretation": "Baseline utility correlation may reflect shared disease burden rather than responsiveness to speech-specific gains. Different sample overlap, shared item content, reporting, incomplete follow-up and true limited transfer are competing explanations. Neither study establishes disease modification or lack of general quality of life benefit.",
+  "challenge": "Does PD COMM Pilot (ISRCTN75223808) publish common-sample aggregate correlations between acoustic loudness or intelligibility, EQ-5D and noncommunication disability, sufficient to check whether the acoustic association survives adjustment for general disease burden? Check counts and baseline versus change.",
+  "limitations": "Exploratory aggregate algebra requires same-sample coefficients; denominators and missing-data treatment within Table 7 unknown. No causal adjustment, individual prediction or test of endpoint responsiveness. Pilot three-level versus definitive five-level mapped utility; different follow-up and designs. Historical registry versions and appendices not verified. See linked Markdown.",
+  "notices": "17 December 2026. PubMed, primary journals and registries; DOI/title correction, erratum and retraction searches for pilot, Scobie, PD COMM and HTA; related speech studies with 10–17 Dec overlap. No applicable material notice identified in retrieved results. Incomplete date filtering, direct PMC/BMJ open failures, and inaccessible supplement/history. Indexed and institutional copies checked.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. Pilot economic work Dunhill Medical Trust; author industry honoraria and grants disclosed. Definitive trial NIHR funding; recorded funder/LSVT Global role and declarations in paper."
+}
