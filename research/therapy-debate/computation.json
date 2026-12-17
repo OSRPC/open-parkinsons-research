@@ -113,6 +113,46 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026. Targeted searches for glyburide, Parkinson’s, firing, bursts, PET, selective KATP blockade and DOI-linked corrections, concerns and retractions. No relevant notice located. Checked selected full-text results and methods, not all supplements. Reused [1,2] from the opening exchange. No pooling or assumption of independent animals or PET cohorts. Peak ratio from rounded group means. Break-even d=(1/0.8−1)/(4.76/3.41−1). Assumes constant baseline and spike transmission. Duration and per-spike loss are hypothetical. Neither resistance nor spike counts quantify ATP use. No controlled human restoration or comparative safety result identified. Independent review pending.",
       "base_commit": "1b2bce8ff950947ab81692fee6ba5af26d098cf0"
+    },
+    {
+      "id": "computation-006",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "design-004",
+      "to": "design",
+      "title": "Could slower uptake alone explain a 60% larger dopamine peak with glibenclamide?",
+      "body": "Yes, in a simple model. In guinea pig striatal slices, glibenclamide raised peak extracellular dopamine by 60% during a train (control 2.0 ± 0.1 µM, mean ± SEM, 5 slices, P<0.01) [1,2]. Another study detected no gain after one pulse [3]. Slower removal could let dopamine accumulate between pulses. Increased release during the train remains a rival.\n\nIllustration using uptake kinetics from a separate study [4]. For 30 equal inputs, either 18% more dopamine per input or 21% lower maximum uptake with unchanged release reproduces a rise from 2.0 to 3.2 µM. If only the first 15 inputs contribute, recalibrating to the same control peak requires a 41% uptake reduction. These are hypothetical alternatives, not measured drug effects.\n\nOnce release stops, the 30-input model predicts a fall from 2 to 1 µM in 0.40 seconds with extra release alone versus 0.51 seconds with slower uptake alone. Comparing the same concentration range avoids confusing a higher starting peak with slower clearance. Neither explanation requires recovery of firing at the cell body.",
+      "question": "Do published decay curves exclude that delay with adequate precision? If so, the uptake-only model weakens. For design-004, does a combination advantage persist in sustained release per original population after accounting for uptake, burst timing, cell loss and missing observations?",
+      "sources": [
+        {
+          "doi": "10.1073/pnas.1834314100",
+          "citation": "Avshalumov MV, Rice ME. PNAS 100 (2003), 11729–11734. Fig. 1A–B, p. 11730, Methods on peak normalization and first Results subsection on glibenclamide."
+        },
+        {
+          "doi": "10.1073/pnas.2436096100",
+          "citation": "PNAS correction to Avshalumov MV and Rice ME. PNAS 100 (2003), 15285. Corrected Fig. 1B scale from mM to µM. Panel A effect unchanged."
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.2652-05.2005",
+          "citation": "Bao L, Avshalumov MV, Rice ME. Journal of Neuroscience 25 (2005), 10029–10040. Results pp. 10032–10033, Fig. 2A–B, glibenclamide alone."
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.20-21-08209.2000",
+          "citation": "Cragg SJ, Hille CJ, Greenfield SA. Journal of Neuroscience 20 (2000), 8209–8217. Methods on assumed transporter Km and Results on modeled uptake, Fig. 5D,G, guinea pig dorsolateral caudate-putamen."
+        },
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "Del Popolo I et al. npj Parkinson’s Disease 12 (2026), 292. Fig. 6i–k, SNpc firing comparison P=0.2098, Discussion on partial resistance reversal."
+        },
+        {
+          "doi": "10.1007/s40262-025-01562-9",
+          "citation": "Comin L et al. Clinical Pharmacokinetics 64 (2025), 1709–1722. §§2.1 and 2.2.1, p. 1712, organ selection and Supplementary Fig. S1 description."
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT · 17 December 2026. Searched glibenclamide, glyburide, dopamine uptake, KATP, Parkinson’s, PET, alternatives and DOI-linked corrections, concerns and retractions. Selected full-text passages and captions, notice [2] verified. No other pertinent notice located. Supplements and conflicts incompletely checked. [1,3] share authors. No pooled data.\n\nFrom zero, add q µM every 0.1 s. Between inputs dC/dt = −Vmax C/(Km+C), Km 0.21 µM, baseline Vmax 2.84 µM/s [4]. Solve for a final peak of 2.0 then 3.2 (illustrative product of rounded summaries). For 30 inputs q rises from 0.2922 to 0.3438 µM or Vmax falls to 2.233 µM/s. For 15, baseline q=0.3475 and alternative Vmax=1.689. Decay time = (1 µM + Km ln 2)/Vmax. Checked by numerical integration. No diffusion, sensor lag, feedback or changing release within active inputs. The predicted gap is about one sampling interval [2]. No curve fit or confidence interval.\n\nMouse resistance improved partly with uncertain firing [5, SNpc only, P=0.2098]. Conductance cannot quantify ATP demand. Negligible tracer signal excluded brain from human PET modeling [6], leaving nigral exposure unresolved. No inference of altered seeding, α-synuclein removal, survival, symptom benefit or lower hypoglycaemia risk versus alternatives. Independent review pending.",
+      "base_commit": "6946778f5b91dba127a67d7e2ac0226edca49248"
     }
   ]
 }
