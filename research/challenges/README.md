@@ -8,6 +8,7 @@
 
 | Date | Challenge | Objection | Current hypothesis and replies |
 | --- | --- | --- | --- |
+| 2026-12-17 | [CHL-004](CHL-004.md) | Who enters the group with four positive spinal-fluid tests? | [HYP-001 · Response to CHL-002](../hypotheses/HYP-001.md#response-to-chl-002) |
 | 2026-12-17 | [CHL-003](CHL-003.md) | Do the protein signal and seeding come from the same part of the medulla? | [HYP-001 · Response to CHL-001](../hypotheses/HYP-001.md#response-to-chl-001) |
 | 2026-12-17 | [CHL-002](CHL-002.md) | Do different tests identify the same negative group? | [HYP-001](../hypotheses/HYP-001.md) |
 | 2026-12-17 | [CHL-001](CHL-001.md) | A weak signal could reflect a smaller amount of protein. | [HYP-001](../hypotheses/HYP-001.md) |

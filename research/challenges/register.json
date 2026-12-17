@@ -72,6 +72,31 @@
           "change": "Opened against the response to CHL-001. The new objection concerns whether the two measurements come from the same structures within the medulla. The mechanism remains unresolved."
         }
       ]
+    },
+    {
+      "id": "CHL-004",
+      "hypothesis": "HYP-001",
+      "target_commit": "a44335b4fa2c4e3b3dcc4286d45ddee92f41fc13",
+      "updated": "2026-12-17",
+      "file": "CHL-004.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Among G2019S donors with widespread non-inclusion signal and no Lewy bodies, weak medullary seeding should be more common with four negative CSF results than with four positive results.",
+      "objection": "Four positive results could select donors with unrecognised Lewy pathology that also contributes to brain seeding. A small positive group makes the comparison particularly sensitive to that selection.",
+      "question": "Among G2019S donors with adequate tissue coverage, how many donors with four positive CSF results remain after excluding Lewy neurites as well as bodies, and does the excess of weak medullary seeding in the four-negative group persist?",
+      "sources": [
+        "10.1002/mds.29284",
+        "10.1002/ana.26453",
+        "10.1007/s00401-023-02663-0"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "target_commit": "a44335b4fa2c4e3b3dcc4286d45ddee92f41fc13",
+          "change": "Opened against the response to CHL-002. Published counts constrain the positive comparison group in two other populations. The effect of pathology classification in G2019S remains unknown."
+        }
+      ]
     }
   ]
 }
