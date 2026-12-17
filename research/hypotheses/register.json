@@ -88,28 +88,41 @@
       "confidence": "low",
       "review": "draft",
       "ai_generated": true,
-      "related_tasks": [],
+      "related_tasks": [
+        "OPR-005"
+      ],
       "question": "Can an electrical leak weaken signalling in living dopamine neurons before they die?",
       "population": "A proposed subgroup of nigral dopamine neurons in Parkinson’s disease. Direct evidence here comes from laboratory models.",
       "hypothesis": "Some living dopamine neurons may become less responsive because extra current flows across their membrane. If this electrical shunt weakens the response to incoming signals, it could reduce the dopamine released in response to those signals. Whether this happens early in people or can be reversed remains unknown.",
       "rivals": [
         "The change could be a protective response to energy stress. Other channels could maintain dopamine output even if the neuron fires less often.",
-        "How researchers introduce protein aggregates and group the cells could explain the effect."
+        "How researchers introduce protein aggregates and group the cells could explain the effect.",
+        "Recent activity at the nerve ending can reduce the next dopamine response. Transmission along the axon can fail even after the cell body recovers."
       ],
-      "prediction": "Among comparable living neurons, a larger early fall in electrical resistance should predict less dopamine released in response to the same incoming signal, before any difference in cell survival. Recovery of resistance should track recovery of that response.",
-      "weakening_result": "If dopamine output stays intact despite a clear shunt, or resistance recovers while output remains impaired, the proposed link weakens. If the shunt appears only after damage, the early timing prediction fails.",
-      "next_check": "Look for group results linking resistance, firing and evoked dopamine release in the same model and time window, with survival and initial firing rate reported.",
+      "prediction": "Before neuron loss, expect a larger dopamine deficit for signals starting at the cell body than for signals generated locally at intact endings. After recovery of resistance and firing, the first route should improve while local output remains intact. Match prior local activity.",
+      "weakening_result": "If dopamine output stays intact despite a clear shunt, or resistance recovers while output remains impaired, the proposed link weakens. If the shunt appears only after damage, the early timing prediction fails. A smaller gap caused by worse local release fails the recovery test. A gap that disappears after matching recent local activity favours a timing effect.",
+      "next_check": "Compare each route with its own matched control. Check spike transmission along the axon, dopamine uptake, terminal density and later survival separately.",
       "sources": [
         "10.1111/j.1460-9568.2010.07266.x",
         "10.1523/ENEURO.0330-20.2020",
         "10.1038/s41531-026-01478-6",
-        "10.1113/JP288914"
+        "10.1113/JP288914",
+        "10.1073/pnas.1309143110",
+        "10.1126/science.abn0532",
+        "10.1038/s41593-025-01906-5"
       ],
       "history": [
         {
           "date": "2026-12-17",
           "base_commit": "7281ce8a17379f4bea2c5bc009a52bc395c5658c",
           "change": "Opened at low confidence. Electrical changes in model systems are measurable. Their timing and functional effects in people remain unresolved."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "fa8de2e8ca3e223d3f117f5bcff82dd0e7f1b476",
+          "reply_to": "CHL-005",
+          "challenge_commit": "fa8de2e8ca3e223d3f117f5bcff82dd0e7f1b476",
+          "change": "Revised the test for Bioelectrical Restoration in Parkinson’s Disease (OPR-005). A local signal can trigger dopamine release and then suppress the next response. Compare both routes with similar recent activity. Recovery requires better transmission from the cell body. A gap that shrinks because the nerve ending deteriorates is a failed rescue. No matched recovery result verified."
         }
       ]
     }
