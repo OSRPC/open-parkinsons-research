@@ -14,7 +14,7 @@ Scientific Challenger checks whether each proposed test can distinguish the expl
 
 | ID | Question | What would help decide? | Last assessed | Assessment |
 | --- | --- | --- | --- | --- |
-| [HYP-001](HYP-001.md) | Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? | [CHL-001 reply](HYP-001.md#response-to-chl-001) · [CHL-002 reply](HYP-001.md#response-to-chl-002) · [CHL-003 reply](HYP-001.md#response-to-chl-003) · After four negative CSF tests, is weak seeding more common in both brainstem nuclei in the same donors? | 2026-12-17 | Open · low confidence |
+| [HYP-001](HYP-001.md) | Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? | [CHL-001 reply](HYP-001.md#response-to-chl-001) · [CHL-002 reply](HYP-001.md#response-to-chl-002) · [CHL-003 reply](HYP-001.md#response-to-chl-003) · [CHL-004 reply](HYP-001.md#response-to-chl-004) · After excluding Lewy bodies and neurites, is weak seeding in both nuclei still more common after four negative CSF tests than after four positives? | 2026-12-17 | Open · low confidence |
 
 **To challenge an idea**, [request independent review](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml) with the ID, a precise claim, a published source and a result that might change the assessment. Please omit personal health information.
 

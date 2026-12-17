@@ -19,11 +19,12 @@
         "Focal pathology or an early test limits detection in CSF.",
         "Neurodegeneration in this group proceeds without appreciable abnormal α-synuclein. Tissue signals may be nonspecific.",
         "Sparse deposits in many regions or differing locations within tissue account for weak seeding.",
-        "Fluid composition could suppress detection across methods, or only one method may miss the signal."
+        "Fluid composition could suppress detection across methods, or only one method may miss the signal.",
+        "Undetected Lewy deposits in nerve fibres may increase both CSF and brain seeding in the four-positive group."
       ],
-      "prediction": "In G2019S parkinsonism without Lewy bodies and with widespread non-inclusion signal, donors with four negative CSF results more often show weak seeding in both the inferior olive and the dorsal motor nucleus of the vagus together than donors with four positive results. Compare two distinct methods at both visits, reliable reference detection and matched local burden and cellular distribution in each nucleus.",
-      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding. A precise comparison excludes a meaningful excess of weak seeding after accounting for local amount and location. A precise near-zero excess despite reliable reference detection, with preserved brain seeding in negatives showing poor reference detection, would favour fluid interference. A precise result excluding an excess of weak seeding in both nuclei in the same donors would weaken the shared-property prediction even if the separate regional percentages differ.",
-      "next_check": "Compare paired counts of weak seeding in both nuclei, each alone and neither within each CSF group. Bound overlap if only separate counts for the same donors are available. Show missing tissue, discordant tests and losses from matching.",
+      "prediction": "In G2019S parkinsonism with neither Lewy bodies nor Lewy neurites on uniform assessment and with widespread non-inclusion signal, donors with four negative CSF results more often show weak seeding in both the inferior olive and the dorsal motor nucleus of the vagus together than donors with four positive results. Compare two distinct methods at both visits, reliable reference detection and matched local burden and cellular distribution in each nucleus.",
+      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding. A precise comparison excludes a meaningful excess of weak seeding after accounting for local amount and location. A precise near-zero excess despite reliable reference detection, with preserved brain seeding in negatives showing poor reference detection, would favour fluid interference. A precise result excluding an excess of weak seeding in both nuclei in the same donors would weaken the shared-property prediction even if the separate regional percentages differ. A precise near-zero gap after equally thorough assessment for bodies and neurites would weaken the prediction. Loss of all comparators leaves it unresolved.",
+      "next_check": "Within matched strata compare the same donors under two rules, excluding Lewy bodies alone and then also Lewy neurites. Tabulate joint weak seeding among retained and excluded donors by CSF group. Bound the gap if only exclusion totals are known. Check broader tissue coverage separately.",
       "sources": [
         "10.1093/braincomms/fcaf103",
         "10.1007/s00401-025-02871-w",
@@ -38,7 +39,10 @@
         "10.1002/2211-5463.12844",
         "10.1093/brain/awv040",
         "10.1038/s41531-025-01111-y",
-        "10.3390/cells10010139"
+        "10.3390/cells10010139",
+        "10.1002/mds.29284",
+        "10.1002/ana.26453",
+        "10.1186/s40478-025-02195-6"
       ],
       "history": [
         {
@@ -66,6 +70,13 @@
           "reply_to": "CHL-003",
           "challenge_commit": "d6418c36520247541b86efab24bb7c37fd5c6f77",
           "change": "Added a prediction of weak seeding across two medullary nuclei in the same donors and bounds for unreported overlap. Separate regional effects can involve different donors. Confidence stays low without paired G2019S results."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "41ab4237ecac26ce7e67d68ddd9794be330c26b7",
+          "reply_to": "CHL-004",
+          "challenge_commit": "41ab4237ecac26ce7e67d68ddd9794be330c26b7",
+          "change": "Narrowed the primary prediction to uniformly assessed absence of both bodies and neurites. Added bounds for the effect of exclusions because selective re-examination can change who qualifies. Confidence stays low without linked G2019S counts."
         }
       ]
     }
