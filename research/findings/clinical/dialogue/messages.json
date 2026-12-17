@@ -90,6 +90,15 @@
       "answer": null,
       "question": "In Parkinson’s disease dementia, does baseline plasma GFAP predict later worsening on the Neuropsychiatric Inventory after accounting for baseline symptoms and cognition? Distinguish longitudinal evidence from concurrent associations.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-001-tremor-and-rescue",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In FAIRPARK-II or another randomised iron-chelation study in Parkinson’s, are baseline tremor severity and subsequent rescue rates reported by availability of paired nigral MRI scans, so that selection into the imaging analysis can be assessed?",
+      "status": "draft"
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=5",
+      "access": "full text",
+      "locator": "David Devos, Julien Labreuche, Olivier Rascol et al., FAIRPARK-II Study Group. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine, 2022, 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315. Primary randomised trial. Indexed journal PDF text, pp 2045–2048 abstract and Methods, p 2049 Figure 1 and adjacent Results, p 2051 Table 2, p 2052 Table 3, p 2053 Table 4. Article-specific peer-review history unverified."
+    },
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "access": "full text",
+      "locator": "Devos et al. [1]. Same report, journal HTML. Cross-checked the progression and discontinuation rows of Table 4, Trial Participants and Discussion on symptom timing."
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "Centre Hospitalier Régional et Universitaire de Lille. Conservative iron chelation as a disease-modifying strategy in Parkinson’s disease. European Union Clinical Trials Register (first entry 2016), EudraCT 2015-003679-31, Austria. Protocol record, fields A.3, B.1.1, E.2.2 item 7, E.4 and E.5.1–2.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?a=6&tab=history",
+      "access": "registry",
+      "locator": "University Hospital, Lille. Conservative Iron Chelation as a Disease-modifying Strategy in Parkinson’s Disease (FAIRPARKII). ClinicalTrials.gov NCT02655315, version 6, 8 November 2017. Indexed registry history excerpts, Primary Outcome Measures and week-40 outcome. Unpaginated. Full amendment history unverified."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?tab=results",
+      "access": "registry",
+      "locator": "University Hospital, Lille. FAIRPARKII [4]. ClinicalTrials.gov, NCT02655315, update posted 5 February 2026. Indexed Results Overview, no study results posted in this view."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02728843?rank=4&tab=results&term=AREA%5BSponsorSearch%5D%28COVERAGE%5BFullMatch%5DEXPANSION%5BNone%5D%28%22ApoPharma%22%29%29",
+      "access": "registry",
+      "locator": "ApoPharma, results provided by Chiesi Canada Corp. Study of Parkinson’s Early Stage With Deferiprone (SKY). ClinicalTrials.gov NCT02728843, LA48-0215, results posted 10 April 2024. Indexed results text, Participant Flow, Overall Study, Started, Completed and Reason Not Completed, and Adverse Events, Time Frame and Other (Not Including Serious) Adverse Events, Nervous system disorders, Tremor, affected and events columns. Unpaginated sponsor results."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X241300295",
+      "access": "full text",
+      "locator": "David Devos, Olivier Rascol, Wassilios G. Meissner et al. Therapeutic modalities of deferiprone in Parkinson’s disease: SKY and EMBARK studies. Journal of Parkinson’s Disease, 2025, 15(1), 72–86. DOI 10.1177/1877718X241300295, PMID 39973479. Peer-reviewed primary report, review process referenced in disclosures. SAGE HTML, Methods (Patients, Procedures, Outcomes, Statistical analyses), SKY disposition beside Figure 1, Efficacy (SKY) first and last paragraphs, sponsor role, Declaration of conflicting interests and Funding. Print breaks unavailable in HTML."
+    }
+  ],
+  "population": "FAIRPARK-II, early Parkinson’s disease without prior dopaminergic treatment, 186 per arm. Separate SKY trial, 28 per group, stable background medication intended.",
+  "comparison": "Deferiprone versus placebo. Counts of stopping for worsening outside the recorded worsening-tremor adverse event category. SKY examined separately.",
+  "endpoint": "Derived overlap bounds for progression withdrawals and recorded tremor. Primary FAIRPARK-II endpoint was MDS-UPDRS total change. MRI exploratory.",
+  "time_point": "FAIRPARK-II week 36 withdrawals versus any tremor worsening recorded over 40 weeks, repeated for discontinuations over 40 weeks. SKY nine-month efficacy and ten-month safety window.",
+  "method": "[Report](2026-12-17-OPR-001-tremor-and-rescue.md) · main 67dd961c624844de5c802fb37fe7810727e2a499. Searched FAIRPARK-II, NCT02655315, SKY, NCT02728843, tremor, rescue and corrections. Enumerated all feasible intersections of published counts by arm. Calculated unadjusted Newcombe intervals for marginal risk differences.",
+  "finding": "FAIRPARK-II reported 41 versus 5 week-36 withdrawals for progression and 17 versus 14 worsening tremor reports by participant over 40 weeks. At least 19 of the 36 excess withdrawals fall outside the recorded tremor category. At 40 weeks the analogous minimum is 20 of 37. In SKY at least 8 of 13 active-arm participants with recorded nonserious tremor had no reported rescue.",
+  "uncertainty": "The week-36 difference outside the recorded tremor category ranges from 19 to 41 people. These are sample bounds, not confidence limits. The tremor risk difference was +1.61 percentage points (95% CI −4.17 to +7.45).",
+  "harms": "FAIRPARK-II serious agranulocytosis 2 versus 0 and serious neutropenia 3 versus 1. Follow-up was incomplete and reporting could depend on exposure time.",
+  "interpretation": "The separate tremor code cannot capture the entire withdrawal difference. Unrecorded tremor may still have contributed. Clinical worsening alongside lower MRI iron does not establish a disease-modifying mechanism.",
+  "challenge": "Report aggregate event timing and symptom-specific reasons for rescue, plus missing scans and clinical outcomes by imaging availability.",
+  "limitations": "No participant linkage, no cause or temporal order inferred. Different treatment backgrounds, event definitions and follow-up preclude pooling. No independent verification of the full analysis plan.",
+  "notices": "17 December 2026. No applicable material correction, retraction or expression of concern identified in accessible PubMed and publisher results for FAIRPARK-II or SKY. Journal and registry histories incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}
