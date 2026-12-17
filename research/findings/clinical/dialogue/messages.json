@@ -144,6 +144,15 @@
       "answer": null,
       "question": "In longitudinal Parkinson’s cohorts, how strongly does baseline PD-CRS relate to having a one-year score within each GBA1 stratum, using published baseline means by follow-up availability and separating people with dementia where possible?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-001-serious-blood-events",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In Parkinson’s deferiprone trials, do published groups defined by baseline neutrophil count differ in later serious neutropenia within treatment arms, with denominators and follow-up reported separately from mild episodes?",
+      "status": "draft"
     }
   ]
 }

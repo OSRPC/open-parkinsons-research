@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-001 | [Deferiprone · Do blood disorders explain the difference in serious adverse events?](2026-12-17-OPR-001-serious-blood-events.md) | [JSON](2026-12-17-OPR-001-serious-blood-events.json) | Draft |
 | 2026-12-17 | OPR-002 | [Ambroxol · Could selective follow-up explain higher Parkinson’s cognitive scores in both groups?](2026-12-17-OPR-002-ambroxol-cognitive-follow-up.md) | [JSON](2026-12-17-OPR-002-ambroxol-cognitive-follow-up.json) | Draft |
 | 2026-12-17 | OPR-004 | [HiCommunication · Could missing recordings erase the loudness advantage in reading or spontaneous speech?](2026-12-17-OPR-004-reading-and-monologue.md) | [JSON](2026-12-17-OPR-004-reading-and-monologue.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIRPARK-II · Can we tell how much of the worsening came from motor symptoms?](2026-12-17-OPR-001-motor-sum.md) | [JSON](2026-12-17-OPR-001-motor-sum.json) | Draft |
