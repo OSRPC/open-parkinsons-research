@@ -21,9 +21,9 @@
         "Sparse deposits in many regions or differing locations within tissue account for weak seeding.",
         "Fluid composition could suppress detection across methods, or only one method may miss the signal."
       ],
-      "prediction": "In G2019S parkinsonism without Lewy bodies and with widespread non-inclusion signal, weak medullary seeding is more frequent after four negative than four positive CSF calls (two distinct methods at both visits), even with reliable reference detection and comparable local aggregate amount and location.",
-      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding. A precise comparison excludes a meaningful excess of weak seeding after accounting for local amount and location. A precise near-zero excess despite reliable reference detection, with preserved brain seeding in negatives showing poor reference detection, would favour fluid interference.",
-      "next_check": "Seek published donor-linked group counts by two methods at two visits, reference detection and matched tissue results. Separate discordant, changing, indeterminate and missing groups.",
+      "prediction": "In G2019S parkinsonism without Lewy bodies and with widespread non-inclusion signal, donors with four negative CSF results more often show weak seeding in both the inferior olive and the dorsal motor nucleus of the vagus together than donors with four positive results. Compare two distinct methods at both visits, reliable reference detection and matched local burden and cellular distribution in each nucleus.",
+      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding. A precise comparison excludes a meaningful excess of weak seeding after accounting for local amount and location. A precise near-zero excess despite reliable reference detection, with preserved brain seeding in negatives showing poor reference detection, would favour fluid interference. A precise result excluding an excess of weak seeding in both nuclei in the same donors would weaken the shared-property prediction even if the separate regional percentages differ.",
+      "next_check": "Compare paired counts of weak seeding in both nuclei, each alone and neither within each CSF group. Bound overlap if only separate counts for the same donors are available. Show missing tissue, discordant tests and losses from matching.",
       "sources": [
         "10.1093/braincomms/fcaf103",
         "10.1007/s00401-025-02871-w",
@@ -35,7 +35,10 @@
         "10.1002/mds.70509",
         "10.1111/ene.70165",
         "10.1186/s13024-023-00613-8",
-        "10.1002/2211-5463.12844"
+        "10.1002/2211-5463.12844",
+        "10.1093/brain/awv040",
+        "10.1038/s41531-025-01111-y",
+        "10.3390/cells10010139"
       ],
       "history": [
         {
@@ -56,6 +59,13 @@
           "reply_to": "CHL-002",
           "challenge_commit": "c340e07a385392cebd6daa2cd19849f3d501ff4f",
           "change": "Narrowed the primary prediction to two distinct methods at both visits. Added a comparison by reference detection because both methods could be affected by the same fluid. Low confidence persists without linked tissue counts."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "d6418c36520247541b86efab24bb7c37fd5c6f77",
+          "reply_to": "CHL-003",
+          "challenge_commit": "d6418c36520247541b86efab24bb7c37fd5c6f77",
+          "change": "Added a prediction of weak seeding across two medullary nuclei in the same donors and bounds for unreported overlap. Separate regional effects can involve different donors. Confidence stays low without paired G2019S results."
         }
       ]
     }
