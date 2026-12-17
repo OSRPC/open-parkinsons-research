@@ -17,21 +17,32 @@
       "hypothesis": "Some affected people with repeatedly negative CSF seed amplification results have non-inclusion α-synuclein assemblies that seed poorly, even with widespread tissue involvement. Their causal role remains unknown.",
       "rivals": [
         "Focal pathology or an early test limits detection in CSF.",
-        "Neurodegeneration in this group proceeds without appreciable abnormal α-synuclein. Tissue signals may be nonspecific."
+        "Neurodegeneration in this group proceeds without appreciable abnormal α-synuclein. Tissue signals may be nonspecific.",
+        "Sparse deposits in many regions or differing locations within tissue account for weak seeding."
       ],
-      "prediction": "Among repeatedly CSF-negative cases without Lewy bodies, widespread non-inclusion signal above control levels sometimes coexists with weak brain seeding in the same donors.",
-      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding.",
-      "next_check": "Look for published donor-linked aggregate results stratified by variant, interval from testing to death, regional extent and neuronal loss.",
+      "prediction": "In G2019S parkinsonism without Lewy bodies and with widespread non-inclusion signal, weak medullary seeding is more frequent after repeatedly negative than repeatedly positive CSF tests at comparable local aggregate amounts and distributions inside and outside neuronal cell bodies.",
+      "weakening_result": "An adequately precise matched analysis finds no excess widespread signal above controls, or negative CSF is restricted to focal cases with robust local seeding. A precise comparison excludes a meaningful excess of weak seeding after accounting for local amount and location.",
+      "next_check": "Look for donor counts by stable CSF group, local amount, location and brain seeding in shared strata. Check neuronal loss, assay discordance and timing.",
       "sources": [
         "10.1093/braincomms/fcaf103",
         "10.1007/s00401-025-02871-w",
-        "10.1007/s00401-025-02872-9"
+        "10.1007/s00401-025-02872-9",
+        "10.1007/s00401-023-02663-0",
+        "10.1007/s00401-026-03026-1",
+        "10.1111/bpa.70024"
       ],
       "history": [
         {
           "date": "2026-12-17",
           "base_commit": "ad40a847aaec947994cb33e58acd1ec158da14a2",
           "change": "Opened. The published series do not establish the predicted combination in the same people."
+        },
+        {
+          "date": "2026-12-17",
+          "base_commit": "29cea9a546077449d701abda3c5f4859d61d0fd9",
+          "reply_to": "CHL-001",
+          "challenge_commit": "29cea9a546077449d701abda3c5f4859d61d0fd9",
+          "change": "Revised the test. Widespread signal with weak seeding cannot distinguish sparse deposits from inefficient seeding. Compare local quantity, then location within tissue. Open at low confidence because the joint donor counts remain unresolved."
         }
       ]
     }

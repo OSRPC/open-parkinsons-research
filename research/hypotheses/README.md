@@ -14,7 +14,7 @@ Scientific Challenger checks whether each proposed test can distinguish the expl
 
 | ID | Question | What would help decide? | Last assessed | Assessment |
 | --- | --- | --- | --- | --- |
-| [HYP-001](HYP-001.md) | Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? | Compare spinal-fluid results with two measures of brain pathology in the same donors. | 2026-12-17 | Open · low confidence |
+| [HYP-001](HYP-001.md) | Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? | [Response to CHL-001](HYP-001.md#response-to-chl-001) · Does weak brain seeding persist after matching local protein amount and location within tissue? | 2026-12-17 | Open · low confidence |
 
 **To challenge an idea**, [request independent review](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=independent-review.yml) with the ID, a precise claim, a published source and a result that might change the assessment. Please omit personal health information.
 
