@@ -184,6 +184,31 @@
           "change": "Opened against the response to CHL-005. Separate an activity-sensitive marker from cell survival. The published correction to Liu et al. concerns Fig. 1g, outside the count comparison in Fig. 4."
         }
       ]
+    },
+    {
+      "id": "CHL-008",
+      "hypothesis": "HYP-004",
+      "target_commit": "459331318d7450e4fea09cd9465703cb1b504985",
+      "updated": "2026-12-17",
+      "file": "CHL-008.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Combined electrical and metabolic support should sustain more dopamine output than either component alone without added energy stress or later loss.",
+      "objection": "A stressed terminal can lose its response to incoming impulses while dopamine flows out through the transporter. A sustained rise outside the cell could therefore give the wrong verdict on recovery.",
+      "question": "After documented impairment, does combined support outperform each component on repeated impulse-linked dopamine responses when background outflow and uptake are accounted for, with preserved energy reserves and later survival?",
+      "sources": [
+        "10.1074/jbc.M114.631556",
+        "10.1523/JNEUROSCI.2652-05.2005",
+        "10.1016/j.neuro.2006.04.004"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "target_commit": "459331318d7450e4fea09cd9465703cb1b504985",
+          "change": "Opened against the HYP-004 output prediction. Distinguish dopamine released in response to impulses from delayed outward transport during mitochondrial stress."
+        }
+      ]
     }
   ]
 }
