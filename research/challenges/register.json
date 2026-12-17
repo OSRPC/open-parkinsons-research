@@ -97,6 +97,33 @@
           "change": "Opened against the response to CHL-002. Published counts constrain the positive comparison group in two other populations. The effect of pathology classification in G2019S remains unknown."
         }
       ]
+    },
+    {
+      "id": "CHL-005",
+      "hypothesis": "HYP-002",
+      "target_commit": "dce9362ee8d91161d08aad369f91e32223d6a5af",
+      "updated": "2026-12-17",
+      "file": "CHL-005.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "A fall in resistance at the cell body could reduce dopamine output before cell death, and recovery of resistance should track recovery of output.",
+      "objection": "A dopamine signal can weaken at the nerve ending even if the cell body still fires normally. In a mouse model the striatal release deficit appeared before the reported firing deficit. Stimulating a nerve ending directly can bypass the proposed electrical leak. The location of the stimulus changes what the test can tell us.",
+      "question": "Before neuron loss, is dopamine release reduced when a signal starts at the cell body but preserved when the nerve endings are activated locally? What happens to that difference when resistance recovers?",
+      "sources": [
+        "10.1073/pnas.1309143110",
+        "10.1016/j.neuron.2012.04.038",
+        "10.1523/ENEURO.0330-20.2020",
+        "10.1038/s41531-026-01478-6",
+        "10.1113/JP288914"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "target_commit": "dce9362ee8d91161d08aad369f91e32223d6a5af",
+          "change": "Opened. Separate the site where a signal starts from the site where dopamine is measured. The original prediction leaves the stimulus location unspecified."
+        }
+      ]
     }
   ]
 }
