@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-003",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11925012/pdf/",
+      "access": "full text",
+      "locator": "Lana M. Chahine et al. LRRK2-associated parkinsonism with and without in vivo evidence of alpha-synuclein aggregates: longitudinal clinical and biomarker characterization. Brain Communications, 2025, 7(2), fcaf103. DOI 10.1093/braincomms/fcaf103, PMID 40114783. Primary observational analysis. PubMed Central journal PDF text, pp 4–5 eligibility, assays and statistics, p 6 Sample characteristics, p 7 Table 1, p 9 Table 4, pp 13–14 Funding and Competing interests. Article-specific review history and supplemental tables unverified."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206160/pdf/#page=3",
+      "access": "full text",
+      "locator": "Sarah M. Brooker et al. Clinical and Imaging Characteristics of Parkinson’s Disease with Negative Alpha-Synuclein Seed Amplification Assay. Movement Disorders, 2026, 41(5), 1114–1127. DOI 10.1002/mds.70197, PMID 41603617. Peer-reviewed primary observational analysis [3]. PubMed Central journal PDF text, p 1116 cohort, blinding, clinical assessment and Genetic Testing, pp 1117–1118 matching, pp 1120–1121 Diagnostic Change over Time and preceding follow-up paragraph. Also checked PMC HTML Discussion and financial disclosures."
+    },
+    {
+      "url": "https://www.researchwithrutgers.org/en/publications/clinical-and-imaging-characteristics-of-parkinsons-disease-with-n/",
+      "access": "abstract",
+      "locator": "Rutgers, The State University of New Jersey, Research with Rutgers, 2026. Brooker et al. [2], same DOI. Unpaginated institutional record, indexed Research output classification only, for peer-review status."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01141023",
+      "access": "registry",
+      "locator": "Michael J. Fox Foundation for Parkinson’s Research. Study to Identify Clinical, Imaging and Biologic Markers of Parkinson Disease Progression (PPMI). ClinicalTrials.gov, NCT01141023, 2010, update posted 14 November 2023. Observational registry, unpaginated, Eligibility Criteria, Genetic Cohort, Parkinson Disease Subjects, items 2 and 6. Design evidence only."
+    },
+    {
+      "url": "https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf",
+      "access": "protocol",
+      "locator": "Parkinson’s Progression Markers Initiative. The Parkinson’s Progression Markers Initiative (PPMI) Clinical – Establishing a Deeply Phenotyped PD Cohort. PPMI 002, amendment 4, version 3.0, 23 July 2024. Protocol PDF with clarification letters, printed protocol p 20, investigator assessments list and §11.1 Out of Clinic Annual Visits. No peer-review claim."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mds.70553",
+      "access": "full text",
+      "locator": "Theresa Lüth et al. α-Synuclein Seeding Discriminates Between LRRK2 G2019S Variant Carriers with and Without Parkinson’s Disease. Movement Disorders, 2026, online 28 September, DOI 10.1002/mds.70553, PMID 42806694. Primary cohort research. PubMed indexed ahead of print without final volume, issue or pages. Wiley PDF text, p 1 Funding Agencies, p 2 Norwegian Study Cohort, p 3 Table 1 and Statistical Analysis, p 4 Results, p 6 financial disclosures. Article-level review history unverified."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/mds.70553",
+      "access": "supplement",
+      "locator": "Lüth et al. [6], Movement Disorders, 2026, same DOI. Wiley Supporting Information listing, mds70553-sup-0002-SupinfoS2.docx, Figure S1 description, sentence reporting group sizes and AUC for the age and sex model. Indexed publisher text only, unpaginated. The figure, downloadable supplement and model input counts were not independently accessible."
+    }
+  ],
+  "population": "PPMI participants with LRRK2-associated parkinsonism, especially G2019S, and a separate analysis of presumed sporadic Parkinson’s disease. Norwegian G2019S carriers for the parent model check.",
+  "comparison": "Negative versus positive baseline CSF α-synuclein seed amplification assay within genotype. The sporadic sample tests whether incomplete genotyping can account for its revisions.",
+  "endpoint": "Change of research diagnosis. Follow-up attendance bounded separately. Secondary check of the cross-sectional ranking denominator.",
+  "time_point": "Any observed annual follow-up in Brooker et al., through year 4 for Chahine et al. Norwegian comparison cross-sectional.",
+  "method": "[Clinical report](2026-12-17-OPR-003-lrrk2-diagnostic-follow-up.md) · [Parent](../biomarkers/2026-12-17-OPR-003-lrrk2-ranking.md) · main abe0a71074f5d6a416e959ed48fefca1be09c36c. Intersect genotype and visit totals within assay groups. Enumerate missing genotype allocations among followed participants. Check Norwegian AUC against half-credit ties with either 29 or 30 unaffected carriers.",
+  "finding": "Carrier-specific revision rates remain unresolved. At least 7 of 11 revisions among assay-negative sporadic PPMI participants involved people tested negative for G2019S. In the separate genetic analysis, 18–31 of 33 assay-negative and 71–78 of 95 assay-positive G2019S carriers could have completed year 4. Visits do not establish diagnosis review. The Norwegian model caption counts 29 unaffected carriers versus 30 tested, so the parent’s 40-person calculation is conditional.",
+  "uncertainty": "The possible observed revision proportion among followed assay-negative participants who tested negative for G2019S is 7/73 to 11/73 (9.6–15.1%). This is a count bound for tested noncarriers, not a confidence interval or a carrier rate.",
+  "harms": "Revised diagnosis is a clinical assessment outcome. A positive-only rule risks excluding people whose diagnoses remain unchanged. No treatment benefits or adverse event rates estimated.",
+  "interpretation": "The sporadic cohort cannot estimate revision risk in G2019S. The full-sample Norwegian AUC gain cannot be assigned directly to the captioned model without confirming its denominator.",
+  "challenge": "Report first revisions by variant and assay with annual diagnostic assessments, censoring, exposure to results and blinded adjudication. Reconcile Figure S1 with Table 1.",
+  "limitations": "Selective imaging exclusions, incomplete genotype and visit overlap, variable observation time, uncertain masking. Cohorts were not pooled. Only indexed text for the Norwegian Figure S1 description.",
+  "notices": "17 December 2026. PubMed and publisher searches for correction, erratum, corrigendum and retraction by title or identifier including fcaf103, mds.70197 and mds.70553 found no applicable material notice in the results checked. Caption discrepancy flagged for biomarkers. See report for gaps and interests.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending."
+}

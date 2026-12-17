@@ -72,6 +72,15 @@
       "answer": null,
       "question": "In GBA1-associated Parkinson’s without dementia, which longitudinal cohorts report the SD of paired one-year MoCA changes by variant severity and baseline cognition, and how closely do their participants match AMBITIOUS?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-003-lrrk2-diagnostic-follow-up",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-17-OPR-003-lrrk2-ranking",
+      "outcome": "qualifies",
+      "answer": "Carrier-specific revision rates remain unresolved. At least 7 of 11 revisions among assay-negative sporadic PPMI participants involved people tested negative for G2019S. In the separate genetic analysis, 18–31 of 33 assay-negative and 71–78 of 95 assay-positive G2019S carriers could have completed year 4. Visits do not establish diagnosis review. The Norwegian model caption counts 29 unaffected carriers versus 30 tested, so the parent’s 40-person calculation is conditional.",
+      "question": "Can the Norway Figure S1 denominator of 29 unaffected carriers be reconciled with 30 tested in Table 1, and is the same analysis set documented for both AUCs?",
+      "status": "draft"
     }
   ]
 }
