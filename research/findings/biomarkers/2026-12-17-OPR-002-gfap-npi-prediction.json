@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Carolina R. A. Silveira et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology, 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Full HTML: Participant Characteristics, Statistical Analysis, Primary and Secondary Outcomes, Table 2, Figure 2, Plasma Biomarkers, Safety and Tolerability, Discussion and Article Information. HTML passages were not mapped to printed pages.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9911758/pdf/",
+      "locator": "Yilin Tang et al. Plasma GFAP in Parkinson’s disease with cognitive impairment and its potential to predict conversion to dementia. npj Parkinson’s Disease, 2023, 9(1), article 23. DOI 10.1038/s41531-023-00447-7, PMID 36759508. PDF p. 1 Abstract; p. 2 Results and Table 1; p. 3 Figure 1 and Discussion; p. 4 Participants; p. 5 funding and competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://bmcmedicine.biomedcentral.com/counter/pdf/10.1186/s12916-023-03120-1.pdf",
+      "locator": "Jiayi Lin et al. Plasma glial fibrillary acidic protein as a biomarker of disease progression in Parkinson’s disease: a prospective cohort study. BMC Medicine, 2023, 21, article 420. DOI 10.1186/s12916-023-03120-1, PMID 37932720. PDF p. 4 statistical models and follow-up; p. 5 results; p. 9 Table 2; pp. 9–10 Figure 3; p. 11 Table 3; p. 13 funding and competing interests.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11270946/pdf/",
+      "locator": "Miriam Rabl et al. Plasma neurofilament light, glial fibrillary acid protein, and phosphorylated tau 181 as biomarkers for neuropsychiatric symptoms and related clinical disease progression. Alzheimer’s Research & Therapy, 2024, 16(1), article 165. DOI 10.1186/s13195-024-01526-4, PMID 39054505. PDF p. 1 Abstract; pp. 3–4 assessment, assay and statistical methods; pp. 5–7 Tables 1–2 and Figure 2; pp. 8–9 discussion and limitations; p. 10 funding and competing interests.",
+      "access": "full text"
+    }
+  ],
+  "population": "The direct trial population was 46 efficacy participants with Parkinson’s disease dementia: 22 assigned high-dose ambroxol and 24 placebo. External cohorts were PDD or PD-MCI (Tang), early PD (Lin), and non-demented older adults without neurological disorders (Rabl).",
+  "comparison": "Within the PDD trial, baseline plasma GFAP versus later NPI after baseline NPI and cognition. Published treatment-arm trajectories were compared with external prognostic models using different populations and endpoints.",
+  "endpoint": "Week-52 Neuropsychiatric Inventory total or longitudinal NPI-Q severity change. External Parkinson studies instead reported MMSE, MoCA, UPDRS-I or dementia conversion.",
+  "time_point": "Baseline to week 52 in NCT02914366; mean 20 months in Rabl; up to five years in Lin; mean 4.1 years in the Tang PD-MCI subgroup.",
+  "method": "Repository baseline 6fefadd69fd806a1ccfc557f50a4eac340dc5332. Bound the intersection of paired plasma sets and final NPI sets using max(0,G+N−T) to min(G,N) within each arm. Reran in JavaScript and Python. Compared population, assay, covariates, endpoint and timing across four primary reports.",
+  "finding": "The PDD trial publishes no baseline-GFAP-to-later-NPI coefficient. From 15/22 paired plasma and 17/22 final NPI high-dose participants, overlap is 10–15; from 20/24 and 21/24 placebo participants, overlap is 17–20. Thus 27–35 of 35 paired-plasma participants may also have final NPI data. The joint identities and covariates are unpublished.",
+  "uncertainty": "The overlap bounds are arithmetic, not sampling intervals. Exact joint completeness, assay quality, baseline cognitive covariates and reasons for missing NPI remain unknown. The positive Rabl coefficient β=0.30 (95% CI 0.07–0.55) was from non-demented people without Parkinson’s and adjusted age and sex, not baseline NPI and cognition in the severity-change model.",
+  "harms": "The post hoc GFAP analysis selected participants using clinically significant adverse events or final-month treatment status. Six high-dose and three placebo participants were excluded. The publication does not link these exclusions or adverse-event withdrawals to GFAP–NPI completeness. No new harm estimate is derived.",
+  "interpretation": "Concurrent GFAP–cognition association in PDD, prediction of cognition or broad non-motor scores in early PD, and prediction of NPI-Q in non-PD memory-clinic participants are distinct claims. None establishes NPI prediction within PDD, treatment mediation, symptomatic benefit or disease modification.",
+  "challenge": "Rabl’s positive NPI-Q result does not independently replicate the PDD question because neurological disorders and dementia were excluded, the assay platform differed, and the change model did not adjust baseline NPI or cognition. Lin’s UPDRS-I and MoCA results are prognostic but use different endpoints.",
+  "limitations": "No participant-level data were used. Supplements and exact joint sample tables were unavailable. At least 27 possible joint observations may still be too few for a stable multivariable model. The next test is a prespecified arm-aware regression of week-52 NPI on baseline GFAP with baseline NPI, cognition, age and missingness reported.",
+  "notices": "Searched PubMed, PubMed Central, primary journals, ClinicalTrials.gov-indexed material and journal notices using GFAP, NPI/NPI-Q, PDD, NCT02914366, DOI and correction/retraction terms, including 10–17 December 2026 and unrestricted older work. No material notice identified for the four selected reports in accessible records. Recent search failures or absence of hits were not treated as negative findings. Notice and supplement coverage is incomplete.",
+  "disclosure": "AI-generated draft by OpenAI Codex (GPT-5). No human verification. Independent scientific, community and translation review pending."
+}

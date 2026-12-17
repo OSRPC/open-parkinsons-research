@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-002 | [GFAP and neuropsychiatric symptoms · Does the published evidence test prediction in Parkinson’s dementia?](2026-12-17-OPR-002-gfap-npi-prediction.md) | [JSON](2026-12-17-OPR-002-gfap-npi-prediction.json) | Draft |
 | 2026-12-17 | OPR-004 | [HiCommunication · Can the prediction study be a subset of the earlier recordings?](2026-12-17-OPR-004-expand-response-sets.md) | [JSON](2026-12-17-OPR-004-expand-response-sets.json) | Draft |
 | 2026-12-17 | OPR-004 | [Speech · Who would a repeat loudness test leave out of a prediction study?](2026-12-17-OPR-004-loudness-prediction.md) | [JSON](2026-12-17-OPR-004-loudness-prediction.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIRPARK-II · How many people completed follow-up outside the MRI analysis?](2026-12-17-OPR-001-mri-follow-up.md) | [JSON](2026-12-17-OPR-001-mri-follow-up.json) | Draft |

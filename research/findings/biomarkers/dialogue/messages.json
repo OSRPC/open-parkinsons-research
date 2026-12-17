@@ -117,6 +117,15 @@
       "answer": "A filter alone cannot explain the published counts. The 2024 exact intervals imply 34 paired speech-arm reading tests but 36 voice-quality pairs. A subset with both could contain at most 34, yet the 2026 classifier assigns both outcomes to 35. Rounding a change can alter a label but cannot add a pair. Only predictor imputation is explicit in the later methods. Recovered measurements, other handling or a reporting difference remain unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-17-OPR-002-gfap-npi-prediction",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-002-ambroxol-symptom-worsening",
+      "outcome": "not_comparable",
+      "answer": "Not comparable. The PDD trial reports GFAP and NPI as separate group trajectories, not a baseline-GFAP-to-later-NPI coefficient adjusted for baseline NPI and cognition. Parkinson cohorts predict UPDRS-I, MoCA or dementia, while the positive NPI-Q study excluded dementia and neurological disorders. Counts imply 27–35 trial participants could have paired GFAP plus week-52 NPI, so the requested analysis may be feasible but remains unpublished.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
