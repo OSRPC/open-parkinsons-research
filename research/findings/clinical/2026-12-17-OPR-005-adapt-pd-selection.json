@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf/P960009S478B.pdf",
+      "locator": "US FDA, Summary of Safety and Effectiveness Data, P960009/S478 (2025), 59 pp.; printed pp. 15, 24–29, 34–36, 39–43, 51–58; Tables 5–9, 15, 17, 21–22, 24; regulatory assessment.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12455485/",
+      "locator": "Bronte-Stewart et al. Long-Term Personalized Adaptive Deep Brain Stimulation in Parkinson Disease: A Nonrandomized Clinical Trial. JAMA Neurology 2025;82(11):1171–1180. DOI 10.1001/jamaneurol.2025.2781, PMID 40982287; Methods, p. 1175 Results, pp. 1176–1177 Tables 2–3, Article Information.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42765432/",
+      "locator": "Tanimura et al. Clinical Outcomes with Chronic Adaptive Versus Conventional DBS in Parkinson's Disease: A Pilot Randomized Crossover Trial. Movement Disorders Clinical Practice, online September 21, 2026 ahead of print; DOI 10.1002/mdc3.70824, PMID 42765432; abstract Methods/Results; volume/issue/pages unverified.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000067403",
+      "locator": "UMIN000058937, Long-term Randomized Crossover Trial for Adaptive versus Conventional Deep Brain Stimulation in Parkinson's Disease, updated September 29, 2026; Primary outcomes, Result, Progress, Management information.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P960009S478",
+      "locator": "US FDA 2025 Premarket Approval P960009/S478; Clinical Trials field; metadata has different NCT identifier.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT04620551",
+      "locator": "University of Nebraska. Adaptive Neurostimulation to Restore Sleep in Parkinson's Disease. ClinicalTrials.gov, updated August 20, 2026; Study Overview; different sleep trial.",
+      "access": "registry"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/12/NCT04547712/Prot_000.pdf#page=18",
+      "locator": "Medtronic ADAPT-PD MDT19001 version 5.0, September 11 2023; p. 17 Synopsis only.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.1101/2025.09.07.25335282v5.full.pdf#page=7",
+      "locator": "Tanimura et al., Clinical outcomes with chronic adaptive versus conventional DBS in Parkinson’s disease: A pilot randomized crossover trial. medRxiv v5, September 11 2026, DOI 10.1101/2025.09.07.25335282; p. 7 disclosures only, preprint not peer-reviewed; same study.",
+      "access": "full text"
+    }
+  ],
+  "population": "ADAPT-PD 68 primary-cohort participants with moderate-to-advanced PD, already responsive to implanted cDBS; usable LFP required. 45 tolerated one or both adaptive modes. Separate 17 directional-cohort participants excluded from denominator reconstruction. Tanimura independent site, 10 randomized and 9 analyzed.",
+  "comparison": "Single-threshold (ST) or dual-threshold (DT) aDBS vs prior cDBS baseline, randomized sequence only between tolerated adaptive modes; FDA FAS vs modified ITT vs observed complete cases. External Tanimura crossover randomized order of cDBS vs aDBS.",
+  "endpoint": "Proportion losing no more than 2 hours/day good ON time vs earlier cDBS, revised post hoc; 50% performance benchmark. Derived joint outcome of reaching mode evaluation plus threshold success within original cohort. Separately device energy, continuation and harms.",
+  "time_point": "Approximately 30 days per mode after setup; ~10 months longer-term follow-up and subsequent extended access. Tanimura: one month per mode.",
+  "method": "Checked 2026-12-17 Europe/Rome at repository 1537b484ff486481e5887189b0136cb2356e3664. Clinical, biomarker, dialogue, hypothesis/challenge, debate and news archives deduplicated. PubMed, journal, FDA and registries searched ADAPT-PD/NCT04547712, adaptive DBS randomized crossover, UMIN000058937, harms, glibenclamide, notices and 2026-12-10 through 17 overlap. Rescale imputed FAS percentage by FAS/acceptable setup denominator, derive observed joint success and missing-outcome bounds with 68 enrolled; JS and Python rerun. No pooled modes, no individual data. Public protocol synopsis accessed; attempted registry outcomes/history but inaccessible. Full search and locators in linked Markdown.",
+  "finding": "FDA pp. 39–40 Tables 21–22: ST FAS 35, estimated 78.9% (lower 59.4%); mITT 43, 64.2% (46.0%). DT FAS 40, 91.0% (75.6%); mITT 46, 79.1% (62.6%). Derived 78.9*35/43=64.22%, 91*40/46=79.13%; decreases 14.7 and 11.9 percentage points. Known joint successes ST 25/68=36.8%, DT 35/68=51.5%, permissive missing bounds 30/68=44.1%, 37/68=54.4%. Tanimura abstract no statistically significant advantage, mixed endpoint directions.",
+  "uncertainty": "Exact reported 97.5% lower limits, not new confidence intervals; ST mITT below 50% goal. Revised outcome post hoc, nominal tests; FAS imputed percentages, not headcounts. Bounds address observed or missing evaluation outcomes only, not outcomes if non-entrants treated. Two missing ST due to poor tolerance assigned failure by FDA; retaining this rule gives upper 28/68=41.2%. Mode overlap and sequence/selection bias prevent superiority inference.",
+  "harms": "JAMA Neurology p. 1177 Table 3: stimulation-related events in 30/53 setup, 13/45 evaluation, 13/44 long-term; setup flow 52 vs safety 53 unresolved. FDA p. 34 Table 15 broader 15/85 serious events; no concurrent cDBS risk comparator. Tanimura UMIN: 1/10 withdrawn, no adverse events reported after each month, incomplete evidence. No comparative glucose or glyburide claim.",
+  "interpretation": "Selection based on tolerability and signal measurability reduces transferability. Clinical control and device energy are distinct from membrane repair, dopamine release, cellular metabolic recovery and neuronal survival. Not proof of disease modification or treatment superiority.",
+  "challenge": "Rival: selection, order, expectation and network symptomatic effects can mimic restoration. Check randomized full-eligible treatment contrast with outcomes/harms and missingness, separately test physiological marker and marker-by-treatment interaction. Dialogue question to biomarkers in linked report.",
+  "limitations": "Same ADAPT-PD data FDA/journal, not independent. Overlapping modes, no randomized concurrent cDBS control, post hoc threshold, limited long-term survivor group, distinct phase denominators; implant harms not compared. Small external crossover, abstract only; late public UMIN registration, protocol unreleased. FDA landing links different sleep NCT; no ADAPT-PD registry results/history verification. DT energy interval sign discrepancy unresolved, omitted. Conflict and exact sources in Markdown.",
+  "notices": "Searches for corrections/retractions by DOI/title and FDA identifier, recent overlap, PADOVA, ambroxol/AMBITIOUS, FAIRPARK-II, PD COMM and speech. No new material notice surfaced within limited checks; earlier corrections retained; not exhaustive. UMIN result update checked.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI); no human verification; independent scientific, community and translation review pending. ADAPT-PD funded by Medtronic with sponsor roles and author conflicts disclosed in article. Tanimura final disclosures not verified; preprint reports no external funding and outside honoraria. Public aggregate evidence only; no patient advice."
+}

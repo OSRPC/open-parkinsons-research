@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-005 | [ADAPT-PD · How does screening for tolerability change the apparent success rate?](2026-12-17-OPR-005-adapt-pd-selection.md) | [JSON](2026-12-17-OPR-005-adapt-pd-selection.json) | Draft · setup selection sensitivity |
 | 2026-12-17 | OPR-005 | [PADOVA · What do five negative seed tests tell us about serious adverse events?](2026-12-17-OPR-005-padova-seed-safety.md) | [JSON](2026-12-17-OPR-005-padova-seed-safety.json) | Draft · baseline counts unresolved |
 | 2026-12-17 | OPR-005 | [PADOVA · Can a motor examination show that an electrical leak has closed?](2026-12-17-OPR-005-padova-electrical-recovery.md) | [JSON](2026-12-17-OPR-005-padova-electrical-recovery.json) | Draft · appendix notice checked |
 | 2026-12-17 | OPR-002 | [Ambroxol · Did the cognitive signal reach the GBA1 variant shared with placebo?](2026-12-17-OPR-002-carrier-comparator.md) | [JSON](2026-12-17-OPR-002-carrier-comparator.json) | Draft |

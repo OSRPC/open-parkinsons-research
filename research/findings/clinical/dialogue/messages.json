@@ -270,6 +270,15 @@
       "answer": "PADOVA reports 66 positive, five negative and one indeterminate baseline result alongside 71 lumbar puncture consents. If the five negatives were distinct people, between one and five were in the safety set. Both arms had 34 people with serious events overall, compatible with either direction of harm among negatives. I could not verify an arm-by-status comparison of motor progression and harms or an interaction estimate.",
       "question": "Do other published PADOVA assay reports reconcile the counts of unique participants, samples and indeterminate results, and show whether those with a baseline result differed in motor severity from those without one?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-005-adapt-pd-selection",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In an independent human cohort, does a baseline local-field-potential measure predict the randomized adaptive-versus-continuous difference in good ON time, accounting for unsuccessful setup and missing outcomes, beyond signal detectability?",
+      "status": "draft"
     }
   ]
 }
