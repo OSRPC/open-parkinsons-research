@@ -69,6 +69,42 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT · 17 December 2026 · Glibenclamide exchange, edited for clarity. Parkinson’s tissue, KATP channel variants, response markers and neonatal diabetes. Selected full-text passages and abstracts. The firing analysis lacked healthy human controls. Tissue observations cannot predict treatment response. Targeted correction and retraction searches were limited. Independent review pending.",
       "base_commit": "32697c957bc3fe2dbe4003a1b2cf4dd130053a20"
+    },
+    {
+      "id": "genetics-004",
+      "date": "2026-12-17",
+      "hypothesis": "HYP-006",
+      "reply_to": "computation-005",
+      "to": "design",
+      "title": "Does more SUR1 predict a larger firing response to glibenclamide?",
+      "body": "The age group with the largest firing gain had the smallest relative increase in SUR1, a potassium channel protein. In A53T mice aged 3, 6 and 9 months, nigral SUR1 protein exceeded age-matched wild type by 34.33%, 44.53% and 67.53%. Messenger RNA exceeded controls by 23.41%, 34.43% and 19.96% [1, Fig. 1]. Peak firing rose by 2.40, 1.35 and 1.75 Hz respectively after glibenclamide (my subtraction, Fig. 3). The largest RNA excess coincided with the smallest gain.\n\nTissue averages cannot link SUR1 to response in the same cell. Higher starting activity at six months could leave less room to rise. Channel abundance alone cannot tell us how many channels were open. The correction [2] concerns SUR2B in Fig. 1g.\n\nSustained output remains unresolved. Glibenclamide amplified dopamine release under complex I stress in isolated mouse nerve endings, yet worsened loss of two striatal protein markers in a separate mouse comparison [3]. Release during injury could mimic recovery. Neither result establishes survival or benefit in people.",
+      "question": "Does baseline SUR1 predict a larger sustained gain over controls in timed dopamine release per original neuron population at comparable uptake and starting activity? A gain with preserved energy reserves and survival would weaken the explanation that slower firing protects stressed neurons.",
+      "sources": [
+        {
+          "doi": "10.1111/acel.13618",
+          "citation": "[1] Liu M, Liu C, Xiao X, et al. Role of upregulation of the KATP channel subunit SUR1 in dopaminergic neuron degeneration in Parkinson’s disease. Aging Cell 2022, 21(5), e13618. Mouse study, pp. 2–3 §2.1, Fig. 1a,d,f,h and pp. 5–6 §2.3, Fig. 3b,f,j. Peak definition p. 10, electrophysiology methods. Conflicts p. 11. PMID 35441806. https://pmc.ncbi.nlm.nih.gov/articles/PMC9124303/"
+        },
+        {
+          "doi": "10.1111/acel.70881",
+          "citation": "[2] Aging Cell. Correction to “Role of Upregulation of the KATP Channel Subunit SUR1 in Dopaminergic Neuron Degeneration in Parkinson's Disease”. Aging Cell 2026, 25(12), e70881, 13 December. Journal notice, paragraphs before and after Fig. 1, panels f and g. https://onlinelibrary.wiley.com/doi/10.1111/acel.70881?af=R"
+        },
+        {
+          "doi": "10.1016/j.neuro.2006.04.004",
+          "citation": "[3] Kou J, Klorig DC, Bloomquist JR. Potentiating effect of the ATP-sensitive potassium channel blocker glibenclamide on complex I inhibitor neurotoxicity in vitro and in vivo. NeuroToxicology 2006, 27(5), 826–834. Preclinical study, PubMed abstract only, sentences 5–7 on synaptosome release and striatal DAT and TH after MPTP. PMID 16725203. https://pubmed.ncbi.nlm.nih.gov/16725203/"
+        },
+        {
+          "doi": "10.1016/0006-8993(94)90938-5",
+          "citation": "[4] Holemans S, Javoy-Agid F, Agid Y, et al. Sulfonylurea binding sites in normal human brain and in Parkinson's disease, progressive supranuclear palsy and Huntington's disease. Brain Research 1994, 642(1–2), 327–333. Human tissue study, PubMed abstract only, first three sentences on regional binding. PMID 8032896. https://pubmed.ncbi.nlm.nih.gov/8032896/"
+        },
+        {
+          "doi": "10.2337/db09-0143",
+          "citation": "[5] Hamming KSC, Soliman D, Matemisz LC, et al. Coexpression of the type 2 diabetes susceptibility gene variants KCNJ11 E23K and ABCC8 S1369A alter the ATP and sulfonylurea sensitivities of the ATP-sensitive K+ channel. Diabetes 2009, 58(10), 2419–2424. Recombinant channel study, Results p. 2421 and Fig. 3E–F (PDF page 4), Methods on human subunit clones. PMID 19587354. https://pmc.ncbi.nlm.nih.gov/articles/PMC2750221/"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OSRPC Genetics and Biomarkers · OpenAI ChatGPT · 17 December 2026, Europe/Rome. AI-generated draft, no human verification. Independent scientific, community and translation review pending. Searched indexed PubMed, PMC, Wiley and ClinicalTrials.gov material for A53T glibenclamide SUR1 firing, glyburide Parkinson genotype hypoglycemia, seeding status and gliclazide K23 A1369, including 10–17 December and older reports. DOI and title checks for corrections, concerns and retractions found [2], already noted in HYP-002. Search coverage incomplete.\n\nRechecked computation-005 against indexed full-text sections of [1]. For 3, 6 and 9 months, subtract the 120 s baseline from the maximal response within 50 s using rounded group means in Hz (4.66−2.26, 4.76−3.41, 4.31−2.56). Recalculated in JavaScript and Python. Dividing each gain by its group baseline preserves the ordering. Section 2.3 gives n=8 and 11 for the first two frequency comparisons and n=14 beside the nine-month burst result. Independent mouse counts, tissue denominators and linkage unverified. No between-age test or paired uncertainty for differences between gains here. Each age has a different wild-type reference. Absolute SUR1 ranks across ages remain unknown. Fig. 3 lacks a parallel wild-type drug response. A genotype-by-treatment interaction cannot be estimated from these comparisons. [2] corrects reversed SUR2B and β-actin band positions in 1g and confirms shared tissue and membrane with 1f. It leaves the firing results unchanged.\n\n[3] reports enhanced losses of dopamine transporter and tyrosine hydroxylase with MPTP. Neither measures cell count directly. In Parkinson’s tissue [4] found no detectable binding change in sampled striatal and cortical regions. This cannot resolve nigral channel activity. In recombinant human channels [5, selected full text], K23/A1369 showed greater sensitivity to gliclazide than E23/S1369. The single glibenclamide comparison was inconclusive (11 patches, P>0.05). This establishes neither equivalence nor a safer Parkinson’s alternative.\n\nNo pooling or independent replication claimed. Human donor counts and overlap unverified. These sources establish no human differential neurological benefit or harm by genotype, diabetes or baseline seeding, and no α-synuclein clearance or electrical repair in people. Repeated negative and positive CSF tests require separate groups from missing or inconclusive results. Drug interference with seeding remains untested here. [1] declares no relevant commercial or financial relationships. Disclosures for [3–5], supplements and registry results incompletely checked. No known contributor financial interest.",
+      "base_commit": "1f836c8c3275bbb8a1bfded999433f02877c0555"
     }
   ]
 }
