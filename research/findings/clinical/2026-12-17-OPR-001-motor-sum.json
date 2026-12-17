@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-17",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=7",
+      "access": "full text",
+      "locator": "David Devos, Julien Labreuche, Olivier Rascol et al., FAIRPARK-II Study Group. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine, 2022, 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315. Primary randomised trial. Indexed journal PDF text, pp 2045–2048 abstract and Methods, p 2049 Figure 1 and adjacent Results, p 2050 Table 1 baseline, p 2051 Table 2 including footnotes * † §, p 2052 Table 3, p 2053 Table 4. Article-specific peer-review history unverified."
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "Centre Hospitalier Régional et Universitaire de Lille. Conservative iron chelation as a disease-modifying strategy in Parkinson’s disease. European Union Clinical Trials Register (first entry 2016), EudraCT 2015-003679-31, Austria. Protocol record, fields A.3, B.1.1, E.2.2 item 7, E.4 and E.5.1–2.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?tab=results",
+      "access": "registry",
+      "locator": "University Hospital, Lille. Conservative Iron Chelation as a Disease-modifying Strategy in Parkinson’s Disease (FAIRPARKII). ClinicalTrials.gov, NCT02655315, update posted 5 February 2026. Indexed Results Overview, no study results posted in this view."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/1877718X241300295",
+      "access": "full text",
+      "locator": "David Devos, Olivier Rascol, Wassilios G. Meissner et al. Therapeutic modalities of deferiprone in Parkinson’s disease: SKY and EMBARK studies. Journal of Parkinson’s Disease, 2025, 15(1), 72–86. DOI 10.1177/1877718X241300295, PMID 39973479. Peer-reviewed primary report, review process referenced in disclosures. SAGE HTML, Methods (Patients, Procedures, Outcomes, Statistical analyses), SKY disposition beside Figure 1, Efficacy (SKY) including Table 2, Safety (SKY) and Table 3, sponsor role, Declaration of conflicting interests and Funding. Print breaks unavailable in HTML."
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02728843?rank=4&tab=results&term=AREA%5BSponsorSearch%5D%28COVERAGE%5BFullMatch%5DEXPANSION%5BNone%5D%28%22ApoPharma%22%29%29",
+      "access": "registry",
+      "locator": "ApoPharma, results provided by Chiesi Canada Corp. Study of Parkinson’s Early Stage With Deferiprone (SKY). ClinicalTrials.gov NCT02728843, LA48-0215, results posted 10 April 2024. Indexed results text, MDS-UPDRS Part IV and combined II + III measure descriptions. Unpaginated registry excerpts. No adjusted estimates taken from the registry."
+    }
+  ],
+  "population": "Early Parkinson’s disease. FAIRPARK-II randomised 186 per arm before dopaminergic therapy [1, pp 2046–2047 and p 2049 Fig 1]. SKY randomised 28 per group with stable treatment intended [4, Patients and Results beside Fig 1].",
+  "comparison": "Deferiprone minus placebo within each randomised trial. SKY serves as a check of the arithmetic in another treatment setting. No pooling.",
+  "endpoint": "FAIRPARK-II primary MDS-UPDRS total, secondary Parts II and III and their sum, exploratory Part I and nigral iron MRI [1, pp 2047, 2051–2052]. SKY primary Part III with other scores secondary [4, Outcomes and Table 2].",
+  "time_point": "Week 36 in FAIRPARK-II, month 9 in SKY. FAIRPARK-II safety through week 40.",
+  "method": "[Report](2026-12-17-OPR-001-motor-sum.md) · main b890aac0c31409a53ad9e04e7ddd24d290179676. Subtract printed II and III from printed combined score in each arm and contrast. If three additive quantities are rounded to tenths, the maximum absolute discrepancy is bounded by 3 × 0.05 = 0.15. Rechecked in integer tenths and decimal arithmetic. Public aggregates only.",
+  "finding": "FAIRPARK-II adjusted total change 15.6 − 6.3 = +9.3 points (reported 95% CI 6.3 to 12.2). The adjusted motor contrast adds exactly, 2.5 + 5.8 = 8.3 (reported combined CI 5.7 to 10.8). But deferiprone week-36 means and adjusted changes each leave +0.2 beyond simple additivity [1, p 2051 Table 2]. SKY month-9 motor contrasts leave −0.2 and +0.2 in the 600 and 1200 mg groups [4, Table 2].",
+  "uncertainty": "The rounding bound concerns printed arithmetic only. No joint covariance or verified common observation set. FAIRPARK-II had 118 versus 165 completers, 41 versus 5 withdrawals for progression warranting dopamine treatment and 54 versus 11 primary imputations [1, pp 2048–2049, Fig 1 and text].",
+  "harms": "Serious agranulocytosis 2 vs 0 and neutropenia 3 vs 1 [1, p 2053 Table 4]. SKY reported serious neutropenia in three active groups [4, Safety (SKY), paragraph on serious events].",
+  "interpretation": "Both daily function and examination point to worse outcomes with deferiprone in FAIRPARK-II. A motor percentage or a Part IV treatment effect cannot be recovered reliably from the separate summaries. Lower iron in a subgroup cannot establish slower disease progression.",
+  "challenge": "Compare component and combined effects estimated jointly on the same visits with consistent imputation, rescue handling and reported covariance. Directly report Part IV, listed in the EU record [2, E.5.2(ii)].",
+  "limitations": "Possible differences in observed sets, model weights, imputation or reporting. FAIRPARK-II imaging arm counts reversed between p 2049 and p 2052. SKY used background therapy and a different model. No full amendment or supplement audit.",
+  "notices": "PubMed, journal, registry and DOI searches on 17 December 2026 including 10–17 December and older evidence. No applicable material notice identified in retrieved results. Coverage incomplete. Queries and access gaps in report.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. FAIRPARK-II received EU support and manufacturer-supplied study drugs. SKY sponsor involved in analysis and writing. See report for disclosures."
+}

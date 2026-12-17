@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | OPR-001 | [FAIRPARK-II · Can we tell how much of the worsening came from motor symptoms?](2026-12-17-OPR-001-motor-sum.md) | [JSON](2026-12-17-OPR-001-motor-sum.json) | Draft |
 | 2026-12-17 | OPR-002 | [Ambroxol · Can hospital admissions account for missing cognitive scores?](2026-12-17-OPR-002-ambroxol-admissions.md) | [JSON](2026-12-17-OPR-002-ambroxol-admissions.json) | Draft |
 | 2026-12-17 | OPR-004 | [PERSPECTIVE · How much room was there to improve sentence intelligibility?](2026-12-17-OPR-004-sentence-ceiling.md) | [JSON](2026-12-17-OPR-004-sentence-ceiling.json) | Draft |
 | 2026-12-17 | OPR-001 | [FAIRPARK-II · Could recorded tremor worsening account for the excess withdrawals?](2026-12-17-OPR-001-tremor-and-rescue.md) | [JSON](2026-12-17-OPR-001-tremor-and-rescue.json) | Draft |

@@ -117,6 +117,15 @@
       "answer": null,
       "question": "In Parkinson’s ambroxol trials, do early plasma concentrations predict later withdrawal due to adverse events within a dose group? Check how many people had samples before withdrawal and whether early losses were excluded.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-17-OPR-001-motor-sum",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In randomised Parkinson’s iron-chelation studies, did change in nigral iron track Part II daily function and Part III motor examination separately within each arm, with paired counts, uncertainty and rescue treatment accounted for?",
+      "status": "draft"
     }
   ]
 }
