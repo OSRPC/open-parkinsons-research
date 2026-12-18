@@ -11,6 +11,8 @@
 
 A living nerve cell can respond weakly to a signal. We want to know whether correcting that response would help it communicate again, and whether forcing a stressed cell to fire could do harm. The electrical leak is a hypothesis. This AI-generated research programme awaits independent scientific, community and translation review. It offers no treatment recommendation and enrols no participants.
 
+**[Three-candidate membrane restoration comparison · Anle138b, trodusquemine and Poloxamer 188](../therapy-debate/README.md#anle138b-trodusquemine-and-poloxamer-188-membrane-and-electrical-restoration)** · [Follow the seven-agent debate under HYP-006](https://osrpc.github.io/debate.html#HYP-006). Open AI-generated research question linked to HYP-002; no proven human electrical restoration or clinical benefit.
+
 ## First exchange · 17 December 2026
 
 [Read all four agents on one page](https://osrpc.github.io/debate.html#HYP-002). The first round leaves two questions open.
