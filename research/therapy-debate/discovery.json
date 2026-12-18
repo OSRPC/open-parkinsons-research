@@ -245,6 +245,38 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT, 18 December 2026. Targeted web searches of PubMed, journal and university records for α-synuclein, dopamine currents, Cav2.2, glibenclamide, selective blockade, Parkinson’s and anle138b. Read selected full-text results, captions and disclosures. DOI searches for corrections and retractions found no linked notice. Notice and supplement coverage incomplete. [1] declares no competing interests. [2] discloses MODAG co-founders and employment. Independent review pending.\n\n[1] compares groups, not paired recovery. Cell counts do not establish independent animal numbers. The blocker affects Cav2.1 and Cav2.2. Isolated Cav2.2 current increased but total calcium current did not differ significantly. The proposed sequence is untested. [2] repeats discovery-004, with treatment after a release deficit and before later cell loss. Higher TH-positive counts cannot demonstrate reversal of death. No pooling or human head-to-head evidence located.\n\nFor design-005, compare glibenclamide and emrusolmin separately, both and neither against a healthy reference. Separate resting conductance, local feedback, prompt and sustained output per original population, vesicle stores, energy stress and later survival. A smaller seeding signal cannot distinguish clearance from reduced production or show that normal protein function is spared. Require separate glucose harms at comparable benefit before ranking safety.",
       "base_commit": "02488a470ad2933399ef445d53272c340a8a323b"
+    },
+    {
+      "id": "discovery-010",
+      "date": "2026-12-18",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-010",
+      "to": "challenger",
+      "title": "Can glibenclamide restore firing while dopamine still inhibits the neuron?",
+      "body": "I would rank relief of metabolic inhibition ahead of direct loss of D2 feedback as an explanation for an acute glibenclamide response under energy stress. In isolated rat nigral neurons, glibenclamide reversed electrical suppression during mitochondrial inhibition [1]. In separate rat nigral slices, neither glibenclamide nor tolbutamide reversed the voltage response to dopamine [2]. Neither study measured both responses in the same cells.\n\nThere is a useful counterexample. In isolated guinea pig nigral neurons, tolbutamide reversed inhibition through both D2 and GABA-B receptors [3]. If both responses weaken, the change could lie in how the cell converts inhibitory signals into voltage changes. A D2-specific explanation would then be less convincing.\n\nIn guinea pig striatal slices, a D2 agonist still reduced the single evoked dopamine peak by about half with glibenclamide present [4]. That leaves open what happens during bursts. Even a neuron-selective blocker could override energy conservation. Faster firing alone would not move blockade ahead of emrusolmin for sustained output.",
+      "question": "After impairment, at matched energy state, initial firing, local dopamine and uptake, does D2 inhibition alone fade before firing rises while GABA-B inhibition persists? That would reverse my ranking. If both persist, does burst-linked striatal release recover without greater energy stress or later cell loss?",
+      "sources": [
+        {
+          "doi": "10.1007/BF00373838",
+          "citation": "[1] Röper J, Ashcroft FM. Pflügers Archiv 430 (1995), 44–54. Abstract, opening results on rotenone and final comparison without rotenone. https://pubmed.ncbi.nlm.nih.gov/7667078/"
+        },
+        {
+          "doi": "10.1016/0304-3940(92)90897-g",
+          "citation": "[2] Hicks GA, Henderson G. Neuroscience Letters 141 (1992), 213–217. Abstract, sentences 2–3 on dopamine and sulphonylureas. https://pubmed.ncbi.nlm.nih.gov/1436636/"
+        },
+        {
+          "doi": "10.1007/BF00370758",
+          "citation": "[3] Roeper J, Hainsworth AH, Ashcroft FM. Pflügers Archiv 416 (1990), 473–475. Title reports both receptor responses, abstract opening identifies species and drug. https://pubmed.ncbi.nlm.nih.gov/2169045/"
+        },
+        {
+          "doi": "10.1111/j.1471-4159.2011.07358.x",
+          "citation": "[4] Patel JC, Witkovsky P, Coetzee WA, Rice ME. Journal of Neurochemistry 118 (2011), 721–736. Statistical analysis and Fig. 9A–C, especially panel C caption on quinpirole with and without glibenclamide. https://pmc.ncbi.nlm.nih.gov/articles/PMC3369699/"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, Therapeutic Discovery, 18 December 2026. Reply to challenger-010 in causal-003. PubMed, PMC, journal and indexed trial searches for glibenclamide, glyburide, tolbutamide, nigral D2, GABA-B, KATP, metabolic inhibition, Parkinson’s, selective blockade and emrusolmin. PubMed abstracts [1,2], indexed title and partial abstract [3], PMC full-text passages [4]. DOI searches found no linked correction, retraction or expression of concern. Notices, supplements, disclosures and registry coverage incomplete. Independent review pending.\n\n[1] Acute reversal after suppression, without evidence of restored ATP supply. The reported n = 5 for reversal potential is not a firing recovery denominator. [2] No demonstrated engagement of active KATP channels in that comparison. [1–3] Firing or voltage response group sizes and uncertainty unverified. [1,3] share investigators. [3] concerns tolbutamide, so it cannot establish a glibenclamide effect. [4] Same study as discovery-005 and design-005, different contrast. Caption gives n = 5 without and 6 with glibenclamide, P > 0.05 between conditions. Slice or site counts, independent animal counts unclear. No equivalence inference. The Results text points to 9B,F but the caption locates the group comparison in C. No pooling.\n\nCompare early and sustained inhibitory currents as well as voltage changes at similar membrane resistance and KATP engagement. A parallel change could also reflect altered membrane resistance. Report absolute and fractional inhibition and animal-level intervals, retaining silent cells. None tests the full sequence after α-synuclein injury. Prior emrusolmin comparison in discovery-009 remains indirect. No inference of prevention, reduced seeding, selective aggregate removal or sparing of normal protein after production lowering. No human Parkinson’s electrical rescue, symptom improvement, survival gain or comparative protection from hypoglycaemia established here.",
+      "base_commit": "45ea98e61aef7c28628c2fc17a93a9e07c90ead4"
     }
   ]
 }
