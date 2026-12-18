@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38315945/",
+      "locator": "Hutchison RM et al., Neurology 2024, 102(5), e209137. DOI 10.1212/WNL.0000000000209137. Abstract only, Methods, Results and Discussion. PMID 38315945.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2203395?articleTools=true#page=9",
+      "locator": "Lang AE et al., The New England Journal of Medicine 2022, 387(5), 408–420. DOI 10.1056/NEJMoa2203395. PMID 35921450. pp. 410–412, oversight, statistical analysis and results, p. 414 Table 2, p. 416 Figure 1A–B, p. 418 Table 3, p. 419 Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT03318523?tab=results",
+      "locator": "Biogen, ClinicalTrials.gov SPARK, NCT03318523, 228PD201, updated 28 February 2022. Results overview, participant flow and Outcome Measure 1, Overall Number of Participants Analyzed at week 52.",
+      "access": "registry"
+    }
+  ],
+  "population": "SPARK randomized 357 people with early Parkinson’s disease. The published baseline CSF seeding subgroup contained 118, of whom 110 tested positive. All reports refer to one trial.",
+  "comparison": "Cinpanemab versus placebo through week 52. Cross-check of baseline-positive versus persistently positive groups and availability of clinical scores under two medication rules.",
+  "endpoint": "Binary CSF α-synuclein seed amplification and concurrent availability of MDS-UPDRS total (Parts I–III) change from baseline. Persistence contrast exploratory here.",
+  "time_point": "Baseline to week 52. The week-52 column of the longer follow-up figure is used for the broader rule.",
+  "method": "Repository 04376fae9e1aca22c75b98bd84fa7e3fed9a1105. Enumerated integers 1 ≤ n ≤ 110 and 0 ≤ k ≤ n under 197n ≤ 200k < 199n. Independently reran by rounding 100k/n. For group sizes a,b in 357 used max(0,a+b−357) to min(a,b). Linked Markdown contains searches, assumptions and sources.",
+  "finding": "SPARK reports 110/118 positive at baseline and 99% persistence. If 99% is a whole-percent rounded paired fraction among those 110, all 44 compatible fractions have one exception. Its cause is unknown. Of 357 people, 190 had primary week-52 scores and 289 had scores under the broader rule. At least 42 baseline positives must overlap the broader scores, but neither rule guarantees any overlap with repeat-tested positives. The joint count and persistence-specific clinical association remain unresolved.",
+  "uncertainty": "Conditional paired range 67–110, with 66–109 persistent. The repeat denominator and the number with a negative, missing or inconclusive follow-up cannot be read from 99%. These are logical bounds, not confidence intervals. The overall trial contrasts at week 52 all had 95% intervals spanning zero.",
+  "harms": "Through week 52, 14/257 cinpanemab recipients and 7/100 controls had serious adverse events. The checked tables do not stratify these events by seeding persistence.",
+  "interpretation": "The conditional single exception cannot populate both treatment groups. The abstract’s broad correlation result cannot resolve a persistence-specific relationship, a baseline predictive interaction or clearance and electrical recovery.",
+  "challenge": "An arm-level table of baseline and week-52 assay outcomes by score eligibility could identify overlap and test the rounding assumptions. A replicated randomized treatment interaction by baseline assay status would address prediction.",
+  "limitations": "Biomarker abstract only for data. No verified paired table, individual linkage, sampling model or assay-interference analysis. Sponsor Biogen analyzed the trial. A shortened published description or a different denominator could change the bounds.",
+  "notices": "Checked trial and biomarker titles, identifiers and related prior sources for errata, corrections and retractions on 18 December 2026. No applicable new notice located in retrieved results. Incomplete coverage.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending."
+}
