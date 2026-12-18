@@ -198,6 +198,15 @@
       "answer": "Keintz et al. report higher audiovisual transcription scores for the three least intelligible of eight Parkinson’s speakers. Twenty listeners used both modes. The abstract leaves matched items, complete pairs, replay and the size and precision of the difference unverified. In PD COMM, if all combined mentions can be classified, at least one mode has a documentation gap of 22.33 percentage points or more. Either mode alone could reverse direction. Neither analysis estimates repeat-free call success.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-18-OPR-002-gcase-variant-ranking",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-002-carrier-comparator",
+      "outcome": "unresolved",
+      "answer": "PPMI Table 1 gives mean blood GCase activity of 11.02 for T408M (10 Parkinson’s cases) and 9.53 for E365K (20). The range implies a minimum conventional standard error of 1.62 for T408M alone, larger than the 1.49 gap. In cases and controls combined, removing both range endpoints per group reverses the ordering. N227S had no separate estimate in the main table. Rare-variant supplement coverage and differential ambroxol benefit remain unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }

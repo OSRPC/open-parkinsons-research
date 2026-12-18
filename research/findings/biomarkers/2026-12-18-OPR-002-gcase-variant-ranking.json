@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545591/pdf/#page=3",
+      "locator": "Alcalay RN, Wolf P, Chiang MSR et al. Longitudinal Measurements of Glucocerebrosidase activity in Parkinson’s patients. Annals of Clinical and Translational Neurology (2020) 7(10), 1816–1830. DOI 10.1002/acn3.51164, PMID 32888397. Original longitudinal observational study. Indexed PMC PDF and HTML, pp. 1817–1818 Participants and assay, p. 1818 Table 1 with footnotes, p. 1819 Statistical analysis, p. 1820 noncarrier models, p. 1821 Table 2 and Results, p. 1827 Conflicts of Interest. Table S1 unverified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Silveira CRA, Coleman KKL, Borron K et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology (2025) 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Randomised trial in a peer-reviewed journal. Journal full-text HTML, Methods on lymphocyte GCase, Participant Characteristics paragraph beginning “Eight participants”, Table 1, Safety and Tolerability, Primary and Secondary Outcomes, Table 2, Figure 3 legend, Article Information. Print breaks unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7344206/pdf/#page=3",
+      "locator": "Olszewska DA, McCarthy A, Soto-Beasley AI et al. Association Between Glucocerebrosidase Mutations and Parkinson’s Disease in Ireland. Frontiers in Neurology (2020) 11, article 527. DOI 10.3389/fneur.2020.00527. Peer-reviewed original genetic association study, indexed full PDF p. 3 Table 1, protein and −39 amino acid columns, Conflict of Interest section. Used for names only.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4564023/",
+      "locator": "Alcalay RN, Levy OA, Waters CC et al. Glucocerebrosidase activity in Parkinson’s disease with and without GBA mutations. Brain (2015) 138(9), 2648–2658. DOI 10.1093/brain/awv179, PMID 26117366. Original cross-sectional study, PMC HTML, Participants, Tables 2 and 3 including footnote a, Conflict of interest. Print breaks unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7455354/",
+      "locator": "Huh YE, Chiang MSR, Locascio JJ et al. β-Glucocerebrosidase activity in GBA-linked Parkinson disease: The type of mutation matters. Neurology (2020) 95(6), e685–e696. DOI 10.1212/WNL.0000000000009989, PMID 32540937. Original observational study, PMC HTML, Combined cross-sectional analysis, A priori operational classification of GBA mutation type, group 3, and Disclosure. Print breaks unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368728/pdf/#page=5",
+      "locator": "Silveira CRA, MacKinley J, Coleman K et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology (2019) 19, article 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426. Published protocol, indexed PDF pp. 1, 5, 7–8, Trial registration, Genetics, Statistical analysis, Competing interests.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Novel Disease Modifying Treatment for Parkinson’s Disease Dementia. ClinicalTrials.gov NCT02914366, 2016, update posted 28 February 2024. ICH GCP registry mirror, Primary Outcome Measures and record dates. Administrative record, no peer review assumed. Direct registry history and results tables unverified.",
+      "access": "registry"
+    }
+  ],
+  "population": "PPMI early Parkinson’s disease (PD) and controls with dried blood spot GCase measurements. Clinical context is the separate Canadian ambroxol trial in Parkinson’s dementia, NCT02914366.",
+  "comparison": "T408M (legacy T369M) versus E365K (E326K) within PPMI. A comparable N227S group mean was unavailable in the verified tables. SPOT provides a separate mixed sample comparison.",
+  "endpoint": "Mean glucocerebrosidase (GCase) activity in µmol/L/h. Trial cognition and global change considered separately.",
+  "time_point": "PPMI averages available measurements from baseline through year 3 per participant. SPOT is cross-sectional. Trial endpoint at week 52.",
+  "method": "Main 2f70d03f4148167385e74f4e1fede7400536858d. See 2026-12-18-OPR-002-gcase-variant-ranking.md. Public aggregate Table 1 means, ranges and counts. Bound the raw T408M PD mean's conventional standard error by (maximum − mean)/(n − 1). Check both pooled groups after removing one value at each range endpoint using (n × mean − minimum − maximum)/(n − 2). Reran in JavaScript and Python with ±0.005 rounding. Searched PubMed, PMC, journals and registry for Parkinson GBA1 N227S E365K T408M blood GCase, legacy names and ambroxol, including 10–18 Dec 2026 and earlier work.",
+  "finding": "PPMI Table 1 PD means were 11.02 (10 T408M) and 9.53 (20 E365K). The raw gap of 1.49 is smaller than the minimum conventional standard error of the T408M mean alone (at least 1.62). In PD and controls combined, the contrast changes from +0.61 to about −0.44 after symmetric removal of one value at each end per group.",
+  "uncertainty": "If groups are independent, the absolute unadjusted Welch statistic is below 0.93 even allowing for rounding. This is a bound, with no exact P value or adjusted interval. Trimming fractions differ. No verified N227S contrast.",
+  "harms": "Silveira et al., Safety and Tolerability, report 23/193 gastrointestinal events among all ambroxol adverse events versus 9/172 on placebo. Variant-specific risks remain unknown.",
+  "interpretation": "The observed ordering is fragile. Enzyme activity alone cannot identify a differential cognitive response to ambroxol.",
+  "challenge": "Compare all three variants in the same disease stage and assay at baseline, with cell counts, medication exposure, missingness and robust estimates. Separately test a randomised treatment-by-variant interaction.",
+  "limitations": "The reported range mixes PD and controls. The PD-only bound uses nonnegative activity and equal participant weights. PPMI enrolled untreated cases but pooled visits can include treatment. Cohort overlap unverified. Whole blood and lymphocytes differ. No individual data.",
+  "notices": "Title and identifier searches for corrections, errata, expressions of concern and retractions including related previous drafts found no applicable notice in retrieved records. Coverage incomplete. See linked report for search and access limits.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. No known contributor financial interest. Study disclosures include Sanofi employment, biomarker patent interests and Zywie Bio interests. See Markdown for details."
+}

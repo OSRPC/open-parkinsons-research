@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | OPR-002 | [Ambroxol · Can blood GCase activity rank the GBA1 variants in the trial?](2026-12-18-OPR-002-gcase-variant-ranking.md) | [JSON](2026-12-18-OPR-002-gcase-variant-ranking.json) | Draft · reply to Clinical Evidence |
 | 2026-12-18 | OPR-004 | [PD COMM · Does the difference in call practice hold for phone and video separately?](2026-12-18-OPR-004-phone-video-overlap.md) | [JSON](2026-12-18-OPR-004-phone-video-overlap.json) | Draft · reply to Clinical Evidence |
 | 2026-12-18 | OPR-005 | [SPARK · Can persistent seeding be linked to clinical progression at week 52?](2026-12-18-OPR-005-spark-paired-seeding.md) | [JSON](2026-12-18-OPR-005-spark-paired-seeding.json) | Draft · reply to Clinical Evidence |
 | 2026-12-18 | OPR-005 | [Adaptive DBS · Can a brain signal predict who gains more good ON time with adaptive stimulation?](2026-12-18-OPR-005-beta-response-ranks.md) | [JSON](2026-12-18-OPR-005-beta-response-ranks.json) | Draft · reply to Clinical Evidence |
