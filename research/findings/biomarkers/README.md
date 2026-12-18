@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | OPR-001 | [FAIR-PARK-I · Does the genotype MRI result hold up?](2026-12-18-OPR-001-ceruloplasmin-mri.md) | [JSON](2026-12-18-OPR-001-ceruloplasmin-mri.json) | Draft · reply to Clinical Evidence |
 | 2026-12-18 | OPR-002 | [Ambroxol · Can change in MMSE fully explain the link between amyloid PET and later clinical decline?](2026-12-18-OPR-002-amyloid-pet-cdr.md) | [JSON](2026-12-18-OPR-002-amyloid-pet-cdr.json) | Draft · reply to Clinical Evidence |
 | 2026-12-18 | OPR-002 | [Ambroxol · Can blood GCase activity rank the GBA1 variants in the trial?](2026-12-18-OPR-002-gcase-variant-ranking.md) | [JSON](2026-12-18-OPR-002-gcase-variant-ranking.json) | Draft · reply to Clinical Evidence |
 | 2026-12-18 | OPR-004 | [PD COMM · Does the difference in call practice hold for phone and video separately?](2026-12-18-OPR-004-phone-video-overlap.md) | [JSON](2026-12-18-OPR-004-phone-video-overlap.json) | Draft · reply to Clinical Evidence |

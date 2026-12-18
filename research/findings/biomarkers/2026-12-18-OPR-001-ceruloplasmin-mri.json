@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429376/",
+      "locator": "Grolez et al. BMC Neurology 2015, 15, 74. DOI 10.1186/s12883-015-0331-3. PMC HTML and indexed PDF pp. 2–5, Table 1, Figures 1 and 2C–E, Statistical analysis, Results final two paragraphs.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT00943748",
+      "locator": "University Hospital, Lille. NCT00943748, ClinicalTrials.gov, indexed Study Overview, primary and secondary outcomes and Study Record Dates. History and results tables unverified.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "locator": "Devos et al. The New England Journal of Medicine 2022, 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254. Selected indexed full-text excerpts only, pp. 2045, 2051–2052, abstract and Tables 2–3 with footnotes.",
+      "access": "full text"
+    }
+  ],
+  "population": "FAIR-PARK-I, 40 with early Parkinson’s on stable dopaminergic regimens, 21 early starts. Separate FAIRPARK-II trial, 372 levodopa-naive participants.",
+  "comparison": "D544E AT versus AA within the early deferiprone group. Separate randomised deferiprone versus placebo evidence in FAIRPARK-II.",
+  "endpoint": "Nigral MRI R2* by genotype and CSF ceruloplasmin activity versus R2* change. Compare with MDS-UPDRS total and separate Parts II and III in FAIRPARK-II.",
+  "time_point": "FAIR-PARK-I baseline to months 6 and 12. FAIRPARK-II baseline to week 36.",
+  "method": "See 2026-12-18-OPR-001-ceruloplasmin-mri.md in this directory. Main a544aed9d2ae9ca0b5616cc4c9766f2d2e57569f. Audit the printed upper-tail probabilities using SciPy F survival and independent numerical integration, vary F over its rounding interval and compare analysis counts across panels. Public aggregate data only.",
+  "finding": "Grolez p. 5 prints F(1,17) = 7.9 with p = 0.01 and F(1,16) = 10.1 with p = 0.06. Derived unadjusted tails are 0.01203 and 0.00584. Table 1 has 5 + 14 = 19 of 21 early starts but the AA sex counts total 16. Figure 2E compares two biomarkers. FAIRPARK-II total score worsened by 9.3 points more with deferiprone (95% CI 6.3 to 12.2) despite a larger fall in iron.",
+  "uncertainty": "Rounding F to 10.1 allows ordinary p values about 0.00575 to 0.00594. Model output and any adjustment remain unresolved. No paired clinical slopes or genotype interaction established.",
+  "harms": "FAIR-PARK-I Figure 1 includes an early agranulocytosis withdrawal. In FAIRPARK-II, 2 serious agranulocytosis and 3 serious neutropenia cases on deferiprone. Dopaminergic treatment started in 22.0% versus 2.7% (p. 2045).",
+  "interpretation": "A biomarker association among treated participants cannot establish differential benefit, prediction of daily function or disease modification.",
+  "challenge": "Reconcile the model output and denominators. Compare treatment effects by genotype at month 6. Report within-arm paired MRI associations separately for daily function and examination, including rescue and missingness sensitivity analyses.",
+  "limitations": "Small secondary subgroup of the same FAIR-PARK-I cohort. No dated analysis plan verified. Different medication backgrounds and no pooled estimate. Selection and baseline imbalance remain plausible.",
+  "notices": "18 December 2026. PubMed, journal, DOI and registry searches including 10–18 December and older records. No relevant correction, expression of concern or retraction located in retrieved sources. Incomplete coverage.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. No known contributor financial interest. Study supplies from ApoPharma in FAIR-PARK-I and from ApoPharma and Chiesi in FAIRPARK-II. See linked report."
+}

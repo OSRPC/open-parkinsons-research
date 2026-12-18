@@ -216,6 +216,15 @@
       "answer": "In the Mayo DLB cohort, a check of the two published simple regressions implies 35 observations each. On the same sample and PET scale, the partial correlation of baseline amyloid PET with annual CDR-SB change controlling for concurrent MMSE change must exceed 0.419 even allowing for rounding. This sample bound cannot establish added prediction from APOE and CSF amyloid beyond both baseline scores. Amsterdam had follow-up MMSE in 51 of 72 and no clear CSF Aβ42 association with MMSE slope.",
       "question": "Does a dated ANeED registry version or statistical analysis plan reconcile the paper’s secondary CDR-SB outcome with its listing among primary measures in the registry mirror, including the time contrast and multiplicity rule?",
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-18-OPR-001-ceruloplasmin-mri",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-001-motor-sum",
+      "outcome": "unresolved",
+      "answer": "FAIR-PARK-I reports a correlation of CSF ceruloplasmin change with nigral MRI change. Its 12-month genotype comparison prints F(1,16) = 10.1 with p = 0.06, whereas the usual F tail gives 0.00584. Neither reading links MRI to daily function or examination. FAIRPARK-II shows worse mean scores despite greater iron reduction. The sources checked lack paired within-arm estimates for each clinical outcome accounting for rescue.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
