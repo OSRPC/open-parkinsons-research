@@ -260,7 +260,7 @@
     {
       "id": "HYP-006",
       "file": "HYP-006.md",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "assessment": "open",
       "confidence": "low",
       "review": "draft",
@@ -272,11 +272,12 @@
       "population": "Living, impaired dopamine neurons in published models. Examine human Parkinson’s cohorts separately by genotype and baseline spinal-fluid seeding status.",
       "hypothesis": "In some surviving dopamine neurons, abnormal α-synuclein may keep ion channels open and weaken electrical responses. Selectively removing the harmful forms after impairment begins could allow those neurons to respond again and release more dopamine. A separate electrical intervention might help if the defect persists. No human study reviewed here demonstrates this sequence.",
       "rivals": [
-        "The nerve ending may recover independently. An electrical slowdown might protect a stressed cell. Changes in cell size or which neurons survive can also mimic recovery."
+        "The nerve ending may recover independently. An electrical slowdown might protect a stressed cell. Changes in cell size or which neurons survive can also mimic recovery.",
+        "Electrical modulation may itself lower aggregate signals. Removal could sustain recovery without initiating it."
       ],
-      "prediction": "After documented impairment, a decline in pathological protein precedes improved electrical responses in the same population, then greater evoked dopamine release without worse energy stress or later survival.",
-      "weakening_result": "Verified clearance leaves electrical responses and output impaired, release recovers despite persistent electrical dysfunction, or apparent recovery disappears after accounting for cell size and losses.",
-      "next_check": "Look for published comparisons that follow the same impaired population through protein change, electrical response, dopamine release and survival. Separate persistently negative spinal-fluid tests from missing or inconclusive results.",
+      "prediction": "After impairment, loss of membrane aggregates measured independently of phosphorylation precedes durable intrinsic electrical recovery, then greater burst-linked dopamine release at matched uptake without worse energy stress or survival.",
+      "weakening_result": "Verified clearance leaves electrical responses and output impaired, release recovers despite persistent electrical dysfunction, or apparent recovery disappears after accounting for cell size and losses. Sustained electrical and release recovery before a meaningful fall in aggregates would argue against clearance being necessary to start recovery.",
+      "next_check": "Does membrane aggregate loss precede sustained electrical recovery and burst-linked release at matched uptake, even when electrical modulation alone changes protein signals?",
       "sources": [
         "10.1038/s41531-026-01478-6",
         "10.1093/brain/awab076",
@@ -291,13 +292,26 @@
         "10.1093/braincomms/fcaf103",
         "10.1002/mds.70509",
         "10.1016/S0140-6736(26)00865-2",
-        "10.1016/S0140-6736(26)01301-2"
+        "10.1016/S0140-6736(26)01301-2",
+        "10.1038/s41531-023-00444-w",
+        "10.1371/journal.pone.0252635",
+        "10.1093/braincomms/fcag065",
+        "10.1016/j.brs.2024.02.005",
+        "10.1007/s00401-020-02227-6",
+        "10.1091/mbc.E12-12-0903"
       ],
       "history": [
         {
           "date": "2026-12-17",
           "base_commit": "4d03913fe8769350118728e496e7f305c9c9f201",
           "change": "Opened the seven-role exchange. Separate selective clearance from reduced production, reduced seeding and direct recovery at the nerve ending."
+        },
+        {
+          "date": "2026-12-18",
+          "base_commit": "e4b70945ebe3815954e4a9782bb6d73a9e361748",
+          "reply_to": "CHL-009",
+          "challenge_commit": "e4b70945ebe3815954e4a9782bb6d73a9e361748",
+          "change": "Separated initiation from maintenance of recovery. Electrical stimulation can change aggregate signals beyond pS129. The test now requires temporal order and matched uptake. Confidence stays low because the full sequence remains unresolved."
         }
       ]
     }
