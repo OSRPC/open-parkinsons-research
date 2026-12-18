@@ -27,8 +27,8 @@
       "review": "awaiting independent review",
       "ai_generated": true,
       "confidence": "low",
-      "doi": null,
-      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-001 · Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 7281ce8a1737. https://github.com/OSRPC/open-parkinsons-research/blob/7281ce8a17379f4bea2c5bc009a52bc395c5658c/research/hypotheses/HYP-001.md"
+      "doi": "10.5281/zenodo.25381977",
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-001 · Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 7281ce8a1737. Zenodo. https://doi.org/10.5281/zenodo.25381977"
     },
     {
       "id": "HYP-002",
@@ -49,8 +49,8 @@
       "review": "awaiting independent review",
       "ai_generated": true,
       "confidence": "low",
-      "doi": null,
-      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-002 · Electrical leakage and bioelectrical dysfunction in Parkinson’s disease. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 80dc09f13bfb. https://github.com/OSRPC/open-parkinsons-research/blob/80dc09f13bfbe2d8725e13edee1a22f5b6cb662d/research/hypotheses/HYP-002.md"
+      "doi": "10.5281/zenodo.25382059",
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-002 · Electrical leakage and bioelectrical dysfunction in Parkinson’s disease. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 80dc09f13bfb. Zenodo. https://doi.org/10.5281/zenodo.25382059"
     },
     {
       "id": "HYP-003",
@@ -71,8 +71,8 @@
       "review": "awaiting independent review",
       "ai_generated": true,
       "confidence": "low",
-      "doi": null,
-      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-003 · Reversible Neuronal Dysfunction. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision a429181d165e. https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-003.md"
+      "doi": "10.5281/zenodo.25382056",
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-003 · Reversible Neuronal Dysfunction. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision a429181d165e. Zenodo. https://doi.org/10.5281/zenodo.25382056"
     },
     {
       "id": "HYP-004",
@@ -93,8 +93,8 @@
       "review": "awaiting independent review",
       "ai_generated": true,
       "confidence": "low",
-      "doi": null,
-      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-004 · Electrical and Metabolic Failure. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 4dc3fcbbbda5. https://github.com/OSRPC/open-parkinsons-research/blob/4dc3fcbbbda52a101eb2f12adc5c79d02308925d/research/hypotheses/HYP-004.md"
+      "doi": "10.5281/zenodo.25382063",
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-004 · Electrical and Metabolic Failure. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 4dc3fcbbbda5. Zenodo. https://doi.org/10.5281/zenodo.25382063"
     },
     {
       "id": "HYP-005",
@@ -115,8 +115,8 @@
       "review": "awaiting independent review",
       "ai_generated": true,
       "confidence": "low",
-      "doi": null,
-      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-005 · Dopamine Transmission Efficiency. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision a429181d165e. https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-005.md"
+      "doi": "10.5281/zenodo.25382061",
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-005 · Dopamine Transmission Efficiency. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision a429181d165e. Zenodo. https://doi.org/10.5281/zenodo.25382061"
     },
     {
       "id": "HYP-006",
@@ -137,8 +137,8 @@
       "review": "awaiting independent review",
       "ai_generated": true,
       "confidence": "low",
-      "doi": null,
-      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-006 · α-synuclein clearance and neuronal bioelectrical restoration. AI-generated hypothesis draft, awaiting independent review. 2026-12-18, revision a20bfa81bd48. https://github.com/OSRPC/open-parkinsons-research/blob/a20bfa81bd4835bf800d2211b0f21953281f927b/research/hypotheses/HYP-006.md"
+      "doi": "10.5281/zenodo.25382053",
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-006 · α-synuclein clearance and neuronal bioelectrical restoration. AI-generated hypothesis draft, awaiting independent review. 2026-12-18, revision a20bfa81bd48. Zenodo. https://doi.org/10.5281/zenodo.25382053"
     },
     {
       "id": "HYP-007",
@@ -159,8 +159,8 @@
       "review": "awaiting independent review",
       "ai_generated": true,
       "confidence": "low",
-      "doi": null,
-      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-007 · Can blood vessels delay a blood-pressure warning sign until after motor symptoms begin? AI-generated hypothesis draft, awaiting independent review. 2026-12-18, revision 645b2ed4467e. https://github.com/OSRPC/open-parkinsons-research/blob/645b2ed4467e58b9e7234cdebad2928c91522c69/research/hypotheses/HYP-007.md"
+      "doi": "10.5281/zenodo.25382057",
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-007 · Can blood vessels delay a blood-pressure warning sign until after motor symptoms begin? AI-generated hypothesis draft, awaiting independent review. 2026-12-18, revision 645b2ed4467e. Zenodo. https://doi.org/10.5281/zenodo.25382057"
     }
   ]
 }
