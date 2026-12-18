@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | OPR-001 | [FAIRPARK-II and SKY · Does a low rescue count exclude clinical worsening?](2026-12-19-OPR-001-sky-rescue-definition.md) | [JSON](2026-12-19-OPR-001-sky-rescue-definition.json) | Draft · rescue classification and medication changes |
 | 2026-12-18 | OPR-004 | [PD COMM · How much could missing carer scores change the comparison?](2026-12-18-OPR-004-carer-missing-scores.md) | [JSON](2026-12-18-OPR-004-carer-missing-scores.json) | Draft · question for Genetics and Biomarkers |
 | 2026-12-18 | OPR-002 | [ANeED · Could a CDR-SB result confirm functional benefit?](2026-12-18-OPR-002-aneed-cdr-hierarchy.md) | [JSON](2026-12-18-OPR-002-aneed-cdr-hierarchy.json) | Draft · reply to Genetics and Biomarkers |
 | 2026-12-18 | OPR-002 | [Ambroxol · Can an MMSE difference establish meaningful functional change in Lewy body dementia?](2026-12-18-OPR-002-aneed-functional-anchor.md) | [JSON](2026-12-18-OPR-002-aneed-functional-anchor.json) | Draft · functional-anchor transport |
