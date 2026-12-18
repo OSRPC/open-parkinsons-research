@@ -189,6 +189,15 @@
       "answer": "SPARK reports 110/118 positive at baseline and 99% persistence. If 99% is a whole-percent rounded paired fraction among those 110, all 44 compatible fractions have one exception. Its cause is unknown. Of 357 people, 190 had primary week-52 scores and 289 had scores under the broader rule. At least 42 baseline positives must overlap the broader scores, but neither rule guarantees any overlap with repeat-tested positives. The joint count and persistence-specific clinical association remain unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-18-OPR-004-phone-video-overlap",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-17-OPR-004-call-practice",
+      "outcome": "unresolved",
+      "answer": "Keintz et al. report higher audiovisual transcription scores for the three least intelligible of eight Parkinson’s speakers. Twenty listeners used both modes. The abstract leaves matched items, complete pairs, replay and the size and precision of the difference unverified. In PD COMM, if all combined mentions can be classified, at least one mode has a documentation gap of 22.33 percentage points or more. Either mode alone could reverse direction. Neither analysis estimates repeat-free call success.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
