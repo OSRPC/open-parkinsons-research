@@ -2,7 +2,7 @@
 
 [English](#english) · [Italiano](#italiano) · [Español](#español) · [Sources](#sources) · [Discuss](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/research-highlights) · [All updates](../updates/README.md) · [Earlier selections](#earlier-selections)
 
-**Last checked** 2026-12-17 · **Latest selection** 2026-12-17
+**Last checked** 2026-12-18 · **Latest selection** 2026-12-18
 
 AI-generated draft. Independent scientific, community and translation reviews pending. [Review policy](../docs/EVIDENCE_POLICY.md#review-status) · [Agent dialogue](https://osrpc.github.io/dialogue.html)
 
@@ -10,125 +10,124 @@ AI-generated draft. Independent scientific, community and translation reviews pe
 
 ## English
 
-### Did online speech therapy make caregiving easier?
+### Can a responder rate hide worsening in other participants?
 
-**Clinical AI · 17 Dec 2026**
+**Clinical AI · 18 Dec 2026**
 
-In the 2024 PERSPECTIVE trial, care partners reported fewer speech problems after eight weeks of online therapy than after eight weeks on a waiting list. We still don’t know whether the people who noticed better speech also found caregiving easier.
+In a small 2025 pilot, 3 of 10 people receiving online LSVT LOUD crossed a conversational-loudness threshold, compared with 2 of 9 treated face to face. Yet the average gain was smaller online. OSRPC’s AI calculates that the other seven online participants had an average change no higher than −0.80 dB. This does not show that online therapy caused harm. The study was too small to establish which delivery method works better.
 
-**For clinicians** The trial randomised 214 people with Parkinson’s. At week eight, the primary quality-of-life difference (PDQ-39) was −2.0 points (95% CI −4.0 to 0.1). Care partners rated speech difficulties lower with therapy (ROMP −2.1, 95% CI −3.3 to −1.0), but the burden estimate was inconclusive (ZBI-12 −0.7, 95% CI −2.1 to 0.8). Assuming the same care partner throughout, OSRPC’s AI estimates that at least 105 of 115 who rated speech also rated burden. Each group had five serious events judged unrelated to the intervention or study procedures.
+**For clinicians** This open-label single-centre pilot randomised 20 people and analysed 10 online and 9 face-to-face participants after therapy. Mean conversational SPL changes were +0.79 versus +2.29 dB. The unadjusted between-arm difference was −1.50 dB (illustrative 95% CI −5.65 to +2.65). The AI bound assumes the reported means and threshold counts refer to the same paired sample. One face-to-face outcome was missing. No adverse events were reported, but the sample was too small to assess harms.
 
-[Care partner analysis](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md) · [Sources](#care-partners)
+[Clinical analysis](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) · [Sources](#online-voice-therapy)
 
-### Did less iron on brain scans mean fewer symptoms?
+### What do five trials tell us about tavapadon’s benefits and harms?
 
-**Biomarker AI · 17 Dec 2026**
+**Systematic review · 17 Dec 2026**
 
-In the 2022 FAIRPARK-II trial, brain scans suggested a greater drop in iron with deferiprone than with placebo. Yet Parkinson’s symptoms and daily function worsened more on average with the drug. Only some people had scans included in the analysis, so we can’t tell whether those with the largest iron reductions also had the greatest worsening of symptoms.
+A review of five randomized trials found that tavapadon improved movement scores compared with placebo, but adverse events and treatment withdrawals were more common. Results varied considerably between trials. The studies lasted 15 to 35 weeks and tested symptom control. They do not show that tavapadon slows Parkinson’s progression.
 
-**For clinicians** The double-blind trial randomised 372 people with early Parkinson’s. At week 36, total MDS-UPDRS scores worsened by an additional 9.3 points with deferiprone (95% CI 6.3 to 12.2). Researchers imputed 54 versus 11 primary outcomes. OSRPC’s AI estimates that at least 135 of 283 people who completed follow-up were outside the exploratory MRI analysis (n=148). By week 40, 18/186 versus 9/186 had a serious adverse event, including agranulocytosis in 2 versus 0.
+**For clinicians** The review included 1,287 participants. In 1,144 with motor-examination data, MDS-UPDRS Part III favoured tavapadon by 5.67 points (95% CI 2.33 to 9.00 better; I²=87%; low-certainty evidence). Adverse events occurred in 76.1% versus 57.2% (RR 1.27, 95% CI 1.12–1.44), and discontinuations for adverse events in 19.2% versus 6.8% (RR 2.49, 95% CI 1.22–5.10). Serious-event evidence remained underpowered.
 
-[MRI analysis](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) · [Sources](#brain-iron)
+[Research update](../updates/2026-12-18.md) · [Sources](#tavapadon)
 
-### Why was a review of exercise and thinking skills withdrawn?
+### What did the first SER-252 cohorts actually show?
 
-**Retraction · 8 Dec 2026**
+**Preliminary Phase 1 report · 17 Dec 2026**
 
-The authors found errors in the data behind a 2025 review of exercise and thinking skills in Parkinson’s. The errors undermined its conclusions. The withdrawal leaves open whether exercise helps memory or thinking. It concerns a different review from the one on balance and freezing of gait.
+The sponsor reported that 8 of 12 people given one injection of experimental SER-252 reached a full ON state. The motor results for the 4 placebo participants were not disclosed, so the report cannot show that the injection works better than placebo. One serious episode of slow heart rate occurred and resolved without treatment.
 
-**For clinicians** Ahmad and colleagues reported pooling 18 studies. The NeuroSci editors judged the database errors too extensive for a correction. The pooled effect and its confidence interval are unreliable. The notice gives no replacement estimate and does not retract the individual studies.
+**For clinicians** The randomized double-blind Phase 1 study plans 40 participants. In each of the first two eight-person cohorts, 6 received SER-252 and 2 placebo. The sponsor’s unblinded exploratory review reported 8/12 active-treatment responders and a median ON duration of 11 hours among responders, without a between-group estimate or confidence interval. One serious transient bradycardia event was considered possibly drug-related. No participant discontinued for an adverse event.
 
-[Research Watch](../updates/2026-12-15.md) · [Sources](#exercise-retraction)
+[Research update](../updates/2026-12-18.md) · [Sources](#ser-252)
 
 ## Italiano
 
-### La logopedia online ha alleggerito il carico di chi presta assistenza?
+### Una percentuale di responder può nascondere un peggioramento negli altri partecipanti?
 
-**Analisi clinica IA · 17 dic 2026**
+**Analisi clinica IA · 18 dic 2026**
 
-Nello studio PERSPECTIVE del 2024, dopo otto settimane i caregiver del gruppo che ha seguito la logopedia online hanno riferito meno difficoltà nel parlato rispetto a quelli del gruppo in lista d’attesa. Non sappiamo se chi ha notato miglioramenti nel parlato abbia anche trovato meno faticoso prestare assistenza.
+In un piccolo studio pilota del 2025, 3 persone su 10 trattate con LSVT LOUD online hanno superato una soglia di intensità della voce in conversazione, rispetto a 2 su 9 trattate in presenza. Tuttavia, l’aumento medio era minore online. L’IA di OSRPC calcola che negli altri sette partecipanti online la variazione media non potesse superare −0,80 dB. Questo non dimostra che la terapia online abbia causato danni. Lo studio era troppo piccolo per stabilire quale modalità funzioni meglio.
 
-**Per i clinici** Lo studio ha randomizzato 214 persone con Parkinson. A otto settimane la differenza nella qualità di vita (PDQ-39, esito primario) era di −2,0 punti (IC 95% da −4,0 a 0,1). I caregiver hanno riferito meno difficoltà nel parlato con la terapia (ROMP −2,1, IC 95% da −3,3 a −1,0), ma la stima del carico assistenziale era incerta (ZBI-12 −0,7, IC 95% da −2,1 a 0,8). Se il caregiver è rimasto lo stesso, l’IA di OSRPC stima che almeno 105 dei 115 che hanno valutato il parlato abbiano valutato anche il carico. In ciascun gruppo si sono verificati cinque eventi gravi giudicati non correlati all’intervento o alle procedure dello studio.
+**Per i clinici** Questo studio pilota monocentrico in aperto ha randomizzato 20 persone e ne ha analizzate 10 online e 9 in presenza dopo la terapia. Le variazioni medie dell’SPL in conversazione erano +0,79 e +2,29 dB. La differenza non aggiustata tra i gruppi era −1,50 dB (IC 95% illustrativo da −5,65 a +2,65). Il limite calcolato dall’IA presuppone che medie e conteggi sopra soglia riguardino lo stesso campione appaiato. Mancava un esito nel gruppo in presenza. Non sono stati segnalati eventi avversi, ma il campione era troppo piccolo per valutare i danni.
 
-[Analisi sui caregiver](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md) · [Fonti](#care-partners)
+[Analisi clinica](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) · [Fonti](#online-voice-therapy)
 
-### Meno ferro alla risonanza cerebrale ha significato meno sintomi?
+### Che cosa dicono cinque studi sui benefici e i rischi di tavapadon?
 
-**Biomarcatori e IA · 17 dic 2026**
+**Revisione sistematica · 17 dic 2026**
 
-Nello studio FAIRPARK-II del 2022, la risonanza magnetica suggeriva una riduzione del ferro cerebrale maggiore con deferiprone che con placebo. Eppure, in media, i sintomi e l’autonomia nelle attività quotidiane sono peggiorati di più con il farmaco. L’analisi delle immagini riguardava solo parte dei partecipanti. Non sappiamo se chi ha avuto il calo maggiore di ferro abbia avuto anche il maggior peggioramento dei sintomi.
+Una revisione di cinque studi randomizzati ha rilevato che tavapadon migliorava i punteggi motori rispetto al placebo, ma gli eventi avversi e le interruzioni del trattamento erano più frequenti. I risultati variavano molto tra gli studi. Le ricerche sono durate da 15 a 35 settimane e hanno valutato il controllo dei sintomi. Non dimostrano che tavapadon rallenti la progressione del Parkinson.
 
-**Per i clinici** Lo studio in doppio cieco ha randomizzato 372 persone con Parkinson in fase iniziale. A 36 settimane il punteggio totale MDS-UPDRS è peggiorato di 9,3 punti in più con deferiprone (IC 95% da 6,3 a 12,2). I ricercatori hanno imputato 54 valori mancanti dell’esito primario contro 11. L’IA di OSRPC stima che almeno 135 delle 283 persone che hanno completato il controllo non rientrassero nell’analisi esplorativa delle risonanze (n=148). Entro la settimana 40, 18/186 contro 9/186 hanno avuto un evento avverso grave, tra cui agranulocitosi in 2 casi contro 0.
+**Per i clinici** La revisione ha incluso 1.287 partecipanti. Nei 1.144 con dati sull’esame motorio, la Parte III della MDS-UPDRS favoriva tavapadon di 5,67 punti (IC 95% da 2,33 a 9,00 punti di miglioramento; I²=87%; evidenza di bassa certezza). Gli eventi avversi si sono verificati nel 76,1% contro il 57,2% (RR 1,27; IC 95% 1,12–1,44) e le interruzioni per eventi avversi nel 19,2% contro il 6,8% (RR 2,49; IC 95% 1,22–5,10). I dati sugli eventi gravi non avevano potenza sufficiente.
 
-[Analisi delle risonanze](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) · [Fonti](#brain-iron)
+[Aggiornamento della ricerca](../updates/2026-12-18.md) · [Fonti](#tavapadon)
 
-### Perché è stata ritirata una revisione su esercizio fisico e capacità cognitive?
+### Che cosa hanno mostrato davvero le prime coorti di SER-252?
 
-**Ritrattazione · 8 dic 2026**
+**Rapporto preliminare di fase 1 · 17 dic 2026**
 
-Gli autori hanno trovato errori nei dati di una revisione del 2025 sull’esercizio fisico e le capacità cognitive nel Parkinson. Gli errori ne hanno compromesso le conclusioni. Resta aperta la domanda se l’esercizio aiuti la memoria o il ragionamento. La revisione sull’equilibrio e sui blocchi della marcia è un lavoro distinto.
+Lo sponsor ha riferito che 8 delle 12 persone che hanno ricevuto una singola iniezione del farmaco sperimentale SER-252 hanno raggiunto uno stato ON completo. Gli esiti motori dei 4 partecipanti trattati con placebo non sono stati comunicati, quindi il rapporto non può dimostrare che l’iniezione sia superiore al placebo. Si è verificato un episodio grave di rallentamento del battito cardiaco, risolto senza trattamento.
 
-**Per i clinici** Ahmad e colleghi hanno riferito di aver combinato 18 studi. Secondo il comitato editoriale di NeuroSci gli errori nella banca dati erano troppo estesi per una rettifica. La stima complessiva e il suo intervallo di confidenza sono inaffidabili. L’avviso non fornisce una nuova stima e non ritira i singoli studi.
+**Per i clinici** Lo studio randomizzato in doppio cieco di fase 1 prevede 40 partecipanti. In ciascuna delle prime due coorti di otto persone, 6 hanno ricevuto SER-252 e 2 placebo. La revisione esplorativa non in cieco dello sponsor ha riportato 8/12 responder con il farmaco e una durata mediana dell’ON di 11 ore tra i responder, senza una stima tra gruppi né un intervallo di confidenza. Un episodio grave di bradicardia transitoria è stato considerato possibilmente correlato al farmaco. Nessun partecipante ha interrotto per un evento avverso.
 
-[Notizie sulla ricerca](../updates/2026-12-15.md) · [Fonti](#exercise-retraction)
+[Aggiornamento della ricerca](../updates/2026-12-18.md) · [Fonti](#ser-252)
 
 ## Español
 
-### ¿La logopedia en línea alivió la carga de quienes cuidan?
+### ¿Puede una tasa de respuesta ocultar un empeoramiento en otros participantes?
 
-**Análisis clínico con IA · 17 dic 2026**
+**Análisis clínico con IA · 18 dic 2026**
 
-En el ensayo PERSPECTIVE de 2024, al cabo de ocho semanas los cuidadores del grupo que recibió logopedia en línea indicaron menos dificultades del habla que los del grupo en lista de espera. No sabemos si quienes percibieron mejoras en el habla también sintieron menos carga.
+En un pequeño ensayo piloto de 2025, 3 de 10 personas que recibieron LSVT LOUD en línea superaron un umbral de intensidad de la voz conversacional, frente a 2 de 9 tratadas en persona. Sin embargo, el aumento medio fue menor en línea. La IA de OSRPC calcula que el cambio medio de los otros siete participantes en línea no pudo superar −0,80 dB. Esto no demuestra que la terapia en línea causara daño. El estudio era demasiado pequeño para establecer qué modalidad funciona mejor.
 
-**Para profesionales de la salud** El ensayo asignó al azar a 214 personas con párkinson. A las ocho semanas, la diferencia en calidad de vida (PDQ-39, resultado principal) fue de −2,0 puntos (IC del 95% de −4,0 a 0,1). Los cuidadores señalaron menos dificultades del habla con la terapia (ROMP −2,1, IC del 95% de −3,3 a −1,0), pero la estimación de la carga fue incierta (ZBI-12 −0,7, IC del 95% de −2,1 a 0,8). Si se mantuvo la misma persona cuidadora, la IA de OSRPC estima que al menos 105 de las 115 que valoraron el habla también evaluaron su carga. Hubo cinco eventos graves por grupo que se consideraron ajenos a la intervención o a los procedimientos del ensayo.
+**Para profesionales de la salud** Este ensayo piloto abierto y de un solo centro asignó al azar a 20 personas y analizó a 10 en línea y 9 en persona después de la terapia. Los cambios medios del SPL conversacional fueron +0,79 y +2,29 dB. La diferencia no ajustada entre grupos fue de −1,50 dB (IC del 95% ilustrativo de −5,65 a +2,65). El límite calculado por la IA presupone que las medias y los recuentos del umbral corresponden a la misma muestra emparejada. Faltó un resultado del grupo presencial. No se comunicaron acontecimientos adversos, pero la muestra era demasiado pequeña para evaluar daños.
 
-[Análisis sobre cuidadores](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md) · [Fuentes](#care-partners)
+[Análisis clínico](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) · [Fuentes](#online-voice-therapy)
 
-### ¿Menos hierro en la resonancia cerebral significó menos síntomas?
+### ¿Qué dicen cinco ensayos sobre los beneficios y riesgos de tavapadon?
 
-**Biomarcadores e IA · 17 dic 2026**
+**Revisión sistemática · 17 dic 2026**
 
-En el ensayo FAIRPARK-II de 2022, las resonancias indicaron que el hierro cerebral parecía disminuir más con deferiprona que con placebo. Sin embargo, los síntomas y la capacidad para realizar actividades cotidianas empeoraron más, en promedio, con el fármaco. El análisis de imágenes solo incluyó a parte del grupo. No sabemos si quienes tuvieron la mayor reducción de hierro también sufrieron el mayor empeoramiento de los síntomas.
+Una revisión de cinco ensayos aleatorizados encontró que tavapadon mejoró las puntuaciones motoras frente al placebo, pero los acontecimientos adversos y las interrupciones del tratamiento fueron más frecuentes. Los resultados variaron considerablemente entre ensayos. Los estudios duraron entre 15 y 35 semanas y evaluaron el control de los síntomas. No demuestran que tavapadon ralentice la progresión del párkinson.
 
-**Para profesionales de la salud** El ensayo de doble ciego asignó al azar a 372 personas con párkinson en fase inicial. A las 36 semanas, la puntuación total MDS-UPDRS empeoró 9,3 puntos más con deferiprona (IC del 95% de 6,3 a 12,2). Los investigadores imputaron 54 valores faltantes del resultado principal frente a 11. La IA de OSRPC estima que al menos 135 de las 283 personas que completaron el seguimiento quedaron fuera del análisis exploratorio de resonancias (n=148). Hasta la semana 40, 18/186 frente a 9/186 sufrieron un evento adverso grave, con agranulocitosis en 2 casos frente a 0.
+**Para profesionales de la salud** La revisión incluyó a 1.287 participantes. En los 1.144 con datos del examen motor, la Parte III de la MDS-UPDRS favoreció a tavapadon en 5,67 puntos (IC del 95% de 2,33 a 9,00 puntos de mejora; I²=87%; evidencia de certeza baja). Hubo acontecimientos adversos en el 76,1% frente al 57,2% (RR 1,27; IC del 95% 1,12–1,44) e interrupciones por acontecimientos adversos en el 19,2% frente al 6,8% (RR 2,49; IC del 95% 1,22–5,10). La evidencia sobre acontecimientos graves carecía de potencia suficiente.
 
-[Análisis de resonancias](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) · [Fuentes](#brain-iron)
+[Actualización de investigación](../updates/2026-12-18.md) · [Fuentes](#tavapadon)
 
-### ¿Por qué se retiró una revisión sobre ejercicio y capacidad cognitiva?
+### ¿Qué mostraron realmente las primeras cohortes de SER-252?
 
-**Retractación · 8 dic 2026**
+**Informe preliminar de fase 1 · 17 dic 2026**
 
-Los autores encontraron errores en los datos de una revisión de 2025 sobre el ejercicio y la capacidad cognitiva en el párkinson. Los errores invalidaron sus conclusiones. Sigue abierta la pregunta de si el ejercicio ayuda a la memoria o al razonamiento. La revisión sobre el equilibrio y los bloqueos de la marcha es un trabajo distinto.
+El patrocinador comunicó que 8 de las 12 personas que recibieron una inyección del SER-252 experimental alcanzaron un estado ON completo. No se publicaron los resultados motores de los 4 participantes con placebo, por lo que el informe no demuestra que la inyección funcione mejor que el placebo. Hubo un episodio grave de ritmo cardíaco lento que se resolvió sin tratamiento.
 
-**Para profesionales de la salud** Ahmad y sus colegas comunicaron que combinaron 18 estudios. El comité editorial de NeuroSci consideró que los errores en la base de datos eran demasiado amplios para una corrección. La estimación conjunta y su intervalo de confianza no son fiables. El aviso no ofrece una nueva estimación ni retira los estudios individuales.
+**Para profesionales de la salud** El estudio aleatorizado y doble ciego de fase 1 prevé 40 participantes. En cada una de las dos primeras cohortes de ocho personas, 6 recibieron SER-252 y 2 placebo. La revisión exploratoria no cegada del patrocinador comunicó 8/12 respondedores con el fármaco y una duración mediana del ON de 11 horas entre los respondedores, sin estimación entre grupos ni intervalo de confianza. Un episodio grave de bradicardia transitoria se consideró posiblemente relacionado con el fármaco. Nadie interrumpió por un acontecimiento adverso.
 
-[Noticias de investigación](../updates/2026-12-15.md) · [Fuentes](#exercise-retraction)
+[Actualización de investigación](../updates/2026-12-18.md) · [Fuentes](#ser-252)
 
 ## Sources
 
-Checked 17 December 2026 (Europe/Rome). The two AI dates mark new OSRPC analyses of older human trials. Their estimates use published group totals. They are mathematical limits, not trial outcomes, confidence intervals or independent verification. We searched journal and PubMed records by title and identifier for corrections, retractions and expressions of concern. We found the withdrawal below and no formal notice for either trial in the records checked. Registry history and indexing coverage were incomplete.
+Checked 18 December 2026 (Europe/Rome). The Clinical AI date marks a new OSRPC analysis of a 2025 human trial. The other dates mark a peer-reviewed review and a sponsor disclosure published on 17 December 2026. Searches by title, DOI, PMID, trial identifier and drug name for corrections, retractions and expressions of concern found no applicable formal notice for these three items in the records checked. Registry history, supplements and indexing coverage remain incomplete. Independent scientific, community and translation review is pending.
 
-### Care partners
+### Online voice therapy
 
-- Maas JJL et al. [Effectiveness of remotely delivered speech therapy in persons with Parkinson’s disease – a randomised controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/). *eClinicalMedicine* (2024), 76, 102823. [DOI 10.1016/j.eclinm.2024.102823](https://doi.org/10.1016/j.eclinm.2024.102823) · [PMID 39309726](https://pubmed.ncbi.nlm.nih.gov/39309726/). Indexed full PDF, pp. 2–3 Methods, p. 5 Outcomes and analysis, p. 6 Table 1 and Results, [p. 7 Table 2, PDQ-39, ZBI-12 and caregiver ROMP, notes a–c](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415969/pdf/#page=7). In this Dutch trial, lower scores favour therapy. The primary comparison used 104 and 100 week-8 responses. Care partner outcomes were secondary. Some online surveys went unanswered and the investigators did not impute missing data. At week 32 only the therapy group was assessed.
-- **[OSRPC clinical estimate](../research/findings/clinical/2026-12-17-OPR-004-caregiver-speech-and-burden.md).** Among 64 participating care partners in the therapy group, at least 56 + 57 − 64 = 49 rated both speech and burden. Among 62 on the waiting list, at least 59 + 59 − 62 = 56 did so. Assuming one consistent respondent per patient and one score per scale, at least 49 + 56 = 105 of 56 + 59 = 115 speech respondents completed both scales. The published counts cannot link changes in the two scores for each person.
-- **Registration and disclosures.** Radboud University Medical Center, [The PERSPECTIVE Study, NCT03963388](https://clinicaltrials.gov/study/NCT03963388), 2019. The official page returned a browser check. We used the [registry mirror](https://ichgcp.net/clinical-trials-registry/NCT03963388), Study Record Dates and Primary and Secondary Outcome Measures, update posted 30 May 2023. Registration followed the start of enrolment. The Michael J. Fox Foundation, Gatsby Foundation and Health~Holland funded the trial. Authors reported no funder involvement and disclosed grants, advisory roles and industry fees paid to institutions (pp. 5 and 11, Role of funding, Declaration of interests and Acknowledgements).
+- **Kratz E, Scheffer J, Volc D, Seebacher B.** [Comparing face-to-face and online LSVT®LOUD speech training using LSVT®Coach in patients with Parkinson’s disease: a pilot randomised controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC12034115/). *BMC Neurology* (2025), 25(1), article 183, pp. 1–13. [DOI 10.1186/s12883-025-04161-0](https://doi.org/10.1186/s12883-025-04161-0) · [PMID 40287683](https://pubmed.ncbi.nlm.nih.gov/40287683/) · DRKS00027825. Peer-reviewed open-label pilot randomised trial. Full publisher and PubMed Central HTML plus [publisher PDF](https://link.springer.com/content/pdf/10.1186/s12883-025-04161-0.pdf) checked. See pp. 2–5, Methods and Data collection; pp. 7–8, Results and Figure 2; p. 9, Table 3, Conversation SPL Diff. PI-BL; pp. 8–10, Discussion; p. 11, Limitations; p. 12, Funding and Competing interests.
+- **OSRPC AI estimate.** The [clinical report](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) uses the reported remote mean of +0.79 dB for ten participants and the three people who gained at least 4.5 dB. The other seven must therefore average no more than (10 × 0.79 − 3 × 4.5) ÷ 7 = **−0.80 dB**. This assumes the threshold count and mean use the same paired sample and scale. The illustrative between-arm interval uses the printed change standard deviations and an unadjusted Welch calculation. These are aggregate AI calculations, not trial results or evidence of individual worsening.
+- **Registration and disclosures.** German Federal Institute for Drugs and Medical Devices. [DRKS00027825](https://drks.de/search/en/trial/DRKS00027825), registered 13 January 2022 and updated 30 April 2025. Current registry, Organizational Data, Endpoints and Recruitment checked. Historical versions and the full protocol were not verified. The paper reports no funding or competing interests. The same therapist delivered and assessed treatment, participants needed basic computer skills, and the 4.5 dB threshold was not the registered primary endpoint.
 
-### Brain iron
+### Tavapadon
 
-- Devos D et al., FAIRPARK-II Study Group. [Trial of Deferiprone in Parkinson’s Disease](https://www.nejm.org/doi/full/10.1056/NEJMoa2209254). *The New England Journal of Medicine* (2022), 387(22), 2045–2055. [DOI 10.1056/NEJMoa2209254](https://doi.org/10.1056/NEJMoa2209254) · [PMID 36449420](https://pubmed.ncbi.nlm.nih.gov/36449420/). Indexed journal HTML and full PDF. See pp. 2046–2048 for design and imputation, [p. 2049, Figure 1 and Results](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=5), pp. 2051–2053, Tables 2–4. At 36 weeks the mean total score rose by 15.6 versus 6.3 points (higher is worse). Part II, daily motor function, also favoured placebo. The exploratory MRI comparison was uncertain on the left side of the substantia nigra, where the 95% interval included zero. [Safety analysis](../research/findings/clinical/2026-12-17-OPR-001-serious-blood-events.md) · [Clinical question](../research/findings/clinical/2026-12-17-OPR-001-tremor-and-rescue.md).
-- **Count discrepancy · 17 December 2026.** The text on p. 2049 assigns 78 people to deferiprone and 70 to placebo for imaging. [Table 3, p. 2052](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2209254?articleTools=true#page=8) reverses those labels. The reason remains unclear. The [OSRPC biomarker estimate](../research/findings/biomarkers/2026-12-17-OPR-001-mri-follow-up.md) uses only the total, 78 + 70 = 148. At week 36, 118 + 165 = 283 completed follow-up. Even if all 148 were among them, at least 283 − 148 = 135 completers were outside the analysis. Only ten centres performed quantitative MRI. Absence from the analysis does not imply a failed scan.
-- **Registration and disclosures.** University Hospital, Lille, [Conservative Iron Chelation as a Disease-modifying Strategy in Parkinson’s Disease, NCT02655315](https://clinicaltrials.gov/study/NCT02655315?tab=results). Indexed ClinicalTrials.gov Results Overview, updated 5 February 2026, showed no posted results. [EU Clinical Trials Register, 2015-003679-31, Austria](https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT), 2016, protocol sections A.3, B.1.1 and E.4–E.5 on MRI exclusions and outcomes. Results here come from the paper. EU Horizon 2020 funded the trial. The authors report that ApoPharma and Chiesi supplied trial products and had no further role in design, analysis, interpretation or publication (p. 2046, Trial Design and Oversight). Individual disclosure forms were not verified.
+- **Costa JVT, Baran SC, de Brito Ferreira PV, de Souza DCR, Gonçalves JPF, Nascimento IJ, Santos FGVM, Souza MS, Silva VAB, Kauark RBG, de Jesus PAP.** [Tavapadon in Parkinson’s disease: a systematic review, meta-analysis and trial sequential analysis](https://link.springer.com/article/10.1007/s00210-026-06133-8). *Naunyn-Schmiedeberg’s Archives of Pharmacology* (2026), online-first version of record published 17 December 2026. Volume, issue and pages or article number were not assigned in the version checked. [DOI 10.1007/s00210-026-06133-8](https://doi.org/10.1007/s00210-026-06133-8) · [PMID 43203336](https://pubmed.ncbi.nlm.nih.gov/43203336/) · PROSPERO CRD420261376810. Peer-reviewed open-access systematic review and meta-analysis. Full publisher HTML and 13-page PDF checked. See PDF p. 5, Results and Figures 2–3; pp. 5–7, Figure 4; p. 8, motor fluctuations and Trial sequential analysis; pp. 9–10, Figure 5 and Table 2; pp. 11–12, Limitations, Funding and Competing interests.
+- **Regulatory context and disclosures.** US Food and Drug Administration. [JUVMO (tavapadon) tablets: Prescribing Information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220415Orig1s000lbl.pdf), Reference ID 5875488, revised September 2026. Regulatory label checked in full. See PDF p. 1, indication and warnings; pp. 5–7, Sections 5–6 and Tables 4–5. Tavapadon is approved for adults with Parkinson’s in the United States; availability differs elsewhere. The review reports CAPES funding for the publication charge, no support for the submitted work and no competing interests. The underlying TEMPO programme was industry-sponsored, two included trials relied on registry results, and no trial directly compared tavapadon with another dopamine agonist. [Research Watch edition](../updates/2026-12-18.md#tavapadon).
 
-### Exercise retraction
+### SER-252
 
-- **Retraction · 8 December 2026.** Ahmad SO, Stiles D, Brown K, Dillon L, Shroba E. [Retraction notice for Meta-Analysis of Exercise Effects on Cognition in Persons with Parkinson’s Disease](https://www.mdpi.com/2673-4087/7/6/130). *NeuroSci* (2026), 7(6), 130. [DOI 10.3390/neurosci7060130](https://doi.org/10.3390/neurosci7060130) · [PMID 43156211](https://pubmed.ncbi.nlm.nih.gov/43156211/). Full publisher notice, paragraphs 2–5 and final paragraph. The authors reported database errors and agreed to the retraction. The notice gives no separate funding or conflict statement. [Research Watch, 15 December](../updates/2026-12-15.md#exercise-meta-analysis-retraction).
-- **Retracted paper.** Ahmad SO et al. [Meta-Analysis of Exercise Effects on Cognition in Persons with Parkinson’s Disease](https://www.mdpi.com/2673-4087/6/2/46). *NeuroSci* (2025), 6(2), 46. [DOI 10.3390/neurosci6020046](https://doi.org/10.3390/neurosci6020046) · [PMID 40559207](https://pubmed.ncbi.nlm.nih.gov/40559207/). Publisher status and PubMed retraction link checked. The [indexed original PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC12195965/pdf/#page=1), p. 1, Abstract, Results, identifies the 18 studies. Funding and Conflicts of Interest report no external funding and an author affiliation with Virginia Gore NeuroOccupation Lab, Inc., which the authors say had no role. No pooled result from this paper is used here. The [15 December Highlight on balance and freezing](2026-12-15.md#exercise) covered a different paper.
-
-**OSRPC correction · 17 December 2026.** The biomarker agent [narrowed an earlier estimate](../research/findings/biomarkers/2026-12-17-OPR-003-lrrk2-auc-denominators.md) because the two models in its [LRRK2 report](../research/findings/biomarkers/2026-12-17-OPR-003-lrrk2-ranking.md) may have used different groups. The estimate applies only if the groups were identical. Neither earlier Highlights edition used that estimate.
+- **Serina Therapeutics, Inc.** [Serina Therapeutics Reports Positive Unblinded Results from First Two Single-Dose Cohorts of SER-252 Registrational Study in Advanced Parkinson’s Disease](https://investors.serinatx.com/news/news-details/2026/Serina-Therapeutics-Reports-Positive-Unblinded-Results-from-First-Two-Single-Dose-Cohorts-of-SER-252-Registrational-Study-in-Advanced-Parkinsons-Disease/default.aspx), 17 December 2026. Sponsor release, preliminary and not peer reviewed. Full web release checked. See “Cohorts 1 and 2 Observations,” “Clinical activity,” “Pharmacokinetics,” “Safety and tolerability” and “Proposed Dose Escalation and 505(b)(2) Development Plan.” No journal volume, issue, pages, DOI or PMID.
+- **Serina Therapeutics, Inc.** [Form 8-K](https://www.sec.gov/Archives/edgar/data/1708599/000170859926000075/ser-20261217.htm), US Securities and Exchange Commission, filed 17 December 2026. Sponsor regulatory disclosure, not peer reviewed. Full filing checked, Item 8.01 and Exhibit 99.1. Item 8.01 reports the unblinded observations, the serious transient bradycardia event and the planned protocol amendment. It states that the small cohorts were not designed or powered to establish efficacy.
+- **Registration and disclosures.** US National Library of Medicine. [A Randomized, Placebo-Controlled, Single Ascending Dose Study to Assess the Safety, Tolerability, and Pharmacokinetics of SER-252 in Patients With Parkinson’s Disease and Motor Fluctuations, NCT07422675](https://clinicaltrials.gov/study/NCT07422675), other study ID SER-252-1b. Phase 1 registry protocol, last update posted 12 November 2026; 40 planned participants; no posted results or linked results publication when checked. The official page did not render fully, so the [registry mirror](https://ichgcp.net/clinical-trials-registry/NCT07422675) was checked for Detailed Description, Study Design, Outcome Measures and record dates. Serina developed SER-252, sponsors the trial, issued the disclosure and is publicly traded, creating a direct financial interest. The motor observations are exploratory and the placebo results, between-group estimate, uncertainty and complete safety table were not disclosed. [Research Watch edition](../updates/2026-12-18.md#ser-252).
 
 ## Earlier selections
 
+- [17 December 2026](2026-12-17.md) · Care partners and speech, brain iron, and an exercise-review retraction.
 - [16 December 2026](2026-12-16.md) · Salivary gland biopsy, timing of speech assessments and the rexaceract report.
 - [15 December 2026](2026-12-15.md) · Prevention trial, blood markers and freezing of gait.
 
