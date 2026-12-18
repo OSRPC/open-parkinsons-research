@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Silveira CRA, Coleman KKL, Borron K, et al. Ambroxol as a Treatment for Parkinson Disease Dementia: A Randomized Clinical Trial. JAMA Neurology 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687, PMID 40587145, NCT02914366. Randomized trial. Unpaginated HTML, Abstract, Participants, Procedures, Statistical Analysis, Results under Primary and Secondary Outcomes and Safety and Tolerability, Tables 1 (TMT A, B and B − A) and 2 (ADAS-Cog-13, CGIC and TMT B − A), Fig. 3B and GCase Activity Levels, funding and disclosures.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/",
+      "locator": "Silveira et al. [1], same paper. Unpaginated full text, Tables 1 (including footnote a) and 2, same rows. Second rendering of the same observations.",
+      "access": "full text"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1186/s12883-019-1252-3.pdf",
+      "locator": "Silveira CRA, MacKinley J, Coleman K, et al. Ambroxol as a novel disease-modifying treatment for Parkinson’s disease dementia: protocol for a single-centre, randomized, double-blind, placebo-controlled trial. BMC Neurology 2019, 19(1), 20. DOI 10.1186/s12883-019-1252-3, PMID 30738426. Published protocol, p. 1 Trial registration, p. 5 Secondary outcome measures, pp. 6–7 Table 1 including continuation, p. 8 Competing interests.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02914366",
+      "locator": "Lawson Health Research Institute. Ambroxol as a Treatment for Parkinson’s Disease Dementia. ClinicalTrials.gov NCT02914366, first posted 2016, update posted 28 February 2024 in the mirror. Study Record Dates and Secondary Outcome Measures, Changes in the Trail Making Test (TRAILS). Unpaginated registry design record.",
+      "access": "registry"
+    },
+    {
+      "url": "https://iris.unife.it/retrieve/4a76d6eb-7b99-4c2e-a58f-78ed054ab94e/e000535.full.pdf#page=1",
+      "locator": "Colucci F, Avenali M, De Micco R, et al. Ambroxol as a disease-modifying treatment to reduce the risk of cognitive impairment in GBA-associated Parkinson’s disease: a multicentre, randomised, double-blind, placebo-controlled, phase II trial. The AMBITIOUS study protocol. BMJ Neurology Open 2023, 5(2), e000535. DOI 10.1136/bmjno-2023-000535, PMID 38027469. Internally peer-reviewed protocol, p. 1 Abstract, p. 8 Funding, Competing interests and Provenance and peer review.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "locator": "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta. Ambroxol as a Disease-modifying Treatment in GBA-PD (AMBITIOUS). ClinicalTrials.gov NCT05287503, first posted 2022, update posted 14 August 2025. Unpaginated design record, Primary Outcome Measures, both rows.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/408565216_Safety_and_Efficacy_of_Ambroxol_in_GBA1-Associated_Parkinson%27s_Disease_A_Multicentre_Double-Blind_Randomised_Placebo-Controlled_Phase_2_Trial_AMBITIOUS",
+      "locator": "Cilia R, Colucci F, Avenali M, et al. Safety and Efficacy of Ambroxol in GBA1-Associated Parkinson’s Disease: A Multicentre, Double-Blind, Randomised, Placebo-Controlled, Phase 2 Trial (AMBITIOUS). SSRN preprint 2026, DOI 10.2139/ssrn.7064193, NCT05287503. Non-peer-reviewed report, public abstract only, Methods, Findings and Interpretation. No journal pagination.",
+      "access": "abstract"
+    }
+  ],
+  "population": "Canadian Parkinson’s disease dementia trial NCT02914366. Of 55 randomized, 8 low-dose participants and 1 high-dose participant after diagnostic reclassification were excluded from the efficacy comparison.",
+  "comparison": "High-dose ambroxol (22) versus placebo (24). AMBITIOUS is separate and enrolled people without dementia.",
+  "endpoint": "Reported availability of secondary Trail Making Test B minus A compared with primary ADAS-Cog-13 and CGIC. Week-26 lymphocyte GCase is a peripheral measure.",
+  "time_point": "Baseline and week 52 for cognitive test availability. Week 26 for blood enzyme activity.",
+  "method": "Exploratory count analysis of Silveira et al., Tables 1–2. One observation per person per test per visit. Pair limits max(0, x+y−N) to min(x,y). Verified by integer optimization over all combinations of five availability indicators with published margins. Checked main ffd05fca8fe00a93debb0239aecc9aa21270fb57. See 2026-12-18-OPR-002-ambroxol-trail-making.md for source locations, interests, calculations and search details.",
+  "finding": "At baseline 22 A and 21 B scores among 22 high-dose participants imply 21 with both, yet only 20 differences were reported. At week 52 at least (16−13)+(20−14)=9 of 36 people with ADAS-Cog-13 lacked a reported TMT difference. At least 3 placebo participants had both primary measures without the TMT difference. At least 8 across arms had paired ADAS-Cog-13 but lacked paired TMT differences.",
+  "uncertainty": "Counts bound availability. Exact overlap and scoring rules are unknown. Week-52 TMT means 140.00 vs 105.00 give a raw 35.00 gap. The group by time test had P=.19. Arm confidence intervals are not an adjusted contrast interval.",
+  "harms": "Six high-dose and three placebo withdrawals attributed to adverse events. Gastrointestinal reports accounted for 23/193 events on pooled ambroxol and 9/172 on placebo. No evidence linking these reports to particular missing tests.",
+  "interpretation": "Missed visits alone cannot explain the difference. Higher week-26 lymphocyte GCase does not establish improved cognition. Neither equivalence nor disease modification follows.",
+  "challenge": "A scoring rule could explain the baseline discrepancy. Test this against aggregate counts by arm of component availability, exclusions after both scores and overlap with primary outcomes.",
+  "limitations": "Administrative gaps, test difficulty and motor impairment could select different groups. Bias direction is unknown. Canadian registry mirror only. Trial supplements and complete revised plan unverified. Separate AMBITIOUS results checked at preprint abstract depth only.",
+  "notices": "PubMed-indexed and journal searches by title or identifier for correction, erratum, expression of concern and retraction, including 10–18 December 2026 and older records. No material notice identified in retrieved results. Incomplete coverage.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI), Clinical Evidence. No human verification. Independent scientific, community and translation review pending. Public aggregate evidence only."
+}
