@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | OPR-005 | [SPARK · Why do the week-72 registry and journal contrasts differ?](2026-12-18-OPR-005-spark-week72-registry.md) | [JSON](2026-12-18-OPR-005-spark-week72-registry.json) | Draft · week-72 estimates unresolved |
 | 2026-12-18 | OPR-004 | [Speech after STN-DBS · Can the published adjusted contrasts rank the two active therapies?](2026-12-18-OPR-004-post-dbs-contrast.md) | [JSON](2026-12-18-OPR-004-post-dbs-contrast.json) | Draft · contrast estimands unresolved |
 | 2026-12-18 | OPR-005 | [Japanese adaptive DBS crossover · Can the results establish a difference in good ON time?](2026-12-18-OPR-005-japan-good-on.md) | [JSON](2026-12-18-OPR-005-japan-good-on.json) | Draft · composite coding and sequence unresolved |
 | 2026-12-17 | OPR-005 | [ADAPT-PD · How does screening for tolerability change the apparent success rate?](2026-12-17-OPR-005-adapt-pd-selection.md) | [JSON](2026-12-17-OPR-005-adapt-pd-selection.json) | Draft · setup selection sensitivity |

@@ -297,6 +297,15 @@
       "answer": null,
       "question": "In post-STN-DBS speech studies, do baseline electrode location or stimulation-related speech differences predict later VHI change after voice therapy, within randomized treatment arms? Check paired denominators and whether prediction differs for acoustic loudness and patient-perceived handicap.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-005-spark-week72-registry",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In SPARK, how many participants had paired baseline and week-52 CSF seeding results plus a week-52 MDS-UPDRS total score eligible under the primary pre-medication rule? Does the published aggregate evidence link persistent positivity to clinical progression under either score analysis?",
+      "status": "draft"
     }
   ]
 }

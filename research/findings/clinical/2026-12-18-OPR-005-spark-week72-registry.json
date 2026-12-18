@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2203395?articleTools=true#page=7",
+      "locator": "Lang AE et al. NEJM 2022;387(5):408–420, DOI 10.1056/NEJMoa2203395, PMID 35921450; pp. 410–412, Methods and Results; p. 414 Table 2; p. 416 Figure 1; pp. 417–419 Table 3, Safety and Discussion.",
+      "access": "full text"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT03318523?tab=results",
+      "locator": "Biogen, SPARK trial results, NCT03318523; last update posted 2022-02-28; Participant Flow and Outcome Measures 1–2 (group counts and means), Record Dates.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-004610-95/results",
+      "locator": "Biogen, EudraCT 2016-004610-95, trial results; Participant disposition, Period 1; End points, primary week 52 and week 72, statistical analyses for three comparisons each.",
+      "access": "registry"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03318523/Prot_000.pdf#page=100",
+      "locator": "Biogen 228PD201, SPARK protocol; Study Objectives and Endpoints, table of primary objectives/endpoints; selected public PDF sections.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/23/NCT03318523/SAP_001.pdf#page=129",
+      "locator": "Biogen 228PD201, Year 1 SAP §5.3.2.1 (p. 23), §5.3.2.3 and §6; Dose Blinded Extension SAP v2.0 §4.3.2 (pp. 24–25). Selected public PDF sections.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38315945/",
+      "locator": "Hutchison RM et al. Neurology 2024;102(5):e209137; DOI 10.1212/WNL.0000000000209137, PMID 38315945; abstract Methods and Results only.",
+      "access": "abstract"
+    }
+  ],
+  "population": "SPARK, 357 randomized and treated participants with early Parkinson's disease; initial placebo/low/middle/high arms 100/55/102/100. Registry and journal concern the same trial.",
+  "comparison": "Early cinpanemab versus placebo at week 52, versus pooled delayed cinpanemab start at week 72.",
+  "endpoint": "Prespecified MDS-UPDRS I–III total change from baseline; higher score worse. Not an electrical or survival measure.",
+  "time_point": "52 and 72 weeks; study stopped after planned week-72 interim analysis for lack of efficacy.",
+  "method": "Main 06a689b285ede5a069fc7b95f41d4189d44677ae. Matched reported arm estimates and counts by study ID, comparator, endpoint and time; calculated EU minus journal contrast and count shares of 357. Reran arithmetic. Compared paper Methods/Figure 1 with registry model descriptions and selected protocol/SAP sections. No pooling or inference from individual records. See linked Markdown for searches and sources.",
+  "finding": "Week 52 contrasts agree at displayed precision. At week 72 EU contrasts −0.28, +1.55, −0.17 versus journal −0.9, +0.6, −0.8; derived differences +0.62, +0.95, +0.63 points. All six 95% CIs include zero. US/EU endpoint means agree. Week-52 primary counts 190/357 (53.2%) versus broader Fig. 1B counts 289/357 (81.0%); 345/357 (96.6%) completed controlled period. Week-72 journal and registry counts 227 and 226 respectively.",
+  "uncertainty": "Same cohort estimates are correlated; difference is not a significance test. Missingness assumptions and differences in eligibility, model specification, or data cut are unresolved. Rounding alone cannot account for week-72 contrast differences. Supplement numerical sensitivity estimates and paired biomarker/clinical denominator not verified.",
+  "harms": "Week-52 adverse events 211/257 active and 80/100 placebo; serious adverse events 14/257 and 7/100, respectively. Descriptive only, no safety equivalence. Falls among common events.",
+  "interpretation": "The discrepancy does not overturn the lack of demonstrated efficacy. Neither MDS-UPDRS nor DaT-SPECT or CSF seeding separately demonstrates electrical repair, release, cell survival or disease modification.",
+  "challenge": "Reconcile week-72 aggregate results under a common data cut, treatment-state inclusion, covariates and covariance structure; determine the denominator jointly eligible for longitudinal seeding and the primary pre-medication clinical estimate.",
+  "limitations": "Journal full text; registry outcome tables and EU statistics; selected public protocol and SAP sections; biomarker abstract only. US expanded pairwise statistics and journal supplement not accessed. Aggregate counts cannot establish within-person change or missingness mechanism. Biogen sponsored the trial and participated in analysis and manuscript support.",
+  "notices": "Searched DOI/title/trial ID with correction/retraction/erratum/expression of concern, including biomarker paper and relevant prior findings; no newly applicable SPARK notice identified in retrieved results. Incomplete searches/access do not prove absence.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI), Clinical Evidence. No human verification. Independent scientific, community and translation review pending."
+}
