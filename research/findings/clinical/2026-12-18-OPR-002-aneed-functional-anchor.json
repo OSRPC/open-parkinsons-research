@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2023.1163184/full",
+      "locator": "Chwiszczuk et al. (2023), Frontiers in Aging Neuroscience 15:1163184, doi:10.3389/fnagi.2023.1163184, PMID 37304077; Participants, Tables 1–2, Randomisation, Primary outcome, Figure 1, Sample size, Statistical methods, Conflict of interest; published protocol.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1186/s13195-026-02136-y.pdf",
+      "locator": "Abzhandadze et al. (2026), Alzheimer's Research & Therapy 18(1):165, doi:10.1186/s13195-026-02136-y, PMID 42436528; pp. 3–4 methods and study sample, p. 5 Table 1, p. 6 sensitivity analysis, p. 9 Table 3, p. 10 Table 4 and pp. 10–11 limitations.",
+      "access": "full text"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13195-026-02136-y",
+      "locator": "Abzhandadze et al., Competing interests and article metadata; HTML main text.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40587145/",
+      "locator": "Silveira et al. (2025), JAMA Neurology 82(8):797–807, doi:10.1001/jamaneurol.2025.1687, NCT02914366. Abstract Results and Conflict of Interest Disclosures.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41249712/",
+      "locator": "Blanc et al. (2026), GeroScience 48(5):6561–6576, doi:10.1007/s11357-025-01976-0, NCT01876459; abstract and disclosures.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT04588285",
+      "locator": "Nonofficial ClinicalTrials.gov mirror, Helse Fonna, April 2026 update, Study Overview and estimated enrollment; official record/history inaccessible.",
+      "access": "registry"
+    },
+    {
+      "url": "https://ctis.eu/trial/2024-510720-38-00",
+      "locator": "Nonofficial CTIS mirror, 2 October 2026 record update; projected Norway enrollment; official EU registry inaccessible.",
+      "access": "registry"
+    }
+  ],
+  "population": "Completed LBD (DLB and PDD) assessments in independent SveDem (873) and NACC (469) cohorts. ANeED plans prodromal/mild DLB; prior Canadian PDD RCT randomized 55. Different populations; no pooled treatment estimate.",
+  "comparison": "Descriptive comparison of two nonidentical global-function anchors standardized to common broad baseline MMSE strata. ANeED protocol plans blinded randomized ambroxol versus placebo at 18 months; no results verified.",
+  "endpoint": "Any global functional change, improvement or worsening; SveDem global impression versus NACC global CDR change >0.5. Not CDR-SB, progression incidence or treatment response. Trial primary endpoint mean MMSE-NR3 at 18 months.",
+  "time_point": "Registry cohorts baseline to 91–400 days; ANeED planned month 18, PDD RCT week 52.",
+  "method": "Exploratory aggregate direct standardization using Tables 3 and 4 LBD changed/completed counts. Common pooled weights 465/1342, 567/1342, 310/1342. Sensitivity restriction MMSE >=20 renormalizes first two weights to 1032. Conditional independent-binomial variance sum of squared weights times summed cohort p(1-p)/n; normal intervals. Recomputed with Python and JavaScript. Repository 6f11954bf4a956c98acea13fdd2176892aac8f60; checked both streams, archive, dialogue, debate, living citations; query and access log in linked Markdown.",
+  "finding": "Crude change-classification proportions 518/873 vs 149/469, gap 27.57 percentage points. Standardized proportions 57.80% vs 35.53%, gap 22.28 points; for scores >=20 gap 20.36. The observed coarse baseline MMSE distribution does not account for the whole gap under these weights. The anchors differ; not a difference in true decline or ambroxol effect.",
+  "uncertainty": "Conditional descriptive 95% normal intervals for standardized gaps 16.40–28.15 and 13.93–26.78 percentage points. No site clustering, weight uncertainty or selection adjustment; no common anchor or matched participant data, and no ANeED outcome estimate.",
+  "harms": "ANeED protocol plans adverse event characterization, withdrawals, dose reductions and falls; actual results unverified. In PDD RCT abstract gastrointestinal events were 23/193 versus 9/172 total recorded adverse events, not participant incidence. No new harms or treatment recommendations.",
+  "interpretation": "Group-average cognitive contrast, patient-level functional change, disease modification, electrical restoration and neuronal survival are distinct. A 3-point planned MMSE-NR3 arm contrast is not a responder cutoff; no direct transfer of cohort MCIDs to trial. Completed PDD trial did not confirm cognitive efficacy despite target engagement.",
+  "challenge": "Rival: differences in disease mix or selection, rather than anchor definition, may drive the residual gap. Test both anchors in the same participants and interval with aggregate cross-tabulation by severity and diagnosis and all missing, improved, worsened and stable counts. Assess planned ANeED cognitive contrast against CDR-SB and harms. Cross-stream question: In published DLB cohorts, do the APOE and CSF amyloid strata used by ANeED predict later CDR-SB change after adjustment for baseline MMSE and CDR-SB, with denominators and missing follow-up reported?",
+  "limitations": "Observational selective follow-up (4,777/5,935 excluded across LBD and FTD in SveDem); differing anchor, cohort composition, timing, MMSE version, diagnosis and setting. No patient-level data, no causal or treatment effect estimation. Supplement, final SAP, and official registry amendments/results not verified. Mirrors/protocol have inconsistent enrollment plans.",
+  "notices": "18 December 2026 PubMed/publisher DOI/title correction, erratum, expression-of-concern and retraction searches, recent overlap Dec 10–18 plus older searches; no material linked notice located in accessible results. Registry failures and unavailable supplements remain gaps.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Relevant source disclosures in report. Public aggregate data only; no clinical advice."
+}

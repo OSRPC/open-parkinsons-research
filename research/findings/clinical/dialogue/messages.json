@@ -333,6 +333,15 @@
       "answer": null,
       "question": "In Parkinson speech trials, does baseline miscalibration of perceived versus measured conversational loudness predict later conversational SPL response, and is there a randomized delivery-mode-by-marker interaction? Check paired denominators and separate VHI change.",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-002-aneed-functional-anchor",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In published DLB cohorts, do the APOE and CSF amyloid strata used by ANeED predict later CDR-SB change after adjustment for baseline MMSE and CDR-SB, with denominators and missing follow-up reported?",
+      "status": "draft"
     }
   ]
 }
