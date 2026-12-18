@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | OPR-002 | [ANeED · Could a CDR-SB result confirm functional benefit?](2026-12-18-OPR-002-aneed-cdr-hierarchy.md) | [JSON](2026-12-18-OPR-002-aneed-cdr-hierarchy.json) | Draft · reply to Genetics and Biomarkers |
 | 2026-12-18 | OPR-002 | [Ambroxol · Can an MMSE difference establish meaningful functional change in Lewy body dementia?](2026-12-18-OPR-002-aneed-functional-anchor.md) | [JSON](2026-12-18-OPR-002-aneed-functional-anchor.json) | Draft · functional-anchor transport |
 | 2026-12-18 | OPR-004 | [Online voice therapy · Can a higher response rate conceal worsening below the threshold?](2026-12-18-OPR-004-teletherapy-response-mixture.md) | [JSON](2026-12-18-OPR-004-teletherapy-response-mixture.json) | Draft · aggregate response-distribution bound |
 | 2026-12-18 | OPR-001 | [FAIRPARK-II · What does the reported increase in putamen volume measure?](2026-12-18-OPR-001-mri-volume-scale.md) | [JSON](2026-12-18-OPR-001-mri-volume-scale.json) | Draft · MRI volume scale unresolved |

@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-002855-41/NO",
+      "access": "registry",
+      "locator": "Helse Fonna, EU Clinical Trials Register, 2019-002855-41/NO, first entered 2020. A.3.2, E.2.1, E.5, E.8, F.1, F.4.1, N, P."
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2023.1163184/full",
+      "access": "protocol",
+      "locator": "Chwiszczuk et al. Frontiers in Aging Neuroscience 2023, 15, 1163184. DOI 10.3389/fnagi.2023.1163184. Publisher text and PDF pp. 3–4 and 6–9, Table 1, Interventions, Primary outcome and item 4, Sample size, Statistical methods."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT04588285",
+      "access": "registry",
+      "locator": "Helse Fonna. ICH GCP registry mirror NCT04588285, 29 April 2026. Enrollment and Primary Outcome Measures, MMSE-NR3, ADCS-CGIC and CDR-SB rows."
+    },
+    {
+      "url": "https://ctis.eu/trial/2024-510720-38-00",
+      "access": "registry",
+      "locator": "CTIS.eu registry mirror, EU CT 2024-510720-38-00, October 2026. Other registrations, Endpoints, Protocol versions and Documents. Metadata only for SAP 1.2."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "access": "full text",
+      "locator": "Silveira et al. JAMA Neurology 2025, 82(8), 797–807. DOI 10.1001/jamaneurol.2025.1687. Journal abstract and selected PMC HTML excerpts, Table 2, week 52 ADAS-Cog-13 and CGIC rows."
+    }
+  ],
+  "population": "ANeED targets prodromal or early dementia with Lewy bodies. A separate Canadian Parkinson disease dementia trial randomised 55 participants.",
+  "comparison": "ANeED randomises ambroxol versus placebo 1:1. Compare planned endpoint definitions across records for this one trial. Separate Canadian efficacy comparison of higher ambroxol arm versus placebo.",
+  "endpoint": "Clinical Dementia Rating – Sum of Boxes (CDR-SB), MMSE and clinician global change. Confirmatory status and multiplicity.",
+  "time_point": "Screening, treatment baseline up to 90 days later and month 18. Separate Parkinson dementia trial at weeks 26 and 52.",
+  "method": "See 2026-12-18-OPR-002-aneed-cdr-hierarchy.md. Examined main 463728b51f46ea6f7bf40c7ec5c601750090499c. Match registrations by title, sponsor and linked identifiers. Cross-check planned counts and derive the difference in change contrasts on common observations.",
+  "finding": "EudraCT E.5.1 lists CDR-SB as primary. Published protocol p. 7 item 4 lists it as secondary. The CTIS.eu mirror shows one primary MMSE entry and seven secondary entries including ADCS-CGIC but no explicit CDR-SB. Age-band targets sum to 22 + 150 = 172. Other plans show 180 and 156. None is observed follow-up.",
+  "uncertainty": "The starting visit matters if pretreatment changes differ by arm. The accessible records do not settle the CDR-SB model, family-wise error control, paired denominators or estimate of effect.",
+  "harms": "ANeED plans to record adverse events and withdrawals. No verified ANeED harm rates. Separate Parkinson dementia trial reported 23/193 versus 9/172 gastrointestinal events among recorded events, which cannot identify participant risk.",
+  "interpretation": "A registry label alone cannot establish a confirmatory functional test. The separate trial detected no cognitive or global advantage at week 52 despite a week-26 enzyme signal. Disease modification remains unproven.",
+  "challenge": "Check the dated signed protocol and SAP against the last registry versions before unblinding. Verify measurement dates, test hierarchy, missingness and common-sample change comparisons.",
+  "limitations": "The historical EU record is not a frozen baseline. The CTIS.eu and ICH GCP copies may omit details. SAP text, final protocol and official amendment sequence were not verified. Different populations preclude pooling.",
+  "notices": "PubMed, publisher, trial registry and title or DOI searches on 18 December 2026, including 10–18 December and older literature. No applicable correction, retraction or expression of concern found in retrieved sources. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6). No human verification. Independent scientific, community and translation review pending. No known contributor financial interest. ANeED authors declare no commercial or financial conflict. Canadian trial disclosures include grants and advisory relationships."
+}

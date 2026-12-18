@@ -342,6 +342,15 @@
       "answer": null,
       "question": "In published DLB cohorts, do the APOE and CSF amyloid strata used by ANeED predict later CDR-SB change after adjustment for baseline MMSE and CDR-SB, with denominators and missing follow-up reported?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-002-aneed-cdr-hierarchy",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-18-OPR-002-amyloid-pet-cdr",
+      "outcome": "qualifies",
+      "answer": "The Norwegian EudraCT record lists CDR-SB as primary at 18 months. The paper calls it secondary. The later CTIS.eu mirror lists MMSE alone as primary and ADCS-CGIC among secondary outcomes, with no CDR-SB in those lists. It indexes SAP 1.2, whose text remains unverified. Screening may precede baseline by 90 days. The starting score, rate model and multiplicity rule remain unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
