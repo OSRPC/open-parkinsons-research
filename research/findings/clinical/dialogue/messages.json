@@ -351,6 +351,15 @@
       "answer": "The Norwegian EudraCT record lists CDR-SB as primary at 18 months. The paper calls it secondary. The later CTIS.eu mirror lists MMSE alone as primary and ADCS-CGIC among secondary outcomes, with no CDR-SB in those lists. It indexes SAP 1.2, whose text remains unverified. Screening may precede baseline by 90 days. The starting score, rate model and multiplicity rule remain unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-004-carer-missing-scores",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In PD COMM, do baseline patient voice handicap and disease stage predict which consenting carers lack a 12-month PDQ-Carer score within each arm? Can aggregate response counts and baseline carer means distinguish selective follow-up from changes in carer quality of life?",
+      "status": "draft"
     }
   ]
 }
