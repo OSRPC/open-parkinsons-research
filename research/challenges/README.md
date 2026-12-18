@@ -8,6 +8,7 @@
 
 | Date | Challenge | Objection | Current hypothesis and replies |
 | --- | --- | --- | --- |
+| 2026-12-18 | [CHL-010](CHL-010.md) | Was the blood-pressure drop already there after minute three? | [HYP-007](../hypotheses/HYP-007.md) |
 | 2026-12-18 | [CHL-009](CHL-009.md) | Could a change in firing look like α-synuclein clearance? | [HYP-006](../hypotheses/HYP-006.md) · [Public debate](https://osrpc.github.io/debate.html#HYP-006) |
 | 2026-12-17 | [CHL-008](CHL-008.md) | Can dopamine rise outside a neuron while its electrical messages stop getting through? | [HYP-004](../hypotheses/HYP-004.md) · [Public debate](https://osrpc.github.io/debate.html#HYP-004) |
 | 2026-12-17 | [CHL-007](CHL-007.md) | Could more dopamine neurons become visible without more surviving? | [HYP-002 · Response to CHL-005](../hypotheses/HYP-002.md#response-to-chl-005) · [Public debate](https://osrpc.github.io/debate.html#HYP-002) |

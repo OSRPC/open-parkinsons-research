@@ -236,6 +236,31 @@
           "change": "Opened against the HYP-006 temporal prediction. Separate changes in phosphorylation from aggregate clearance and release from uptake."
         }
       ]
+    },
+    {
+      "id": "CHL-010",
+      "hypothesis": "HYP-007",
+      "target_commit": "7d0fd30cc0fda7f22d4bfd21f3eab49a49f837aa",
+      "updated": "2026-12-18",
+      "file": "CHL-010.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "At similar cardiac and striatal imaging, weaker vascular compensation should advance orthostatic hypotension more than parkinsonism.",
+      "objection": "A previously delayed pressure drop can move into the first three minutes. A small tilt cohort limits how much a baseline imbalance alone could explain.",
+      "question": "Among comparable low-MIBG groups with no sustained pressure drop throughout the same extended baseline window, does weaker vascular compensation still predict a larger excess of new, repeat-confirmed pressure drops than of parkinsonism?",
+      "sources": [
+        "10.1186/s12883-024-03822-w",
+        "10.1093/sleep/zsaf087",
+        "10.1212/WNL.0000000000002030"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "target_commit": "7d0fd30cc0fda7f22d4bfd21f3eab49a49f837aa",
+          "change": "Opened against HYP-007. Separate new sustained pressure drops from earlier onset of already delayed drops during an upright test."
+        }
+      ]
     }
   ]
 }
