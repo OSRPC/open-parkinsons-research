@@ -331,21 +331,31 @@
         "A more widespread disease process causes both early pressure failure and faster progression. Distinct routes of disease spread could contribute.",
         "Scan selection, medication and the timing of blood-pressure measurements can change which abnormality is detected first."
       ],
-      "prediction": "At comparable cardiac uptake and striatal imaging, weaker vascular responses measured independently of the outcome should predict earlier sustained orthostatic hypotension more strongly than earlier parkinsonism.",
-      "weakening_result": "A precise absence of a vascular response gradient in later hypotension despite comparable imaging and follow-up would weaken the model. A gradient only when the pressure measurement defines both groups and outcome would favour measurement coupling.",
-      "next_check": "Compare pressure and motor outcomes at fixed follow-up by an independent baseline measure of vascular response within similar cardiac and striatal imaging groups.",
+      "prediction": "After a negative ten-minute upright test, weaker independent vascular responses at comparable cardiac and striatal imaging predict more repeat-confirmed pressure falls before parkinsonism and a larger excess of pressure falls overall than of parkinsonism at common follow-up.",
+      "weakening_result": "A precise null for pressure falls before parkinsonism would weaken the timing mechanism. An excess confined to delayed falls moving earlier within the test or to a classification that reuses the baseline reflex would weaken the inference of new pressure failure.",
+      "next_check": "After a negative ten-minute test, does weaker vascular compensation predict more confirmed pressure falls before parkinsonism? Count both event orders separately.",
       "sources": [
         "10.1186/s12883-024-03822-w",
         "10.1016/j.parkreldis.2014.01.003",
         "10.1212/WNL.58.8.1247",
         "10.1093/brain/awaa238",
-        "10.3390/medicina62061116"
+        "10.3390/medicina62061116",
+        "10.1212/WNL.0000000000213470",
+        "10.1093/sleep/zsaf087",
+        "10.1212/WNL.0000000000002030"
       ],
       "history": [
         {
           "date": "2026-12-18",
           "base_commit": "1433d4bb95082c1cb082e6015f1e254c0fba6b74",
           "change": "Opened. Published margins require frequent low cardiac uptake without orthostatic hypotension. The comparison suggesting vascular compensation uses pressure in both the group definition and the outcome. The order of onset remains unresolved."
+        },
+        {
+          "date": "2026-12-18",
+          "base_commit": "2d8f28d10feac3533f3d17b0de561dda9a055bf1",
+          "reply_to": "CHL-010",
+          "challenge_commit": "2d8f28d10feac3533f3d17b0de561dda9a055bf1",
+          "change": "Response to CHL-010. Separate new pressure falls from delayed falls moving earlier. Require direct event order because marginal risks cancel people with both outcomes. Confidence remains low because the longitudinal counts do not resolve order in comparable low-uptake groups."
         }
       ]
     }
