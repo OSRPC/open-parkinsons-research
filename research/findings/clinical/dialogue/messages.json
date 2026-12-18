@@ -324,6 +324,15 @@
       "answer": null,
       "question": "In longitudinal Parkinson’s cohorts with repeat iron-sensitive MRI, does the association between falling putamen iron and larger estimated volume persist when the same scans are analysed with a second method less sensitive to iron contrast? Are paired counts and uncertainty reported?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-004-teletherapy-response-mixture",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In Parkinson speech trials, does baseline miscalibration of perceived versus measured conversational loudness predict later conversational SPL response, and is there a randomized delivery-mode-by-marker interaction? Check paired denominators and separate VHI change.",
+      "status": "draft"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://link.springer.com/content/pdf/10.1186/s12883-025-04161-0.pdf",
+      "access": "full text",
+      "locator": "Kratz E, Scheffer J, Volc D, Seebacher B. Comparing face-to-face and online LSVT®LOUD speech training using LSVT®Coach in patients with Parkinson’s disease: a pilot randomised controlled trial. BMC Neurology 2025;25(1):183, printed pp 1–13. DOI 10.1186/s12883-025-04161-0; PMID 40287683; DRKS00027825. pp 2–3 Methods, p 5 Data collection/Primary outcome, pp 6–7 feasibility, p 8 Fig 2, p 9 Tables 2–3 and Discussion para 1 continued, pp 10–11 Discussion/limitations, p 12 funding/conflicts/references. Publisher PDF text and screenshots pp 8–9; main HTML checked; supplement not inspected."
+    },
+    {
+      "url": "https://drks.de/search/en/trial/DRKS00027825",
+      "access": "registry",
+      "locator": "German Clinical Trials Register (BfArM), Comparison between face-to-face and online voice and speech training in patients with idiopathic Parkinson's disease - a randomised pilot study, DRKS00027825, registered 13 Jan 2022, updated 30 Apr 2025. Organizational Data, Endpoints, Recruitment, Inclusion Criteria, Study protocol and other study documents, Basic reporting. Registry not peer-reviewed outcomes; no results table or protocol posted in accessible entry; history not verified."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27145396/",
+      "access": "abstract",
+      "locator": "Theodoros DG, Hill AJ, Russell TG. Clinical and Quality of Life Outcomes of Speech Treatment for Parkinson's Disease Delivered to the Home Via Telerehabilitation: A Noninferiority Randomized Controlled Trial. American Journal of Speech-Language Pathology 2016;25(2):214–232. DOI 10.1044/2015_AJSLP-15-0005; PMID 27145396. Abstract Method, Results; published RCT; pages of claims not checked."
+    },
+    {
+      "url": "https://pubs.asha.org/doi/10.1044/2015_AJSLP-15-0005",
+      "access": "abstract",
+      "locator": "Theodoros et al., American Journal of Speech-Language Pathology 2016;25(2):214–232, DOI 10.1044/2015_AJSLP-15-0005. Publisher metadata, Abstract and Information & Authors/Notes (material interest in eHAB); not full text."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28147896/",
+      "access": "abstract",
+      "locator": "Griffin M, Bentley J, Shanks J, Wood C. The effectiveness of Lee Silverman Voice Treatment therapy issued interactively through an iPad device: A non-inferiority study. Journal of Telemedicine and Telecare 2018;24(3):209–215. DOI 10.1177/1357633X17691865; PMID 28147896. Abstract Method/Results, published comparative study; full paper/disclosures unverified."
+    },
+    {
+      "url": "https://www.bmj.com/content/386/bmj-2023-078341",
+      "access": "full text",
+      "locator": "Sackley CM, Rick C, Brady MC et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ 2024;386:e078341 (issue not verified). DOI 10.1136/bmj-2023-078341; PMID 38986549; ISRCTN12421382. Publisher indexed text Methods/Adverse events and Results final paragraph before Discussion (printed pages not checked this run); comparative safety context only."
+    }
+  ],
+  "population": "Vienna pilot DRKS00027825, 20 randomized (10 each), 19 assessed (10 remote, 9 face-to-face). Parkinson hypokinetic dysarthria, stable treatment, H&Y I–III, MMST ≥24, basic computer literacy.",
+  "comparison": "Randomized remote versus face-to-face LSVT LOUD, both active and usual care; no untreated control.",
+  "endpoint": "Paper primary conversational sound pressure level change (dB) among several vocal tasks; exploratory count reaching ≥4.5 dB gain; patient-reported VHI and quality of life secondary.",
+  "time_point": "Baseline to post-intervention after four-week study treatment; paper p5 describes 4 weeks post-intervention, registry describes before/after four-week intervention; exact elapsed time not reconciled.",
+  "method": "Examined main cce6e410af0f252b94cb5875da10cb4fb117e609. Source-check printed p9 Table 3 and Discussion, Fig 2 p8. For n assessed, mean m, k responders and threshold T, below-threshold sample mean ≤ (nm−kT)/(n−k). Welch unadjusted 95% interval from paired-change SDs, Newcombe Wilson 95% difference interval, alternate binary missing outcome assignments, exact one-sided zero-event bound 1−0.05^(1/n). Recalculated JS and Python SciPy/Decimal. See linked Markdown formulas.",
+  "finding": "Reported mean change remote +0.79 (SD 5.38), face-to-face +2.29 (SD 2.74) dB; 3/10 and 2/9 assessed met threshold. Derived below-threshold means at most −0.80 and +1.66 dB respectively. Remote upper bound remains −0.793 with rounding. Mean difference −1.50 dB (95% approximate −5.65 to +2.65); assessed risk difference +7.8 pp (95% approximate −30.0 to +42.0). Randomized-sample binary point bounds 0 to +10 pp. 51 screened−29 excluded−20 randomized=2 dispositions unaccounted for; 20/30 of planned recruitment achieved (66.7%).",
+  "uncertainty": "Small pilot, no verified prespecified responder test or noninferiority margin; conditional same-sample/threshold assumption. Continuous missing outcome unbounded by binary analysis; interval assumes independent groups and approximate normal inference, not adjusted or confirmatory. Paper reports recruitment 39.2% (95% CI 25.8–53.9) and retention 95% (75.1–99.9), so lower limits below intended targets.",
+  "harms": "Zero adverse events reported (not proof of absence). Conditional complete exposure observation zero of 20 gives exact one-sided 95% upper 13.9%; 19 complete gives 14.6%. PD COMM 36/130 LSVT participants reported events, mostly vocal strain by event count; different design and follow-up, not a direct mode comparison.",
+  "interpretation": "Higher nominal acoustic responder fraction coexists with lower mean and negative mean bound among remaining remote completers. Not evidence of causal harm, overall superiority, noninferiority, patient-relevant improvement, neuronal survival or disease modification.",
+  "challenge": "A common-sample threshold-by-arm aggregate table giving below-threshold remote mean >−0.79 would challenge reported-denominator/threshold consistency. Report paired patient communication and masked listener outcomes at later assessments; compare prespecified response and harms with a justified margin. Distinguish biological response heterogeneity from effort, measurement, selection and chance. In Parkinson speech trials, does baseline miscalibration of perceived versus measured conversational loudness predict later conversational SPL response, and is there a randomized delivery-mode-by-marker interaction? Check paired denominators and separate VHI change.",
+  "limitations": "Single therapist and unmasked assessment, small selected sample, short follow-up, missing face-to-face outcome, screening disposition gap. The source of 4.5 dB threshold is a historical-comparator study; patient-meaningful validation unavailable. Older distinct studies not pooled; participant overlap not confirmed. No additional quality-of-life numerical table accessed.",
+  "notices": "Checked 18 Dec 2026 Europe/Rome. PubMed-indexed and publisher searches for Parkinson dysarthria speech therapy randomized telehealth, conversational SPL, VHI, LSVT Coach, date window 10–18 Dec 2026 plus earlier literature; DRKS00027825 official current entry. Targeted DOI/PMID and correction, erratum, retraction, expression-of-concern terms for Kratz, Theodoros, Griffin, PD COMM and relevant prior Yang, Ramig and PERSPECTIVE reports; no material notice surfaced in inspected results. Search is not exhaustive; unavailable PMC, direct table and PD COMM archive PDF checked via publisher PDF or indexed journal passages. Full protocol, registry history, additional patient-reported outcomes table not verified; no individual files accessed. Deduplicated both report streams, dialogue, debate, news/updates at examined SHA; no matching Kratz analysis located. The newly added living bibliography voice list already indexes Kratz (PMID 40287683), Griffin and Theodoros as reading candidates; the citation map and notices list did not show a matching Kratz claim or notice. Bibliographic indexing is not prior analysis or verification.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6); independent scientific, community and translation review pending; no human verification. Research discussion only, no clinical recommendations. No known contributor financial interest. Kratz reports no funding or competing interests (p 12); one therapist assessed both arms, study stopped for degree time constraints. Theodoros publisher Notes disclose material interest in eHAB; Griffin full conflicts not checked. PD COMM funded by NIHR (prior report; funding not rechecked this run)."
+}

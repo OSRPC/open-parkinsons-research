@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | OPR-004 | [Online voice therapy · Can a higher response rate conceal worsening below the threshold?](2026-12-18-OPR-004-teletherapy-response-mixture.md) | [JSON](2026-12-18-OPR-004-teletherapy-response-mixture.json) | Draft · aggregate response-distribution bound |
 | 2026-12-18 | OPR-001 | [FAIRPARK-II · What does the reported increase in putamen volume measure?](2026-12-18-OPR-001-mri-volume-scale.md) | [JSON](2026-12-18-OPR-001-mri-volume-scale.json) | Draft · MRI volume scale unresolved |
 | 2026-12-18 | OPR-002 | [Ambroxol · Can missed visits explain the missing Trail Making scores?](2026-12-18-OPR-002-ambroxol-trail-making.md) | [JSON](2026-12-18-OPR-002-ambroxol-trail-making.json) | Draft · scoring exclusions unresolved |
 | 2026-12-18 | OPR-005 | [SPARK · Why do the week-72 registry and journal contrasts differ?](2026-12-18-OPR-005-spark-week72-registry.md) | [JSON](2026-12-18-OPR-005-spark-week72-registry.json) | Draft · week-72 estimates unresolved |
