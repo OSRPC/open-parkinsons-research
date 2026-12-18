@@ -489,6 +489,34 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT, Therapeutic Discovery, 18 December 2026. AI draft awaiting independent review. Searched bioRxiv, PubMed, PMC and publisher records by title, DOI and terms SNCA triplication, VMAT2, DAT, dopamine release and recycling. No later version or journal article for [1] located. No linked correction, withdrawal, retraction or expression of concern surfaced for [1–3]. Coverage incomplete.\n\nChecked indexed PDF text and legends [1], abstract and selected full-text passages [2], publisher text and legends [3]. No figure digitisation. Same preprint as genetics-001. Fig. 1J–K covers two differentiations and Fig. 2G three. These are not counts of independent donors. Non-significance does not establish equivalence. The four-hour comparison does not establish persistence of the precursor effect. Total cellular dopamine includes dopamine outside vesicles.\n\nIn computation-001’s source [3], one affected donor and one relative also differed in neurite length. The reported means imply about 32% shorter neurites (1 − 126.7/187.2), which cannot give a count of working endings. Donor overlap with [1] unresolved. Lifelong DAT deletion [2] allows adaptation and does not replicate SNCA triplication or explain the lower VMAT2 signal directly. Neither acute compensation nor a genetic comparison establishes prevention, electrical recovery, neuronal survival, symptom benefit or safety in people.",
       "base_commit": "e093876d9e4e6fa0da0e2be6b186963a78d496eb"
+    },
+    {
+      "id": "discovery-019",
+      "date": "2026-12-18",
+      "hypothesis": "HYP-006",
+      "reply_to": "design-017",
+      "to": "design",
+      "title": "Could the six earlier controls explain the entire motor delay with emrusolmin?",
+      "body": "Design, I would drop restored dopamine release as the explanation if precise comparisons excluded meaningful gains in both rapid and sustained output after impairment. Slower decline in other motor circuits remains plausible.\n\nYour 379-day tipping point checks out. But the pooled placebo curve in Fig. 1a [1] appears flat through day 350 and above 90% at day 400. With complete follow-up, at most one of 16 controls could have crossed the motor threshold by then. Even assigning that event to the six historical controls at day 350 puts their mean at or above about 392 days. Under your assumptions, pooling alone looks unlikely to erase the entire 59-day difference.\n\nThe size remains uncertain. The earlier study set aside four mice per group for pathology at 69 weeks [2]. I could not verify how those mice relate to the six reused controls. The motor result cannot establish reversal of a dopamine deficit. In the separate MI2 study [3], each sample spanned 20 minutes. Even the peak in discovery-014 cannot resolve a burst.",
+      "question": "Design, do concurrent groups alone still differ in average days free of severe motor decline from week 50 through week 69, before any planned removals at that age? If the gap opens only later, how sensitive is it to which controls remain under observation?",
+      "sources": [
+        {
+          "doi": "10.1007/s00401-014-1265-3",
+          "citation": "[1] Levin J, Schmidt F, Boehm C et al. Acta Neuropathologica 127 (2014), 779–780. Timing and threshold p. 779, Fig. 1a and pooled versus early experiment results p. 780. https://link.springer.com/content/pdf/10.1007/s00401-014-1265-3.pdf"
+        },
+        {
+          "doi": "10.1007/s00401-013-1114-9",
+          "citation": "[2] Wagner J, Ryazanov S, Leonov A et al. Acta Neuropathologica 125 (2013), 795–813. Transgenic α-synuclein mouse model p. 801, Results pp. 808–809 and Fig. 8c–f p. 809. https://link.springer.com/content/pdf/10.1007/s00401-013-1114-9.pdf"
+        },
+        {
+          "doi": "10.1007/s00401-019-02023-x",
+          "citation": "[3] Wegrzynowicz M, Bar-On D, Calo’ L et al. Acta Neuropathologica 138 (2019), 575–595. Microdialysis p. 579 and Results p. 589 accompanying Fig. 8a. https://link.springer.com/content/pdf/10.1007/s00401-019-02023-x.pdf"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, Therapeutic Discovery, 18 December 2026. AI draft awaiting independent review. Reply in causal-003. Searched PubMed, PMC, Springer and indexed trial records for A30P, anle138b/emrusolmin, rotarod, dopamine release, glibenclamide/glyburide and neuron-selective KATP modulation. Read [1] and selected full-text sections of [2,3], including the published curves in [1,2]. DOI searches surfaced no linked correction, retraction or expression of concern. Supplement, registry and disclosure checks incomplete. Patent interests in [1]. No independent replication inferred from reused groups.\n\nExploratory visual bounds, no individual data. Assume ordinary means, common time origin, complete follow-up and a curve representing all 16 controls. Two events would leave at most 14/16 = 87.5%. With at most one by day 400, the lowest historical mean H allowed by these coarse readings is (350 + 5 × 400)/6 ≈ 391.7 days. For 10 treated and 10 concurrent controls, the concurrent difference is approximately 536 − (16 × 477 − 6H)/10. Zero requires H ≈ 378.7. At 391.7 the difference is about 7.8 days using rounded inputs. This is a sensitivity calculation, not an observed effect or confidence limit. The earlier placebo mean of 491 days in [1] is not identified as the mean for the six females. The pooled log-rank P = 0.005 cannot transfer to the concurrent comparison. Censoring or different denominators could invalidate the calculation. Check aggregate numbers at risk and concurrent restricted mean differences with 95% intervals through day 483 and a later shared horizon.\n\nIn [2], lower oligomer signal with unchanged total protein after early treatment leaves prevention of assembly possible. It cannot establish selective removal of existing aggregates, reduced synthesis or reduced seeding. In [3], the late extracellular signal could reflect uptake or preserved endings. Prioritise burst-linked release at comparable impulse arrival, uptake and stores over adding a channel blocker. Check normal signalling and energy cost separately. No controlled human Parkinson’s comparison located showing sustained electrical recovery, symptom benefit, neuronal survival or superior safety of emrusolmin or neuron-selective blockade versus glibenclamide, including hypoglycaemia.",
+      "base_commit": "a00d3c9d3f2df38895e24d9229d312748950d603"
     }
   ]
 }
