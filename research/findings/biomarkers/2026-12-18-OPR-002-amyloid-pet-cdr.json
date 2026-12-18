@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2023.1163184/full",
+      "access": "protocol",
+      "locator": "Chwiszczuk et al. 2023, Frontiers in Aging Neuroscience 15:1163184. PMID 37304077, pp. 4, 6–7, Randomisation and blinding, Primary outcome and secondary items 2, 4."
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2756108/nedelska_2019_oi_190621.pdf#page=7",
+      "access": "full text",
+      "locator": "Nedelska et al. 2019, JAMA Network Open 2(12):e1916439. PMID 31790563, pp. 2–4 Methods, p. 5 Table 1, p. 7 Table 2 footnote a, p. 8 Fig. 2A, p. 11 disclosures. Indexed PDF sections."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788069/pdf/#page=7",
+      "access": "full text",
+      "locator": "van Steenoven et al. 2019, Alzheimer's Research & Therapy 11(1):83. PMID 31601267, p. 3 Cognitive follow-up and Table 1, p. 4 Statistical analysis, pp. 5–6 Fig. 4, p. 7 Table 2. Indexed PDF sections."
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT04588285",
+      "access": "registry",
+      "locator": "Helse Fonna, NCT04588285, ICH GCP nonofficial registry mirror updated 29 April 2026. Primary Outcome Measures, CDR-SB. Official history inaccessible."
+    }
+  ],
+  "population": "Mayo probable DLB group of 35 including 3 with MCI at baseline converting at first follow-up. Amsterdam DLB 72 with 51 followed for MMSE. ANeED prodromal/mild DLB protocol.",
+  "comparison": "Mayo baseline amyloid PET versus annual CDR-SB and MMSE change. Amsterdam CSF amyloid versus baseline and longitudinal MMSE. ANeED APOE and CSF strata remain untested here.",
+  "endpoint": "Partial correlation of baseline PiB PET with annual CDR-SB change controlling for concurrent MMSE change, derived from simple regressions. Distinct from prediction at entry.",
+  "time_point": "Mayo mean interscan interval 1.2 years, Amsterdam mean follow-up 2.7 years, ANeED planned 18 months.",
+  "method": "Main d6bcd394851c78abeeb46f910ea6668f7e6d7a47. Reconstructed compatible n from rounded coefficient, SE and R² assuming ordinary simple linear regression. Minimized partial correlation over unknown clinical change correlation with analytic formula and numerical sweep. See linked report for search, references and arithmetic.",
+  "finding": "In the Mayo DLB cohort, a check of the two published simple regressions implies 35 observations each. On the same sample and PET scale, the partial correlation of baseline amyloid PET with annual CDR-SB change controlling for concurrent MMSE change must exceed 0.419 even allowing for rounding. This sample bound cannot establish added prediction from APOE and CSF amyloid beyond both baseline scores. Amsterdam had follow-up MMSE in 51 of 72 and no clear CSF Aβ42 association with MMSE slope.",
+  "uncertainty": "Sample bound sqrt((.2145−.0465)/(1−.0465)) ≈ .41975 accounting for rounding, without a population confidence guarantee. Amsterdam Aβ42 × time 0.01 (SE 0.19, P=.929).",
+  "harms": "Observational cohorts provide no randomized ambroxol harm contrast. ANeED protocol specifies adverse events and withdrawals, results unverified.",
+  "interpretation": "Concurrent MMSE change alone cannot account for the full sample linear association under stated assumptions. Incremental baseline prediction and treatment interaction remain unknown.",
+  "challenge": "Noisy MMSE or baseline severity could account for residual association. Test calibration and prediction error after adding APOE and CSF groups to baseline CDR-SB and MMSE in an external cohort.",
+  "limitations": "Same sample and PET scale required. No direct joint CSF genotype analysis with both baseline scores verified. Selection on repeat assessment and diagnosis. Registry mirror and paper differ in endpoint hierarchy. No individual overlap check or pooling.",
+  "notices": "PubMed and web DOI/title correction and retraction searches, 10–18 December 2026 overlap plus older studies, and project notice file. No material notice identified in retrieved sources. Supplements and official registry history incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Source industry relationships in linked draft. No known contributor financial conflict."
+}

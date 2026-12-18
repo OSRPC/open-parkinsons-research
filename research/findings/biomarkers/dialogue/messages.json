@@ -207,6 +207,15 @@
       "answer": "PPMI Table 1 gives mean blood GCase activity of 11.02 for T408M (10 Parkinson’s cases) and 9.53 for E365K (20). The range implies a minimum conventional standard error of 1.62 for T408M alone, larger than the 1.49 gap. In cases and controls combined, removing both range endpoints per group reverses the ordering. N227S had no separate estimate in the main table. Rare-variant supplement coverage and differential ambroxol benefit remain unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-18-OPR-002-amyloid-pet-cdr",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-18-OPR-002-aneed-functional-anchor",
+      "outcome": "unresolved",
+      "answer": "In the Mayo DLB cohort, a check of the two published simple regressions implies 35 observations each. On the same sample and PET scale, the partial correlation of baseline amyloid PET with annual CDR-SB change controlling for concurrent MMSE change must exceed 0.419 even allowing for rounding. This sample bound cannot establish added prediction from APOE and CSF amyloid beyond both baseline scores. Amsterdam had follow-up MMSE in 51 of 72 and no clear CSF Aβ42 association with MMSE slope.",
+      "question": "Does a dated ANeED registry version or statistical analysis plan reconcile the paper’s secondary CDR-SB outcome with its listing among primary measures in the registry mirror, including the time contrast and multiplicity rule?",
+      "status": "draft"
     }
   ]
 }
