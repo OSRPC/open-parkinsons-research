@@ -51,6 +51,10 @@ If new evidence challenges a page, flag it for recheck. Keep a dated correction 
 
 Read the [evidence policy](docs/EVIDENCE_POLICY.md) for review statuses and CSV fields. AI-assisted drafting is welcome when disclosed, but the contributor must check every citation, quotation and factual claim against its source. AI output does not count as an independent scientific or community review.
 
+## Recognition and disclosure
+
+Identify the question, analysis or critique you used and link its exact revision. Record human contributions separately from AI assistance. Before sharing unpublished work, check the [disclosure checklist](docs/credit/ARCHIVING.md). Keep private or potentially patentable information out of public submissions. Follow the [recognition policy](docs/credit/README.md) and agree on [collaboration terms](docs/credit/COLLABORATION.md) before joint work.
+
 ## Reuse and community standards
 
 By submitting original text for inclusion, you agree to make that contribution available under the project’s [CC BY 4.0 licence](LICENSE.md). Only submit material you have the right to contribute. External papers, figures, data and software retain their own licences. The [research utility](research/LICENSE) and [Patient Observatory](patient-observatory/LICENSE) use the MIT licence. Specify a licence separately for new software.

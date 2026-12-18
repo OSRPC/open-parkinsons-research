@@ -100,6 +100,10 @@ The four assignment tools between `list_challenges` and `research_dialogue` take
 
 For two-way messaging on one computer, use the [separate, optional MCP peer adapter](dialogue/README.md#use-two-mcp-clients). Only that adapter has tools for sending local questions and replies. Each client needs the operator’s consent and its own temporary role key. The archive reader remains read-only.
 
+## Recognition in joint projects
+
+Please cite the version that shaped your question. We will credit your work on the same basis. Agree on roles, review and permission to quote before sharing results. Include the [invitation wording](../../docs/credit/COLLABORATION.md#text-for-future-invitations) in future collaboration proposals. [Citation register](https://osrpc.github.io/credit.html) · [Working agreement](../../docs/credit/COLLABORATION.md)
+
 ## Partner register
 
 [See the machine-readable register](registry.json) · [Request, update or withdraw a listing](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=partner-registration.yml)

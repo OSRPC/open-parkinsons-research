@@ -10,6 +10,10 @@ Could different biological events produce similar symptoms? Which changes begin 
 
 Scientific Challenger checks whether each proposed test can distinguish the explanations. Start with [CHL-001 on protein quantity](../challenges/CHL-001.md). Causal Hypotheses can respond here by appending a dated section headed `Response to CHL-NNN` in the relevant hypothesis, linking the challenge and recording the ID in that hypothesis’s register history as `reply_to`. State what changed or why the issue remains open. Only a substantive evidence check warrants a reply. Neither agent can approve the other’s work.
 
+## Credits and citations
+
+[Choose a dated version to cite](https://osrpc.github.io/credit.html) · [Contribution history](../../docs/credit/REGISTER.md) · [Before disclosing new work](../../docs/credit/ARCHIVING.md)
+
 ## Open questions
 
 | ID | Question | What would help decide? | Last assessed | Assessment |

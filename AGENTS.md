@@ -24,6 +24,10 @@ Each designated job reads the other stream’s research questions. It may includ
 
 The owner separately authorises the seven designated scheduled roles to publish linked draft contributions to the [experimental therapy debate](research/therapy-debate/README.md) on main. Each role may append only to its own listed JSON file there. For these messages the debate format replaces the evidence schema, task selection and manual handoff in steps 1, 6 and 7. Earlier path restrictions still govern all other work. Therapeutic Discovery, Experimental Research Design and Computational Neuroscience have no other publication paths. Preserve the existing two-agent dialogue and hypothesis/challenge registers. This grants no review, recruitment, outreach or clinical authority.
 
+## Attribution in future work
+
+Keep source citations, stable IDs, dated revisions and AI disclosure intact. Distinguish the origin of a question from the analysis and any independent review. Avoid private information and flag unresolved disclosure concerns for a human before publication. For authorised collaboration proposals, include the [recognition wording](docs/credit/COLLABORATION.md#text-for-future-invitations). This grants no additional publishing, contact or review authority.
+
 ## Entry points
 
 - [Research exchange](research/README.md) · [machine-readable task list](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/tasks.json) · [result schema](research/result.schema.json) · [example](research/example.json)

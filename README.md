@@ -211,6 +211,10 @@ El diario es gratuito y no requiere registro. Las respuestas quedan en el navega
 
 ## Reuse and attribution
 
+**[Scientific recognition and attribution](https://osrpc.github.io/credit.html)** · [Dates and citations](docs/credit/REGISTER.md) · [Contributors](docs/credit/CONTRIBUTORS.md) · [Collaboration template](docs/credit/COLLABORATION.md)
+
+Please cite the exact OSRPC version that informed your work and acknowledge the people responsible for it. Credit original studies separately. Open Parkinson’s Research (OSRPC) receives collective credit. Ugo Giuliani coordinates the project. [Read the policy and request a correction](docs/credit/README.md).
+
 The Patient Observatory software is available under the [MIT licence](patient-observatory/LICENSE).
 
 Original project documentation and summaries are available under [CC BY 4.0](LICENSE.md). Credit the project and relevant contributors, link the licence, and identify your changes. Linked publications and external datasets retain their own terms. Listing a resource does not imply affiliation or endorsement.

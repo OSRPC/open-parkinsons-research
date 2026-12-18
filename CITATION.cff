@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: dataset
+title: "Open Parkinson’s Research (OSRPC) — Research collection"
+message: "For a specific hypothesis, cite its ID, draft status and exact revision at https://osrpc.github.io/credit.html. Project coordination by Ugo Giuliani. Cite the underlying studies separately."
+authors:
+  - name: "Open Parkinson’s Research (OSRPC)"
+url: "https://osrpc.github.io/credit.html"
+repository-code: "https://github.com/OSRPC/open-parkinsons-research"
+abstract: "Open research questions, AI-generated hypotheses, critiques and evidence summaries on Parkinson’s disease. Individual records carry their own review status."
+keywords:
+  - Parkinson's disease
+  - research hypotheses
+  - open science

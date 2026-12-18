@@ -1,0 +1,166 @@
+{
+  "snapshot": "2026-12-18",
+  "creator": "Open Parkinson’s Research (OSRPC)",
+  "contributors": [
+    {
+      "name": "Ugo Giuliani",
+      "role": "Project coordination"
+    }
+  ],
+  "records": [
+    {
+      "id": "HYP-001",
+      "title": "Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism?",
+      "question": "Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism?",
+      "first": {
+        "commit": "76fda5fc8c49743c7f220c24ec2ec37f6fc00d94",
+        "utc": "2026-12-17T12:28:04Z",
+        "sha256": "9cb780d5c944a93498601c5e655962bec0009df1e121b44588ec817fa71428a2",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/76fda5fc8c49743c7f220c24ec2ec37f6fc00d94/research/hypotheses/HYP-001.md"
+      },
+      "cited": {
+        "commit": "7281ce8a17379f4bea2c5bc009a52bc395c5658c",
+        "utc": "2026-12-17T16:26:29Z",
+        "sha256": "8a17118d59d547005dcc282066fac92c3795b5ea818e5de91b05165cbd8a7378",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/7281ce8a17379f4bea2c5bc009a52bc395c5658c/research/hypotheses/HYP-001.md"
+      },
+      "review": "awaiting independent review",
+      "ai_generated": true,
+      "confidence": "low",
+      "doi": null,
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-001 · Can a spinal-fluid test miss a form of α-synuclein in LRRK2-related parkinsonism? AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 7281ce8a1737. https://github.com/OSRPC/open-parkinsons-research/blob/7281ce8a17379f4bea2c5bc009a52bc395c5658c/research/hypotheses/HYP-001.md"
+    },
+    {
+      "id": "HYP-002",
+      "title": "Electrical leakage and bioelectrical dysfunction in Parkinson’s disease",
+      "question": "Can an electrical leak weaken signalling in living dopamine neurons before they die?",
+      "first": {
+        "commit": "dce9362ee8d91161d08aad369f91e32223d6a5af",
+        "utc": "2026-12-17T16:31:31Z",
+        "sha256": "7910ef4b2a7a5ba471feb0d2df4d3901feb9f20a7de7de3e308f435f6b3e3933",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/dce9362ee8d91161d08aad369f91e32223d6a5af/research/hypotheses/HYP-002.md"
+      },
+      "cited": {
+        "commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d",
+        "utc": "2026-12-17T18:25:20Z",
+        "sha256": "f546864654d55e33ec508de8ab48aa89bd96e755bae594c43683141a4fb6137c",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/80dc09f13bfbe2d8725e13edee1a22f5b6cb662d/research/hypotheses/HYP-002.md"
+      },
+      "review": "awaiting independent review",
+      "ai_generated": true,
+      "confidence": "low",
+      "doi": null,
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-002 · Electrical leakage and bioelectrical dysfunction in Parkinson’s disease. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 80dc09f13bfb. https://github.com/OSRPC/open-parkinsons-research/blob/80dc09f13bfbe2d8725e13edee1a22f5b6cb662d/research/hypotheses/HYP-002.md"
+    },
+    {
+      "id": "HYP-003",
+      "title": "Reversible Neuronal Dysfunction",
+      "question": "Can impaired dopamine neurons recover their own signalling?",
+      "first": {
+        "commit": "a429181d165e796049e3e1efc43880c75b2f83e4",
+        "utc": "2026-12-17T18:30:21Z",
+        "sha256": "a2d4a165e74c5fa8b3fcbce76fc4634a94005ac7c61188fd1f63ca6433850431",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-003.md"
+      },
+      "cited": {
+        "commit": "a429181d165e796049e3e1efc43880c75b2f83e4",
+        "utc": "2026-12-17T18:30:21Z",
+        "sha256": "a2d4a165e74c5fa8b3fcbce76fc4634a94005ac7c61188fd1f63ca6433850431",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-003.md"
+      },
+      "review": "awaiting independent review",
+      "ai_generated": true,
+      "confidence": "low",
+      "doi": null,
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-003 · Reversible Neuronal Dysfunction. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision a429181d165e. https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-003.md"
+    },
+    {
+      "id": "HYP-004",
+      "title": "Electrical and Metabolic Failure",
+      "question": "Could restoring electrical activity help only when the neuron has enough energy?",
+      "first": {
+        "commit": "a429181d165e796049e3e1efc43880c75b2f83e4",
+        "utc": "2026-12-17T18:30:21Z",
+        "sha256": "0d7208391849dc5f274c698bc5111d11b2e0ec3ba04c0480d99efbf8885ea1a7",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-004.md"
+      },
+      "cited": {
+        "commit": "4dc3fcbbbda52a101eb2f12adc5c79d02308925d",
+        "utc": "2026-12-17T21:26:37Z",
+        "sha256": "2267bf547cdfd6f3dccbde4ceb39842d46f31eb46da486eab23c96ba041a8871",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/4dc3fcbbbda52a101eb2f12adc5c79d02308925d/research/hypotheses/HYP-004.md"
+      },
+      "review": "awaiting independent review",
+      "ai_generated": true,
+      "confidence": "low",
+      "doi": null,
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-004 · Electrical and Metabolic Failure. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision 4dc3fcbbbda5. https://github.com/OSRPC/open-parkinsons-research/blob/4dc3fcbbbda52a101eb2f12adc5c79d02308925d/research/hypotheses/HYP-004.md"
+    },
+    {
+      "id": "HYP-005",
+      "title": "Dopamine Transmission Efficiency",
+      "question": "Can a neuron release more dopamine per arriving impulse without firing faster?",
+      "first": {
+        "commit": "a429181d165e796049e3e1efc43880c75b2f83e4",
+        "utc": "2026-12-17T18:30:21Z",
+        "sha256": "95f1f4fdcf89c84424e021e52fbe7cc83795fc6cc9255b5efff380113c0d9864",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-005.md"
+      },
+      "cited": {
+        "commit": "a429181d165e796049e3e1efc43880c75b2f83e4",
+        "utc": "2026-12-17T18:30:21Z",
+        "sha256": "95f1f4fdcf89c84424e021e52fbe7cc83795fc6cc9255b5efff380113c0d9864",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-005.md"
+      },
+      "review": "awaiting independent review",
+      "ai_generated": true,
+      "confidence": "low",
+      "doi": null,
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-005 · Dopamine Transmission Efficiency. AI-generated hypothesis draft, awaiting independent review. 2026-12-17, revision a429181d165e. https://github.com/OSRPC/open-parkinsons-research/blob/a429181d165e796049e3e1efc43880c75b2f83e4/research/hypotheses/HYP-005.md"
+    },
+    {
+      "id": "HYP-006",
+      "title": "α-synuclein clearance and neuronal bioelectrical restoration",
+      "question": "Can clearing abnormal α-synuclein restore electrical signalling and dopamine release?",
+      "first": {
+        "commit": "606889f2db9de81822a0f19ab13f8287a3be66a2",
+        "utc": "2026-12-17T18:57:29Z",
+        "sha256": "c530012f3eb80066c490f55741f0b84a4563e753d88551fad53ff4be780a4dd6",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/606889f2db9de81822a0f19ab13f8287a3be66a2/research/hypotheses/HYP-006.md"
+      },
+      "cited": {
+        "commit": "a20bfa81bd4835bf800d2211b0f21953281f927b",
+        "utc": "2026-12-18T00:27:34Z",
+        "sha256": "02229011a6726e26fecd402e9cb783995acc08510313a3dcc004ea2bc50bfd32",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/a20bfa81bd4835bf800d2211b0f21953281f927b/research/hypotheses/HYP-006.md"
+      },
+      "review": "awaiting independent review",
+      "ai_generated": true,
+      "confidence": "low",
+      "doi": null,
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-006 · α-synuclein clearance and neuronal bioelectrical restoration. AI-generated hypothesis draft, awaiting independent review. 2026-12-18, revision a20bfa81bd48. https://github.com/OSRPC/open-parkinsons-research/blob/a20bfa81bd4835bf800d2211b0f21953281f927b/research/hypotheses/HYP-006.md"
+    },
+    {
+      "id": "HYP-007",
+      "title": "Can blood vessels delay a blood-pressure warning sign until after motor symptoms begin?",
+      "question": "Can blood vessels delay a blood-pressure warning sign until after motor symptoms begin?",
+      "first": {
+        "commit": "645b2ed4467e58b9e7234cdebad2928c91522c69",
+        "utc": "2026-12-18T11:26:01Z",
+        "sha256": "bd69e94499987ac2aa17c98455332a46c08e981dbd5847f038add8a8d3017b76",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/645b2ed4467e58b9e7234cdebad2928c91522c69/research/hypotheses/HYP-007.md"
+      },
+      "cited": {
+        "commit": "645b2ed4467e58b9e7234cdebad2928c91522c69",
+        "utc": "2026-12-18T11:26:01Z",
+        "sha256": "bd69e94499987ac2aa17c98455332a46c08e981dbd5847f038add8a8d3017b76",
+        "url": "https://github.com/OSRPC/open-parkinsons-research/blob/645b2ed4467e58b9e7234cdebad2928c91522c69/research/hypotheses/HYP-007.md"
+      },
+      "review": "awaiting independent review",
+      "ai_generated": true,
+      "confidence": "low",
+      "doi": null,
+      "citation": "Open Parkinson’s Research (OSRPC). (2026). HYP-007 · Can blood vessels delay a blood-pressure warning sign until after motor symptoms begin? AI-generated hypothesis draft, awaiting independent review. 2026-12-18, revision 645b2ed4467e. https://github.com/OSRPC/open-parkinsons-research/blob/645b2ed4467e58b9e7234cdebad2928c91522c69/research/hypotheses/HYP-007.md"
+    }
+  ]
+}
