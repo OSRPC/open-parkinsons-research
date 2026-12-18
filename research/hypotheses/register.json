@@ -314,6 +314,40 @@
           "change": "Separated initiation from maintenance of recovery. Electrical stimulation can change aggregate signals beyond pS129. The test now requires temporal order and matched uptake. Confidence stays low because the full sequence remains unresolved."
         }
       ]
+    },
+    {
+      "id": "HYP-007",
+      "file": "HYP-007.md",
+      "updated": "2026-12-18",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [],
+      "question": "Can blood vessels delay a blood-pressure warning sign until after motor symptoms begin?",
+      "population": "People with polysomnography-confirmed isolated REM sleep behaviour disorder, low cardiac MIBG uptake and no diagnosed parkinsonism or dementia at entry.",
+      "hypothesis": "Preserved constriction of blood vessels can delay orthostatic hypotension despite cardiac sympathetic dysfunction. Losing this compensation could change whether hypotension appears before or after motor signs without changing the site of disease onset.",
+      "rivals": [
+        "A more widespread disease process causes both early pressure failure and faster progression. Distinct routes of disease spread could contribute.",
+        "Scan selection, medication and the timing of blood-pressure measurements can change which abnormality is detected first."
+      ],
+      "prediction": "At comparable cardiac uptake and striatal imaging, weaker vascular responses measured independently of the outcome should predict earlier sustained orthostatic hypotension more strongly than earlier parkinsonism.",
+      "weakening_result": "A precise absence of a vascular response gradient in later hypotension despite comparable imaging and follow-up would weaken the model. A gradient only when the pressure measurement defines both groups and outcome would favour measurement coupling.",
+      "next_check": "Compare pressure and motor outcomes at fixed follow-up by an independent baseline measure of vascular response within similar cardiac and striatal imaging groups.",
+      "sources": [
+        "10.1186/s12883-024-03822-w",
+        "10.1016/j.parkreldis.2014.01.003",
+        "10.1212/WNL.58.8.1247",
+        "10.1093/brain/awaa238",
+        "10.3390/medicina62061116"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "base_commit": "1433d4bb95082c1cb082e6015f1e254c0fba6b74",
+          "change": "Opened. Published margins require frequent low cardiac uptake without orthostatic hypotension. The comparison suggesting vascular compensation uses pressure in both the group definition and the outcome. The order of onset remains unresolved."
+        }
+      ]
     }
   ]
 }
