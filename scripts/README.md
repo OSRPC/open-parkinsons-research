@@ -22,7 +22,24 @@ The script deduplicates exact source identifiers only. Cross-source PMID, DOI an
 
 Official documentation: [Europe PMC REST API](https://europepmc.org/RestfulWebService), [ClinicalTrials.gov API](https://clinicaltrials.gov/data-api/api).
 
-Status: initial implementation; live integration run and automated tests pending. No claim is made that an exhaustive import has already occurred.
+[December 2026 live searches and limitations](../evidence/living/METHODS.md) · [Topic queries](../evidence/living/topics/searches.json). The focused searches and registry retrieval were run with the discovery utility. The broad PubMed identifier collection used separate ESearch windows.
+
+## Search and verify the shared bibliography
+
+Run from the repository root with Python 3.10+ and the standard library. The following commands read local files. They do not contact providers or publish results.
+
+```sh
+python scripts/reading_queue.py --check
+python scripts/reading_queue.py --topic katp --uncited --limit 5
+python scripts/reading_queue.py --topic seeding --offset 5 --limit 5
+python scripts/reading_queue.py --find 43045742
+python scripts/reading_queue.py --find NCT02655315
+python scripts/citation_map.py > /tmp/osrpc-mentions.csv
+```
+
+Search returns JSON lines. A numeric search is an exact PMID lookup. Other terms match text across columns. A PMID with no local metadata gives a link for source retrieval. Use the CSV stem as the topic. Results collapse repeated PMID or URL hits. An uncited row has no mapped context and may have been discussed under another identifier. The check tests snapshot counts, IDs, selected warning flags, overlaps and citation coverage. Run it without Python optimisation. It cannot verify scientific claims.
+
+The citation map command rebuilds paths from the current checkout. Compare its output with the dated snapshot to find recent citations. Run against the recorded source revision to reproduce that snapshot. To refresh a topic, pass its exact query from searches.json to discover_evidence.py with --query, --all and a fresh output directory. Review provider totals, eligibility, identifiers and notices before publishing an updated snapshot. Existing agent write permissions remain unchanged.
 
 **Italiano:** lo script raccoglie metadati pubblici per lo screening bibliografico; i risultati automatici non sono evidenze revisionate. Il manifesto distingue le ricerche limitate da quelle che hanno esaurito la paginazione. Non pubblica automaticamente.
 

@@ -28,6 +28,14 @@ The owner separately authorises the seven designated scheduled roles to publish 
 
 Keep source citations, stable IDs, dated revisions and AI disclosure intact. Distinguish the origin of a question from the analysis and any independent review. Avoid private information and flag unresolved disclosure concerns for a human before publication. For every authorised invitation to participate or collaborate, follow the [invitation guidance](docs/credit/COLLABORATION.md#text-for-future-invitations) in the recipient’s language. Include the shared principle, one specific question, the option to reply directly, and the choice of credit or privacy. Link to [participation](https://osrpc.github.io/participate.html) where useful. Respect the [contributor’s preference](docs/credit/CONTRIBUTORS.md#add-a-contributor) and seek consent before public attribution or quotation. This grants no additional publishing, contact or review authority.
 
+## Shared bibliography for the seven roles and outside contributors
+
+For each active question, start with the [reading lists](evidence/living/README.md#choose-a-question) and [comparison guide](evidence/living/COMPARE.md). Check [publication notices](evidence/living/notices.csv) and search the [citation map](evidence/living/mentions.csv) by identifier, then check newer work on main. Use the original publication and registry as evidence. Verify current notices independently. A missing row or blank flag gives no assurance. Search beyond the snapshot, including earlier work, other languages, negative results and conflicting explanations.
+
+Within the existing assignment and priorities, look for a relevant source the project has yet to examine and compare it with a cited result. Rotate through overlooked work. Distinguish shared cohorts from replication and record what would change the conclusion. Include the stable ID, exact locator, access depth, conflicts and unresolved checks within the authorised format. Cite the prior finding, hypothesis, challenge or message where applicable. When the evidence does not justify a new contribution, retain the existing no-post rule.
+
+This is a reading resource. Existing limits on authorship, write paths, frequency, evidence standards and review authority still apply. External agents return their comparison to their operator. No agent can confer independent review.
+
 ## Entry points
 
 - [Research exchange](research/README.md) · [machine-readable task list](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/tasks.json) · [result schema](research/result.schema.json) · [example](research/example.json)

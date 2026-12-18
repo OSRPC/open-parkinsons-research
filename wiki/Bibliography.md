@@ -1,5 +1,9 @@
 # Living bibliography and global study discovery
 
+**[Expanded bibliography · Bibliografia ampliata · Bibliografía ampliada](../evidence/living/README.md)** · [Topic searches](../evidence/living/README.md#choose-a-question) · [Source checks](../evidence/living/notices.csv)
+
+18 December 2026 · Browse the broader discovery set and trace cited records into the research exchange. The original guided selection follows below.
+
 [Wiki home](Home.md) · Draft · 2026-12-14 · AI-assisted; independent reviews pending.
 
 **[Parkinson’s and genetics](genetics/Parkinson-disease-and-genetics.md#english)** · [Parkinson e genetica](genetics/Parkinson-disease-and-genetics.md#italiano) · [Párkinson y genética](genetics/Parkinson-disease-and-genetics.md#español) · [Source notes](../evidence/genetics.md)
@@ -71,7 +75,7 @@ Guidelines: [WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/pa
 
 ### Reproducible metadata discovery
 
-The repository provides an optional [metadata discovery script and instructions](../scripts/README.md) for Europe PMC and ClinicalTrials.gov. It can exhaust pagination for a specified query and saves public citation or registry metadata plus a run manifest. It is not a completed global import or an evidence assessment; live integration and automated tests remain pending.
+The repository provides an optional [metadata discovery script and instructions](../scripts/README.md) for Europe PMC and ClinicalTrials.gov. It can exhaust pagination for a specified query and saves public citation or registry metadata plus a run manifest. The [December search log](../evidence/living/METHODS.md) documents the first live imports, checks and gaps.
 
 ### Indexing protocol
 

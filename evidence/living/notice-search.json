@@ -1,0 +1,10 @@
+{
+  "count": "436",
+  "retmax": "436",
+  "retstart": "0",
+  "translationset": [],
+  "querytranslation": "(\"Parkinson Disease\"[MeSH Terms] OR \"parkinson*\"[Title/Abstract]) AND (\"retracted publication\"[Publication Type] OR \"Retraction Notice\"[Publication Type] OR \"expression of concern\"[Publication Type])",
+  "date": "2026-12-18",
+  "database": "PubMed",
+  "scope": "Search plus linked records and targeted checks of citations. See METHODS.md."
+}

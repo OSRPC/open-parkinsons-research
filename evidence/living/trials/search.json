@@ -1,0 +1,19 @@
+{
+  "source": "trials",
+  "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+  "request_params": {
+    "query.cond": "Parkinson Disease",
+    "format": "json",
+    "pageSize": 500,
+    "countTotal": "true"
+  },
+  "started_utc": "2026-12-18T13:38:34.579016+00:00",
+  "finished_utc": "2026-12-18T13:39:28.064754+00:00",
+  "provider_reported_total": 5123,
+  "pages": 11,
+  "raw_records": 5123,
+  "distinct_source_records": 5123,
+  "termination": "pagination_exhausted",
+  "count_matches_reported_total": true,
+  "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+}

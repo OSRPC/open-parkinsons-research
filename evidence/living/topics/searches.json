@@ -1,0 +1,648 @@
+{
+  "access": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"access to care\" OR TITLE_ABS:\"health disparities\" OR TITLE_ABS:\"lived experience\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:25.990451+00:00",
+    "finished_utc": "2026-12-18T13:41:36.017828+00:00",
+    "provider_reported_total": 171,
+    "pages": 1,
+    "raw_records": 171,
+    "distinct_source_records": 171,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "clearance": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"synuclein clearance\" OR TITLE_ABS:\"clearance of alpha-synuclein\" OR TITLE_ABS:prasinezumab OR TITLE_ABS:cinpanemab OR TITLE_ABS:emrusolmin)",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:43.760735+00:00",
+    "finished_utc": "2026-12-18T13:40:47.040204+00:00",
+    "provider_reported_total": 94,
+    "pages": 1,
+    "raw_records": 94,
+    "distinct_source_records": 94,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "cognition": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:ambroxol OR (TITLE_ABS:glucocerebrosidase AND TITLE_ABS:cognit*))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:20.676574+00:00",
+    "finished_utc": "2026-12-18T13:40:27.424107+00:00",
+    "provider_reported_total": 172,
+    "pages": 1,
+    "raw_records": 172,
+    "distinct_source_records": 172,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "dbs": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"deep brain stimulation\" AND (TITLE_ABS:randomized OR TITLE_ABS:randomised OR TITLE_ABS:EARLYSTIM))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:44.346234+00:00",
+    "finished_utc": "2026-12-18T13:40:55.406534+00:00",
+    "provider_reported_total": 383,
+    "pages": 1,
+    "raw_records": 383,
+    "distinct_source_records": 383,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "diagnosis": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"diagnostic criteria\" AND (TITLE_ABS:accuracy OR TITLE_ABS:validation OR TITLE_ABS:autopsy))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:14.409243+00:00",
+    "finished_utc": "2026-12-18T13:42:22.125647+00:00",
+    "provider_reported_total": 173,
+    "pages": 1,
+    "raw_records": 173,
+    "distinct_source_records": 173,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "energy": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND ((TITLE_ABS:pacemaking OR TITLE_ABS:firing OR TITLE_ABS:excitability) AND (TITLE_ABS:mitochondri* OR TITLE_ABS:energetic* OR TITLE_ABS:ATP OR TITLE_ABS:metabolic))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:36.376935+00:00",
+    "finished_utc": "2026-12-18T13:40:43.759630+00:00",
+    "provider_reported_total": 72,
+    "pages": 1,
+    "raw_records": 72,
+    "distinct_source_records": 72,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "falls": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:falls AND (TITLE_ABS:\"randomized controlled trial\" OR TITLE_ABS:\"randomised controlled trial\" OR TITLE_ABS:\"systematic review\"))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:52.244469+00:00",
+    "finished_utc": "2026-12-18T13:42:01.947982+00:00",
+    "provider_reported_total": 236,
+    "pages": 1,
+    "raw_records": 236,
+    "distinct_source_records": 236,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "food": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:mucuna OR TITLE_ABS:\"Vicia faba\" OR TITLE_ABS:\"broad beans\" OR TITLE_ABS:\"fava beans\" OR TITLE_ABS:\"dietary levodopa\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:47.041024+00:00",
+    "finished_utc": "2026-12-18T13:40:53.065950+00:00",
+    "provider_reported_total": 83,
+    "pages": 1,
+    "raw_records": 83,
+    "distinct_source_records": 83,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "gait": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"freezing of gait\" AND (TITLE_ABS:cueing OR TITLE_ABS:speech OR TITLE_ABS:stuttering OR TITLE_ABS:rehabilitation))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:52.078008+00:00",
+    "finished_utc": "2026-12-18T13:40:58.017919+00:00",
+    "provider_reported_total": 258,
+    "pages": 1,
+    "raw_records": 258,
+    "distinct_source_records": 258,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "genes": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"gene therapy\" AND (TITLE_ABS:GDNF OR TITLE_ABS:AADC OR TITLE_ABS:neurturin OR TITLE_ABS:trial))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:08.654703+00:00",
+    "finished_utc": "2026-12-18T13:42:14.408819+00:00",
+    "provider_reported_total": 199,
+    "pages": 1,
+    "raw_records": 199,
+    "distinct_source_records": 199,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "genetics": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:\"genetic testing\" OR TITLE_ABS:\"genetic counselling\" OR TITLE_ABS:\"polygenic risk\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:57.872572+00:00",
+    "finished_utc": "2026-12-18T13:41:44.355655+00:00",
+    "provider_reported_total": 1535,
+    "pages": 3,
+    "raw_records": 1535,
+    "distinct_source_records": 1535,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "glp1": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:exenatide OR TITLE_ABS:lixisenatide OR TITLE_ABS:\"GLP-1 receptor agonist\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:04.132531+00:00",
+    "finished_utc": "2026-12-18T13:41:11.607530+00:00",
+    "provider_reported_total": 73,
+    "pages": 1,
+    "raw_records": 73,
+    "distinct_source_records": 73,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "gut": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"gut microbiota\" AND (TITLE_ABS:trial OR TITLE_ABS:cohort OR TITLE_ABS:transplant*))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:11.607869+00:00",
+    "finished_utc": "2026-12-18T13:41:19.695932+00:00",
+    "provider_reported_total": 163,
+    "pages": 1,
+    "raw_records": 163,
+    "distinct_source_records": 163,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "immune": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:immunotherapy OR TITLE_ABS:\"immune therapy\" OR TITLE_ABS:\"anti-inflammatory therapy\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:19.696408+00:00",
+    "finished_utc": "2026-12-18T13:41:27.782455+00:00",
+    "provider_reported_total": 254,
+    "pages": 1,
+    "raw_records": 254,
+    "distinct_source_records": 254,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "iron": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:deferiprone OR (TITLE:iron AND TITLE_ABS:progression))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:19.674390+00:00",
+    "finished_utc": "2026-12-18T13:40:26.998213+00:00",
+    "provider_reported_total": 120,
+    "pages": 1,
+    "raw_records": 120,
+    "distinct_source_records": 120,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "katp": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR TITLE_ABS:\"dopaminergic neurons\") AND (TITLE_ABS:glibenclamide OR TITLE_ABS:glyburide OR TITLE_ABS:KATP OR TITLE_ABS:\"ATP-sensitive potassium\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:39:29.795571+00:00",
+    "finished_utc": "2026-12-18T13:39:37.806641+00:00",
+    "provider_reported_total": 111,
+    "pages": 1,
+    "raw_records": 111,
+    "distinct_source_records": 111,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "levodopa": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"motor fluctuations\" AND (TITLE_ABS:levodopa OR TITLE_ABS:infusion))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:53.952291+00:00",
+    "finished_utc": "2026-12-18T13:42:20.486390+00:00",
+    "provider_reported_total": 1345,
+    "pages": 3,
+    "raw_records": 1345,
+    "distinct_source_records": 1345,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "membrane": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"input resistance\" OR TITLE_ABS:\"membrane conductance\" OR TITLE_ABS:\"membrane permeabilization\" OR TITLE_ABS:\"membrane permeability\" OR TITLE_ABS:\"electrical activity\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:27.000135+00:00",
+    "finished_utc": "2026-12-18T13:40:36.376574+00:00",
+    "provider_reported_total": 207,
+    "pages": 1,
+    "raw_records": 207,
+    "distinct_source_records": 207,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "models": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"computational model\" AND (TITLE_ABS:dopamine OR TITLE_ABS:neuron*))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:40.238091+00:00",
+    "finished_utc": "2026-12-18T13:42:46.938587+00:00",
+    "provider_reported_total": 82,
+    "pages": 1,
+    "raw_records": 82,
+    "distinct_source_records": 82,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "nonmotor": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"non-motor symptoms\" AND (TITLE_ABS:trial OR TITLE_ABS:longitudinal))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:44.885107+00:00",
+    "finished_utc": "2026-12-18T13:41:53.951602+00:00",
+    "provider_reported_total": 413,
+    "pages": 1,
+    "raw_records": 413,
+    "distinct_source_records": 413,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "orthostatic": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND TITLE_ABS:\"orthostatic hypotension\"",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:39:29.796614+00:00",
+    "finished_utc": "2026-12-18T13:39:44.360221+00:00",
+    "provider_reported_total": 991,
+    "pages": 1,
+    "raw_records": 991,
+    "distinct_source_records": 991,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "oxidation": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"oxidative stress\" AND (TITLE_ABS:\"clinical trial\" OR TITLE_ABS:\"NAD+\" OR TITLE_ABS:nicotinamide))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:01.948726+00:00",
+    "finished_utc": "2026-12-18T13:42:08.654207+00:00",
+    "provider_reported_total": 141,
+    "pages": 1,
+    "raw_records": 141,
+    "distinct_source_records": 141,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "plasticity": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:neuroplasticity AND (TITLE_ABS:rehabilitation OR TITLE_ABS:exercise OR TITLE_ABS:training))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:55.406990+00:00",
+    "finished_utc": "2026-12-18T13:41:04.131710+00:00",
+    "provider_reported_total": 93,
+    "pages": 1,
+    "raw_records": 93,
+    "distinct_source_records": 93,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "prevention": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"prevention trial\" OR TITLE_ABS:\"disease modification\" OR TITLE_ABS:\"disease-modifying trials\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:20.488699+00:00",
+    "finished_utc": "2026-12-18T13:42:33.002036+00:00",
+    "provider_reported_total": 342,
+    "pages": 1,
+    "raw_records": 342,
+    "distinct_source_records": 342,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "proteins": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"alpha-synuclein\" AND (TITLE_ABS:\"membrane disruption\" OR TITLE_ABS:\"membrane binding\" OR TITLE_ABS:\"pore formation\" OR TITLE_ABS:\"ion channels\"))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:33.770308+00:00",
+    "finished_utc": "2026-12-18T13:42:40.237776+00:00",
+    "provider_reported_total": 35,
+    "pages": 1,
+    "raw_records": 35,
+    "distinct_source_records": 35,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "recovery": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"compensatory sprouting\" OR TITLE_ABS:\"neuronal recovery\" OR TITLE_ABS:\"reversible dysfunction\" OR TITLE_ABS:\"axonal sprouting\" OR TITLE_ABS:\"neuronal rescue\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:27.425719+00:00",
+    "finished_utc": "2026-12-18T13:40:36.405981+00:00",
+    "provider_reported_total": 33,
+    "pages": 1,
+    "raw_records": 33,
+    "distinct_source_records": 33,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "release": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"dopamine release\" AND (TITLE_ABS:vesicle* OR TITLE_ABS:reuptake OR TITLE_ABS:\"action potential\" OR TITLE_ABS:firing OR TITLE_ABS:exocytosis))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:36.406342+00:00",
+    "finished_utc": "2026-12-18T13:40:44.345637+00:00",
+    "provider_reported_total": 53,
+    "pages": 1,
+    "raw_records": 53,
+    "distinct_source_records": 53,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "seeding": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:LRRK2 AND (TITLE_ABS:seeding OR TITLE_ABS:\"seed amplification\" OR TITLE_ABS:\"RT-QuIC\" OR TITLE_ABS:olfaction))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:21.678845+00:00",
+    "finished_utc": "2026-12-18T13:40:26.483324+00:00",
+    "provider_reported_total": 44,
+    "pages": 1,
+    "raw_records": 44,
+    "distinct_source_records": 44,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "sleep": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"REM sleep behavior disorder\" AND (TITLE_ABS:conversion OR TITLE_ABS:prodromal))",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:41:45.885592+00:00",
+    "finished_utc": "2026-12-18T13:41:52.243736+00:00",
+    "provider_reported_total": 296,
+    "pages": 1,
+    "raw_records": 296,
+    "distinct_source_records": 296,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "toxins": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:trichloroethylene OR TITLE_ABS:\"toxic parkinsonism\" OR TITLE_ABS:\"pesticide exposure\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:53.066341+00:00",
+    "finished_utc": "2026-12-18T13:40:57.871760+00:00",
+    "provider_reported_total": 251,
+    "pages": 1,
+    "raw_records": 251,
+    "distinct_source_records": 251,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "transplant": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:\"cell replacement\" OR TITLE_ABS:\"stem cell transplantation\" OR TITLE_ABS:\"dopaminergic grafts\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:58.018745+00:00",
+    "finished_utc": "2026-12-18T13:41:25.989678+00:00",
+    "provider_reported_total": 512,
+    "pages": 1,
+    "raw_records": 512,
+    "distinct_source_records": 512,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "vessels": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:baroreflex OR TITLE_ABS:\"vascular compensation\" OR TITLE_ABS:\"orthostatic intolerance\" OR TITLE_ABS:\"sympathetic denervation\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:33.002934+00:00",
+    "finished_utc": "2026-12-18T13:42:41.528616+00:00",
+    "provider_reported_total": 268,
+    "pages": 1,
+    "raw_records": 268,
+    "distinct_source_records": 268,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "vestibular": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:vestibular OR TITLE_ABS:labyrinthitis OR TITLE_ABS:vertigo)",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:42:22.126251+00:00",
+    "finished_utc": "2026-12-18T13:42:33.769720+00:00",
+    "provider_reported_total": 322,
+    "pages": 1,
+    "raw_records": 322,
+    "distinct_source_records": 322,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  },
+  "voice": {
+    "source": "literature",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "request_params": {
+      "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (TITLE_ABS:dysarthria OR TITLE_ABS:\"speech therapy\" OR TITLE_ABS:\"LSVT LOUD\" OR TITLE_ABS:\"voice treatment\")",
+      "format": "json",
+      "resultType": "lite",
+      "pageSize": 1000
+    },
+    "started_utc": "2026-12-18T13:40:26.483618+00:00",
+    "finished_utc": "2026-12-18T13:40:52.077173+00:00",
+    "provider_reported_total": 812,
+    "pages": 1,
+    "raw_records": 812,
+    "distinct_source_records": 812,
+    "termination": "pagination_exhausted",
+    "count_matches_reported_total": true,
+    "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+  }
+}

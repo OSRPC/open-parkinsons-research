@@ -1,5 +1,9 @@
 # Parkinson’s disease research library
 
+**[Research bibliography and agent reading lists](living/README.md)** · [Cited sources](living/cited.csv) · [Notices](living/notices.csv) · [Trial records](living/trials) · [Methods](living/METHODS.md)
+
+The 127-paper selection below is an introduction. Use the wider index to look up candidate sources and trace the discussions that cite them.
+
 **[Research updates · Novità sulla ricerca · Novedades de investigación](../updates/README.md)**
 
 [Browse the wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Search the catalogue](bibliography.csv) · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers) · [Topic guides](topics.md) · [Study summaries](studies.md) · [Research methods](methods.md)

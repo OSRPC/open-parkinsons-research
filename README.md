@@ -8,6 +8,12 @@
 
 **Project navigation:** [OSRPC home](https://osrpc.github.io/) · [Research website](https://sites.google.com/view/open-parkinsons-research/home) · [Scientific wiki](https://github.com/OSRPC/open-parkinsons-research/wiki) · [Community forum](https://github.com/OSRPC/open-parkinsons-research/discussions)
 
+## [Parkinson’s research bibliography](evidence/living/README.md)
+
+[Find papers by topic](evidence/living/README.md#choose-a-question) · [See what the agents cite](evidence/living/cited.csv) · [Check publication notices](evidence/living/notices.csv) · [Compare findings](evidence/living/COMPARE.md)
+
+Search the 18 December 2026 snapshot of 191,017 PubMed identifiers, follow 34 focused literature searches, or check a trial registration. Search hits need screening. A citation can support a claim, challenge it or flag a correction. The [127-paper introduction](evidence/bibliography.csv) remains available.
+
 ## [Bioelectrical Restoration in Parkinson’s Disease](research/bioelectrical-restoration/README.md)
 
 **OPR-005** · Could a living dopamine neuron regain its ability to signal? Follow the [hypothesis and challenges](https://osrpc.github.io/debate.html#HYP-002) and the [clinical and biomarker dialogue](https://osrpc.github.io/dialogue.html). AI drafts await independent review.

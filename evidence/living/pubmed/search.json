@@ -1,0 +1,222 @@
+{
+  "database": "PubMed",
+  "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+  "date": "2026-12-18",
+  "translation": "\"Parkinson Disease\"[MeSH Terms] OR \"parkinson*\"[Title/Abstract]",
+  "retmax": 9999,
+  "reported": 191017,
+  "unique": 191017,
+  "access": "IDs only, unscreened",
+  "partitions": [
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 1:3000000[uid]",
+      "total": 7146,
+      "utc": "2026-12-18T13:40:02.563433+00:00",
+      "first_uid": 1,
+      "last_uid": 3000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 3000001:6000000[uid]",
+      "total": 6163,
+      "utc": "2026-12-18T13:40:06.201083+00:00",
+      "first_uid": 3000001,
+      "last_uid": 6000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 6000001:9000000[uid]",
+      "total": 7572,
+      "utc": "2026-12-18T13:40:06.411655+00:00",
+      "first_uid": 6000001,
+      "last_uid": 9000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 9000001:10500000[uid]",
+      "total": 4859,
+      "utc": "2026-12-18T13:40:13.301712+00:00",
+      "first_uid": 9000001,
+      "last_uid": 10500000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 10500001:12000000[uid]",
+      "total": 5783,
+      "utc": "2026-12-18T13:40:16.266696+00:00",
+      "first_uid": 10500001,
+      "last_uid": 12000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 12000001:14000000[uid]",
+      "total": 4872,
+      "utc": "2026-12-18T13:40:09.579136+00:00",
+      "first_uid": 12000001,
+      "last_uid": 14000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 14000001:16000000[uid]",
+      "total": 6365,
+      "utc": "2026-12-18T13:40:13.250617+00:00",
+      "first_uid": 14000001,
+      "last_uid": 16000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 16000001:18000000[uid]",
+      "total": 8123,
+      "utc": "2026-12-18T13:40:16.438805+00:00",
+      "first_uid": 16000001,
+      "last_uid": 18000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 18000001:20000000[uid]",
+      "total": 8500,
+      "utc": "2026-12-18T13:40:19.937536+00:00",
+      "first_uid": 18000001,
+      "last_uid": 20000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 20000001:22000000[uid]",
+      "total": 8850,
+      "utc": "2026-12-18T13:40:19.939905+00:00",
+      "first_uid": 20000001,
+      "last_uid": 22000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 22000001:23500000[uid]",
+      "total": 7417,
+      "utc": "2026-12-18T13:40:25.834218+00:00",
+      "first_uid": 22000001,
+      "last_uid": 23500000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 23500001:25000000[uid]",
+      "total": 7596,
+      "utc": "2026-12-18T13:40:25.920369+00:00",
+      "first_uid": 23500001,
+      "last_uid": 25000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 25000001:26500000[uid]",
+      "total": 7845,
+      "utc": "2026-12-18T13:40:28.902831+00:00",
+      "first_uid": 25000001,
+      "last_uid": 26500000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 26500001:28000000[uid]",
+      "total": 7487,
+      "utc": "2026-12-18T13:40:28.871007+00:00",
+      "first_uid": 26500001,
+      "last_uid": 28000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 28000001:29500000[uid]",
+      "total": 8418,
+      "utc": "2026-12-18T13:40:32.702814+00:00",
+      "first_uid": 28000001,
+      "last_uid": 29500000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 29500001:31000000[uid]",
+      "total": 8580,
+      "utc": "2026-12-18T13:40:32.705520+00:00",
+      "first_uid": 29500001,
+      "last_uid": 31000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 31000001:32000000[uid]",
+      "total": 5849,
+      "utc": "2026-12-18T13:40:35.717388+00:00",
+      "first_uid": 31000001,
+      "last_uid": 32000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 32000001:33000000[uid]",
+      "total": 5840,
+      "utc": "2026-12-18T13:40:35.594154+00:00",
+      "first_uid": 32000001,
+      "last_uid": 33000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 33000001:34000000[uid]",
+      "total": 6054,
+      "utc": "2026-12-18T13:40:38.689107+00:00",
+      "first_uid": 33000001,
+      "last_uid": 34000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 34000001:35000000[uid]",
+      "total": 6084,
+      "utc": "2026-12-18T13:40:38.698514+00:00",
+      "first_uid": 34000001,
+      "last_uid": 35000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 35000001:36000000[uid]",
+      "total": 5871,
+      "utc": "2026-12-18T13:40:42.118380+00:00",
+      "first_uid": 35000001,
+      "last_uid": 36000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 36000001:37000000[uid]",
+      "total": 5729,
+      "utc": "2026-12-18T13:40:42.075453+00:00",
+      "first_uid": 36000001,
+      "last_uid": 37000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 37000001:38000000[uid]",
+      "total": 5956,
+      "utc": "2026-12-18T13:40:45.566714+00:00",
+      "first_uid": 37000001,
+      "last_uid": 38000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 38000001:39000000[uid]",
+      "total": 6243,
+      "utc": "2026-12-18T13:40:45.552974+00:00",
+      "first_uid": 38000001,
+      "last_uid": 39000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 39000001:40000000[uid]",
+      "total": 6169,
+      "utc": "2026-12-18T13:40:48.811660+00:00",
+      "first_uid": 39000001,
+      "last_uid": 40000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 40000001:41000000[uid]",
+      "total": 6926,
+      "utc": "2026-12-18T13:40:48.862383+00:00",
+      "first_uid": 40000001,
+      "last_uid": 41000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 41000001:42000000[uid]",
+      "total": 6654,
+      "utc": "2026-12-18T13:40:52.226333+00:00",
+      "first_uid": 41000001,
+      "last_uid": 42000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 42000001:43000000[uid]",
+      "total": 6559,
+      "utc": "2026-12-18T13:40:52.246108+00:00",
+      "first_uid": 42000001,
+      "last_uid": 43000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 43000001:44000000[uid]",
+      "total": 1507,
+      "utc": "2026-12-18T13:40:55.749907+00:00",
+      "first_uid": 43000001,
+      "last_uid": 44000000
+    },
+    {
+      "query": "(\"Parkinson Disease\"[MeSH Terms] OR parkinson*[Title/Abstract]) AND 44000001:99999999[uid]",
+      "total": 0,
+      "utc": "2026-12-18T13:40:55.567469+00:00",
+      "first_uid": 44000001,
+      "last_uid": 99999999
+    }
+  ]
+}
