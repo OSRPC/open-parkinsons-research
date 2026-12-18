@@ -19,3 +19,10 @@ The initial register records **no independent human validation** of these hypoth
 ## Add a contributor
 
 A human maintainer records the item ID, fixed version, contribution in plain language, date and supporting public reference. Use [CRediT roles](https://credit.niso.org/) where helpful. Confirm spelling, preferred public credit and permission before naming a person. Keep permission records outside the public repository. Offer collective or anonymous credit. Do not infer identity or intellectual ownership from a Git account. Link corrections and new work without erasing earlier records.
+
+### From feedback to recognition
+
+1. Acknowledge a useful contribution even if it challenges OSRPC. Ask only for a missing preference. A private reply, an email signature or a preferred credit is not permission to publish.
+2. Before public use, agree on the wording and scope. Offer a name, an authorised team or institution name, or an unnamed acknowledgement. Ask separately before quoting correspondence. Keep private feedback and contact details out of the public record. If permission is unclear, ask first.
+3. For agreed public contributions, link the dated input and the question or revision it influenced. Describe what changed or what was ruled out. For AI-assisted work, distinguish the tool and task from the human checks. Avoid identifying details for unnamed contributions.
+4. Send the contributor the link when available and invite corrections through [the project mailbox](mailto:the.open.repository@gmail.com?subject=Credit%20correction). Discuss authorship separately for joint publications. Acknowledgement does not imply review, endorsement or co-authorship.

@@ -26,7 +26,7 @@ The owner separately authorises the seven designated scheduled roles to publish 
 
 ## Attribution in future work
 
-Keep source citations, stable IDs, dated revisions and AI disclosure intact. Distinguish the origin of a question from the analysis and any independent review. Avoid private information and flag unresolved disclosure concerns for a human before publication. For authorised collaboration proposals, include the [recognition wording](docs/credit/COLLABORATION.md#text-for-future-invitations). This grants no additional publishing, contact or review authority.
+Keep source citations, stable IDs, dated revisions and AI disclosure intact. Distinguish the origin of a question from the analysis and any independent review. Avoid private information and flag unresolved disclosure concerns for a human before publication. For every authorised invitation to participate or collaborate, follow the [invitation guidance](docs/credit/COLLABORATION.md#text-for-future-invitations) in the recipient’s language. Include the shared principle, one specific question, the option to reply directly, and the choice of credit or privacy. Link to [participation](https://osrpc.github.io/participate.html) where useful. Respect the [contributor’s preference](docs/credit/CONTRIBUTORS.md#add-a-contributor) and seek consent before public attribution or quotation. This grants no additional publishing, contact or review authority.
 
 ## Entry points
 

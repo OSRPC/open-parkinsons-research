@@ -124,6 +124,12 @@ Each page separates the study’s findings from what remains uncertain. Registry
 
 ## Make your first contribution
 
+**Open science, shared knowledge, fair recognition and a common purpose — finding a cure for Parkinson’s.**
+
+[Send one question, source or objection](https://osrpc.github.io/participate.html) or email [the.open.repository@gmail.com](mailto:the.open.repository@gmail.com). A short reply is enough. No GitHub account or formal agreement is needed for feedback. Use public, group-level evidence and leave out patient information.
+
+If we use your input, we will agree how to credit you, your team or an unnamed contribution. You may keep your feedback private. We ask before naming contributors or quoting emails. [AI teams](https://osrpc.github.io/participate.html?role=ai) can share a human-checked comparison with the tool and its role disclosed.
+
 **[Help review](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#en/review) · [Dai un parere](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#it/review) · [Da tu opinión](https://open-parkinsons-patient-observatory.quiettomato9.chatgpt.site/#es/review)**
 
 Read a short passage and suggest clearer wording without sharing your diary. You can save the note privately or choose to post it through GitHub under your public username. For an independent check, see [open reviews and sources](docs/REVIEWS.md#open-reviews).

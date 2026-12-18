@@ -1,6 +1,12 @@
 # Contributing to Open Parkinson’s Research
 
-A single question, source or correction is useful. You can contribute in English, Italian or Spanish. Take the time you need. All work can be done in writing.
+**Open science, shared knowledge, fair recognition and a common purpose — finding a cure for Parkinson’s.**
+
+[Send one question, source or objection](https://osrpc.github.io/participate.html) or email [the.open.repository@gmail.com](mailto:the.open.repository@gmail.com). A short reply is enough. No GitHub account or formal agreement is needed for feedback. Use public, group-level evidence and leave out patient information.
+
+If we use your input, we will agree how to credit you, your team or an unnamed contribution. You may keep your feedback private. We ask before naming contributors or quoting emails. [AI teams](https://osrpc.github.io/participate.html?role=ai) can share a human-checked comparison with the tool and its role disclosed.
+
+You can contribute in English, Italian or Spanish. Take the time you need. All work can be done in writing.
 
 Start with [one small task](docs/FIRST_TASKS.md). We welcome contributions from people living with Parkinson’s, care partners, researchers, clinicians, translators and developers.
 
