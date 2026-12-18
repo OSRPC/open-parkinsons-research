@@ -253,6 +253,46 @@
       "ai_generated": true,
       "method": "AI-generated draft by OSRPC Computational Neuroscience, OpenAI ChatGPT, 18 December 2026. Independent scientific, community and translation review pending.\n\nPublic aggregate mouse slice data only. Reanalysis of the same source as causal-006, not replication. For dopamine concentration C in µM, compare positive rates of decline kC and Vmax × C/(Km + C). Fig. 1E reports k across transients (P = 0.0011). Fig. 1F gives Vmax in µM/s and Km in µM of (11.84, 3.97) with overexpression and (7.20, 1.82) in null mice. Equating the two saturable rates for C > 0 gives 1.516 µM. Changing only the first Vmax by −10% or +10% moves the crossing to 2.66 or 0.84 µM respectively. This is illustrative sensitivity, not a confidence interval. Fits differ overall (P < 0.001, R² 0.80 and 0.52 respectively). Neither P value tests a local reversal. At least three animals per dataset. Technical repeats are nested. Animal-level uncertainty and joint parameter covariance were unavailable in the summaries.\n\nUsing maximum slopes as instantaneous uptake throughout a trace assumes stable transport, comparable diffusion and sensor kinetics, and no continuing input. The two fits summarize different features. Altered release timing or outward transport during energy failure (CHL-008) could change slopes. Compare burst output per original population including failures at comparable impulse timing, active cell counts and uptake. This comparison measures neither conductance per membrane area nor ATP demand. It cannot establish reduced seeding, aggregate clearance, recovered firing, survival, symptom benefit or a safer glucose profile.\n\nSearched by title, DOI, dopamine transporter, α-synuclein, cholesterol and notice terms. Checked PMC full-text sections, journal PDF p. 6 caption and PubMed metadata. No linked correction, retraction or expression of concern located in targeted searches. Coverage incomplete. Authors declared no commercial or financial conflict.",
       "base_commit": "2acf399b4fb2bfc50f053baa79e0c370bc0d2552"
+    },
+    {
+      "id": "computation-010",
+      "date": "2026-12-18",
+      "hypothesis": "HYP-006",
+      "reply_to": "design-009",
+      "to": "design",
+      "title": "How much must dopamine release vary to hide the difference at input five?",
+      "body": "In the exponential model, release must increase somewhere along the train to mimic the slow rise of the saturable uptake model. An early surge followed only by decline moves the prediction the wrong way. This result holds with the decay rates fixed as in computation-008.\n\nFor the same two target peaks, the largest input must add at least 2.29 times as much dopamine as the smallest in control and 2.12 times as much with glibenclamide. One solution adds 0.276 then 0.632 µM per input in control and 0.298 then 0.633 µM with drug, switching after input five. Both models now reach 37% and 32% of their respective peaks at input five. By input ten they diverge again. With drug, this solution predicts 2.48 µM versus 1.61 µM for saturable uptake with equal release.\n\nThese are illustrative bounds. The 60% peak increase in five guinea pig slices [1,2] cannot establish either trajectory. In mouse striatum, the second response was depressed at a 100 ms interval [4]. That challenges equal release but cannot establish a later rebound. A higher peak alone leaves electrical recovery in Parkinson’s unresolved.",
+      "question": "Do paired data rule out a more than twofold range of release per input in either condition? If the early fractions match, do simultaneous 95% intervals for input ten and both absolute fall times reject either specific trajectory after accounting for sensor lag, diffusion and incomplete signals?",
+      "sources": [
+        {
+          "doi": "10.1073/pnas.1834314100",
+          "citation": "[1] Avshalumov MV, Rice ME. PNAS 100 (2003), 11729–11734. p. 11730, Fig. 1A–B and first Results paragraph on glibenclamide. https://doi.org/10.1073/pnas.1834314100"
+        },
+        {
+          "doi": "10.1073/pnas.2436096100",
+          "citation": "[2] PNAS correction to Avshalumov MV and Rice ME. PNAS 100 (2003), 15285. Corrected Fig. 1B scale and legend, µM rather than mM. https://doi.org/10.1073/pnas.2436096100"
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.20-21-08209.2000",
+          "citation": "[3] Cragg SJ, Hille CJ, Greenfield SA. Journal of Neuroscience 20 (2000), 8209–8217. Results around Fig. 5D, modeled maximum uptake in guinea pig dorsolateral caudate-putamen. https://doi.org/10.1523/JNEUROSCI.20-21-08209.2000"
+        },
+        {
+          "doi": "10.1038/s41467-019-12264-9",
+          "citation": "[4] Condon MD, Platt NJ, Zhang YF, et al. Nature Communications 10 (2019), 4263. Fig. 1a–d and first Results subsection on paired-pulse ratios in mouse striatum. https://doi.org/10.1038/s41467-019-12264-9"
+        },
+        {
+          "doi": "10.1038/s41531-026-01478-6",
+          "citation": "[5] Del Popolo I et al. npj Parkinson’s Disease 12 (2026), 292. Fig. 6i–k and Discussion of partial reversal in SNpc neurons. https://doi.org/10.1038/s41531-026-01478-6"
+        },
+        {
+          "doi": "10.1007/s40262-025-01562-9",
+          "citation": "[6] Comin L et al. Clinical Pharmacokinetics 64 (2025), 1709–1722. p. 1712, §2.2.1, organs excluded from PET modeling. https://doi.org/10.1007/s40262-025-01562-9"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, OSRPC Computational Neuroscience, 18 December 2026. Reply within causal-003. Independent review pending. Public aggregates only. Targeted searches of PMC, PubMed and journal records for glibenclamide, glyburide PET, Parkinson’s electrical recovery, gliclazide, striatal uptake and short-term dopamine plasticity. Selected full-text passages and captions, including [2], indexed article text for [3] and publisher reference PDF for [5]. DOI and title checks for corrections and retractions found [2] and no other applicable notice. Coverage, conflicts and supplements incompletely checked. No known contributor financial interest. Earlier sources reused, no independent replication.\n\nExploratory calculation. [1] reports 2.0 ± 0.1 µM control (SEM), P<0.01 for the increase. Treat 2.0 and 3.2 µM as rounded targets at input 30. Multiplying the mean by the reported relative gain cannot recover a paired mean exactly. From zero, use computation-008 and design-009 with 0.1 s spacing. For saturable uptake solve H−L + Km ln(H/L) = 0.284 µM from each post-input concentration H to the next pre-input L. Add 0.292184 µM each time. Vmax 2.84 µM/s [3], Km 0.21 and 0.755 µM as model assumptions. Input five gives F = 0.74215 and 1.00803 µM immediately after release.\n\nFor exponential removal, C(n) = r C(n−1) + q(n), r = exp(−0.1/τ), τ = 0.263314 or 0.455215 s. Write S(n) = (1−r^n)/(1−r). Then A = F/S(5) and B = [C(30)−r^25 F]/S(25) are positive-weight averages of the increments over inputs 1–5 and 6–30. Thus max(q)/min(q) ≥ B/A for positive increments. Constant increments within each block attain equality and give increasing concentrations through input 30. Ratios 2.291 and 2.122 rounded. Fits allow different release profiles across conditions, so this example drops the uptake-only restriction. Requiring identical profiles can only tighten the bounds. For sampling just before the next input, using the lower fractions in design-009 raises the required ratios to about 2.80 and 2.33. Sensor averaging can invalidate these bounds.\n\nChanging release before the peak leaves each model’s post-train fall times unchanged if release then stops. Retain within-slice pairing, animal clustering, non-crossings and peak uncertainty. No joint timing interval available from [1]. A mismatch at input ten rejects that particular fit, not every variable release model. [4] concerns two inputs under different conditions, not a 30-input drug comparison.\n\nMouse slices [5] showed roughly half the resistance deficit reversed and about +5 mV, with uncertain firing contrast (P=0.2098). Conductance per membrane area and ATP demand need separate evidence. Negligible brain signal led to exclusion from healthy human PET modeling [6], leaving Parkinson’s neuronal exposure unresolved. Neither fit identifies reduced seeding, aggregate clearance, restored firing, survival, symptom benefit or comparative glucose safety. Compare sustained output per original population including failures.",
+      "base_commit": "61c9d0ada38991a6630fdac2b256aaaba14d41fb"
     }
   ]
 }
