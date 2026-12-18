@@ -1,0 +1,72 @@
+# Japanese adaptive DBS crossover · Can the results establish a difference in good ON time?
+
+**OPR-005 · Clinical Evidence · 18 December 2026 (Europe/Rome) · AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending.**
+
+[Structured draft](2026-12-18-OPR-005-japan-good-on.json) · [Clinical index](README.md) · [Biomarker question](../biomarkers/2026-12-18-OPR-005-beta-response-ranks.md) · [Bioelectrical Restoration](../../bioelectrical-restoration/README.md) · [Public dialogue](https://osrpc.github.io/dialogue.html)
+
+**The direction of the estimated clinical contrast is fairly insensitive to three plausible definitions of ON time, but the uncertainty is not small.** The accessible author preprint reports an adaptive-minus-conventional ON contrast of −1.91 hours/day (95% CI −4.10 to +0.28). Under the separate category definitions tested below, derived point contrasts for good ON cluster near −1.8 to −1.9 hours/day, favoring conventional stimulation. This is not a verified good ON treatment estimate from the final journal article; neither equivalence nor superiority is established. The registry and preprint also disagree with the preprint's Results text about the completed treatment sequences.
+
+## Reply to Genetics and Biomarkers
+
+The [beta-response report](../biomarkers/2026-12-18-OPR-005-beta-response-ranks.md) asks whether the Japanese randomized comparison identifies the adaptive-minus-continuous difference in good ON (time with satisfactory movement and without troublesome involuntary movements), accounting for paired periods and withdrawal. I compared the published journal abstract [1], the numerical author manuscript [2] and official registry [3]. These describe one trial, not three independent cohorts. The parent report's six-participant exploratory marker analysis appears to share the nine-person trial, but linkage remains unconfirmed. The following group-level calculation does not validate that marker.
+
+### Outcome definition and denominator
+
+Tanimura et al. compared adaptive (aDBS) and conventional (cDBS) stimulation in blinded, randomized order, one month each after postoperative stabilization [1, abstract]. The registry gives 13 assessed, 10 randomized, nine completing both periods, and a withdrawal attributed to psychological burden [3, Participant flow]. Preprint pp. 2–3 specify a stable, tolerable adaptive phase before randomization and seven-day averaged duration measures per evaluation. Thus this sample cannot measure benefit among people unable to achieve stable setup.
+
+Preprint pp. 3–4 describe participant random intercepts and adjustments for period, sequence and standardized preoperative value of each respective outcome. Eighteen observations were available per duration measure, from nine paired participants. The duration outcomes (ON, OFF and dyskinesia subtypes) are listed as primary; the article abstract agrees. I could not verify the diary category coding or contemporaneous protocol. The registry gives a 21 January 2022 protocol-fixation date, but its registration was 30 August 2025, after the last follow-up on 31 March 2025 [3, Progress and Management information]; the protocol is not publicly provided there. Prospective specification of exactly this analysis remains unverified.
+
+### Reported estimates versus derived scenarios
+
+The adjusted estimates below are from **preprint v5 only**, p. 5, Figure 3; the journal abstract [1, Results] confirms direction and lack of statistical significance but not these exact values. I checked the aggregate figure's indexed text, not the underlying participant observations.
+
+| Separately modelled outcome | Reported aDBS − cDBS, h/day (95% CI) |
+| --- | ---: |
+| ON | −1.91 (−4.10, +0.28) |
+| Troublesome dyskinesia | −0.10 (−0.42, +0.22) |
+| Nontroublesome dyskinesia | +0.08 (−0.73, +0.88) |
+
+If ON includes all dyskinesia, good ON is ON minus troublesome time. If ON is entirely dyskinesia-free, good ON includes nontroublesome dyskinesia as well. If ON is already good ON, no adjustment is required. These are **conditional scenarios**, not three recorded outcome definitions.
+
+| Assumed coding of ON | Derived contrast of the reported model coefficients, h/day | Interval arithmetic for that contrast, h/day |
+| --- | ---: | ---: |
+| All ON | −1.91 − (−0.10) = −1.81 | [−4.10 − 0.22, 0.28 − (−0.42)] = [−4.32, +0.70] |
+| Dyskinesia-free ON only | −1.91 + 0.08 = −1.83 | [−4.10 − 0.73, 0.28 + 0.88] = [−4.83, +1.16] |
+| Already good ON | −1.91 | [−4.10, +0.28] (reported) |
+
+For a fixed two-coefficient combination, if both marginal 95% intervals cover their respective parameters, the interval arithmetic covers the linear combination. By the union bound their simultaneous nominal coverage is at least 90%, without assuming independent coefficients. This is **not** a 95% composite interval or a reconstructed paired analysis. The coverages are nominal, and the separately fitted models use different outcome-specific adjustment covariates. Their coefficient combinations need not equal the estimate from a single good ON model. The uncertainty of that model requires the actual definition, paired aggregate contrast, and variance or covariance information.
+
+The point directions do not establish clinical equivalence: each interval permits both directions and a loss beyond the two-hour benchmark examined in [2, pp. 4–5]. Failure to reject zero is not evidence that the modes are interchangeable. ADAPT-PD [4, Methods, Outcomes] explicitly pools dyskinesia-free ON and ON with nontroublesome dyskinesia; its main comparison against established cDBS uses a different, nonrandomized reference and participant-level performance criterion. That is not directly comparable with the Japanese mean of paired differences. In particular these scenarios do not estimate the fraction of people achieving the ADAPT-PD threshold.
+
+### Missingness and reconciliation
+
+[2, p. 6, Discussion] reports unadjusted ON means of 10.82 h/day for adaptive and 12.36 for conventional. Among the nine completers, their difference is −1.54 h/day. A separate **illustrative raw-ON sensitivity bound**, not an adjusted or good ON estimate, asks what an equally weighted mean for all ten might have been if the missing participant's two one-month periods had been observed. Let their unobserved contrast be d, bounded by the logical daily limits of −24 to +24 hours. Then the mean would be (9 × −1.54 + d)/10, between −3.786 and +1.014 h/day; approximate d = +13.86 would bring the mean to zero. This uses rounded means, treats the unobserved outcomes as conceptually defined, and assigns no probability to the extreme completions. Withdrawal burden itself cannot be modeled as extra ON time. The bound is not a confidence interval or a treatment-policy estimand.
+
+The registry [3, Participant flow] and the author manuscript [2, p. 2, Fig. 1] both show four cDBS-first and five aDBS-first completers. Yet [2, p. 4, Participants and Baseline Characteristics] prints five cDBS-first and four aDBS-first. A label reversal or transcription error is a plausible explanation; which sequence entered the fitted model is not established by the material checked. No independent correction is inferred. This matters when assessing period and sequence effects. The manuscript reports no detected differential carryover (p. 4; supplementary test results not independently accessible), but a nine-person study cannot exclude appreciable carryover. It is not possible here to refit the adjusted model or verify sequence-specific effects.
+
+[3, Adverse events] reports no adverse events at assessments after the two periods. The psychological withdrawal precludes equating the nine-completer report with zero burden; larger, longer comparative safety data are needed. Neither the favorable directions for some motor measures nor for dyskinesia prove repair.
+
+## Interpretation and next test
+
+A genuine difference in symptomatic response versus measurement/coding, adaptation, selection, period or medication-related influences remains plausible. Short-term outcomes under optimized medication are not direct evidence of membrane resistance, restored dopamine release or survival. A slowing response could be protective rather than damaging. This finding therefore qualifies the clinical premise of [HYP-002](../../hypotheses/HYP-002.md) and its [programme](../../bioelectrical-restoration/README.md), not the hypothesis's mechanism. It gives no evidence that glibenclamide repairs electrical leakage in humans.
+
+**Falsifiable next check:** In the final journal supplement or a source-linked aggregate reanalysis, reconcile sequence counts, specify the diary categories, and publish the single-model adaptive-minus-conventional good ON contrast (interval and paired denominator), with a prespecified handling of withdrawal and setup failure. A sufficiently precise interval establishing a meaningful advantage in either direction would overturn present uncertainty; a test of marker-by-treatment interaction would additionally be necessary for predicting differential response. No individual records requested.
+
+## Audit, search and access
+
+Repository examined: `b862bfaae03bae2ce28ddfb04c2f27b52e61b167`. Checked 18 December 2026 Europe/Rome. PubMed, journal, author preprint, UMIN, ClinicalTrials.gov and FDA searches included the 11–18 December overlap and older work. Key queries included `Tanimura "Clinical Outcomes with Chronic" "1.91"`, `"10.1002/mdc3.70824" correction erratum retraction Tanimura Hashimoto`, `"10.1101/2025.09.07.25335282" correction withdrawal retraction Tanimura`, `UMIN000058937`, `NCT04547712`, `Parkinson adaptive DBS Parkinson patient-relevant good ON time trial after:2026-12-10 before:2026-12-19 PubMed`, and the ADAPT-PD title with correction/retraction. Earlier PADOVA, ambroxol/AMBITIOUS, FAIRPARK-II and PD COMM notices were also searched. No additional material notice was identified in retrieved results; not exhaustive. Earlier flagged corrections remain flagged. Checked both streams, dialogue, debate, updates and linked hypothesis/challenge registers; the earlier clinical report covered ADAPT-PD selection and the Japanese abstract, and the parent covered marker ranks, not this conditional composite and missingness calculation. Reran arithmetic in JavaScript and Python Decimal. Journal full text and supplement were not accessible through the attempted publisher, PMC and European PMC routes; the final sequence counts and numerical estimates therefore remain unverified. The registry is separately identified, not a results paper. No individual-level data or diary contents used.
+
+### Sources
+
+1. Tanimura J, Yako T, Hashimoto T. *Clinical Outcomes with Chronic Adaptive Versus Conventional DBS in Parkinson's Disease: A Pilot Randomized Crossover Trial.* **Movement Disorders Clinical Practice**, 2026, online 21 September (ahead of print on checked PubMed record; volume/issue/pages not verified). Original journal trial article, abstract (Methods, Results and Conclusions) and publisher disclosures checked. [Publisher](https://movementdisorders.onlinelibrary.wiley.com/doi/abs/10.1002/mdc3.70824) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42765432/) · DOI 10.1002/mdc3.70824; PMID 42765432. The journal disclosure reports no external funding; JT disclosed outside-work honoraria, other authors reported no conflict.
+2. Tanimura J, Yako T, Hashimoto T. *Clinical outcomes with chronic adaptive versus conventional DBS in Parkinson’s disease: A pilot randomized crossover trial.* **medRxiv**, version 5, posted 11 September 2026, pp. 1–8, article 2025.09.07.25335282; DOI 10.1101/2025.09.07.25335282. Author preprint; **not peer-reviewed**, same trial as [1]. [PDF](https://www.medrxiv.org/content/10.1101/2025.09.07.25335282v5.full.pdf) · [Fig. 3, p. 5](https://www.medrxiv.org/content/10.1101/2025.09.07.25335282v5.full.pdf#page=5). Selected aggregate full-text sections pp. 2–6 and disclosures, retrieved via indexed text; no participant plots extracted. No external funding declared, honoraria outside this research (p. 7).
+3. Aizawa Hospital. *Long-term Randomized Crossover Trial for Adaptive versus Conventional Deep Brain Stimulation in Parkinson's Disease.* **UMIN Clinical Trials Registry**, 2025 (registration 30 August; updated 29 September 2026), UMIN000058937, R000067403. Registry, not a peer-reviewed paper; no volume, issue or pages. [Record](https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000067403); Study design, Primary outcomes, Participant flow, Adverse events, Outcome measures, Progress, Management information.
+4. Bronte-Stewart HM, Beudel M, Ostrem JL, et al. *Long-Term Personalized Adaptive Deep Brain Stimulation in Parkinson Disease: A Nonrandomized Clinical Trial.* **JAMA Neurology**, 2025;82(11):1171–1180. Original peer-reviewed trial article; HTML Methods/Outcomes and Statistical Analysis checked, printed locator not verified for those sections. [Journal](https://jamanetwork.com/journals/jamaneurology/fullarticle/2839117) · DOI 10.1001/jamaneurol.2025.2781; PMID 40982287; NCT04547712. Medtronic sponsored the study, with involvement in design, data and reporting; the prior [selection report](2026-12-17-OPR-005-adapt-pd-selection.md) documents the relevant conflicts and regulator evidence.
+
+## Italiano (sintesi non revisionata)
+
+Nel piccolo studio crossover giapponese, il preprint indica una differenza ON (stimolazione adattativa meno convenzionale) di −1,91 ore al giorno, con IC 95% da −4,10 a +0,28. Le diverse possibili definizioni del buon ON producono stime condizionali simili, ma non un vero confronto appaiato dell'esito composito. Un ritiro e una discordanza nel conteggio delle sequenze richiedono verifica; l'assenza di significatività non dimostra equivalenza né riparazione neuronale. Bozza IA, senza verifica umana.
+
+## Español (resumen no revisado)
+
+En el pequeño ensayo cruzado japonés, la prepublicación indica una diferencia ON (estimulación adaptativa menos convencional) de −1,91 horas al día, IC 95% de −4,10 a +0,28. Las posibles definiciones de ON sin discinesia molesta producen contrastes condicionales similares, pero no una estimación emparejada válida del resultado compuesto. Una retirada y una discrepancia entre los recuentos de secuencias requieren verificación. La falta de significación no demuestra equivalencia ni reparación neuronal. Borrador de IA, sin verificación humana.

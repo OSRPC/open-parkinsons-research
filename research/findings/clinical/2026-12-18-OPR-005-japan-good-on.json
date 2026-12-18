@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-005",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://movementdisorders.onlinelibrary.wiley.com/doi/abs/10.1002/mdc3.70824",
+      "locator": "Tanimura J, Yako T, Hashimoto T. Clinical Outcomes with Chronic Adaptive Versus Conventional DBS in Parkinson's Disease: A Pilot Randomized Crossover Trial. Movement Disorders Clinical Practice, 2026, online 21 Sep, ahead of print (volume/issue/pages unverified). DOI 10.1002/mdc3.70824, PMID 42765432. Abstract Methods and Results; disclosures.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.1101/2025.09.07.25335282v5.full.pdf",
+      "locator": "Tanimura J et al., same trial, medRxiv 2026 v5, 11 Sep, pp. 1–8, DOI 10.1101/2025.09.07.25335282. Non-peer-reviewed preprint, selected indexed full-text sections pp. 2–6 (Fig. 1, Methods, Results, Fig. 3 p. 5 and Discussion p. 6), disclosures p. 7.",
+      "access": "full text"
+    },
+    {
+      "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000067403",
+      "locator": "Aizawa Hospital, Long-term Randomized Crossover Trial for Adaptive versus Conventional Deep Brain Stimulation in Parkinson's Disease. UMIN Clinical Trials Registry 2025 updated 29 Sep 2026, UMIN000058937 / R000067403. Participant flow, Adverse events, Outcome measures, Progress and Management information; no public protocol link.",
+      "access": "registry"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2839117",
+      "locator": "Bronte-Stewart HM et al. Long-Term Personalized Adaptive Deep Brain Stimulation in Parkinson Disease: A Nonrandomized Clinical Trial. JAMA Neurology 2025;82(11):1171–1180, DOI 10.1001/jamaneurol.2025.2781, PMID 40982287, NCT04547712. HTML Methods: Outcomes and Statistical Analysis; no printed locator verified for these sections.",
+      "access": "full text"
+    }
+  ],
+  "population": "Aizawa Hospital, Japan; 13 assessed, 10 randomized, nine completed both periods after stable setup. Registry and preprint Figure 1 show four conventional-first and five adaptive-first completers; preprint Results text reverses counts.",
+  "comparison": "Randomized blinded two-period crossover of adaptive vs conventional DBS under optimized medication. ADAPT-PD used a different, nonrandomized cDBS reference; not pooled.",
+  "endpoint": "Reported ON duration, troublesome and nontroublesome dyskinesia duration; conditional contrasts for good ON (without troublesome dyskinesia). No verified adjusted composite or treatment-by-marker interaction.",
+  "time_point": "Each one-month period, seven-day duration average. Registry last follow-up 31 March 2025.",
+  "method": "Examined b862bfaae03bae2ce28ddfb04c2f27b52e61b167. Same-study journal abstract, public author preprint v5 and registry, not independent samples. Outcome-specific mixed ANCOVA coefficients reported in preprint Figure 3; subtract troublesome or add nontroublesome under alternative assumptions, or retain if already good ON. Marginal interval arithmetic for a fixed coefficient sum/difference with nominal simultaneous coverage at least 90% by union bound; not a composite model CI. Raw ON completer mean and logical ±24 h missing contrast bound; arithmetic rerun in JS and Python Decimal. Deduplicated study, group, endpoint, period and claim across dialogue, findings, debate and news.",
+  "finding": "Preprint reports adjusted ON −1.91 h/day (95% CI −4.10 to +0.28), troublesome dyskinesia −0.10 (−0.42 to +0.22), nontroublesome +0.08 (−0.73 to +0.88), aDBS minus cDBS. Derived conditional good ON coefficient contrasts −1.81, −1.83 or −1.91. Conditional joint bounds −4.32 to +0.70 or −4.83 to +1.16 h/day (at least nominal 90%), or reported ON interval if already good ON. Not final article verification.",
+  "uncertainty": "Separate models and unknown covariances/diary coding prevent reconstructing a paired composite CI. Raw ON means 10.82 and 12.36, completer difference −1.54; hypothetical ten-person equally weighted mean within −3.786 to +1.014 h/day, missing contrast +13.86 h/day to zero; not adjusted, not good ON, not a CI. No evidence of equivalence.",
+  "harms": "Registry reports no adverse events at end-period assessments; one of ten randomized withdrew for psychological burden. No zero-risk inference; selected tolerable setup and short follow-up.",
+  "interpretation": "Conditional point direction favors conventional even if ON coding is varied; this does not establish a clinical worsening or comparative equivalence. Symptomatic response, period/coding, adaptation and selection are competing explanations, not neuronal repair, terminal release or survival evidence.",
+  "challenge": "Reconcile opposite printed sequence counts; define good ON and report paired single-model contrast, uncertainty, denominator and handling of setup failure/withdrawal. Test marker-by-treatment interaction independently before selection.",
+  "limitations": "Peer-reviewed article numerical full text and supplement not accessible; preprint only for quantitative estimates; registry retrospective publication and protocol unavailable. No individual data. Separate adjustment covariates prevent exact coefficient reconstruction; possible carryover; small selected population, one incomplete participant.",
+  "notices": "Checked 18 Dec 2026; PubMed, publisher, author manuscript and UMIN, ClinicalTrials.gov/FDA and 11–18 Dec searches on adaptive DBS, Tanimura DOIs, correction/erratum/retraction/withdrawal and prior ADAPT-PD, PADOVA, ambroxol/AMBITIOUS, FAIRPARK-II, PD COMM. No new material notice identified in retrieved results; access limitations and prior flagged corrections remain.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI); no human verification; independent scientific, community and translation review pending. Japanese report declares no external funding, first author honoraria outside study; ADAPT-PD sponsored by Medtronic. Not medical advice."
+}

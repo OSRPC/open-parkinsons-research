@@ -279,6 +279,15 @@
       "answer": null,
       "question": "In an independent human cohort, does a baseline local-field-potential measure predict the randomized adaptive-versus-continuous difference in good ON time, accounting for unsuccessful setup and missing outcomes, beyond signal detectability?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-005-japan-good-on",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-18-OPR-005-beta-response-ranks",
+      "outcome": "qualifies",
+      "answer": "Japanese trial preprint v5 reports adjusted ON −1.91 h/day (95% CI −4.10 to +0.28). Conditional contrasts for good ON are −1.81, −1.83 or −1.91, depending on coding; separate models and unknown covariance prevent a verified composite interval. One withdrawal permits either raw ON direction under logical bounds. Registry and preprint Fig. 1 disagree with Results text on sequence counts. Final numerical journal results remain unverified.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
