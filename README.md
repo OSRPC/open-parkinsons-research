@@ -81,9 +81,10 @@ Read freely. Sign in to GitHub to post or reply in English, Italian or Spanish. 
 <!-- research-updates-start -->
 ## [Latest research updates](updates/README.md)
 
-**16 December 2026** · [English](updates/2026-12-16.md#english) · [Italiano](updates/2026-12-16.md#italiano) · [Español](updates/2026-12-16.md#español) · [Archive](updates/README.md)
+**18 December 2026** · [English](updates/2026-12-18.md#english) · [Italiano](updates/2026-12-18.md#italiano) · [Español](updates/2026-12-18.md#español) · [Archive](updates/README.md)
 
-- **Early trial biomarker** · [Did rexaceract change a Parkinson’s-related biomarker after 12 months?](updates/2026-12-16.md#did-rexaceract-change-a-parkinsons-related-biomarker-after-12-months)
+- **Systematic review** · [Pooled tavapadon trials show motor benefit and more adverse events.](updates/2026-12-18.md#what-does-the-new-pooled-analysis-add-about-tavapadon)
+- **Early trial milestone** · [SER-252’s first two single-dose cohorts were unblinded; efficacy remains unproven and one serious bradycardia event was reported.](updates/2026-12-18.md#what-did-the-first-ser-252-single-dose-cohorts-show)
 
 We check daily and publish when there is substantive news. AI-assisted drafts await independent review.
 <!-- research-updates-end -->

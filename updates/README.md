@@ -13,6 +13,13 @@ We check for research news daily. We publish when there is a substantive update,
 ## Editions
 
 <!-- editions-start -->
+### 18 December 2026
+
+[English](2026-12-18.md#english) · [Italiano](2026-12-18.md#italiano) · [Español](2026-12-18.md#español) · [Sources](2026-12-18.md#sources)
+
+- **Systematic review** · Five randomized tavapadon trials found better motor scores but more adverse events and treatment discontinuations; the evidence concerns symptom control, not disease modification.
+- **Early trial milestone** · Unblinded sponsor observations from the first two SER-252 cohorts do not establish efficacy; one serious transient bradycardia event was reported.
+
 ### 16 December 2026
 
 [English](2026-12-16.md#english) · [Italiano](2026-12-16.md#italiano) · [Español](2026-12-16.md#español) · [Sources](2026-12-16.md#sources)
