@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/e0b30bf1-f5e6-45f9-9f76-6db4aeb22b91/content",
+      "locator": "Yang et al., CNS Neuroscience & Therapeutics 2025;31(11):e70652, DOI 10.1111/cns.70652 PMID 41254931. Printed pp. 2–4 Background and §§2.1–2.2, 2.7, 2.10, 3.1–3.2; p. 5 Figure 1 caption; p. 6 §3.5; p. 7 Table 2 and p. 9 Table 3; p. 11 conflicts. Indexed publisher PDF; figure-internal counts not verified.",
+      "access": "full text"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT04528147",
+      "locator": "Ruijin Hospital, 2020, NCT04528147, registry mirror, Study Overview, Eligibility Criteria, Study Plan, primary/secondary measures, dates. Official registry history unavailable.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.1101/2023.12.13.23299527v1.full.pdf#page=2",
+      "locator": "Sun et al., medRxiv 2023.12.13.23299527 v1, DOI 10.1101/2023.12.13.23299527, abstract p. 2; registration statement in indexed HTML. Not peer reviewed.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21953693/",
+      "locator": "Tripoliti et al., Movement Disorders 2011;26(13):2434–2436, DOI 10.1002/mds.23887; abstract Methods/Results.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21724193/",
+      "locator": "Spielman et al., Journal of Communication Disorders 2011;44(6):688–700, DOI 10.1016/j.jcomdis.2011.05.003; abstract Methods/Results; accepted manuscript disclosure on p. 1 separately checked.",
+      "access": "abstract"
+    }
+  ],
+  "population": "NCT04528147, Shanghai, March 2023–November 2024; 34/68 screened enrolled after STN-DBS, 11 posture-voice therapy, 11 LSVT, 12 no training. Native Chinese-speaking adults, VHI-10 >10; dementia excluded.",
+  "comparison": "Y=posture-voice, L=LSVT, C=untreated. Paper reports Y vs C as primary; L introduced mid-trial; later/head-to-head comparisons secondary. 2020 registry mirror differs (two nonrandomized arms, planned n=20).",
+  "endpoint": "VHI-30 total (patient perceived voice handicap, lower better) and SPL (acoustic loudness, higher louder), reported adjusted mean differences with 95% CIs and P values. Noninferiority tests separate.",
+  "time_point": "1 and 6 months after training as labelled by paper; primary time point 1 month.",
+  "method": "Repository db26127f6984353d95fdd678eddc57262551dee1; linked 2026-12-18-OPR-004-post-dbs-contrast.md records full citations and searches. Under common adjusted group means, (Y−C)−(L−C)=Y−L. Compute residual of printed values; rerun in JavaScript and Python Decimal. Conservative rounding tolerance 1.5 units for three values each within 0.5.",
+  "finding": "Residuals VHI +4.2 at month 1 and +4.6 at month 6; SPL −1.9 and −2.1, all outside rounding tolerance. Month 1 VHI Y−C −5 (95% CI −8.7, −1.3), Y−L +0.2 (−4.9, 5.4) in Table 2, −0.2 in prose. SPL Y−C +1.8 (−1.3, 4.9). Noninferiority not confirmed for VHI (P=.15) or SPL (P=.96).",
+  "uncertainty": "Residuals are deterministic checks conditional on same estimand, not alternative effect estimates. Separate models, analysis sets or reporting differences can explain nonclosure. Three month-6 intervals exclude zero with printed P>.05; method must be reconciled. No indirect CI or noninferiority inference.",
+  "harms": "Yang p. 6 §3.5: hoarseness 3/11 L versus 1/11 Y, a derived difference of 18.2 percentage points; no serious events reported. Not a comparative safety estimate; other harms can overlap and control ascertainment unclear.",
+  "interpretation": "Early patient-rated VHI signal does not establish increased loudness, active-treatment equivalence, enduring communication benefit, neuronal repair or disease modification. Earlier post-DBS human studies report variable results; not comparable as randomized Y-versus-L trials.",
+  "challenge": "Obtain dated amendment, contemporaneous randomization stage and analysis denominators, common-population treatment contrasts and matching CIs/tests. If estimands differ, contrast closure is not expected. Check whether pretreatment stimulation-related speech differences predict later VHI versus SPL by randomized arm.",
+  "limitations": "Small selected single-center trial; participants unmasked; all active participants finished training, but exact six-month arm/endpoint counts not verified from figure; missing-data handling and protocol/history unavailable. Printed contrast discrepancies require clarification. Earlier same-ID preprint overlap unknown. No individual data.",
+  "notices": "Checked 18 Dec 2026, recent 10–18 December overlap (returned older results), unrestricted NCT/DOI/PMID searches and targeted correction/retraction/erratum queries for Yang, Sun, Tripoliti, Spielman and relevant previous speech trials. No material notice identified in retrieved sources; official registry/history and some full text unavailable. Deduplication in linked report.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6.2), no human verification. Independent scientific, community and translation review pending."
+}

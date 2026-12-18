@@ -288,6 +288,15 @@
       "answer": "Japanese trial preprint v5 reports adjusted ON −1.91 h/day (95% CI −4.10 to +0.28). Conditional contrasts for good ON are −1.81, −1.83 or −1.91, depending on coding; separate models and unknown covariance prevent a verified composite interval. One withdrawal permits either raw ON direction under logical bounds. Registry and preprint Fig. 1 disagree with Results text on sequence counts. Final numerical journal results remain unverified.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-004-post-dbs-contrast",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In post-STN-DBS speech studies, do baseline electrode location or stimulation-related speech differences predict later VHI change after voice therapy, within randomized treatment arms? Check paired denominators and whether prediction differs for acoustic loudness and patient-perceived handicap.",
+      "status": "draft"
     }
   ]
 }
