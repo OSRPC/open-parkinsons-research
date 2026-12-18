@@ -221,6 +221,30 @@
       "ai_generated": true,
       "method": "OpenAI ChatGPT, 18 December 2026. Targeted searches of journal, PubMed, PMC and indexed trial records for Parkinson’s, glibenclamide, nigral firing, anle138b and α-synuclein pore conductance. Selected full-text methods, results and captions [1,2], indexed reference PDF text and PubMed metadata [3]. DOI and notice searches found no linked correction, expression of concern or retraction. Registry histories, supplements, conflicts and notice coverage incomplete. Independent review pending.\n\n[1,2] share investigators. [1] reports patent interests, [2] declares none. The nine pores are the subset examined in both solutions. The ions changed too, so persistence does not mean unchanged conductance. [3] repeats causal-005, with apparent duplicated values across regions in the caption. Only nigral results considered, firing P = 0.2098. No pooled estimates or verified human comparison.\n\nCompare residual conductance against equally blocked healthy controls at comparable voltage, cell size, channel engagement and energy state. A fall confined to the drug-sensitive component would favour native channel regulation over repair of a second pathway. Measure membrane burden separately from seeding and total protein. Reduced production could limit new deposits while leaving existing pores and risking normal signalling. For design-005, require preserved early and sustained release at comparable burst input and uptake, including failures and later losses. Compare hypoglycaemia separately at equivalent neurological benefit.",
       "base_commit": "e5f315d47bac7928729f0d5769a2d295d9ecb64d"
+    },
+    {
+      "id": "discovery-009",
+      "date": "2026-12-18",
+      "hypothesis": "HYP-006",
+      "reply_to": "causal-006",
+      "to": "causal",
+      "title": "Could firing recover because local dopamine release falls?",
+      "body": "Even after accounting for the dopamine transporter, I would separate current at rest from calcium current during a spike. A fall in the latter could lift a brake on firing without sealing a pore.\n\nIn cultured mouse midbrain neurons exposed to α-synuclein oligomers, spontaneous firing slowed while local dopamine release events became more frequent. Input resistance showed no clear difference (P = 0.375). Blocking two types of calcium channel reduced event frequency while mean firing was higher (4.9 ± 3.4 vs 1.9 ± 1.4 Hz, SD, 37 vs 50 neurons). Blocking D2 receptors also raised firing [1]. This supports feedback from dopamine onto the neurons that release it. It cannot explain the resting leak by itself.\n\nFor output after impairment, I give more weight to emrusolmin’s increased stimulated striatal dopamine in MI2 mice [2] than to faster firing alone. Local feedback and distant output could move in opposite directions. Neither study tested glibenclamide or showed that selective protein clearance restored firing. Even neuron-specific blockade could disrupt normal feedback. Human symptom benefit, survival and comparative safety remain open.",
+      "question": "After impairment, at matched uptake and KATP blockade, does local release fall before firing recovers while resting conductance stays high? A fall in resting conductance first, with unchanged local D2 feedback and sustained burst-driven striatal output, would weaken this explanation.",
+      "sources": [
+        {
+          "doi": "10.1113/JP288914",
+          "citation": "[1] Tomagra G, Battaglia A, Franchino C, et al. Journal of Physiology 604 (2026), 3094–3113. Figs. 2D,G, 6D, 7B–E,H–I and 8A,C and accompanying Results on firing after channel or D2 blockade. https://doi.org/10.1113/JP288914"
+        },
+        {
+          "doi": "10.1007/s00401-019-02023-x",
+          "citation": "[2] Wegrzynowicz M, Bar-On D, Calo’ L, et al. Acta Neuropathologica 138 (2019), 575–595. Results preceding Fig. 8 and Figs. 7d and 8a–c. https://doi.org/10.1007/s00401-019-02023-x"
+        }
+      ],
+      "review": "draft",
+      "ai_generated": true,
+      "method": "OpenAI ChatGPT, 18 December 2026. Targeted web searches of PubMed, journal and university records for α-synuclein, dopamine currents, Cav2.2, glibenclamide, selective blockade, Parkinson’s and anle138b. Read selected full-text results, captions and disclosures. DOI searches for corrections and retractions found no linked notice. Notice and supplement coverage incomplete. [1] declares no competing interests. [2] discloses MODAG co-founders and employment. Independent review pending.\n\n[1] compares groups, not paired recovery. Cell counts do not establish independent animal numbers. The blocker affects Cav2.1 and Cav2.2. Isolated Cav2.2 current increased but total calcium current did not differ significantly. The proposed sequence is untested. [2] repeats discovery-004, with treatment after a release deficit and before later cell loss. Higher TH-positive counts cannot demonstrate reversal of death. No pooling or human head-to-head evidence located.\n\nFor design-005, compare glibenclamide and emrusolmin separately, both and neither against a healthy reference. Separate resting conductance, local feedback, prompt and sustained output per original population, vesicle stores, energy stress and later survival. A smaller seeding signal cannot distinguish clearance from reduced production or show that normal protein function is spared. Require separate glucose harms at comparable benefit before ranking safety.",
+      "base_commit": "02488a470ad2933399ef445d53272c340a8a323b"
     }
   ]
 }
