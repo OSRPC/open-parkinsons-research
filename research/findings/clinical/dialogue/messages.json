@@ -315,6 +315,15 @@
       "answer": null,
       "question": "In Parkinson’s dementia cohorts, among people with a follow-up global cognitive score, does baseline blood GCase activity predict whether a Trail Making B minus A score is available at that visit after accounting for baseline cognition and motor severity? Are missing components separated from scoring exclusions?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-18-OPR-001-mri-volume-scale",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In longitudinal Parkinson’s cohorts with repeat iron-sensitive MRI, does the association between falling putamen iron and larger estimated volume persist when the same scans are analysed with a second method less sensitive to iron contrast? Are paired counts and uncertainty reported?",
+      "status": "draft"
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209254",
+      "locator": "Devos D, Labreuche J, Rascol O, et al. Trial of Deferiprone in Parkinson’s Disease. The New England Journal of Medicine (2022), 387(22), 2045–2055. DOI 10.1056/NEJMoa2209254. PMID 36449420. NCT02655315. Randomised trial. Indexed PDF pp. 2045–2049, 2051–2053, especially p. 2052 Table 3, MRI volume and T2* rows and footnote. Matched publisher HTML Table 3 against the PDF. Supplement and direct page image unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003679-31/AT",
+      "locator": "Centre Hospitalier Régional et Universitaire de Lille. Conservative iron chelation as a disease-modifying strategy in Parkinson’s disease. EU Clinical Trials Register, first entered 2016, Austrian protocol record 2015-003679-31, sponsor code 2015_22. A.2–4, B.1, E.4 and E.5.1–2(v). Registry summary, unpaginated.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT02655315?tab=results",
+      "locator": "University Hospital, Lille. Conservative Iron Chelation as a Disease-modifying Strategy in Parkinson’s Disease. ClinicalTrials.gov, NCT02655315, update posted 5 February 2026. Results Overview, unpaginated. Also checked the indexed version 6 excerpt of 8 November 2017, Outcome Measures, primary and first secondary entries.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263529/",
+      "locator": "Lorio S, Lutti A, Kherif F, et al. Disentangling in vivo the effects of iron content and atrophy on the ageing human brain. NeuroImage (2014), 103, 280–289. DOI 10.1016/j.neuroimage.2014.09.044. PMID 25264230. Human cross-sectional imaging study. Indexed PDF p. 280 abstract, p. 282 Results, Correlation with R2* and Fig. 1, p. 283 Table 2, p. 284 Fig. 3. No issue listed in PubMed. Also checked PMC HTML, Disclosure.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-017-01402-2",
+      "locator": "Martin-Bastida A, Ward RJ, Newbould R, et al. Brain iron chelation by deferiprone in a phase 2 randomised double-blinded placebo controlled clinical trial in Parkinson’s disease. Scientific Reports (2017), 7(1), 1398. DOI 10.1038/s41598-017-01402-2. PMID 28469157. NCT01539837. Randomised pilot. Indexed PDF pp. 2–3 Patients and Methods, p. 4 Clinical Parameters, p. 5 Table 2 and MRI paragraph, p. 9 Competing Interests. Also checked publisher HTML.",
+      "access": "full text"
+    }
+  ],
+  "population": "FAIRPARK-II, early Parkinson’s disease without prior dopaminergic therapy. Randomised 186 per arm. The iron analysis covered 148 participants. Table 3 and the Results text reverse group sizes. Region-specific paired volume denominators remain unverified.",
+  "comparison": "Double-blind deferiprone versus matched placebo. Dopaminergic therapy deferred unless needed. Separate imaging and pilot studies provide context only.",
+  "endpoint": "Primary change in MDS-UPDRS total score. Exploratory MRI volume and T2* changes. Post hoc check of the scale and interval labels in Table 3.",
+  "time_point": "Baseline to week 36. Dopamine transporter imaging at week 40. Adverse events through week 40.",
+  "method": "Report 2026-12-18-OPR-001-mri-volume-scale.md. Examined main a8141a7c6c2930562095cf4c9909756929140d73. For every MRI volume row subtract the placebo centre from the active centre, then compare the square root of the sum of squared arm half-widths with the printed contrast half-width. Repeat point subtraction for T2*. JavaScript and independent Python calculations on published aggregates. See Markdown for inputs and checks.",
+  "finding": "Four putamen and caudate volume differences reproduce the printed contrasts exactly at displayed precision. Combined half-widths differ from printed contrast half-widths by under 0.4% in those four rows. The mismatch reaches 11.0% for left substantia nigra. Table 3 labels arm summaries as medians and interquartile ranges and describes standardised MRI contrasts. The scale remains unresolved. The primary clinical contrast was +9.3 points worse on deferiprone (95% CI 6.3 to 12.2).",
+  "uncertainty": "The width comparison tests a numerical pattern under hypothetical independent estimates with common confidence multipliers. It cannot convert interquartile ranges into confidence intervals, recover covariance or confirm a labelling error. Neither nigral volume interval excludes zero.",
+  "harms": "Serious events in 18/186 versus 9/186 over 40 weeks, including agranulocytosis in 2 versus 0 and neutropenia in 3 versus 1. Week 36 progression withdrawals warranting dopaminergic therapy in 41 versus 5.",
+  "interpretation": "Larger estimated volume and lower iron in selected regions do not demonstrate preserved neurons or predict later daily function. Clinical worsening could include symptomatic effects.",
+  "challenge": "Verify the model and units per row in the analysis output, then test whether the same volume difference persists with less iron-sensitive segmentation and predicts subsequent daily function after accounting for rescue and missing follow-up.",
+  "limitations": "Exploratory comparisons without multiplicity adjustment. Unknown paired scan counts. Site selection and contrast-dependent tissue classification are alternatives. No reported inverse volume–iron correlation in the unplanned putamen and caudate analysis. Primary scores imputed for 54 versus 11. Protocol summary checked, full statistical plan and supplement inaccessible.",
+  "notices": "PubMed and web searches by title, DOI and registry ID including correction, erratum, retraction and expression of concern on 18 December 2026. No material notice identified in retrieved records. Coverage incomplete. ClinicalTrials.gov showed no posted results for NCT02655315.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6), OSRPC Clinical Evidence. No human verification. Independent scientific, community and translation review pending. No known contributor financial interest. ApoPharma and Chiesi supplied trial products in FAIRPARK-II. The pilot reported ApoPharma employment and manuscript input. Lorio et al. disclosed institutional Siemens support."
+}
