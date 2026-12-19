@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10090245/1/jamaneurology_mullin_2020_oi_190109.pdf",
+      "locator": "Mullin et al. JAMA Neurology 2020, 77(4), 427–434. DOI 10.1001/jamaneurol.2019.4611, PMID 31930374. UCL reprint pp. E2–E5 Methods, Fig. 1, Primary and Secondary Outcomes, pp. E6–E7 on acellular CSF. Journal HTML Article Information.",
+      "access": "full text"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2758317",
+      "locator": "Mullin et al. Supplement 2, indexed PDF text, eTable 4 (PDF page 33), participant, CSF ambroxol, GCase activity and protein rows. eMethods 3 ambroxol assay limits, eMethods 5 plan §§3.1, Follow-up and participant flow, 7 and 8.4.",
+      "access": "supplement"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT02941822",
+      "locator": "UCL AiM-PD NCT02941822, 14 April 2020. ICH GCP registry mirror, Primary and Secondary Outcome Measures. ClinicalTrials.gov page incomplete.",
+      "access": "registry"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12883-024-03629-9",
+      "locator": "Siemeling et al. GREAT NCT05830396, BMC Neurology 2024, 24(1), 146. DOI 10.1186/s12883-024-03629-9, PMID 38693511. Publisher HTML and indexed PDF pp. 3–5 Fig. 1, Interventions, Outcomes and p. 7 Missing data. Funding, Competing interests.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519088-16-01",
+      "locator": "University Medical Center Groningen, GREAT-PK 2024-519088-16-01, CTIS indexed Trial information and Overall trial status only. Direct display incomplete.",
+      "access": "registry"
+    },
+    {
+      "url": "https://ctis.eu/trial/2024-519088-16-01",
+      "locator": "CTIS.eu secondary registry mirror, GREAT-PK 2024-519088-16-01, Authorisation, start-up and recruitment, timeline only.",
+      "access": "registry"
+    }
+  ],
+  "population": "London open-label AiM-PD, 23 entered, 18 completed, 17 analysable CSF at day 186. Six serial contributors including 3/8 GBA1 carriers and 3/9 noncarriers. The seven optional collections included one exclusion for baseline contamination.",
+  "comparison": "Within genotype over time, uncontrolled. Both groups received ambroxol. GREAT is a separate placebo-controlled protocol. GREAT-PK overlap unresolved.",
+  "endpoint": "CSF ambroxol and glucocerebrosidase activity, with protein means checked for consistency. Genotype analysis descriptive.",
+  "time_point": "Baseline, primary day 186 and optional day 279 (93 days later). GREAT plans 84 days off study drug before the week-60 motor endpoint.",
+  "method": "Main 471fe29aba95804a032d34cbac51f2a5876f99d2. See 2026-12-19-OPR-002-aim-pd-enzyme-washout.md for citations and arithmetic. Public aggregate extraction and independent JavaScript and Python checks. Assuming three complete pairs, minimum SD of change equals the absolute difference in visit SDs. Divide √3 times absolute mean change by that minimum. For rounding add 0.001 to absolute change and subtract 0.001 from SD gap.",
+  "finding": "Reported carrier mean CSF ambroxol 0, 187 and 0 ng/mL. GCase activity 0.180, 0.146 and 0.128 nmol/mL/h. Derived final change from baseline −0.052 (−28.9% of baseline mean), from treatment end −0.018. Noncarrier final change from baseline −0.085. Overall baseline protein mean 259 pmol/L conflicts with equal-group average 255.5 beyond rounding.",
+  "uncertainty": "Upper bounds on absolute paired t allowing for rounding are 4.00, 1.10 and 2.57 respectively, below 4.303 (two-sided 95%, df 2). Normality untestable here. Neither equivalence nor persistent inhibition established.",
+  "harms": "Nausea and vomiting reported. No serious adverse events reported in this small uncontrolled trial. Rare harms unresolved.",
+  "interpretation": "A reported CSF zero cannot date tissue clearance or establish biochemical washout. Free CSF GCase may behave differently from intracellular enzyme. No demonstrated genotype interaction, cognitive benefit or disease modification.",
+  "challenge": "Would paired placebo-adjusted changes by genotype after drug concentrations fall below quantification lie inside prespecified equivalence limits, with actual times, assay-specific counts and missingness reported?",
+  "limitations": "Selected optional follow-up, unreported covariance and analyte-specific completeness, no control, possible measurement variation, disease course and assay interference. No paired GREAT-PK result verified.",
+  "notices": "19 Dec 2026. PubMed-indexed records, registry and journal searches by title, DOI, GBA1, ambroxol, washout, GREAT-PK, eTable 4 and 279 days. Older work and 12–19 December overlap. No material correction or retraction located in retrieved sources. Incomplete coverage.",
+  "disclosure": "AI-generated draft by OpenAI ChatGPT (GPT-6). No human verification. Independent scientific, community and translation review pending. AiM-PD received donated drug and study authors disclosed industry ties. GREAT reports anonymous funders and author industry fees."
+}

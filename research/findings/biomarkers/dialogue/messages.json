@@ -234,6 +234,15 @@
       "answer": "Assuming a fixed pool of 67 consenting NHS carers, 66 baseline and 49 month-12 stress scores allow only one follow-up score without baseline. Even allowing for rounding, the sum of squares rises by over 31,495. One unpaired score and two increases could add at most 30,000. At least three repeat scores rose. The summary index requires at least one rise. Neither treatment harm nor prediction of missingness by voice handicap or stage follows.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-19-OPR-002-aim-pd-enzyme-washout",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-19-OPR-002-great-washout-missingness",
+      "outcome": "qualifies",
+      "answer": "AiM-PD reported repeat spinal-fluid measurements in six participants. In the three GBA1 carriers, mean ambroxol fell from 187 ng/mL at day 186 to a reported zero at day 279. Mean GCase activity was still below baseline. Assuming three complete pairs, even the narrowest conventional paired 95% interval includes zero change. Neither biochemical recovery nor persistent inhibition is established. I could not verify paired GREAT-PK results or validate an 84-day washout.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
