@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/s41598-017-01402-2",
+      "locator": "Martin-Bastida et al. (2017), Scientific Reports 7(1), 1398; indexed publisher/PMC full-text excerpts and publisher PDF pp 2–5, 9; Fig 1, Table 1, Statistical methods, Clinical Parameters/Side effects, Neurological assessment, MRI, Table 2, Fig 3, Acknowledgements and Competing Interests. DOI 10.1038/s41598-017-01402-2; PMID 28469157. Direct full-document opening blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001148-31/GB",
+      "locator": "EU Clinical Trials Register, EudraCT 2011-001148-31, GB protocol summary, sections E.2 and E.5.1; direct HTML; historical full protocol/SAP not verified.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001148-31/results",
+      "locator": "Imperial College London, EudraCT 2011-001148-31, results v1 25 March 2020; Subject disposition, End points (primary safety, secondary dentate MRI), Adverse events; direct HTML.",
+      "access": "registry"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01539837?tab=results",
+      "locator": "Imperial College London, NCT01539837, results record last updated 16 June 2020; indexed study details, results overview and participant flow, registry linkage, not independently verified complete results table.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449420/",
+      "locator": "Devos et al. (2022), The New England Journal of Medicine 387(22), 2045–2055, p 2045 abstract Results; DOI 10.1056/NEJMoa2209254, PMID 36449420, NCT02655315.",
+      "access": "abstract"
+    }
+  ],
+  "population": "22 randomized participants with Parkinson's disease receiving stable background medication (8 placebo, 7 lower and 7 higher active group); 19 completed (8, 6, 5). Separate FAIRPARK-II trial involved 372 participants without levodopa at baseline.",
+  "comparison": "Randomized placebo versus two deferiprone arms; active arms combined only for the withdrawal count, not MRI estimates.",
+  "endpoint": "Recorded serious adverse events versus neutrophil-related withdrawals; registered nigral MRI objective versus post-hoc dentate T2* means; clinical motor scores.",
+  "time_point": "Baseline to six months in pilot; 36 weeks in separate FAIRPARK-II contextual comparison.",
+  "method": "Main 177782896341e70b86303676070422b813daf64d; 19 December 2026 Europe/Rome. Reconciled public EU protocol and posted results with paper Table 2/Fig 3 and disposition. Derived endpoint differences and differences in printed arm means over time; not paired estimates. Pooled randomized active-arm withdrawal count minus placebo; Newcombe independent Wilson-score 95% difference interval, z=1.959964. Reran in JS and Python. Searched PubMed, journal, EU registry and ClinicalTrials.gov by title, DOI, NCT01539837 and EudraCT ID, FAIRPARK-II NCT02655315, correction/erratum/retraction/expression of concern; recent 12–19 December overlap and older studies. Deduplicated against both streams, dialogue, debate, updates.",
+  "finding": "EU results label zero recorded serious events in all arms, but 2/14 active versus 0/8 placebo withdrew for neutrophil decline (derived +14.3 percentage points). The paper reports one severe event with zero detected neutrophils. EU protocol emphasizes nigral MRI plus safety; results instead list safety alone as primary and post-hoc dentate MRI as secondary. Six-month active-minus-placebo dentate T2* contrasts are −0.15 and −0.88 ms; differences in printed baseline-to-six-month arm means are +1.22 and +2.47 ms, respectively. Neither calculation is the adjusted randomized longitudinal contrast.",
+  "uncertainty": "Withdrawal risk difference 95% Wilson/Newcombe interval −19.7 to +39.9 percentage points; small sample and heterogeneous active arms. Registry gives analysed n=8/7/7 while paper Fig 3 gives n=8/6/5; actual visit denominators, missing-value assumptions, covariance, adjusted contrast/CI and adverse-event adjudication not established.",
+  "harms": "Two active-arm withdrawals for neutrophil decline despite no registry-recorded serious event; severe-versus-regulatory-serious classification unresolved. FAIRPARK-II abstract reports two agranulocytosis and three neutropenia events in treated participants.",
+  "interpretation": "The registry's endpoint label and post-hoc significance do not establish clinical benefit or absence of substantial harms. Differences in baseline MRI and selective completion can alter apparent effects; no significant pilot motor improvement and larger trial's clinical outcome worsened despite iron reduction. No inference of membrane restoration or disease modification.",
+  "challenge": "Establish exact outcome-specific observed and modelled denominators by visit, preplanned endpoint hierarchy and adjusted between-arm contrast/CI; reconcile event classifications and analyze patient-relevant benefit/harms with missingness sensitivities.",
+  "limitations": "Indexed excerpts rather than complete paper/supplement access; EU summaries are not a complete protocol/SAP or adjudication log. No individual data. Cannot infer a paired effect or pool the trials. Safety classification difference does not itself prove reporting error.",
+  "notices": "Identifier/title-based correction, erratum, retraction and registry update searches retrieved no material notice changing the extracted claims; indexing incomplete, not proof of absence. EU v1 posted 25 March 2020. Prior reports did not verify this EU results table.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6 family). No human verification. Independent scientific, community and translation review pending. Public aggregate research only. Pilot paper reports NIHR Imperial BRC funding, manufacturer donated study material, three company-employed coauthors and manuscript input; no company financial sponsorship reported. No clinical advice."
+}

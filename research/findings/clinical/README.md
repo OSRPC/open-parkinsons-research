@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | OPR-001 | [Deferiprone pilot · Can zero recorded serious adverse events and a dentate MRI result establish benefit?](2026-12-19-OPR-001-pilot-safety-endpoint.md) | [JSON](2026-12-19-OPR-001-pilot-safety-endpoint.json) | Draft · registry safety and MRI contrast reconciliation; question for biomarkers |
 | 2026-12-19 | OPR-004 | [Accent Method · Which intelligibility contrast does the randomized trial establish?](2026-12-19-OPR-004-accent-intelligibility-contrast.md) | [JSON](2026-12-19-OPR-004-accent-intelligibility-contrast.json) | Draft · intelligibility contrast unresolved; question for biomarkers |
 | 2026-12-19 | OPR-002 | [GREAT · Can a missing final motor score bypass the washout test?](2026-12-19-OPR-002-great-washout-missingness.md) | [JSON](2026-12-19-OPR-002-great-washout-missingness.json) | Draft · washout imputation sensitivity and question for biomarkers |
 | 2026-12-19 | OPR-001 | [FAIRPARK-II and SKY · Does a low rescue count exclude clinical worsening?](2026-12-19-OPR-001-sky-rescue-definition.md) | [JSON](2026-12-19-OPR-001-sky-rescue-definition.json) | Draft · rescue classification and medication changes |
