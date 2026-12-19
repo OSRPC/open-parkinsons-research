@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://link.springer.com/article/10.1186/s12883-024-03629-9",
+      "locator": "Siemeling et al. 2024, BMC Neurology 24(1):146, doi:10.1186/s12883-024-03629-9; PMID 38693511; v4 July 2023; pp.3–4 Fig.1/Table 1, pp.6–8 Sample size, Statistical analyses, Missing data, Safety, Discussion; Funding and Competing interests.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-001833-38/NL",
+      "locator": "EudraCT 2021-001833-38/NL, GREAT/DUPARG-AMBROXOL, E.2–E.5; transitioned status; NCT05830396.",
+      "access": "registry"
+    },
+    {
+      "url": "https://ctis.eu/trial/2024-514976-41-00",
+      "locator": "Independent CTIS.eu registry mirror; Protocol versions, Results and publications; v4, NCT update and results status. Direct official CTIS unrendered; ClinicalTrials.gov challenged access.",
+      "access": "registry"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "locator": "Mullin et al. 2020, JAMA Neurology 77(4):427–434; DOI 10.1001/jamaneurol.2019.4611, abstract; companion indexed reprint p.432 motor paragraph.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://zywiebio.com/wp-content/uploads/2023/09/Mullin2020.pdf#page=6",
+      "locator": "Mullin et al., printed p.432, motor results; only indexed relevant PDF passage read, not whole paper.",
+      "access": "full text"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2835760",
+      "locator": "Silveira et al. 2025, JAMA Neurology 82(8):797–807, DOI 10.1001/jamaneurol.2025.1687, PMID 40587145; abstract, Discussion paragraphs 1 and 3; Article Information.",
+      "access": "full text"
+    },
+    {
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519088-16-01",
+      "locator": "EMA CTIS GREAT-PK phase I; indexed public summary only; no sampling or result details verified.",
+      "access": "registry"
+    }
+  ],
+  "population": "GREAT planned 80 participants with GBA1-associated PD, randomized at one Dutch centre; actual enrollment and final denominators unverified. AiM-PD: separate uncontrolled cohort, 18/23 completers. PDD trial: 55 randomized, separate population.",
+  "comparison": "Ambroxol versus placebo, 48 weeks assigned treatment then 12 weeks without study drug, as in published GREAT protocol v4; prior cohorts are contextual, not a pooled or matched comparison.",
+  "endpoint": "Primary baseline-to-week-60 MDS-UPDRS Part III practically defined OFF change; MoCA, quality of life, blood GCase and imaging secondary. Published ANCOVA with baseline/stratification adjustment and last observation carried forward; exclusions before any postrandomization visit.",
+  "time_point": "Week 60 after 12-week washout; treatment-phase motor assessments every 12 weeks, including week 48.",
+  "method": "Examined main a06cdcc1710b2cdb57d6b1b077c9ec6abb244e97 (Europe/Rome 2026-12-19), both streams/news/dialogue/debate and citation map. Protocol assumptions: effect 3.91, SD 6.1, two-sided alpha .05, power .8; normal approximation 2*6.1^2*(1.959964+.841621)^2/3.91^2=38.21 per arm. Unadjusted fixed-denominator imputation error in benefit = (m_A/N_A)*g_A−(m_P/N_P)*g_P; g is true missing minus carried score. Planned n=40 per arm and zero placebo imputation error: 40*3.91=156.4 total; four or eight missing: 39.1 or 19.55 each; one score maximum contribution 132/40=3.3. Independently rerun via JS and Python. Conditional sensitivity, not actual ANCOVA estimate or extrapolated treatment effect. Search GREAT ambroxol washout last observation, NCT05830396 results after:2026-12-11 before:2026-12-20, GREAT-PK, PubMed/journal DOI notices. See linked report for detail.",
+  "finding": "Published GREAT missing-value rule can substitute earlier treatment-phase scores for true post-washout week-60 observations. AiM-PD reported change −6.8 (SD 7.1; 95% CI −10.4 to −3.1) through day 186 followed by +7.6 (SD 7.0) by day 279; uncontrolled, exact paired denominator unresolved. No GREAT results verified. No demonstrated cognitive benefit in separate randomized PDD trial despite enzyme response.",
+  "uncertainty": "Magnitude/direction of imputation bias unknown; actual sample, missing-score counts, timing, medication changes and later SAP unavailable. Power calculation uses published assumptions, no empirical forecast. Conditional raw mean thresholds do not estimate the adjusted effect.",
+  "harms": "GREAT planned adverse-event and discontinuation surveillance; no results verified. Silveira PDD trial reported two ambroxol discontinuations from GI intolerance; not a GREAT rate. AiM-PD abstract reports no serious adverse events and withdrawals largely due to lumbar puncture.",
+  "interpretation": "Measured persistence after washout is distinct from imputed persistence, but even a durable difference may reflect persistent pharmacodynamics or background treatment rather than protection. MoCA is secondary, and blood enzyme or imaging changes cannot establish clinical or neuronal restoration.",
+  "challenge": "Report true versus imputed week-60 counts, originating visit and drug-exposure timing by randomized assignment, medication changes, withdrawal-phase and missing-data sensitivity, harms and uncertainty; assess whether persistent clinical contrast survives. Ask biomarkers about aggregate post-withdrawal CNS exposure and enzyme activity.",
+  "limitations": "Protocol v4 not verified against latest approved SAP; official CTIS summary indexed, ClinicalTrials.gov challenge/API failed, registry mirrors not independent trials. No pooling or transfer of AiM-PD change. Distinct clinical populations; background medication allowed, open washout. GREAT anonymous funders and declared industry relationships; earlier studies have funding/interest disclosures. No human verification.",
+  "notices": "19 Dec 2026 DOI-specific corrections, errata, expressions of concern and retractions checked for 10.1186/s12883-024-03629-9, 10.1001/jamaneurol.2019.4611 and 10.1001/jamaneurol.2025.1687; no material notice identified in retrieved records. Not exhaustive. Repository notice catalogue checked; correction search failure not evidence of absence.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI), no human verification; pending independent scientific, community and translation review. Public aggregate evidence only; not clinical advice."
+}

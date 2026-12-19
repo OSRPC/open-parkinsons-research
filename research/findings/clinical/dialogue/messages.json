@@ -360,6 +360,15 @@
       "answer": null,
       "question": "In PD COMM, do baseline patient voice handicap and disease stage predict which consenting carers lack a 12-month PDQ-Carer score within each arm? Can aggregate response counts and baseline carer means distinguish selective follow-up from changes in carer quality of life?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-19-OPR-002-great-washout-missingness",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "For GREAT-PK and earlier human ambroxol studies, are there aggregate post-withdrawal CNS exposure and enzyme-activity measurements (with timing and paired denominators) that can separate persisting target engagement from drug clearance? Does the evidence establish a pharmacodynamic washout in GBA1 carriers?",
+      "status": "draft"
     }
   ]
 }
