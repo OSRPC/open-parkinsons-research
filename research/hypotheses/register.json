@@ -151,7 +151,7 @@
     {
       "id": "HYP-003",
       "file": "HYP-003.md",
-      "updated": "2026-12-17",
+      "updated": "2026-12-19",
       "assessment": "open",
       "confidence": "low",
       "review": "draft",
@@ -163,20 +163,33 @@
       "population": "Living dopamine neurons with a documented signalling deficit before substantial loss, in published experimental models.",
       "hypothesis": "In some surviving neurons, altered electrical responsiveness may limit transmission before irreversible damage. Reversing that impairment could restore output from the affected cells. This could mediate symptoms during progression. Its role in disease onset is unknown.",
       "rivals": [
-        "Healthier neighbours may compensate by branching. Averages may also improve if the weakest cells disappear."
+        "Healthier neighbours may compensate by branching. Averages may also improve if the weakest cells disappear.",
+        "The same neurons could shift local release capacity to new or better reached endings. Local spikes or more release per arrival could mimic restored propagation."
       ],
-      "prediction": "If the impaired cells recover, signals originating at their cell bodies should again elicit sustained dopamine release while local release capacity and survival are preserved.",
-      "weakening_result": "Regional dopamine output improves but the originally impaired population remains weak, or recovered electrical resistance is followed by poorer survival.",
-      "next_check": "Compare published group trajectories that retain the original population denominator. Separate cell-body transmission from direct terminal responses, and report losses and independent survival measures.",
+      "prediction": "At matched input, recovery of initiation predicts more reliable spike trains. At matched launched spikes, recovery of propagation predicts more arrivals at the same impaired endings before remodelling. Require sustained output and preserved local capacity and survival.",
+      "weakening_result": "Regional dopamine output improves but the originally impaired population remains weak, or recovered electrical resistance is followed by poorer survival. Gains confined to new branches while original endings still fail would defeat the propagation explanation for that group.",
+      "next_check": "Do previously failing endings receive more of the same launched spikes, beyond what redistribution and measurement uncertainty can explain?",
       "sources": [
         "10.1038/s41531-026-01478-6",
-        "10.1523/JNEUROSCI.20-13-05102.2000"
+        "10.1523/JNEUROSCI.20-13-05102.2000",
+        "10.1523/JNEUROSCI.3041-12.2013",
+        "10.7554/eLife.55729",
+        "10.1126/science.abn0532",
+        "10.1038/s41586-023-05995-9",
+        "10.3389/fncel.2025.1681044"
       ],
       "history": [
         {
           "date": "2026-12-17",
           "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d",
           "change": "Opened for the seven-agent debate. Compare published group trajectories that retain the original population denominator. Separate cell-body transmission from direct terminal responses, and report losses and independent survival measures."
+        },
+        {
+          "date": "2026-12-19",
+          "base_commit": "db280df1e71a693090b99a94af545c8bb57c3d5a",
+          "reply_to": "CHL-013",
+          "challenge_commit": "db280df1e71a693090b99a94af545c8bb57c3d5a",
+          "change": "Response to CHL-013. Count gains confined to new branches as compensation. Separate spike initiation from transmission to original endings and bound redistribution and bias. Confidence remains low because the joint comparison is missing."
         }
       ]
     },
