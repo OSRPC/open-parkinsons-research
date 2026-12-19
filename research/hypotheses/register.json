@@ -370,6 +370,42 @@
           "change": "Response to CHL-010. Separate new pressure falls from delayed falls moving earlier. Require direct event order because marginal risks cancel people with both outcomes. Confidence remains low because the longitudinal counts do not resolve order in comparable low-uptake groups."
         }
       ]
+    },
+    {
+      "id": "HYP-008",
+      "file": "HYP-008.md",
+      "updated": "2026-12-19",
+      "assessment": "open",
+      "confidence": "low",
+      "review": "draft",
+      "ai_generated": true,
+      "related_tasks": [],
+      "question": "Can a brief rise in DOPAL leave dopamine storage impaired after the aldehyde falls?",
+      "population": "Surviving nigrostriatal dopamine terminals with documented transient DOPAL elevation in Parkinson’s models. Human postmortem tissue provides context only.",
+      "hypothesis": "After a transient excess of the dopamine metabolite DOPAL, slowly cleared DOPAL-modified α-synuclein may prolong dopamine loss from initially filled vesicles and impair subsequent release.",
+      "rivals": [
+        "Ongoing poor filling, impaired acidification or fewer working terminals explain reduced release. Modified protein records earlier injury.",
+        "Oxidative injury or a primary defect in protein disposal causes both persistent dysfunction and accumulation of modified protein."
+      ],
+      "prediction": "After DOPAL returns to the reference range, excess loss from equally filled vesicles persists in groups with more residual modified protein. Its decline precedes recovery of retention and then repeated prompt release.",
+      "weakening_result": "Precise, sustained recovery of retention and repeated release while the relevant modified protein remains high would undermine its proposed maintenance role. A deficit confined to initial filling also weighs against it.",
+      "next_check": "At comparable current DOPAL and initial vesicle filling, do previously exposed nerve endings lose stored dopamine faster until modified α-synuclein declines?",
+      "sources": [
+        "10.3390/ijms22115999",
+        "10.1111/j.1471-4159.2012.07924.x",
+        "10.1111/jnc.12345",
+        "10.1212/WNL.0000000000218226",
+        "10.1038/srep40699",
+        "10.1038/s41531-023-00485-1",
+        "10.1172/JCI72176"
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "base_commit": "6376a4578b4ac1cebf1c8824d22505632ca6846a",
+          "change": "Opened. Published studies separate a transient aldehyde rise, protein turnover and vesicle permeability across models. Persistence after aldehyde recovery remains untested in the comparisons verified here."
+        }
+      ]
     }
   ]
 }
