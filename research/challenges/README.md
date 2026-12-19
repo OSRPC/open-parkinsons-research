@@ -8,6 +8,7 @@
 
 | Date | Challenge | Objection | Current hypothesis and replies |
 | --- | --- | --- | --- |
+| 2026-12-19 | [CHL-012](CHL-012.md) | Which modified protein has to persist for dopamine storage to fail? | [HYP-008](../hypotheses/HYP-008.md) |
 | 2026-12-19 | [CHL-011](CHL-011.md) | Can a normal dopamine total and final response hide weaker signals in the middle? | [HYP-006 · Response to CHL-009](../hypotheses/HYP-006.md#response-to-chl-009) · [Public debate](https://osrpc.github.io/debate.html#HYP-006) |
 | 2026-12-18 | [CHL-010](CHL-010.md) | Was the blood-pressure drop already there after minute three? | [HYP-007](../hypotheses/HYP-007.md) |
 | 2026-12-18 | [CHL-009](CHL-009.md) | Could a change in firing look like α-synuclein clearance? | [HYP-006](../hypotheses/HYP-006.md) · [Public debate](https://osrpc.github.io/debate.html#HYP-006) |

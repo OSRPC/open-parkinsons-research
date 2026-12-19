@@ -287,6 +287,31 @@
           "change": "Opened against the revised release prediction in the response to CHL-009. Test for redistribution across bursts using absolute amounts and simultaneous uncertainty bounds."
         }
       ]
+    },
+    {
+      "id": "CHL-012",
+      "hypothesis": "HYP-008",
+      "target_commit": "704209b470282d5b2d3a2c7332b31cf15cc6b7a8",
+      "updated": "2026-12-19",
+      "file": "CHL-012.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Recovery of dopamine retention and repeated release while the implicated modified protein remains high in nerve endings would weaken its proposed maintenance role.",
+      "objection": "The total amount of DOPAL-modified α-synuclein can obscure a change in the amount of a particular oligomer attached to storage vesicles. Recovery could follow redistribution without clearance of the total pool.",
+      "question": "If dopamine retention recovers while total modified α-synuclein stays high but vesicle-bound oligomers decline, which part of HYP-008 survives? What would count against direct leakage if the same oligomers remain abundant on vesicles after free DOPAL normalizes?",
+      "sources": [
+        "10.1074/jbc.M115.686584",
+        "10.1038/srep40699",
+        "10.1038/s41531-023-00485-1"
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "target_commit": "704209b470282d5b2d3a2c7332b31cf15cc6b7a8",
+          "change": "Opened. Distinguish the total modified protein in nerve endings from a specified vesicle-associated assembly when applying the recovery rule."
+        }
+      ]
     }
   ]
 }
