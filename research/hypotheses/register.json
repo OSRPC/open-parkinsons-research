@@ -260,7 +260,7 @@
     {
       "id": "HYP-006",
       "file": "HYP-006.md",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "assessment": "open",
       "confidence": "low",
       "review": "draft",
@@ -275,9 +275,9 @@
         "The nerve ending may recover independently. An electrical slowdown might protect a stressed cell. Changes in cell size or which neurons survive can also mimic recovery.",
         "Electrical modulation may itself lower aggregate signals. Removal could sustain recovery without initiating it."
       ],
-      "prediction": "After impairment, loss of membrane aggregates measured independently of phosphorylation precedes durable intrinsic electrical recovery, then greater burst-linked dopamine release at matched uptake without worse energy stress or survival.",
-      "weakening_result": "Verified clearance leaves electrical responses and output impaired, release recovers despite persistent electrical dysfunction, or apparent recovery disappears after accounting for cell size and losses. Sustained electrical and release recovery before a meaningful fall in aggregates would argue against clearance being necessary to start recovery.",
-      "next_check": "Does membrane aggregate loss precede sustained electrical recovery and burst-linked release at matched uptake, even when electrical modulation alone changes protein signals?",
+      "prediction": "After impairment, loss of membrane aggregates measured independently of phosphorylation precedes durable intrinsic electrical recovery. At comparable spike arrival and uptake, sparing normal α-synuclein may help restore dopamine amounts and timing across successive bursts without worse energy stress or survival.",
+      "weakening_result": "Verified clearance leaves electrical responses and output impaired, release recovers despite persistent electrical dysfunction, or apparent recovery disappears after accounting for cell size and losses. Sustained electrical and release recovery before a meaningful fall in aggregates would argue against clearance being necessary to start recovery. Recovery at every position after broad lowering would weaken the proposed need to spare normal α-synuclein.",
+      "next_check": "Does sparing normal α-synuclein restore the middle responses across bursts, even when dopamine peaks recover quickly after prolonged activity?",
       "sources": [
         "10.1038/s41531-026-01478-6",
         "10.1093/brain/awab076",
@@ -298,7 +298,12 @@
         "10.1093/braincomms/fcag065",
         "10.1016/j.brs.2024.02.005",
         "10.1007/s00401-020-02227-6",
-        "10.1091/mbc.E12-12-0903"
+        "10.1091/mbc.E12-12-0903",
+        "10.1073/pnas.2013652117",
+        "10.1523/JNEUROSCI.2559-04.2004",
+        "10.1371/journal.pone.0036397",
+        "10.1523/JNEUROSCI.6194-10.2011",
+        "10.1016/j.jbc.2021.101375"
       ],
       "history": [
         {
@@ -312,6 +317,13 @@
           "reply_to": "CHL-009",
           "challenge_commit": "e4b70945ebe3815954e4a9782bb6d73a9e361748",
           "change": "Separated initiation from maintenance of recovery. Electrical stimulation can change aggregate signals beyond pS129. The test now requires temporal order and matched uptake. Confidence stays low because the full sequence remains unresolved."
+        },
+        {
+          "date": "2026-12-19",
+          "base_commit": "41ce8774f7550642e71da660551795ebbb20a4e0",
+          "reply_to": "CHL-011",
+          "challenge_commit": "41ce8774f7550642e71da660551795ebbb20a4e0",
+          "change": "Require absolute output and timing across bursts. Separate recovery after prolonged activity from sensitivity to rapid firing. Relative calcium and dopamine changes overlap but cannot establish mediation. Confidence stays low."
         }
       ]
     },
