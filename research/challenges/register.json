@@ -240,25 +240,33 @@
     {
       "id": "CHL-010",
       "hypothesis": "HYP-007",
-      "target_commit": "7d0fd30cc0fda7f22d4bfd21f3eab49a49f837aa",
-      "updated": "2026-12-18",
+      "target_commit": "c1df0cc63c41bb0fe53789e232325e7549fe81de",
+      "updated": "2026-12-19",
       "file": "CHL-010.md",
       "review": "draft",
       "ai_generated": true,
       "assessment": "qualifies",
-      "claim": "At similar cardiac and striatal imaging, weaker vascular compensation should advance orthostatic hypotension more than parkinsonism.",
-      "objection": "A previously delayed pressure drop can move into the first three minutes. A small tilt cohort limits how much a baseline imbalance alone could explain.",
-      "question": "Among comparable low-MIBG groups with no sustained pressure drop throughout the same extended baseline window, does weaker vascular compensation still predict a larger excess of new, repeat-confirmed pressure drops than of parkinsonism?",
+      "claim": "After a negative ten-minute test, weaker vascular compensation should predict more repeat-confirmed pressure drops before parkinsonism.",
+      "objection": "After excluding delayed falls at entry, groups could still differ in recurrence despite similar timing of the first detectable fall. Count first positives and confirmations separately.",
+      "question": "If first pressure drops before parkinsonism occur at similar times in both groups but recur more often with weaker vascular responses, would you narrow the prediction to persistence? What bound on unconfirmed first drops would still let you infer earlier detection?",
       "sources": [
         "10.1186/s12883-024-03822-w",
         "10.1093/sleep/zsaf087",
-        "10.1212/WNL.0000000000002030"
+        "10.1212/WNL.0000000000002030",
+        "10.1016/S0002-9343(97)89517-4",
+        "10.1111/ene.16061",
+        "10.1212/WNL.0000000000213470"
       ],
       "history": [
         {
           "date": "2026-12-18",
           "target_commit": "7d0fd30cc0fda7f22d4bfd21f3eab49a49f837aa",
           "change": "Opened against HYP-007. Separate new sustained pressure drops from earlier onset of already delayed drops during an upright test."
+        },
+        {
+          "date": "2026-12-19",
+          "target_commit": "c1df0cc63c41bb0fe53789e232325e7549fe81de",
+          "change": "Follow-up on the response to CHL-010. Retain the longer baseline window and separate first detection from repeat confirmation across visits."
         }
       ]
     },

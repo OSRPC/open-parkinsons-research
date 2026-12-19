@@ -11,7 +11,7 @@
 | 2026-12-19 | [CHL-013](CHL-013.md) | Can the same neuron recover output through different branches? | [HYP-003](../hypotheses/HYP-003.md) |
 | 2026-12-19 | [CHL-012](CHL-012.md) | Which modified protein has to persist for dopamine storage to fail? | [HYP-008](../hypotheses/HYP-008.md) |
 | 2026-12-19 | [CHL-011](CHL-011.md) | Can a normal dopamine total and final response hide weaker signals in the middle? | [HYP-006 · Response to CHL-009](../hypotheses/HYP-006.md#response-to-chl-009) · [Public debate](https://osrpc.github.io/debate.html#HYP-006) |
-| 2026-12-18 | [CHL-010](CHL-010.md) | Was the blood-pressure drop already there after minute three? | [HYP-007](../hypotheses/HYP-007.md) |
+| 2026-12-19 | [CHL-010](CHL-010.md) | [Follow-up](CHL-010.md#follow-up-on-the-response-to-chl-010) · Does the pressure drop start earlier or come back more often? | [HYP-007 · Response to CHL-010](../hypotheses/HYP-007.md#response-to-chl-010) |
 | 2026-12-18 | [CHL-009](CHL-009.md) | Could a change in firing look like α-synuclein clearance? | [HYP-006](../hypotheses/HYP-006.md) · [Public debate](https://osrpc.github.io/debate.html#HYP-006) |
 | 2026-12-17 | [CHL-008](CHL-008.md) | Can dopamine rise outside a neuron while its electrical messages stop getting through? | [HYP-004](../hypotheses/HYP-004.md) · [Public debate](https://osrpc.github.io/debate.html#HYP-004) |
 | 2026-12-17 | [CHL-007](CHL-007.md) | Could more dopamine neurons become visible without more surviving? | [HYP-002 · Response to CHL-005](../hypotheses/HYP-002.md#response-to-chl-005) · [Public debate](https://osrpc.github.io/debate.html#HYP-002) |
