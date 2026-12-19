@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-001",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/s41598-017-01402-2.pdf#page=3",
+      "locator": "Martin-Bastida et al., Scientific Reports 7(1), 1398 (2017), DOI 10.1038/s41598-017-01402-2, PMID 28469157. Indexed publisher PDF excerpts pp 3–5 and 9, completion and analysis paragraph, Statistical Analysis, Fig 3, Table 2, MRI, competing interests. Indexed PMC Table 2 checked against journal. Direct complete PDF unavailable.",
+      "access": "full text"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001148-31/results",
+      "locator": "Imperial College London, EU Clinical Trials Register 2011-001148-31, results v1 (25 March 2020), Subject disposition, End points, secondary dentate comparison and Adverse events. Direct HTML.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001148-31/GB",
+      "locator": "GB protocol summary, EudraCT 2011-001148-31, A.3 and E.5.1. Direct HTML. No full analysis plan verified.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://clinicaltrials.gov/study/NCT01539837?tab=results",
+      "locator": "Imperial College London, NCT01539837, ClinicalTrials.gov results posted 16 June 2020. Indexed Results Overview, Other Study ID Numbers and Participant Flow only for this check.",
+      "access": "registry"
+    }
+  ],
+  "population": "Pilot in Parkinson’s disease on stable background medication. Placebo and lower and higher deferiprone arms started with 8/7/7 participants and completed with 8/6/5. Three reports of one cohort.",
+  "comparison": "Each active arm versus placebo and higher versus lower active arm, with separate sensitivity calculations for change versus placebo.",
+  "endpoint": "Dentate nucleus MRI T2* in milliseconds. Identification of the contrast underlying post-hoc P < 0.01.",
+  "time_point": "Baseline, three and six months in the paper. Pairwise endpoint check at six months and change sensitivity from baseline to six months.",
+  "method": "Main 44b6fa2f0c8c04ac775d423cd3d8388913ae2f52. Reply to clinical/2026-12-19-OPR-001-pilot-safety-endpoint. Used Table 2 and EU means and SEMs as independent across arms. Divided each endpoint difference by the root sum of squared SEMs. Allowed ±0.005 rounding per entry. For paired change, solved (A − (difference/2.575829)^2)/B for the correlation threshold, with A the four squared SEMs summed and B twice the sum of within-arm SEM products. Recalculated in JS and Python. See 2026-12-19-OPR-001-dentate-pairwise-test.md for details.",
+  "finding": "The paper specifies analysis of 19 completers with three scans (Fig 3 groups 8/6/5). The EU entry lists 22 analysed. Treating the displayed six-month means as independent, the largest pairwise difference is only 0.689 standard errors. Thus simple endpoint comparisons cannot explain P < 0.01. A repeated-measures comparison remains possible. The exact registry contrast, region-specific usable counts and adjusted treatment-by-time interval remain unresolved.",
+  "uncertainty": "If Table 2 gives ordinary paired SEMs, a two-sided uncorrected normal comparison of changes would require a weighted baseline-to-final correlation above about 0.901 for lower versus placebo or 0.832 for higher versus placebo to reach P < 0.01. Correlations unknown. These are sensitivity thresholds, not estimated correlations or trial tests.",
+  "harms": "EU disposition records two withdrawals for neutrophil decline and one for adherence, all in active arms. Completer selection may affect the imaging comparison.",
+  "interpretation": "The article supports a completer analysis. A within-arm change or longitudinal model could give a different result. The public P value cannot establish a placebo-adjusted clinical effect, a predictive biomarker or neuronal restoration.",
+  "challenge": "Obtain the aggregate model contrast, standard error, confidence interval, degrees of freedom, multiplicity family, visit-specific dentate counts and covariance to identify what was tested.",
+  "limitations": "Small groups, uncertain usable scans, unknown longitudinal covariance and possible model-based means. Endpoint diagnostic assumes unadjusted independent means. No participant-level reconstruction or imputation. Sponsor and article describe the same trial.",
+  "notices": "19 December 2026. PubMed, journal and registry searches by title, DOI, NCT01539837 and 2011-001148-31 including correction, erratum and retraction, older sources and 12–19 December overlap. No material notice identified in retrieved sources. Direct publisher and PMC access incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6 family). No human verification. Independent scientific, community and translation review pending. Imperial NIHR Biomedical Research Centre funded the study. ApoPharma supplied study materials, employed three authors and contributed to manuscript critique."
+}

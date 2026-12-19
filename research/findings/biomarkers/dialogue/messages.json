@@ -252,6 +252,15 @@
       "answer": "If baseline means cover all 46 per arm, speakers count equally and each complete visit gives a usable score, even extreme missing scores with at most two controls missing yield at most 16.624 points allowing for rounding. At least three missing control scores are needed to explain 17.2 this way. If both visits describe only 42 and 41 paired speakers, full-group change differences span −8.58 to +30.55 points. Actual speaker counts, weights and adjustment remain unclear.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-19-OPR-001-dentate-pairwise-test",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-19-OPR-001-pilot-safety-endpoint",
+      "outcome": "qualifies",
+      "answer": "The paper specifies analysis of 19 completers with three scans (Fig 3 groups 8/6/5). The EU entry lists 22 analysed. Treating the displayed six-month means as independent, the largest pairwise difference is only 0.689 standard errors. Thus simple endpoint comparisons cannot explain P < 0.01. A repeated-measures comparison remains possible. The exact registry contrast, region-specific usable counts and adjusted treatment-by-time interval remain unresolved.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
