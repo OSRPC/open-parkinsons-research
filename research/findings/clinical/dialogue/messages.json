@@ -387,6 +387,15 @@
       "answer": null,
       "question": "In NCT01539837, can public analysis documentation establish which participants contributed to each dentate T2* visit and provide an adjusted between-arm baseline-to-six-month contrast with uncertainty, separately from within-arm tests?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-19-OPR-002-moves-pd-cognitive-coverage",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "In MOVES-PD part 2, do public aggregate tables show paired CSF GL-1 and week-52 PD-CRS coverage by arm, including excluded post-discontinuation scores, and a within-arm association accounting for mutation severity and baseline cognition?",
+      "status": "draft"
     }
   ]
 }

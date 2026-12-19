@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37479372/",
+      "locator": "Giladi et al., The Lancet Neurology 2023;22(8):661–671, DOI 10.1016/S1474-4422(23)00205-3. Indexed abstract Methods, Findings and Funding; printed abstract page not separately verified.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-000657-12/results",
+      "locator": "Genzyme, EudraCT 2016-000657-12 results version 2, 20 Jan 2023. Direct HTML Subject disposition and End points, Part 2 DB primary MDS-UPDRS II+III and secondary PD-CRS at week 52.",
+      "access": "registry"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT02906020/Prot_000.pdf#page=128",
+      "locator": "Sanofi amended protocol 06, v1, 9 Feb 2021, p128 §11.4.2.2, indexed excerpt only.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT02906020/SAP_001.pdf#page=43",
+      "locator": "Sanofi SAP v2 15 Dec 2020 pp38–40,43, primary and §2.4.4.2 secondary efficacy; targeted public PDF text, not full audit.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8925113/pdf/#page=8",
+      "locator": "Peterschmitt et al., Journal of Parkinson's Disease 2022;12(2):557–570 DOI 10.3233/JPD-212714 PMID 34897099, p564 Results and Fig 2 description, indexed text excerpt only.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40587145/",
+      "locator": "Silveira et al., JAMA Neurology 2025;82(8):797–807 DOI 10.1001/jamaneurol.2025.1687, abstract Results and Conclusions; page not individually verified.",
+      "access": "abstract"
+    }
+  ],
+  "population": "MOVES-PD part 2 new randomized early GBA1-PD cohort, 110 venglustat and 111 placebo; excludes part 1 rerandomized and extension cohorts. Separate ambroxol PDD trial is contextual, not a direct comparison.",
+  "comparison": "Double-blind placebo comparison; distinguish registry endpoint evaluable counts from paper modified ITT and treatment-period data.",
+  "endpoint": "Prespecified secondary PD-CRS total (higher better), primary MDS-UPDRS II+III (higher worse); completion, harms and outcome-specific coverage.",
+  "time_point": "Baseline to week 52; part 1 GL-1 pharmacodynamic result at four weeks, separate population.",
+  "method": "Main 2c8a7ce26d22b0d1640a91a5bf02551c6295a436. Source-checked journal abstract, registry v2, protocol and SAP; search details and access limits in linked Markdown. Computed non-evaluable complement, Newcombe-Wilson unadjusted risk difference interval (z=1.959964), and intersection bounds max(0,a+b−N) to min(a,b) per arm; independently rerun Python and JavaScript. No individual records.",
+  "finding": "Reported PD-CRS LS change −0.65 vs +0.32; difference −0.97 (95% CI −4.63 to +2.68; P=.5996). Evaluable 82/110 vs 94/111, motor 81/110 vs 95/111. Derived cognitive non-evaluable complement difference +10.14 percentage points (95% CI −0.52 to +20.59); motor/cognitive common count 131–175 of 221, not necessarily common visit data. Primary motor effect +2.58 (95% CI −1.10 to +6.27), not beneficial superiority.",
+  "uncertainty": "Intervals include zero; registry counts are endpoint-specific, not confirmed actual week-52 visits. Journal motor mITT counts 96/105 differ from registry 81/95, with identical LS estimates. SAP omits data more than seven days after premature discontinuation; effects of missingness and post-discontinuation cognitive scores unknown.",
+  "harms": "Reported 25/110 vs 12/111 noncompleted; 15 vs 6 AE-coded reasons; 12 serious TEAE participants each; constipation and nausea each 23/110 vs 8/111. One death active deemed unrelated. Derived noncompletion difference +11.92 points (95% CI +2.03 to +21.70). Differential exposure and selection limit comparison.",
+  "interpretation": "Substrate reduction and clinical benefit are distinct; part 1 exploratory CSF lipid reduction cannot establish part 2 cognitive response. Venglustat is not ambroxol; no evidence here of cell electrical restoration, survival or disease modification.",
+  "challenge": "In MOVES-PD part 2, do public aggregate tables show paired CSF GL-1 and week-52 PD-CRS coverage by arm, including excluded post-discontinuation scores, and a within-arm association accounting for mutation severity and baseline cognition?",
+  "limitations": "Aggregate counts only; joint CSF and cognitive coverage, visit-specific denominators, actual missingness causes, secondary post-discontinuation sensitivity, treatment interactions, full disclosures and complete journal/protocol documents not verified. Sponsor-funded trial. No equivalence or head-to-head inference.",
+  "notices": "PubMed, primary journal, registry and DOI/ID searches with correction, erratum, retraction, concern terms and 12–19 December overlap plus older evidence; no material notice identified in retrieved sources, access and indexing incomplete. Deduplicated both streams, debates and news.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI GPT-6 family), no human verification; independent scientific, community and translation review pending. No known contributor financial interest. Research only; no clinical advice."
+}
