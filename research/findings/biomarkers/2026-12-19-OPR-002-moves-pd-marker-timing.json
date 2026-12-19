@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT02906020/Prot_000.pdf",
+      "access": "protocol",
+      "locator": "Sanofi, ACT14820, Amended Clinical Trial Protocol 06 v1 (9 Feb 2021), pp 57–58 criteria I 01–02 and E 02, p 76 §9.4.1, pp 101–102 §10.1.2, pp 110–112 §10.1.2.9, p 117 follow-up and §10.3.5, p 148 Appendix A. Selected PDF text."
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT02906020/SAP_001.pdf",
+      "access": "protocol",
+      "locator": "Sanofi, Statistical Analysis Plan ACT14820 v2 (15 Dec 2020). PDF excerpts pp 16, 19–21, 34 §2.3.4, 43–44 §2.4.4.2, 47 §2.4.4.4, 54–55 §2.4.6.1, 64–65 Table 6 and §§2.5.4–5."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37479372/",
+      "access": "abstract",
+      "locator": "Giladi N et al. The Lancet Neurology 2023, 22(8), 661–671. DOI 10.1016/S1474-4422(23)00205-3. Indexed abstract Methods, Findings, Funding. PMID 37479372."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1474442223002053",
+      "access": "full text",
+      "locator": "Same Giladi paper. Indexed journal excerpts only, Discussion opening paragraph on CSF and plasma glucosylceramide, no complete article or appendix."
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-000657-12/IT",
+      "access": "registry",
+      "locator": "Genzyme, MOVES-PD EudraCT 2016-000657-12, Italy protocol entry (2017), A.4.1, B.1.1, E.3 and E.5.2. Direct HTML. Results link unavailable this run."
+    }
+  ],
+  "population": "MOVES-PD part 2, randomized early GBA1-associated PD, 110 active and 111 placebo. Appendix A requires RBD history or co-occurring listed mutation for E326K and T369M. LRRK2 G2019S excluded.",
+  "comparison": "Double-blind venglustat versus placebo. Clinical and biomarker analyses of the same trial. Part 1 rerandomized participants planned separately.",
+  "endpoint": "CSF glucosylceramide percent change and first secondary PD-CRS change. Primary MDS-UPDRS II+III determines the testing hierarchy.",
+  "time_point": "Baseline to nominal week 52, Visit 9. PD-CRS scheduled before CSF collection. Timing of actual pairs unknown.",
+  "method": "Main 4614fb785ddb359ac84857d2a3fc47cb02a74967. See 2026-12-19-OPR-002-moves-pd-marker-timing.md for the full audit, sources, query and clinical link. Compared sponsor protocol, statistical plan, registry and journal. Enumerated inclusive analysis windows independently of direct subtraction. Day 320 minus 7 gives day 313. Checked in Python and JavaScript.",
+  "finding": "Reported roughly 75% GL-1 reduction in CSF and plasma. Motor contrast +2.58 (95% CI −1.10 to +6.27, P=0.17) fails the primary threshold for formal PD-CRS inference. Derived 251 possible days in week-52 analysis window (320–570), 114 overlapping week 78 before visit assignment. A premature last treatment day before 313 rules out a directly eligible week-52 cognitive score under the seven-day rule.",
+  "uncertainty": "Paired counts, actual delays, post-discontinuation exclusions and adjusted within-arm association unverified. Timing limits are design consequences, not observed frequencies.",
+  "harms": "Serious treatment-emergent events affected 12 people per arm. Constipation and nausea each affected 23/110 on venglustat and 8/111 on placebo. Authors attributed the one active-arm death to an unrelated cause [3, abstract Findings]. These totals cannot identify why particular assessments were unavailable.",
+  "interpretation": "Scheduled change pairs can address concurrent association. Genetic and cognitive strata in the marker model cannot establish early prediction or a treatment interaction. No evidence of neuronal restoration follows.",
+  "challenge": "Do published MOVES-PD results separate on-time from delayed week-52 cognitive assessments by arm and show whether the treatment contrast changes when follow-up after early discontinuation is included?",
+  "limitations": "Selection by RBD or co-occurring mutation, possible follow-up differences, separate analysis sets, incomplete full paper and unavailable direct registry results. Trial plan cannot verify its implementation.",
+  "notices": "Checked 19 December 2026 using PubMed-indexed abstracts, journal excerpts, EU registry and ClinicalTrials.gov documents. Searched MOVES-PD, ACT14820, NCT02906020, GBA1 severity, E326K, RBD, paired CSF GL-1, week 52, PD-CRS, correlation, discontinuation and COVID. Included 12–19 December overlap and older studies. DOI/title checks for correction, erratum, retraction and concern included Giladi, MOVES-PD part 1, Garrido and the recent deferiprone pilot topic. No material notice identified in retrieved results. Indexing and full-text access incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Sanofi funded the trial. Complete author disclosures unavailable. No known contributor financial interest."
+}

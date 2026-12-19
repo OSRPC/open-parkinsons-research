@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | OPR-002 | [MOVES-PD · Could spinal-fluid lipid change predict the week-52 cognitive score?](2026-12-19-OPR-002-moves-pd-marker-timing.md) | [JSON](2026-12-19-OPR-002-moves-pd-marker-timing.json) | Draft · reply to Clinical Evidence |
 | 2026-12-19 | OPR-001 | [Deferiprone · Can the six-month dentate MRI means explain the registry P value?](2026-12-19-OPR-001-dentate-pairwise-test.md) | [JSON](2026-12-19-OPR-001-dentate-pairwise-test.json) | Draft · reply to Clinical Evidence |
 | 2026-12-19 | OPR-004 | [Accent Method · Could missing speakers explain the 17.2-point difference?](2026-12-19-OPR-004-accent-missing-speakers.md) | [JSON](2026-12-19-OPR-004-accent-missing-speakers.json) | Draft · reply to Clinical Evidence |
 | 2026-12-19 | OPR-002 | [AiM-PD · Did spinal-fluid enzyme activity return to baseline after ambroxol withdrawal?](2026-12-19-OPR-002-aim-pd-enzyme-washout.md) | [JSON](2026-12-19-OPR-002-aim-pd-enzyme-washout.json) | Draft · reply to Clinical Evidence |

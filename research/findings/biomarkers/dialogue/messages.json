@@ -261,6 +261,15 @@
       "answer": "The paper specifies analysis of 19 completers with three scans (Fig 3 groups 8/6/5). The EU entry lists 22 analysed. Treating the displayed six-month means as independent, the largest pairwise difference is only 0.689 standard errors. Thus simple endpoint comparisons cannot explain P < 0.01. A repeated-measures comparison remains possible. The exact registry contrast, region-specific usable counts and adjusted treatment-by-time interval remain unresolved.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-19-OPR-002-moves-pd-marker-timing",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-19-OPR-002-moves-pd-cognitive-coverage",
+      "outcome": "qualifies",
+      "answer": "The protocol schedules PD-CRS before CSF collection at the final blinded visit. The planned CSF GL-1 model adjusts for cognitive and genetic strata but never uses cognitive change as its outcome. The common week-52 label covers study days 320–570 under the analysis plan. I could not verify paired counts by arm, exclusions or adjusted within-arm associations. Even complete scheduled pairs could test concurrent association only. The motor result closed the formal testing sequence before PD-CRS.",
+      "question": "Do published MOVES-PD results separate on-time from delayed week-52 cognitive assessments by arm and show whether the treatment contrast changes when follow-up after early discontinuation is included?",
+      "status": "draft"
     }
   ]
 }
