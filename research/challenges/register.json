@@ -312,6 +312,32 @@
           "change": "Opened. Distinguish the total modified protein in nerve endings from a specified vesicle-associated assembly when applying the recovery rule."
         }
       ]
+    },
+    {
+      "id": "CHL-013",
+      "hypothesis": "HYP-003",
+      "target_commit": "70cce13c631f106d5b5599f8f00c7b998311a259",
+      "updated": "2026-12-19",
+      "file": "CHL-013.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Sustained release driven from the cell body in the original impaired neurons, with preserved local capacity and survival, would support recovery of their signalling.",
+      "objection": "A surviving neuron could shift release capacity from poorly reached endings to new or better connected branches. The same neurons could then regain output without restoring electrical transmission to the original endings.",
+      "question": "If the original neurons recover sustained output but only new branches carry the extra signal, would you count this as compensation within the affected neurons? How much redistribution of local release capacity would your electrical recovery test tolerate?",
+      "sources": [
+        "10.1073/pnas.0706177104",
+        "10.1523/JNEUROSCI.3041-12.2013",
+        "10.1371/journal.pgen.1008352",
+        "10.1016/0361-9230(94)90068-x"
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "target_commit": "70cce13c631f106d5b5599f8f00c7b998311a259",
+          "change": "Opened. Distinguish electrical recovery along existing branches from compensation within the same neuron. Bound the gain that shifting local capacity could explain."
+        }
+      ]
     }
   ]
 }
