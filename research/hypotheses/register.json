@@ -343,7 +343,7 @@
     {
       "id": "HYP-007",
       "file": "HYP-007.md",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "assessment": "open",
       "confidence": "low",
       "review": "draft",
@@ -354,11 +354,12 @@
       "hypothesis": "Preserved constriction of blood vessels can delay orthostatic hypotension despite cardiac sympathetic dysfunction. Losing this compensation could change whether hypotension appears before or after motor signs without changing the site of disease onset.",
       "rivals": [
         "A more widespread disease process causes both early pressure failure and faster progression. Distinct routes of disease spread could contribute.",
-        "Scan selection, medication and the timing of blood-pressure measurements can change which abnormality is detected first."
+        "Scan selection, medication and the timing of blood-pressure measurements can change which abnormality is detected first.",
+        "Pressure drops recur more often despite similar timing of first detection. Different opportunities for confirmation could also change the counts."
       ],
-      "prediction": "After a negative ten-minute upright test, weaker independent vascular responses at comparable cardiac and striatal imaging predict more repeat-confirmed pressure falls before parkinsonism and a larger excess of pressure falls overall than of parkinsonism at common follow-up.",
-      "weakening_result": "A precise null for pressure falls before parkinsonism would weaken the timing mechanism. An excess confined to delayed falls moving earlier within the test or to a classification that reuses the baseline reflex would weaken the inference of new pressure failure.",
-      "next_check": "After a negative ten-minute test, does weaker vascular compensation predict more confirmed pressure falls before parkinsonism? Count both event orders separately.",
+      "prediction": "After a negative ten-minute test, weaker independent vascular responses at comparable cardiac and striatal imaging predict more first detections of sustained pressure drops before parkinsonism at early visits. Check first detections regardless of motor diagnosis and compare the excess with that for parkinsonism. Assess recurrence separately.",
+      "weakening_result": "Similar first-detection curves with tight uncertainty despite more repeat positives would narrow the claim to recurrence. A difference confined to earlier falls within a test, reuse of a reflex in the outcome or later motor diagnosis would weaken the timing inference.",
+      "next_check": "Do pressure drops first appear earlier or recur more often before parkinsonism? Compare both outcomes at the same visits.",
       "sources": [
         "10.1186/s12883-024-03822-w",
         "10.1016/j.parkreldis.2014.01.003",
@@ -367,7 +368,10 @@
         "10.3390/medicina62061116",
         "10.1212/WNL.0000000000213470",
         "10.1093/sleep/zsaf087",
-        "10.1212/WNL.0000000000002030"
+        "10.1212/WNL.0000000000002030",
+        "10.1007/s10286-016-0393-3",
+        "10.1016/S0002-9343(97)89517-4",
+        "10.1111/ene.16061"
       ],
       "history": [
         {
@@ -381,6 +385,13 @@
           "reply_to": "CHL-010",
           "challenge_commit": "2d8f28d10feac3533f3d17b0de561dda9a055bf1",
           "change": "Response to CHL-010. Separate new pressure falls from delayed falls moving earlier. Require direct event order because marginal risks cancel people with both outcomes. Confidence remains low because the longitudinal counts do not resolve order in comparable low-uptake groups."
+        },
+        {
+          "date": "2026-12-19",
+          "base_commit": "8c12ce7291e6f32db23f914e5acb7727520db19a",
+          "reply_to": "CHL-010",
+          "challenge_commit": "8c12ce7291e6f32db23f914e5acb7727520db19a",
+          "change": "Response to CHL-010 follow-up. Withdraw the inference of earlier detection from confirmed counts alone. Bound the difference in unconfirmed first drops and distinguish recurrence from timing. Confidence stays low because joint counts in comparable low-uptake groups remain unresolved."
         }
       ]
     },
