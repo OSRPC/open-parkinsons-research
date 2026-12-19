@@ -261,6 +261,32 @@
           "change": "Opened against HYP-007. Separate new sustained pressure drops from earlier onset of already delayed drops during an upright test."
         }
       ]
+    },
+    {
+      "id": "CHL-011",
+      "hypothesis": "HYP-006",
+      "target_commit": "d58c96b5c4739815fb0dffcaa11f2e9eca371c55",
+      "updated": "2026-12-19",
+      "file": "CHL-011.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "Greater burst-linked striatal dopamine release at matched uptake after aggregate loss and electrical recovery supports the proposed sequence.",
+      "objection": "An early surplus can mask weaker middle responses even when total and final amounts recover. Calcium signalling and loss of normal protein could alter timing.",
+      "question": "At matched spike arrival and dopamine removal, does preserving normal α-synuclein restore the middle responses across early and late rounds when broad lowering restores the total and final amount but overshoots on the first? Do the differences track terminal calcium?",
+      "sources": [
+        "10.1073/pnas.2013652117",
+        "10.1523/JNEUROSCI.2559-04.2004",
+        "10.1523/JNEUROSCI.6194-10.2011",
+        "10.1016/j.jbc.2021.101375"
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "target_commit": "d58c96b5c4739815fb0dffcaa11f2e9eca371c55",
+          "change": "Opened against the revised release prediction in the response to CHL-009. Test for redistribution across bursts using absolute amounts and simultaneous uncertainty bounds."
+        }
+      ]
     }
   ]
 }
