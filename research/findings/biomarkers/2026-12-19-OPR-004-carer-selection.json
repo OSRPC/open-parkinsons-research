@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2046262",
+      "locator": "Sackley CM et al. The effect of two speech and language approaches on speech problems in people with Parkinson’s disease: the PD COMM RCT. Health Technology Assessment (2024) 28(58), 1–141. DOI 10.3310/ADWP8001, PMID 39364774. Primary trial monograph. Indexed PDF pp. 129–131, Appendix 1 Tables 33–34 including notes. Direct PDF access intermittent. Also checked NCBI Bookshelf table excerpts.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/232529943/bmj-2023-078341.full.pdf",
+      "locator": "Sackley CM et al. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ (2024) 386, e078341. DOI 10.1136/bmj-2023-078341, PMID 38986549. Externally peer-reviewed primary report of the same trial. PDF Table 2, especially p. 7 PDQ-Carer row and scale, pp. 8–9 adverse events. BMJ HTML Funding, Competing interests and Provenance and peer review.",
+      "access": "full text"
+    },
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2028491",
+      "locator": "Sackley C and PD COMM investigators. A Multi-Centre Randomised Controlled Trial to Compare the Clinical and Cost Effectiveness of Lee Silverman Voice Treatment Versus Standard NHS Speech and Language Therapy Versus Control in Parkinson’s Disease. NIHR-hosted PD COMM trial protocol v4.0, 14 November 2018. PDF pp. 21, 26–29, consent, assessment schedule and §8.3.9.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382",
+      "locator": "ISRCTN Registry. PD COMM Study. Registered 18 April 2016, DOI 10.1186/ISRCTN12421382. Registry PDF p. 1 and p. 5, Key secondary outcomes item 8. Planned assessments only.",
+      "access": "registry"
+    }
+  ],
+  "population": "PD COMM participants with Parkinson’s and speech or voice problems and their separately consenting carers. NHS 67, LSVT LOUD 67, control 60 carers.",
+  "comparison": "Within each arm, baseline versus 12 months. Published randomised comparisons shown separately.",
+  "endpoint": "Minimum number of repeat carers with an increased PDQ-Carer score, summary and four domains. Exploratory analysis of planned secondary outcomes.",
+  "time_point": "Baseline and 12 months after randomisation",
+  "method": "Examined main 95725d16271f15189ff5e77a10acc551ee14ecea on 19 December 2026. Within each arm and scale assume one record per carer at each visit and a fixed consenting pool N. Reconstruct the sum of squared scores Q = n × mean² + (n−1) × SD². Minimise Q12−Q0 over ±0.05 rounding of means and SDs. At most N−n0 follow-up scores lack a baseline. Each adds at most 10,000, as can any paired increase. Thus the number of paired increases is at least max(0, ceiling((Q12−Q0)/10000) − (N−n0)). JavaScript and separate Python decimal enumeration over all 16 rounding corners per comparison, also with divisor n.",
+  "finding": "NHS speech and language therapy arm, PDQ-Carer stress. The conservative increase in the sum of squares is 31,495.835. At most one score without baseline can contribute 10,000. At least three of 48–49 repeat respondents therefore recorded a higher stress score. The corresponding bounds are at least one for the summary index, social and personal activities and self-care. The calculation forces no increase for anxiety and depression or any control or LSVT LOUD measure.",
+  "uncertainty": "Published NHS minus control adjusted 12-month differences were +7.0 stress points (99% CI −3.5 to 17.5) and +6.2 summary points (−2.1 to 14.5). Bounds are logical constraints on recorded scores, with no sampling confidence level. Three additional unpaired stress scores beyond the one allowed could remove the positive lower bound.",
+  "harms": "The trial recorded adverse events in 16/129 NHS, 36/130 LSVT LOUD and 0/129 control participants, mostly vocal strain. No serious events reported. Ascertainment was restricted. No link to carer scores was established [2, adverse events and Methods].",
+  "interpretation": "Changing participation alone cannot reproduce the NHS stress summaries under the stated assumptions. The result allows an average improvement among paired respondents and does not establish a treatment effect, true deterioration, a clinically important change or a predictor of missingness.",
+  "challenge": "Report the number of distinct carers across visits, changes of respondent, paired change counts and baseline patient Voice Handicap Index and Hoehn and Yahr stage by 12-month response within each arm. Fewer than three paired stress increases in NHS would require rechecking cohort identity, scores or tabulation.",
+  "limitations": "Aggregate data leave the identities and exact overlap unknown. Replacements, changed scoring, measurement variability and incomplete items could affect interpretation. I could not verify age, voice handicap or disease stage by carer follow-up status within arms. The registry, protocol and papers concern one trial.",
+  "notices": "Searched indexed PubMed, BMJ, NIHR, NCBI Bookshelf and ISRCTN records for PD COMM, PDQ-Carer, stress, missingness, replacement, voice handicap, stage and 12-month follow-up. Checked 12–19 December 2026 and unrestricted records, identifiers ADWP8001, e078341 and ISRCTN12421382 with correction, erratum or retraction and repository notices. No material notice identified in accessible results. Index coverage is incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). Pending independent scientific, community and translation review. No human verification. No clinical advice."
+}

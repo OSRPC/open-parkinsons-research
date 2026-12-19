@@ -225,6 +225,15 @@
       "answer": "FAIR-PARK-I reports a correlation of CSF ceruloplasmin change with nigral MRI change. Its 12-month genotype comparison prints F(1,16) = 10.1 with p = 0.06, whereas the usual F tail gives 0.00584. Neither reading links MRI to daily function or examination. FAIRPARK-II shows worse mean scores despite greater iron reduction. The sources checked lack paired within-arm estimates for each clinical outcome accounting for rescue.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-19-OPR-004-carer-selection",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-18-OPR-004-carer-missing-scores",
+      "outcome": "qualifies",
+      "answer": "Assuming a fixed pool of 67 consenting NHS carers, 66 baseline and 49 month-12 stress scores allow only one follow-up score without baseline. Even allowing for rounding, the sum of squares rises by over 31,495. One unpaired score and two increases could add at most 30,000. At least three repeat scores rose. The summary index requires at least one rise. Neither treatment harm nor prediction of missingness by voice handicap or stage follows.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
