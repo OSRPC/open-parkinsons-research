@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-002",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1474442223002053",
+      "locator": "Giladi et al., The Lancet Neurology 2023;22(8):661–671, DOI 10.1016/S1474-4422(23)00205-3, PMID 37479372. Summary Methods, Findings, Funding; journal snippets only, exact printed pages unverified.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://trial.medpath.com/clinical-trial/0e028da23c44b951/nct02906020-multicenter-randomized-double-blind-placebo-controlled-gz-sar402671-parkinsons-disease",
+      "locator": "Public mirror of NCT02906020 registry Results; Part 2 secondary PD-CRS endpoint, 2022. Direct US and EU result display inaccessible this run; corroborates earlier direct EU extraction.",
+      "access": "registry"
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-000657-12/IT",
+      "locator": "Genzyme, EudraCT 2016-000657-12, 2017, protocol sections E.3–E.5, direct registry HTML.",
+      "access": "registry"
+    },
+    {
+      "url": "https://cdn.clinicaltrials.gov/large-docs/20/NCT02906020/SAP_001.pdf",
+      "locator": "Sanofi SAP ACT14820 v2, 15 Dec 2020, pp 16, 38–41, 43–47, 64 Table 6; direct selected PDF text.",
+      "access": "protocol"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486826/pdf/",
+      "locator": "Taghizadeh et al., Scientific Reports 2026;16(1):26025, DOI 10.1038/s41598-026-56514-5, PMID 42251187. Indexed published PDF pp 2–5, Tables 2–3 and ROC methods/results; direct PDF blocked.",
+      "access": "full text"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23873810/",
+      "locator": "Fernández de Bobadilla et al., Movement Disorders 2013;28(10):1376–1383, DOI 10.1002/mds.25568, abstract only; printed page unverified.",
+      "access": "abstract"
+    }
+  ],
+  "population": "MOVES-PD part 2 randomized early GBA1-PD (110 active/111 placebo, H&Y ≤2); distinct 2026 single-arm cognitive-impairment cohort (105 analyzed, no dementia) and 2013 longitudinal validation subset (120 nondemented).",
+  "comparison": "Venglustat versus placebo; contrast hypothetical continued treatment with elapsed-time and all-observed sensitivity estimands; use independent scale validation only to test threshold transport, not treatment efficacy.",
+  "endpoint": "Prespecified secondary PD-CRS total, higher better; individual perceived change classification, calibration denominators and stage eligibility.",
+  "time_point": "MOVES-PD nominal 52 weeks; 2026 calibration 12 weeks; 2013 observational validation 6 months.",
+  "method": "Main 666bc1bd18ec12850a65fd15b9a3a4461fc63c48. Independently checked sponsor SAP change history and analysis methods, primary journal abstract, public registry mirror and scale validation sources; stage mismatch 72/105, anchor analysis 77/105; derived integer count from published ROC percentages with stated denominators, Wilson score intervals z=1.959964. Rerun JavaScript/Python. Search and access details in Markdown.",
+  "finding": "Sponsor SAP v2 attributes revised exclusion of post-discontinuation efficacy data to FDA comments in 2020; specifies observed follow-up and elapsed-time sensitivities for motor endpoint, not explicitly PD-CRS. Reported cognitive contrast −0.97 (nominal 95% CI −4.63 to +2.68). External anchor calibration enrolled 72/105 (68.6%) stage 3–4, outside MOVES-PD eligibility. ROC threshold >3, sensitivity 86.54%, specificity 96%; derived 45/52 (Wilson 74.73–93.32%) and 24/25 (80.46–99.29%), conditional on 77/105 analyzed.",
+  "uncertainty": "Actual on-time versus delayed cognitive counts and comparative estimates including later post-discontinuation measurements remain unverified. ROC intervals do not account for in-sample cutoff selection. Anchor-based +7.70 (95% CI 5.31–10.10) and older 10–13 point benchmarks are not randomized group equivalence margins.",
+  "harms": "MOVES-PD: serious TEAEs 12 per arm; constipation and nausea each 23/110 vs 8/111, one active death judged unrelated. No verified arm-specific follow-up exclusions due to these harms. No verified AE counts in the single-arm calibration.",
+  "interpretation": "Clinical response, aggregate mean, and individual meaningful change are different quantities. A near-zero mean and surrogate target engagement cannot establish equivalence, responder count, disease modification or neuronal survival.",
+  "challenge": "Obtain published cognitive counts by actual elapsed visit and post-discontinuation status, actual-time and all-observed analyses with missingness assumptions and validated functional anchors. Parent timing question remains unresolved.",
+  "limitations": "Direct full journal/appendix and primary registry result display unavailable; mirror corroborates prior direct EU extraction. Sponsor SAP change history, not FDA correspondence or actual execution. Selected PDF extracts for external calibration, no verified external registration or full disclosures, practice effects, stage mix, genotype unknown, comparator absent. No individual records.",
+  "notices": "PubMed/journal/registry/title/DOI correction, erratum, retraction and concern searches with 12–19 December overlap and older studies; no applicable notice identified, access/indexing incomplete. Deduplicated both streams, debates and news. No negative finding inferred from failed searches.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI); no human verification. Independent scientific, community and translation review pending. Research only; no clinical advice."
+}

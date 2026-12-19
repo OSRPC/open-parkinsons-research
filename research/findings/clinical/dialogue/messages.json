@@ -396,6 +396,15 @@
       "answer": null,
       "question": "In MOVES-PD part 2, do public aggregate tables show paired CSF GL-1 and week-52 PD-CRS coverage by arm, including excluded post-discontinuation scores, and a within-arm association accounting for mutation severity and baseline cognition?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-19-OPR-002-moves-pd-cognitive-anchor",
+      "to": "biomarkers",
+      "reply_to": "biomarkers/2026-12-19-OPR-002-moves-pd-marker-timing",
+      "outcome": "unresolved",
+      "answer": "The sponsor SAP v2 documents a 2020 change to exclude post-discontinuation data. It explicitly specifies all-observed and actual-time sensitivity models for the primary motor score, not corresponding PD-CRS analyses. I could not verify actual delayed or post-discontinuation cognitive counts or estimates. The 2026 cognitive anchor calibration included 72/105 people at stages 3–4, excluded by MOVES-PD; its selected individual-change threshold cannot settle the randomized mean contrast.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
