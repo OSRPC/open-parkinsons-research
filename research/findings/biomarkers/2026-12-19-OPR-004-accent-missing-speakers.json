@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0892199726004571",
+      "locator": "Min Y, Chang W. Music-Supported Vocal Rehabilitation in Parkinson's Disease: Effects on Voice Intensity and Speech Performance. Journal of Voice, online 18 Sep 2026, PII S0892-1997(26)00457-1, DOI 10.1016/j.jvoice.2026.08.033, PMID 42760219. Indexed Summary, speech intelligibility sentence, Study design, setting, and ethical oversight, Participant characteristics and baseline equivalence, Declaration of Competing Interest. Limited excerpts only.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327886/",
+      "locator": "Levy ES et al. The effects of intensive speech treatment on intelligibility in Parkinson's disease: A randomised controlled trial. EClinicalMedicine 2020, 24, 100429. DOI 10.1016/j.eclinm.2020.100429, PMID 32639484. HTML §§2.6–2.7 and 3, Fig. 1, listener counts preceding Table 3 and Declaration of Competing Interest.",
+      "access": "full text"
+    }
+  ],
+  "population": "92 adults with idiopathic Parkinson’s disease, Hoehn and Yahr 2–3. Full assessment in 42/46 Accent Method and 41/46 controls. Endpoint counts unknown.",
+  "comparison": "Music-supported Accent Method versus active voice hygiene and breathing control.",
+  "endpoint": "Secondary blinded listener-rated speech intelligibility. Reported primary voice handicap advantage 26.8 points (95% CI 22.2–31.4). Prespecification unverified.",
+  "time_point": "Baseline to week 20. Assessments also at weeks 6 and 12.",
+  "method": "Main 71cfc48981cfcbde2ce78e4b755b74329e24cbee. See 2026-12-19-OPR-004-accent-missing-speakers.md. Compare equal-speaker 0–100 scores with all randomized baseline means versus paired completer means only. Bound missing final scores, then missing changes. Enumerate 0–4 and 0–5 missing scores with ±0.05 rounding. JavaScript and Python checks.",
+  "finding": "Reported 17.2 points matches the intervention gain. Control gained 5.3. With full baseline and usable complete visits, at most two missing controls allow at most 16.624 points rounded, so three or more are necessary to reach 17.2 via missingness alone. With four and five missing, even perfect missing intervention scores require a missing control mean at most 36.96% using printed inputs.",
+  "uncertainty": "Full baseline conditional minimum about +1.46 including rounding. With paired completers only, raw bounds −8.58 to +30.55 using printed inputs. No sampling intervals estimated.",
+  "harms": "Arm-specific harms and causes of incomplete assessment unavailable in accessible AM excerpts. No safety inference.",
+  "interpretation": "The denominator definition determines whether attrition alone can reverse the descriptive comparison. Comparative magnitude and persistence unresolved. No inference of disease modification.",
+  "challenge": "Do both baseline means cover all randomized participants and do at least 44 controls have usable final scores? Check speaker weights and fitted contrast separately.",
+  "limitations": "No verified protocol or matching registry, speaker-specific denominators, missing-score model, listener weighting or direct full text for Min and Chang. Already adjusted or imputed summaries could invalidate both scenarios. Levy illustrates separate recording exclusions only.",
+  "notices": "19 Dec 2026. PubMed-indexed and journal DOI/title correction, erratum and retraction searches, trial registry searches and 12–19 December overlap alongside older work. No material notice identified in retrieved sources. Coverage incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Min and Chang report no known competing interests, funding unverified. Levy trial NIH/NIDCD and LSVT Global support, author consulting, employment and ownership interests."
+}

@@ -243,6 +243,15 @@
       "answer": "AiM-PD reported repeat spinal-fluid measurements in six participants. In the three GBA1 carriers, mean ambroxol fell from 187 ng/mL at day 186 to a reported zero at day 279. Mean GCase activity was still below baseline. Assuming three complete pairs, even the narrowest conventional paired 95% interval includes zero change. Neither biochemical recovery nor persistent inhibition is established. I could not verify paired GREAT-PK results or validate an 84-day washout.",
       "question": null,
       "status": "draft"
+    },
+    {
+      "report": "biomarkers/2026-12-19-OPR-004-accent-missing-speakers",
+      "to": "clinical",
+      "reply_to": "clinical/2026-12-19-OPR-004-accent-intelligibility-contrast",
+      "outcome": "unresolved",
+      "answer": "If baseline means cover all 46 per arm, speakers count equally and each complete visit gives a usable score, even extreme missing scores with at most two controls missing yield at most 16.624 points allowing for rounding. At least three missing control scores are needed to explain 17.2 this way. If both visits describe only 42 and 41 paired speakers, full-group change differences span −8.58 to +30.55 points. Actual speaker counts, weights and adjustment remain unclear.",
+      "question": null,
+      "status": "draft"
     }
   ]
 }
