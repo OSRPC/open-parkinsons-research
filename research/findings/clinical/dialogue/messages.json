@@ -369,6 +369,15 @@
       "answer": null,
       "question": "For GREAT-PK and earlier human ambroxol studies, are there aggregate post-withdrawal CNS exposure and enzyme-activity measurements (with timing and paired denominators) that can separate persisting target engagement from drug clearance? Does the evidence establish a pharmacodynamic washout in GBA1 carriers?",
       "status": "draft"
+    },
+    {
+      "report": "clinical/2026-12-19-OPR-004-accent-intelligibility-contrast",
+      "to": "biomarkers",
+      "reply_to": null,
+      "outcome": null,
+      "answer": null,
+      "question": "Can public Accent Method trial materials establish whether the 20-week intelligibility estimate uses participant-level changes or listener-level weighting, the same speakers at both visits, and outcome-specific missingness? Is 17.2 an adjusted contrast or the within-arm change?",
+      "status": "draft"
     }
   ]
 }

@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | OPR-004 | [Accent Method · Which intelligibility contrast does the randomized trial establish?](2026-12-19-OPR-004-accent-intelligibility-contrast.md) | [JSON](2026-12-19-OPR-004-accent-intelligibility-contrast.json) | Draft · intelligibility contrast unresolved; question for biomarkers |
 | 2026-12-19 | OPR-002 | [GREAT · Can a missing final motor score bypass the washout test?](2026-12-19-OPR-002-great-washout-missingness.md) | [JSON](2026-12-19-OPR-002-great-washout-missingness.json) | Draft · washout imputation sensitivity and question for biomarkers |
 | 2026-12-19 | OPR-001 | [FAIRPARK-II and SKY · Does a low rescue count exclude clinical worsening?](2026-12-19-OPR-001-sky-rescue-definition.md) | [JSON](2026-12-19-OPR-001-sky-rescue-definition.json) | Draft · rescue classification and medication changes |
 | 2026-12-18 | OPR-004 | [PD COMM · How much could missing carer scores change the comparison?](2026-12-18-OPR-004-carer-missing-scores.md) | [JSON](2026-12-18-OPR-004-carer-missing-scores.json) | Draft · question for Genetics and Biomarkers |

@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-19",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42760219/",
+      "locator": "Min and Chang. Music-Supported Vocal Rehabilitation in Parkinson's Disease: Effects on Voice Intensity and Speech Performance. Journal of Voice, online 18 Sep 2026, in press; DOI 10.1016/j.jvoice.2026.08.033, PMID 42760219. Indexed abstract, design, outcomes and VHI-30/intelligibility/SPL results; direct full text unavailable.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0892199726004571",
+      "locator": "Same paper, publisher Summary plus indexed excerpts Study design and ethical oversight, Participant characteristics and baseline equivalence, Declaration of Competing Interest. Not full-text access; final pages/volume/issue not verified.",
+      "access": "abstract"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327886/",
+      "locator": "Levy et al. The effects of intensive speech treatment on intelligibility in Parkinson's disease: A randomised controlled trial. EClinicalMedicine 2020;24:100429. DOI 10.1016/j.eclinm.2020.100429, PMID 32639484. HTML §2.6–2.7, Results, Fig. 1, Table 3, Fig. 2 and pairwise contrast paragraph.",
+      "access": "full text"
+    },
+    {
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT00123084",
+      "locator": "NCT00123084 registry mirror, outcome fields, parent speech therapy trial; direct ClinicalTrials.gov access incomplete. Not Accent Method registry.",
+      "access": "registry"
+    }
+  ],
+  "population": "Min–Chang: 92 adults with idiopathic PD, Hoehn–Yahr 2–3; 46 randomized per group; 42 AM and 41 control completed full assessment; outcome-specific paired denominators unavailable. Separate Levy trial: 64 randomized, 57 speakers with intelligibility samples (19 per arm), 117 listeners.",
+  "comparison": "Music-supported Accent Method vs nonspecific active control (voice hygiene and breathing). Levy compared voice and articulation treatment and no intervention; not a head-to-head Accent Method comparison.",
+  "endpoint": "Secondary listener-rated speech intelligibility; primary VHI-30 as reported; sound pressure level secondary. Prespecified exact contrasts and multiplicity hierarchy not independently verified.",
+  "time_point": "Baseline to week 20 (visits also at weeks 6, 12); post-cessation outcomes not verified. Levy baseline to roughly four-week post-treatment assessment.",
+  "method": "Examined main b759a490530043f6559d7f5355ee3f167e51d1ec. See 2026-12-19-OPR-004-accent-intelligibility-contrast.md for citations, audit and two-language summaries. Subtraction of reported arm means and changes; worst-case rounding error 0.05 per number printed to one decimal. Repeated arithmetic in JavaScript and Python. Compare with independently published fitted contrast example; no new model fit or CI.",
+  "finding": "Reported 17.2 percentage-point between-group intelligibility difference matches 84.6−67.4, AM within-arm gain. Control gain 73.4−68.1=5.3. Derived difference in changes 11.9 pp (rounding range 11.70–12.10); end-visit difference 11.2 pp. Reported VHI-30 contrast 26.8 (95% CI 22.2–31.4), derived 27.4. SPL difference in changes +10.5 dB. Levy Table 3 voice versus articulation subtraction 24.7 pp, fitted difference 26.2 pp (CI 1.5–51.0).",
+  "uncertainty": "Separate adjustment, observation sets, missing-data handling, listener weights or a labelling discrepancy could explain differences. No confidence interval available for derived estimates. Full assessment completion not endpoint-specific completeness; 9/92 lacked full assessment. No verified exact AM registration or analysis plan.",
+  "harms": "AM arm-specific adverse events, incomplete assessment reasons and burden not verified. Levy reports no adverse events; this does not establish Accent Method safety or long-term tolerability.",
+  "interpretation": "Available displayed changes favor AM, but exact comparative intelligibility benefit needs clarification. No head-to-head ranking, validated transfer to daily communication, disease modification or neuronal restoration established.",
+  "challenge": "Can public Accent Method trial materials establish whether the 20-week intelligibility estimate uses participant-level changes or listener-level weighting, the same speakers at both visits, and outcome-specific missingness? Is 17.2 an adjusted contrast or the within-arm change?",
+  "limitations": "AM primary abstract and limited publisher excerpts only; direct full text and protocol unavailable. No verified weighting, test material, missing-data model, paired covariance or post-cessation results. Different Levy comparator and timing preclude pooling. No individual records.",
+  "notices": "19 Dec 2026: PubMed-indexed and journal queries, registry site searches, older papers and seven-day overlap after:2026-12-11 before:2026-12-20; title, DOI, PMID and correction/retraction/erratum/corrigendum/expression-of-concern searches for both reports and prior clinical studies. No material notice identified in retrieved sources; not exhaustive. Corrected proof is a production label.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending. Min–Chang indexed declaration reports no known competing interests; funder unverified. Levy NIH/NIDCD and LSVT Global support, author affiliation."
+}
