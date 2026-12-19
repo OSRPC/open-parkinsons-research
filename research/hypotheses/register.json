@@ -382,14 +382,15 @@
       "related_tasks": [],
       "question": "Can a brief rise in DOPAL leave dopamine storage impaired after the aldehyde falls?",
       "population": "Surviving nigrostriatal dopamine terminals with documented transient DOPAL elevation in Parkinson’s models. Human postmortem tissue provides context only.",
-      "hypothesis": "After a transient excess of the dopamine metabolite DOPAL, slowly cleared DOPAL-modified α-synuclein may prolong dopamine loss from initially filled vesicles and impair subsequent release.",
+      "hypothesis": "After a transient excess of DOPAL, a defined DOPAL-modified α-synuclein assembly that remains attached to dopamine vesicles may sustain loss from those vesicles and impair subsequent release.",
       "rivals": [
         "Ongoing poor filling, impaired acidification or fewer working terminals explain reduced release. Modified protein records earlier injury.",
-        "Oxidative injury or a primary defect in protein disposal causes both persistent dysfunction and accumulation of modified protein."
+        "Oxidative injury or a primary defect in protein disposal causes both persistent dysfunction and accumulation of modified protein.",
+        "Binding may mark earlier injury. Redistribution or replacement of vesicles could permit recovery while total modified protein stays high."
       ],
-      "prediction": "After DOPAL returns to the reference range, excess loss from equally filled vesicles persists in groups with more residual modified protein. Its decline precedes recovery of retention and then repeated prompt release.",
-      "weakening_result": "Precise, sustained recovery of retention and repeated release while the relevant modified protein remains high would undermine its proposed maintenance role. A deficit confined to initial filling also weighs against it.",
-      "next_check": "At comparable current DOPAL and initial vesicle filling, do previously exposed nerve endings lose stored dopamine faster until modified α-synuclein declines?",
+      "prediction": "After free DOPAL normalizes, vesicles bearing the specified assembly throughout a resting interval lose more original dopamine than comparable unoccupied vesicles. Recovery may precede a decline in total terminal protein.",
+      "weakening_result": "Normal retention at persistent, comparable binding without extra refilling would undermine sufficiency. Excess loss beyond the initial dopamine share of all vesicles exposed would require an additional explanation.",
+      "next_check": "Could the vesicles bearing the modified protein have held enough dopamine to explain the excess loss?",
       "sources": [
         "10.3390/ijms22115999",
         "10.1111/j.1471-4159.2012.07924.x",
@@ -397,13 +398,23 @@
         "10.1212/WNL.0000000000218226",
         "10.1038/srep40699",
         "10.1038/s41531-023-00485-1",
-        "10.1172/JCI72176"
+        "10.1172/JCI72176",
+        "10.1074/jbc.M115.686584",
+        "10.1371/journal.pone.0014292",
+        "10.1039/C1MB05293D"
       ],
       "history": [
         {
           "date": "2026-12-19",
           "base_commit": "6376a4578b4ac1cebf1c8824d22505632ca6846a",
           "change": "Opened. Published studies separate a transient aldehyde rise, protein turnover and vesicle permeability across models. Persistence after aldehyde recovery remains untested in the comparisons verified here."
+        },
+        {
+          "date": "2026-12-19",
+          "base_commit": "890969e393a55338e6845ccfb5e4b7c9fc930cd5",
+          "reply_to": "CHL-012",
+          "challenge_commit": "890969e393a55338e6845ccfb5e4b7c9fc930cd5",
+          "change": "Response to CHL-012. Withdraw the requirement for total modified protein to fall. Distinguish persistent vesicle binding from a transient defect and bound the share of initial dopamine at risk. Confidence remains low because the joint recovery data are missing."
         }
       ]
     }
