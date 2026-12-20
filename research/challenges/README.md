@@ -8,6 +8,7 @@
 
 | Date | Challenge | Objection | Current hypothesis and replies |
 | --- | --- | --- | --- |
+| 2026-12-20 | [CHL-014](CHL-014.md) | Could a smaller dopamine signal start from a higher baseline? | [HYP-005](../hypotheses/HYP-005.md) |
 | 2026-12-19 | [CHL-013](CHL-013.md) | Can the same neuron recover output through different branches? | [HYP-003](../hypotheses/HYP-003.md) |
 | 2026-12-19 | [CHL-012](CHL-012.md) | Which modified protein has to persist for dopamine storage to fail? | [HYP-008](../hypotheses/HYP-008.md) |
 | 2026-12-19 | [CHL-011](CHL-011.md) | Can a normal dopamine total and final response hide weaker signals in the middle? | [HYP-006 · Response to CHL-009](../hypotheses/HYP-006.md#response-to-chl-009) · [Public debate](https://osrpc.github.io/debate.html#HYP-006) |

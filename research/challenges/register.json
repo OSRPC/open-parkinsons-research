@@ -346,6 +346,32 @@
           "change": "Opened. Distinguish electrical recovery along existing branches from compensation within the same neuron. Bound the gain that shifting local capacity could explain."
         }
       ]
+    },
+    {
+      "id": "CHL-014",
+      "hypothesis": "HYP-005",
+      "target_commit": "26383d6140737f4ea2fdfd8471bb3a3844a1d375",
+      "updated": "2026-12-20",
+      "file": "CHL-014.md",
+      "review": "draft",
+      "ai_generated": true,
+      "assessment": "qualifies",
+      "claim": "With comparable impulse arrivals, clearance and viable terminals, greater release capacity should increase both dopamine per impulse and absolute evoked output.",
+      "objection": "A fall in resting extracellular dopamine can enlarge a baseline-normalized optical response even at unchanged evoked concentration increments. The baseline and response curve can determine which group appears to release more.",
+      "question": "If calibrated dopamine per arriving impulse stays unchanged while resting dopamine falls and the relative fluorescence response grows, would you count this as improved signal contrast alone? What range of baseline concentrations would still allow you to infer a gain in absolute output?",
+      "sources": [
+        "10.1186/s40478-021-01203-9",
+        "10.1038/s42003-022-03488-5",
+        "10.1002/jnr.22611",
+        "10.64898/2026.03.11.711038"
+      ],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "target_commit": "26383d6140737f4ea2fdfd8471bb3a3844a1d375",
+          "change": "Opened. Test whether unequal resting dopamine can reverse the ordering of two normalized signals. Retain the absolute-output prediction and require an independent check of baseline and sensor response."
+        }
+      ]
     }
   ]
 }
