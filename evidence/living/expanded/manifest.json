@@ -1,0 +1,857 @@
+{
+  "updated": "2026-12-20",
+  "collection": "Public discovery metadata; unscreened",
+  "query": "TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\"",
+  "source": "Europe PMC",
+  "provider_count": 136379,
+  "partitioned_records": 136378,
+  "source_record_count": 137265,
+  "earlier_snapshot_additions": 887,
+  "unique_pubmed_ids": 135540,
+  "new_pubmed_metadata_vs_earlier_snapshot": 106846,
+  "earlier_snapshot_pubmed_metadata": 28695,
+  "parts": [
+    {
+      "file": "part-001.json.gz",
+      "period": "before-1970",
+      "count": 2000,
+      "bytes": 129075,
+      "sha256": "c2f3c9889e87b879fe5a8c0b67548e66585449e4e76acdf1f2cb84b0f07c3438"
+    },
+    {
+      "file": "part-002.json.gz",
+      "period": "before-1970",
+      "count": 241,
+      "bytes": 14529,
+      "sha256": "01e74fbee19e1e552932a2a992059784ba0800f5c00a4c12c7223afede45f5db"
+    },
+    {
+      "file": "part-003.json.gz",
+      "period": "2026",
+      "count": 2000,
+      "bytes": 265690,
+      "sha256": "be6c6235511c2347fe1aca635a54515e29a9ea489748b11c2ad9929824018a25"
+    },
+    {
+      "file": "part-004.json.gz",
+      "period": "2026",
+      "count": 2000,
+      "bytes": 268272,
+      "sha256": "eee0c4c7f10ccd82e7aeb3ad59d911611974da4d6f81718a4c9d638155fcd89a"
+    },
+    {
+      "file": "part-005.json.gz",
+      "period": "2026",
+      "count": 2000,
+      "bytes": 269601,
+      "sha256": "51d311954c41891ed1a766827da14de4f749d12bde11bb3f3eb4b1ccf5cb8c08"
+    },
+    {
+      "file": "part-006.json.gz",
+      "period": "2026",
+      "count": 1143,
+      "bytes": 161189,
+      "sha256": "a36000108b9b2b05a7fe11e815ca8e021af0c013c1d5a48aee07bb2e23e4f101"
+    },
+    {
+      "file": "part-007.json.gz",
+      "period": "2025",
+      "count": 2000,
+      "bytes": 258890,
+      "sha256": "485c7b7c8185578ea312474d66fe90e44ecd0ab37c61bd51c1b9342eadd6cfa6"
+    },
+    {
+      "file": "part-008.json.gz",
+      "period": "2025",
+      "count": 2000,
+      "bytes": 269122,
+      "sha256": "3a6129a48456421d1a6e208ca90983c2f76e571f490a00cfba22986ad86a6e22"
+    },
+    {
+      "file": "part-009.json.gz",
+      "period": "2025",
+      "count": 2000,
+      "bytes": 269299,
+      "sha256": "f5e7a862592e9e72ef5aee9dcded00e4e5bbf5b1333ba1107b5e56d7bb75c3dd"
+    },
+    {
+      "file": "part-010.json.gz",
+      "period": "2025",
+      "count": 1167,
+      "bytes": 150559,
+      "sha256": "753108600f740cbb299013dcc5d7698e9004d1949115a4fffec745a108d85a85"
+    },
+    {
+      "file": "part-011.json.gz",
+      "period": "2024",
+      "count": 2000,
+      "bytes": 264815,
+      "sha256": "4c57904733a94ddfa72fba8f7d078a6bc18a8b40e22b42992462c039183136e9"
+    },
+    {
+      "file": "part-012.json.gz",
+      "period": "2024",
+      "count": 2000,
+      "bytes": 269691,
+      "sha256": "14581c45c3591ba5f6ae01f173bd2c2c5ea802e3928729b8837bf22da36af681"
+    },
+    {
+      "file": "part-013.json.gz",
+      "period": "2024",
+      "count": 2000,
+      "bytes": 258633,
+      "sha256": "1cca0a5649da98840dcd0845c7d5fc1dda102c6190545d7af86b90c3efe5f4f7"
+    },
+    {
+      "file": "part-014.json.gz",
+      "period": "2024",
+      "count": 865,
+      "bytes": 109999,
+      "sha256": "cc6bd95c288542c041fc5707acf6a6600119941e82c3e4f1e5bba6a8751e10a4"
+    },
+    {
+      "file": "part-015.json.gz",
+      "period": "2023",
+      "count": 2000,
+      "bytes": 261379,
+      "sha256": "cc7c7a4f8ff769ec12cbd8393f00312101e42efab5f2175d7a71d9772f57f9d9"
+    },
+    {
+      "file": "part-016.json.gz",
+      "period": "2023",
+      "count": 2000,
+      "bytes": 260930,
+      "sha256": "8dad11723cc2d311b0dda7cad0734a9d25b89ce8e6b5626fe59abf054434866c"
+    },
+    {
+      "file": "part-017.json.gz",
+      "period": "2023",
+      "count": 2000,
+      "bytes": 259697,
+      "sha256": "5d1c75fe644eeba8b43f9fae98fc452d31bd0a592633dbd969bd84d6bc54333f"
+    },
+    {
+      "file": "part-018.json.gz",
+      "period": "2023",
+      "count": 760,
+      "bytes": 90823,
+      "sha256": "5ef8521e0cac64929d04707ca60520fac5c446b3df3b90c860273aac59319c8e"
+    },
+    {
+      "file": "part-019.json.gz",
+      "period": "2022",
+      "count": 2000,
+      "bytes": 259128,
+      "sha256": "ca7ddb444bbda8c8f3c8cee51b74fe7e40cf4b3e6021b6fa63f910062d996680"
+    },
+    {
+      "file": "part-020.json.gz",
+      "period": "2022",
+      "count": 2000,
+      "bytes": 260734,
+      "sha256": "0c99b6e43240ff731c2c5cc79357280be3fc93df999630368030aa02ad2c0748"
+    },
+    {
+      "file": "part-021.json.gz",
+      "period": "2022",
+      "count": 2000,
+      "bytes": 257372,
+      "sha256": "d8d83b7c66334dfb1757a4d4590c694db2138d9a88510b592ff3068f42ea7f23"
+    },
+    {
+      "file": "part-022.json.gz",
+      "period": "2022",
+      "count": 898,
+      "bytes": 116531,
+      "sha256": "f863783fbd85b915d5fa0bf5f5c13e8cd2a1bb1a5c1cd11623af148bf09990c4"
+    },
+    {
+      "file": "part-023.json.gz",
+      "period": "2021",
+      "count": 2000,
+      "bytes": 257154,
+      "sha256": "f56240ae44da63607e45d76586300bb1844a12f57a4cfa17d7c5b87455454038"
+    },
+    {
+      "file": "part-024.json.gz",
+      "period": "2021",
+      "count": 2000,
+      "bytes": 255759,
+      "sha256": "fd0aa727644357c6fa328973061b1b91841c24d2a66dc0b10ff7dabde1133e59"
+    },
+    {
+      "file": "part-025.json.gz",
+      "period": "2021",
+      "count": 2000,
+      "bytes": 273359,
+      "sha256": "e0335e12f8be4a256ea1e9adc734f2e3a51686827216a454d0ddcb64585f34dd"
+    },
+    {
+      "file": "part-026.json.gz",
+      "period": "2021",
+      "count": 1079,
+      "bytes": 136508,
+      "sha256": "aa94a5c7867c55c6ebbb513bfbcd4b0b4efe7121ac13783353d0d0c265782466"
+    },
+    {
+      "file": "part-027.json.gz",
+      "period": "2020",
+      "count": 2000,
+      "bytes": 247834,
+      "sha256": "5032f5089a43df969e96637ec21657366e4944fca514273825ae0e71ed9f4383"
+    },
+    {
+      "file": "part-028.json.gz",
+      "period": "2020",
+      "count": 2000,
+      "bytes": 256352,
+      "sha256": "d56d92fcd9ff8f107e05385b50e52f670cec1236ea90fa3e251eacdb8fe7b710"
+    },
+    {
+      "file": "part-029.json.gz",
+      "period": "2020",
+      "count": 2000,
+      "bytes": 251920,
+      "sha256": "f8f9b3a9ea4479ccd12d987e2a0fdc8dc3df9e2d0c479fef67129d7ff2938dcd"
+    },
+    {
+      "file": "part-030.json.gz",
+      "period": "2020",
+      "count": 555,
+      "bytes": 67355,
+      "sha256": "06f4540e4b8cf432eaa04332e13171736f497df78fe89177763d22fb559479a4"
+    },
+    {
+      "file": "part-031.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 248109,
+      "sha256": "140710a12b02d4ec44461c34c749f5101e72d948c5491e35b54f66aaebed6a93"
+    },
+    {
+      "file": "part-032.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 249347,
+      "sha256": "031bcbb4ccb319f643fcb53b934441c0c66784f1e4ab324e1c494bdfa7404d07"
+    },
+    {
+      "file": "part-033.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 244594,
+      "sha256": "2826f15e3df16441797ed22d068adfc1380c2c520aacee4459b8bbe0f180a86d"
+    },
+    {
+      "file": "part-034.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 243283,
+      "sha256": "04bc5905ab97ec317a964c00d3edebfcb817746c2aa026c13a591321b6b0cdd5"
+    },
+    {
+      "file": "part-035.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 247649,
+      "sha256": "b875973ce895d7cd65f309cf9f5b2cef24befbbf668bbc76363da13f873b3dbc"
+    },
+    {
+      "file": "part-036.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 238953,
+      "sha256": "ff62aa011ec3b241f70fe21b64a96130e6cfd2e4a74451aebd4c36c1c19a69eb"
+    },
+    {
+      "file": "part-037.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 237924,
+      "sha256": "f20901ff07bdbfd0cdb3749b6bb13671d3dedeb6a71c18683f7d8a3101efa48a"
+    },
+    {
+      "file": "part-038.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 241053,
+      "sha256": "e051a84fc38e543c4135780423c0ee0342a60b7cceef42994990324672b96be4"
+    },
+    {
+      "file": "part-039.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 253833,
+      "sha256": "28025276a1d7e9e161d164b256f2f536f84041b4888fec6d19f7b7d18f9087f8"
+    },
+    {
+      "file": "part-040.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 251474,
+      "sha256": "90c27ed68a7777042865617abb90b0062293e443f22ff89f67ef8b9f249d3013"
+    },
+    {
+      "file": "part-041.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 233187,
+      "sha256": "25f3da490aea5a89d4ed9cb5525ff05ca771fd21dda4718a3da488bd9d82275c"
+    },
+    {
+      "file": "part-042.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 235451,
+      "sha256": "bc33486d3e1eccf39cb3a1881eb53c923a5132cd82223d795c3435546ae6b0f0"
+    },
+    {
+      "file": "part-043.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 232431,
+      "sha256": "725c55a90192b37f42f31c166c9661003d7b5b79ff0a089902eca50f3dd320ec"
+    },
+    {
+      "file": "part-044.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 233038,
+      "sha256": "b8f798b985f224ef54b639a78094838243379cd923de0340d0e99fd1b9d17777"
+    },
+    {
+      "file": "part-045.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 227034,
+      "sha256": "62451f841716d832e3a86185f7d9a25768361fb305bbc1f39145dfe8c54d3baa"
+    },
+    {
+      "file": "part-046.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 225725,
+      "sha256": "a36a264e0a38b6aaad9aa86292590d58fef16afe9cbc44c5f00d3eb4f987b978"
+    },
+    {
+      "file": "part-047.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 229236,
+      "sha256": "5525240c843a6ae2ccbb7a768c66c75d70a49fdb0e445b097c361dd441b459bf"
+    },
+    {
+      "file": "part-048.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 229889,
+      "sha256": "44130295080c491b21ff2347c37080c16f7d9ec5e6f1af5991cc2cc6266410a0"
+    },
+    {
+      "file": "part-049.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 225463,
+      "sha256": "6f108c39cebe9a5618191755a08cdae745b9b35380071c879ffdfe9e294521dc"
+    },
+    {
+      "file": "part-050.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 217393,
+      "sha256": "4efc96d36ca117aa6cfb1521019577719cc39eeb1febc1a75d1b8f65c3627f06"
+    },
+    {
+      "file": "part-051.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 222450,
+      "sha256": "c36a5e9b43423b9950de936cbb73f3f1d275a89d6ca19f32ea24c46327479752"
+    },
+    {
+      "file": "part-052.json.gz",
+      "period": "2010s",
+      "count": 2000,
+      "bytes": 215478,
+      "sha256": "34b0ab0efe4f8691e778f2277ff34f4b830893bbf803b87d2caa0c8eb6cfa1c3"
+    },
+    {
+      "file": "part-053.json.gz",
+      "period": "2010s",
+      "count": 961,
+      "bytes": 106528,
+      "sha256": "8cad37adfc56af255cb449a57e854b359f39a1de522a20db9167e02fb9764c3f"
+    },
+    {
+      "file": "part-054.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 212654,
+      "sha256": "a4130f6ad985551891455b2ff17f713975625768c7242663956c70d7ae80b7fc"
+    },
+    {
+      "file": "part-055.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 213092,
+      "sha256": "3395c236610167c489529a694c86bf3ee40fd43ac6c1ac1507acae32a5ca33b3"
+    },
+    {
+      "file": "part-056.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 210543,
+      "sha256": "75743c75104ec51d37576234bd3b0e13a2cf615e304a83a0ec2b04b4667e904d"
+    },
+    {
+      "file": "part-057.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 207970,
+      "sha256": "ee31692487b93b3680dab38a826a9c5fcff4dfcea48a6bc6e4a5c6423c0ffd56"
+    },
+    {
+      "file": "part-058.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 203408,
+      "sha256": "166a0ace92dfb8ef97ef6f16836f039f3d1df4879592508ed0839a845f60845d"
+    },
+    {
+      "file": "part-059.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 207108,
+      "sha256": "fe72a4123904bc3090fd9b88c66938e118b585064f962ba17804213f0e67422c"
+    },
+    {
+      "file": "part-060.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 200012,
+      "sha256": "21e98f527c08a1901ffed7386b8a3cd74187837b47e322a0905b9968ed51b464"
+    },
+    {
+      "file": "part-061.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 196762,
+      "sha256": "06f2b46bf184395f3c9d71d16483fb5b98aedb0be59a73a24c25a0042c737b3c"
+    },
+    {
+      "file": "part-062.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 185097,
+      "sha256": "25aef52171f26fff5e09c87c77b02581e377c5d45ed32f82eaa63994a67fc2aa"
+    },
+    {
+      "file": "part-063.json.gz",
+      "period": "2000s",
+      "count": 2000,
+      "bytes": 185219,
+      "sha256": "8ed138228b6e35ffd7092d0801899c6fdc62b8b35a4ef5a1440722e0a2d77e35"
+    },
+    {
+      "file": "part-064.json.gz",
+      "period": "2000s",
+      "count": 638,
+      "bytes": 61520,
+      "sha256": "cf4cb67acf4e163b6381eec61fc5a6c4e06c61d75bdb74f3497af2b8de69587b"
+    },
+    {
+      "file": "part-065.json.gz",
+      "period": "1990s",
+      "count": 2000,
+      "bytes": 185557,
+      "sha256": "fb7ebceb1ca2fc60231eaec2148d07e5c2cfd5076c0555cec187d1833e00c86d"
+    },
+    {
+      "file": "part-066.json.gz",
+      "period": "1990s",
+      "count": 2000,
+      "bytes": 186116,
+      "sha256": "cfff3ed8e9dff164365f3a3551d6a90d9b209c791be3edd8e9754698a5557b26"
+    },
+    {
+      "file": "part-067.json.gz",
+      "period": "1990s",
+      "count": 2000,
+      "bytes": 180813,
+      "sha256": "474597e89d18c87c36ccb217dbcc39ad4f95d5f28180ad64079b247baac524d3"
+    },
+    {
+      "file": "part-068.json.gz",
+      "period": "1990s",
+      "count": 2000,
+      "bytes": 177022,
+      "sha256": "e4e07ef1ea8653229d94695e342f8cc4791fd2ac9a8c3cde6f458c4f62cf0a3a"
+    },
+    {
+      "file": "part-069.json.gz",
+      "period": "1990s",
+      "count": 2000,
+      "bytes": 172245,
+      "sha256": "143975a8522880d7386fe1faf4c68a5806a56a24b7e3ba6fe70e490deadb450e"
+    },
+    {
+      "file": "part-070.json.gz",
+      "period": "1990s",
+      "count": 924,
+      "bytes": 80267,
+      "sha256": "d30112e61faf030d5f30b3f26de60d6b6eea75c453d48333bdff0db36b2183e4"
+    },
+    {
+      "file": "part-071.json.gz",
+      "period": "1980s",
+      "count": 2000,
+      "bytes": 162279,
+      "sha256": "53d1d2444512d7f9a5d653f1a9cf250a3ec55f69135bc88daa0673b45fe56cd4"
+    },
+    {
+      "file": "part-072.json.gz",
+      "period": "1980s",
+      "count": 2000,
+      "bytes": 154526,
+      "sha256": "f6e5deac3708492e44e3ddea892ac5aa9c3a196a36961b19ff462f16c5adc723"
+    },
+    {
+      "file": "part-073.json.gz",
+      "period": "1980s",
+      "count": 1027,
+      "bytes": 78122,
+      "sha256": "8fc94f726ab3ad139dcf67f3eefdffc31dfb0fccec5064bd74333f08ea9c039b"
+    },
+    {
+      "file": "part-074.json.gz",
+      "period": "1970s",
+      "count": 2000,
+      "bytes": 145537,
+      "sha256": "b364f4a5d5fad6dc762ad6bc4fd205a35dcd751ba10f8c3876f297eba4cb173f"
+    },
+    {
+      "file": "part-075.json.gz",
+      "period": "1970s",
+      "count": 1971,
+      "bytes": 131549,
+      "sha256": "b7edf7a4460c25bba64cd1e97fb1263a377a674fc6692196ca19ceccf1545946"
+    },
+    {
+      "file": "part-076.json.gz",
+      "period": "future",
+      "count": 112,
+      "bytes": 13090,
+      "sha256": "34e9d597273bfa235585542af4f40f039b8243ff88d1b783c7caef438e6a229d"
+    },
+    {
+      "file": "part-077.json.gz",
+      "period": "undated",
+      "count": 37,
+      "bytes": 3837,
+      "sha256": "dc837bb102c32db6075f4c3435d3f3c5f9c37d337553486a2d698d7b4eb95bbf"
+    },
+    {
+      "file": "part-078.json.gz",
+      "period": "Earlier snapshot additions",
+      "count": 887,
+      "bytes": 106612,
+      "sha256": "3eb4a3c5254b5c103233739eefe8aff71b73711d0de7e01bab95c5dc0acb0b20"
+    }
+  ],
+  "partition_manifests": {
+    "1970s": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:[1970 TO 1979])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:13:49.498950+00:00",
+      "finished_utc": "2026-12-20T18:14:53.972672+00:00",
+      "provider_reported_total": 3971,
+      "pages": 5,
+      "raw_records": 3971,
+      "distinct_source_records": 3971,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "1980s": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:[1980 TO 1989])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:13:49.499821+00:00",
+      "finished_utc": "2026-12-20T18:15:49.406393+00:00",
+      "provider_reported_total": 5027,
+      "pages": 7,
+      "raw_records": 5027,
+      "distinct_source_records": 5027,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "1990s": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:[1990 TO 1999])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:13:49.500872+00:00",
+      "finished_utc": "2026-12-20T18:17:15.880935+00:00",
+      "provider_reported_total": 10924,
+      "pages": 12,
+      "raw_records": 10924,
+      "distinct_source_records": 10924,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2000s": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:[2000 TO 2009])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:13:49.501613+00:00",
+      "finished_utc": "2026-12-20T18:20:38.158792+00:00",
+      "provider_reported_total": 20638,
+      "pages": 22,
+      "raw_records": 20638,
+      "distinct_source_records": 20638,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2010s": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:[2010 TO 2019])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:14:35.861851+00:00",
+      "finished_utc": "2026-12-20T18:29:03.933691+00:00",
+      "provider_reported_total": 44961,
+      "pages": 46,
+      "raw_records": 44961,
+      "distinct_source_records": 44961,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2020": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:2020)",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:14:53.973781+00:00",
+      "finished_utc": "2026-12-20T18:16:57.250225+00:00",
+      "provider_reported_total": 6555,
+      "pages": 8,
+      "raw_records": 6555,
+      "distinct_source_records": 6555,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2021": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:2021)",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:15:49.408330+00:00",
+      "finished_utc": "2026-12-20T18:18:04.471624+00:00",
+      "provider_reported_total": 7079,
+      "pages": 9,
+      "raw_records": 7079,
+      "distinct_source_records": 7079,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2022": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:2022)",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:16:57.253809+00:00",
+      "finished_utc": "2026-12-20T18:18:51.786642+00:00",
+      "provider_reported_total": 6898,
+      "pages": 8,
+      "raw_records": 6898,
+      "distinct_source_records": 6898,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2023": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:2023)",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:17:15.884871+00:00",
+      "finished_utc": "2026-12-20T18:19:27.139077+00:00",
+      "provider_reported_total": 6760,
+      "pages": 8,
+      "raw_records": 6760,
+      "distinct_source_records": 6760,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2024": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:2024)",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:18:04.473909+00:00",
+      "finished_utc": "2026-12-20T18:20:17.196767+00:00",
+      "provider_reported_total": 6865,
+      "pages": 8,
+      "raw_records": 6865,
+      "distinct_source_records": 6865,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2025": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:2025)",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:18:51.788955+00:00",
+      "finished_utc": "2026-12-20T18:20:59.044339+00:00",
+      "provider_reported_total": 7167,
+      "pages": 9,
+      "raw_records": 7167,
+      "distinct_source_records": 7167,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "2026": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:2026)",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:19:27.142106+00:00",
+      "finished_utc": "2026-12-20T18:21:43.287974+00:00",
+      "provider_reported_total": 7144,
+      "pages": 9,
+      "raw_records": 7143,
+      "distinct_source_records": 7143,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": false,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "before-1970": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:[0 TO 1969])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:13:49.497734+00:00",
+      "finished_utc": "2026-12-20T18:14:35.860229+00:00",
+      "provider_reported_total": 2241,
+      "pages": 4,
+      "raw_records": 2241,
+      "distinct_source_records": 2241,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "future": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (PUB_YEAR:[2027 TO 9999])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:20:17.200016+00:00",
+      "finished_utc": "2026-12-20T18:20:25.525628+00:00",
+      "provider_reported_total": 112,
+      "pages": 1,
+      "raw_records": 112,
+      "distinct_source_records": 112,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    },
+    "undated": {
+      "source": "literature",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "request_params": {
+        "query": "(TITLE_ABS:parkinson* OR MESH:\"Parkinson Disease\") AND (NOT PUB_YEAR:[0 TO 9999])",
+        "format": "json",
+        "resultType": "lite",
+        "pageSize": 1000
+      },
+      "started_utc": "2026-12-20T18:20:25.527468+00:00",
+      "finished_utc": "2026-12-20T18:20:31.455411+00:00",
+      "provider_reported_total": 37,
+      "pages": 1,
+      "raw_records": 37,
+      "distinct_source_records": 37,
+      "termination": "pagination_exhausted",
+      "count_matches_reported_total": true,
+      "scope": "Discovery only; no eligibility screening, cross-database matching or scientific review."
+    }
+  },
+  "limitations": "Source records are deduplicated by source/id; versions and cohorts are not independent studies. Original titles and author strings preserved. Notices are carried from the earlier OSRPC snapshot and current provider publication types; absence of a flag is not an all-clear. No abstracts, full text or participant data. The earlier PubMed identifier search and this Europe PMC snapshot have different coverage and must not be added.",
+  "partition_provider_total": 136379,
+  "count_mismatches": {
+    "2026": {
+      "expected": 7144,
+      "retrieved": 7143
+    }
+  },
+  "complete_snapshot": false
+}

@@ -1,12 +1,16 @@
 """Read the OSRPC bibliography locally. No network, publication or review decisions."""
 from pathlib import Path
-import argparse, csv, json, re
+import argparse, csv, gzip, hashlib, json, re
 from collections import defaultdict
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'evidence/living'
 
 def records(path):
+    if path.name.endswith('.json.gz'):
+        with gzip.open(path, 'rt', encoding='utf-8') as stream:
+            yield from json.load(stream)
+        return
     with path.open(encoding='utf-8', newline='') as stream:
         yield from csv.DictReader(stream)
 
@@ -47,6 +51,21 @@ def validate():
     extra = [r['pmid'] for p in (DATA/'additional').glob('*.csv') for r in records(p)]
     assert len(extra) == len(set(extra))
     assert all(('MED',i) not in unique for i in extra)
+    expanded = DATA/'expanded/manifest.json'
+    if expanded.exists():
+        expansion=json.loads(expanded.read_text())
+        keys=set()
+        for part in expansion['parts']:
+            path=expanded.parent/part['file']
+            assert hashlib.sha256(path.read_bytes()).hexdigest()==part['sha256']
+            rows=list(records(path))
+            assert len(rows)==part['count']
+            for r in rows:
+                key=(r['record_source'],r['record_id'])
+                assert key not in keys,key
+                keys.add(key)
+        assert len(keys)==expansion['source_record_count']
+        print(json.dumps(dict(expanded_source_records=len(keys), complete_snapshot=expansion['complete_snapshot'], count_mismatches=expansion['count_mismatches'])))
     print(json.dumps(dict(pubmed_ids=len(ids), topics=len(sets), distinct_topic_records=len(unique),
                           registry_records=len(trials), cited=len(cited), additional=len(extra))))
 
@@ -65,7 +84,7 @@ def main():
     if args.limit<1 or args.offset<0:
         parser.error('Use a positive limit and a non-negative offset')
     topics = sorted((DATA/'topics').glob('*.csv'))
-    paths = [DATA/'cited.csv',DATA/'notices.csv'] + topics + sorted((DATA/'additional').glob('*.csv')) + sorted((DATA/'trials').glob('*.csv'))
+    paths = [DATA/'cited.csv',DATA/'notices.csv'] + topics + sorted((DATA/'additional').glob('*.csv')) + sorted((DATA/'trials').glob('*.csv')) + sorted((DATA/'expanded').glob('part-*.json.gz'))
     if args.topic:
         paths = [p for p in topics if p.stem==args.topic]
         if not paths:
@@ -77,7 +96,7 @@ def main():
         locations[r['identifier'].lower()].append(r['repository_path']+('#'+r['context'] if r['context'] else ''))
     for p in paths:
         for r in records(p):
-            if args.uncited and r['context']:
+            if args.uncited and r.get('context'):
                 continue
             if term.isdigit() and term != r.get('pmid'):
                 continue

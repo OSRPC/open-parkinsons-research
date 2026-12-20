@@ -1,5 +1,8 @@
 # Living bibliography and global study discovery
 
+**[Search the expanded English research library](https://osrpc.org/library.html)** · [Databases, datasets and access conditions](../evidence/resources/README.md)
+
+
 **[Expanded bibliography · Bibliografia ampliata · Bibliografía ampliada](../evidence/living/README.md)** · [Topic searches](../evidence/living/README.md#choose-a-question) · [Source checks](../evidence/living/notices.csv)
 
 18 December 2026 · Browse the broader discovery set and trace cited records into the research exchange. The original guided selection follows below.

@@ -44,3 +44,7 @@ The citation map command rebuilds paths from the current checkout. Compare its o
 **Italiano:** lo script raccoglie metadati pubblici per lo screening bibliografico; i risultati automatici non sono evidenze revisionate. Il manifesto distingue le ricerche limitate da quelle che hanno esaurito la paginazione. Non pubblica automaticamente.
 
 **Español:** el script recopila metadatos públicos para el cribado bibliográfico; los resultados automáticos no constituyen evidencia revisada. El manifiesto distingue búsquedas limitadas de las que agotaron la paginación. No publica automáticamente.
+
+## Expanded resource and publication index · 20 December 2026
+
+The local reading tool also searches the compressed JSON metadata in [evidence/living/expanded](../evidence/living/expanded/README.md). Its check verifies checksums, source IDs and counts, while reporting the one-record provider gap. The [English resource directory](../evidence/resources/README.md) and [GEO series CSV](../evidence/resources/geo-series.csv) are separate dataset-discovery resources. Public metadata does not grant controlled-data access. No recurring schedule was added.

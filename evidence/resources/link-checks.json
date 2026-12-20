@@ -1,0 +1,1046 @@
+[
+  {
+    "resource_id": "OSRPC-RES-001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Parkinson+Disease",
+    "checked_utc": "2026-12-20T18:18:12.696170+00:00",
+    "status": 200,
+    "final_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Parkinson+Disease",
+    "title": "Checking your browser - reCAPTCHA",
+    "result": "browser verification required"
+  },
+  {
+    "resource_id": "OSRPC-RES-002",
+    "url": "https://pmc.ncbi.nlm.nih.gov/",
+    "checked_utc": "2026-12-20T18:18:12.696766+00:00",
+    "status": 203,
+    "final_url": "https://pmc.ncbi.nlm.nih.gov/",
+    "title": "pmc.ncbi.nlm.nih.gov",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-003",
+    "url": "https://europepmc.org/",
+    "checked_utc": "2026-12-20T18:18:12.697180+00:00",
+    "status": 200,
+    "final_url": "https://europepmc.org/",
+    "title": "Europe PMC",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-004",
+    "url": "https://www.crossref.org/",
+    "checked_utc": "2026-12-20T18:18:12.697774+00:00",
+    "status": 200,
+    "final_url": "https://www.crossref.org/",
+    "title": "Crossref",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-005",
+    "url": "https://openalex.org/",
+    "checked_utc": "2026-12-20T18:18:12.698461+00:00",
+    "status": 200,
+    "final_url": "https://openalex.org/",
+    "title": "OpenAlex: The open catalog to the global research system",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-006",
+    "url": "https://www.semanticscholar.org/",
+    "checked_utc": "2026-12-20T18:18:12.698953+00:00",
+    "status": 200,
+    "final_url": "https://www.semanticscholar.org/",
+    "title": "Semantic Scholar | AI-Powered Research Tool",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-007",
+    "url": "https://www.biorxiv.org/",
+    "checked_utc": "2026-12-20T18:18:12.699401+00:00",
+    "status": 200,
+    "final_url": "https://www.biorxiv.org/",
+    "title": "bioRxiv.org - the preprint server for Biology",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-008",
+    "url": "https://www.medrxiv.org/",
+    "checked_utc": "2026-12-20T18:18:12.699809+00:00",
+    "status": 200,
+    "final_url": "https://www.medrxiv.org/",
+    "title": "medRxiv.org - the preprint server for Health Sciences",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-009",
+    "url": "https://www.cochranelibrary.com/",
+    "checked_utc": "2026-12-20T18:18:15.822951+00:00",
+    "status": 412,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 412: Precondition Failed",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-010",
+    "url": "https://www.epistemonikos.org/",
+    "checked_utc": "2026-12-20T18:18:17.308374+00:00",
+    "status": 200,
+    "final_url": "https://www.epistemonikos.org/",
+    "title": "Epistemonikos: Database of the best Evidence-Based Health Care",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-011",
+    "url": "https://lilacs.bvsalud.org/en/",
+    "checked_utc": "2026-12-20T18:18:17.370451+00:00",
+    "status": 403,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 403: Forbidden",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-012",
+    "url": "https://scielo.org/",
+    "checked_utc": "2026-12-20T18:18:17.483768+00:00",
+    "status": 200,
+    "final_url": "https://www.scielo.org/pt-br/",
+    "title": "P\u00e1gina inicial",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-013",
+    "url": "https://www.globalindexmedicus.net/",
+    "checked_utc": "2026-12-20T18:18:17.518368+00:00",
+    "status": 503,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 503: Service Unavailable",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-014",
+    "url": "https://clinicaltrials.gov/search?cond=Parkinson%20Disease",
+    "checked_utc": "2026-12-20T18:18:17.566357+00:00",
+    "status": 200,
+    "final_url": "https://clinicaltrials.gov/search?cond=Parkinson%20Disease",
+    "title": "ClinicalTrials.gov",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-015",
+    "url": "https://trialsearch.who.int/",
+    "checked_utc": "2026-12-20T18:18:17.578060+00:00",
+    "status": 200,
+    "final_url": "https://trialsearch.who.int/",
+    "title": "ICTRP Search Portal",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-016",
+    "url": "https://euclinicaltrials.eu/",
+    "checked_utc": "2026-12-20T18:18:20.540407+00:00",
+    "status": 200,
+    "final_url": "https://euclinicaltrials.eu/",
+    "title": "Clinical Trials in the European Union - EMA",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-017",
+    "url": "https://www.clinicaltrialsregister.eu/",
+    "checked_utc": "2026-12-20T18:18:21.230748+00:00",
+    "status": 200,
+    "final_url": "https://www.clinicaltrialsregister.eu/",
+    "title": "EU Clinical Trials Register - Update",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-018",
+    "url": "https://www.isrctn.com/",
+    "checked_utc": "2026-12-20T18:18:21.322130+00:00",
+    "status": 200,
+    "final_url": "https://www.isrctn.com/",
+    "title": "ISRCTN Registry",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-019",
+    "url": "https://www.anzctr.org.au/",
+    "checked_utc": "2026-12-20T18:18:22.255320+00:00",
+    "status": 200,
+    "final_url": "https://www.anzctr.org.au/",
+    "title": "ANZCTR",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-020",
+    "url": "https://www.umin.ac.jp/ctr/",
+    "checked_utc": "2026-12-20T18:18:22.378214+00:00",
+    "status": 200,
+    "final_url": "https://www.umin.ac.jp/ctr/",
+    "title": "UMIN Clinical Trials Registry (UMIN-CTR)",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-021",
+    "url": "https://jrct.niph.go.jp/",
+    "checked_utc": "2026-12-20T18:18:22.382793+00:00",
+    "status": 503,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 503: Service Unavailable",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-022",
+    "url": "https://ctri.nic.in/",
+    "checked_utc": "2026-12-20T18:18:24.107616+00:00",
+    "status": 200,
+    "final_url": "https://ctri.nic.in/Clinicaltrials/login.php",
+    "title": "Clinical Trials Registry - India (CTRI)",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-023",
+    "url": "https://ensaiosclinicos.gov.br/",
+    "checked_utc": "2026-12-20T18:18:24.441997+00:00",
+    "status": 200,
+    "final_url": "https://ensaiosclinicos.gov.br/",
+    "title": "REBEC",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-024",
+    "url": "https://www.ppmi-info.org/access-data-specimens/download-data",
+    "checked_utc": "2026-12-20T18:18:26.122148+00:00",
+    "status": 200,
+    "final_url": "https://www.ppmi-info.org/access-data-specimens/download-data",
+    "title": "Access Data | Parkinson's Precision Medicine Initiative",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-025",
+    "url": "https://amp-pdrd.org/",
+    "checked_utc": "2026-12-20T18:18:26.134047+00:00",
+    "status": 200,
+    "final_url": "https://amp-pdrd.org/",
+    "title": "Home | AMP-PDRD",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-026",
+    "url": "https://gp2.org/data-resources/",
+    "checked_utc": "2026-12-20T18:18:26.470347+00:00",
+    "status": 200,
+    "final_url": "https://gp2.org/data-resources/",
+    "title": "Data Resources - GP2",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-027",
+    "url": "https://www.michaeljfox.org/data-resources",
+    "checked_utc": "2026-12-20T18:18:27.507449+00:00",
+    "status": 403,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 403: Forbidden",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-028",
+    "url": "https://pdbp.ninds.nih.gov/",
+    "checked_utc": "2026-12-20T18:18:27.605358+00:00",
+    "status": 200,
+    "final_url": "https://pdbp.ninds.nih.gov/",
+    "title": "Home | PDBP",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-029",
+    "url": "https://www.michaeljfox.org/news/biofind",
+    "checked_utc": "2026-12-20T18:18:29.218202+00:00",
+    "status": 403,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 403: Forbidden",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-030",
+    "url": "https://www.michaeljfox.org/data-sets",
+    "checked_utc": "2026-12-20T18:18:29.296648+00:00",
+    "status": 200,
+    "final_url": "https://www.michaeljfox.org/data-sets",
+    "title": "Datasets | Parkinson's Disease",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-031",
+    "url": "https://www.ppmi-info.org/access-data-specimens/download-data",
+    "checked_utc": "2026-12-20T18:18:29.489159+00:00",
+    "status": 200,
+    "final_url": "https://www.ppmi-info.org/access-data-specimens/download-data",
+    "title": "Access Data | Parkinson's Precision Medicine Initiative",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-032",
+    "url": "https://parkinsonsroadmap.org/tools-and-resources/datasets/",
+    "checked_utc": "2026-12-20T18:18:29.493162+00:00",
+    "status": 200,
+    "final_url": "https://parkinsonsroadmap.org/tools-and-resources/datasets/",
+    "title": "Datasets - Aligning Science Across Parkinson's",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-033",
+    "url": "https://parkinsonsroadmap.org/catalog/",
+    "checked_utc": "2026-12-20T18:18:30.209097+00:00",
+    "status": 200,
+    "final_url": "https://parkinsonsroadmap.org/catalog/",
+    "title": "Catalog - Aligning Science Across Parkinson's",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-034",
+    "url": "https://mjff-researchcommunity.github.io/getting-started-PD-data/",
+    "checked_utc": "2026-12-20T18:18:31.063928+00:00",
+    "status": 200,
+    "final_url": "https://mjff-researchcommunity.github.io/getting-started-PD-data/",
+    "title": "Getting Started With Parkinson\u2019s Disease Data",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-035",
+    "url": "https://www.ukbiobank.ac.uk/enable-your-research",
+    "checked_utc": "2026-12-20T18:18:31.089332+00:00",
+    "status": 403,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 403: Forbidden",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-036",
+    "url": "https://www.researchallofus.org/",
+    "checked_utc": "2026-12-20T18:18:31.182460+00:00",
+    "status": 200,
+    "final_url": "https://www.researchallofus.org/",
+    "title": "All of Us Research Hub",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-037",
+    "url": "https://www.ncbi.nlm.nih.gov/gap/",
+    "checked_utc": "2026-12-20T18:18:32.064336+00:00",
+    "status": 200,
+    "final_url": "https://dbgap.ncbi.nlm.nih.gov/home/",
+    "title": "dbGaP - Database of Genotypes and Phenotypes",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-038",
+    "url": "https://ega-archive.org/",
+    "checked_utc": "2026-12-20T18:18:33.081679+00:00",
+    "status": 200,
+    "final_url": "https://ega-archive.org/",
+    "title": "EGA European Genome-phenome Archive - EGA European Genome-phenome Archive",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-039",
+    "url": "https://www.ebi.ac.uk/gwas/search?query=Parkinson%20disease",
+    "checked_utc": "2026-12-20T18:18:33.547488+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/gwas/search?query=Parkinson%20disease",
+    "title": "GWAS Catalog",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-040",
+    "url": "https://ndkp.hugeamp.org/",
+    "checked_utc": "2026-12-20T18:18:33.948448+00:00",
+    "status": 200,
+    "final_url": "https://ndkp.hugeamp.org/",
+    "title": "Home | Common Metabolic Diseases Knowledge Portal",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-041",
+    "url": "https://www.pgscatalog.org/",
+    "checked_utc": "2026-12-20T18:18:34.023085+00:00",
+    "status": 200,
+    "final_url": "https://www.pgscatalog.org/",
+    "title": "PGS Catalog - The Polygenic Score Catalog",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-042",
+    "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+    "checked_utc": "2026-12-20T18:18:35.038209+00:00",
+    "status": 200,
+    "final_url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+    "title": "Checking your browser - reCAPTCHA",
+    "result": "browser verification required"
+  },
+  {
+    "resource_id": "OSRPC-RES-043",
+    "url": "https://clinicalgenome.org/",
+    "checked_utc": "2026-12-20T18:18:35.397951+00:00",
+    "status": 200,
+    "final_url": "https://clinicalgenome.org/",
+    "title": "Welcome to ClinGen",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-044",
+    "url": "https://gnomad.broadinstitute.org/",
+    "checked_utc": "2026-12-20T18:18:35.759311+00:00",
+    "status": 200,
+    "final_url": "https://gnomad.broadinstitute.org/",
+    "title": "gnomAD",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-045",
+    "url": "https://www.ensembl.org/",
+    "checked_utc": "2026-12-20T18:18:36.366089+00:00",
+    "status": 200,
+    "final_url": "https://www.ensembl.org/",
+    "title": "Ensembl",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-046",
+    "url": "https://gtexportal.org/",
+    "checked_utc": "2026-12-20T18:18:36.852326+00:00",
+    "status": 200,
+    "final_url": "https://gtexportal.org/home/index.html",
+    "title": "GTEx Portal",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-047",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/",
+    "checked_utc": "2026-12-20T18:18:37.120270+00:00",
+    "status": 200,
+    "final_url": "https://www.ncbi.nlm.nih.gov/geo/",
+    "title": "Checking your browser - reCAPTCHA",
+    "result": "browser verification required"
+  },
+  {
+    "resource_id": "OSRPC-RES-048",
+    "url": "https://www.ncbi.nlm.nih.gov/sra",
+    "checked_utc": "2026-12-20T18:18:37.473948+00:00",
+    "status": 200,
+    "final_url": "https://www.ncbi.nlm.nih.gov/sra",
+    "title": "Home - SRA - NCBI",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-049",
+    "url": "https://www.ebi.ac.uk/ena/browser/",
+    "checked_utc": "2026-12-20T18:18:37.879689+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/ena/browser/",
+    "title": "ENA Browser",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-050",
+    "url": "https://www.ebi.ac.uk/biostudies/",
+    "checked_utc": "2026-12-20T18:18:39.185836+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/biostudies/",
+    "title": "BioStudies < The European Bioinformatics Institute < EMBL-EBI",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-051",
+    "url": "https://www.ebi.ac.uk/gxa/home",
+    "checked_utc": "2026-12-20T18:18:40.186095+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/gxa/home",
+    "title": "Home < Expression Atlas < EMBL-EBI",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-052",
+    "url": "https://www.ebi.ac.uk/gxa/sc/home",
+    "checked_utc": "2026-12-20T18:18:40.214066+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/gxa/sc/home",
+    "title": "Home < Single Cell Expression Atlas < EMBL-EBI",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-053",
+    "url": "https://explore.data.humancellatlas.org/",
+    "checked_utc": "2026-12-20T18:18:40.242613+00:00",
+    "status": 200,
+    "final_url": "https://explore.data.humancellatlas.org/",
+    "title": "HCA Data Explorer",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-054",
+    "url": "https://cellxgene.cziscience.com/",
+    "checked_utc": "2026-12-20T18:18:40.309981+00:00",
+    "status": 200,
+    "final_url": "https://cellxgene.cziscience.com/",
+    "title": "CZ CELLxGENE Discover - Cellular Visualization Tool",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-055",
+    "url": "https://portal.brain-map.org/",
+    "checked_utc": "2026-12-20T18:18:44.670099+00:00",
+    "status": 200,
+    "final_url": "https://brain-map.org/",
+    "title": "Allen Institute for Brain Science",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-056",
+    "url": "https://www.proteinatlas.org/",
+    "checked_utc": "2026-12-20T18:18:44.673949+00:00",
+    "status": 200,
+    "final_url": "https://www.proteinatlas.org/",
+    "title": "The Human Protein Atlas",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-057",
+    "url": "https://www.ebi.ac.uk/pride/",
+    "checked_utc": "2026-12-20T18:18:44.693832+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/pride/",
+    "title": "PRIDE - PRoteomics IDEntifications Database",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-058",
+    "url": "https://www.ebi.ac.uk/metabolights/",
+    "checked_utc": "2026-12-20T18:18:44.717811+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/metabolights/",
+    "title": "MetaboLights",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-059",
+    "url": "https://www.metabolomicsworkbench.org/",
+    "checked_utc": "2026-12-20T18:18:45.058268+00:00",
+    "status": 200,
+    "final_url": "https://www.metabolomicsworkbench.org/",
+    "title": "Metabolomics Workbench : Home",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-060",
+    "url": "https://www.uniprot.org/",
+    "checked_utc": "2026-12-20T18:18:45.218179+00:00",
+    "status": 200,
+    "final_url": "https://www.uniprot.org/",
+    "title": "UniProt",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-061",
+    "url": "https://www.rcsb.org/",
+    "checked_utc": "2026-12-20T18:18:46.158122+00:00",
+    "status": 200,
+    "final_url": "https://www.rcsb.org/",
+    "title": "RCSB PDB: Homepage",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-062",
+    "url": "https://alphafold.ebi.ac.uk/",
+    "checked_utc": "2026-12-20T18:18:47.709950+00:00",
+    "status": 200,
+    "final_url": "https://alphafold.ebi.ac.uk/",
+    "title": "AlphaFold Protein Structure Database",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-063",
+    "url": "https://reactome.org/",
+    "checked_utc": "2026-12-20T18:18:48.146959+00:00",
+    "status": 200,
+    "final_url": "https://reactome.org/",
+    "title": "Reactome Pathway Knowledgebase",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-064",
+    "url": "https://www.wikipathways.org/",
+    "checked_utc": "2026-12-20T18:18:48.149147+00:00",
+    "status": 200,
+    "final_url": "https://www.wikipathways.org/",
+    "title": "Home | WikiPathways",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-065",
+    "url": "https://string-db.org/",
+    "checked_utc": "2026-12-20T18:18:48.672189+00:00",
+    "status": 200,
+    "final_url": "https://string-db.org/",
+    "title": "STRING: functional protein association networks",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-066",
+    "url": "https://thebiogrid.org/",
+    "checked_utc": "2026-12-20T18:18:50.114169+00:00",
+    "status": 200,
+    "final_url": "https://thebiogrid.org/",
+    "title": "BioGRID | Database of Protein, Genetic and Chemical Interactions",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-067",
+    "url": "https://platform.opentargets.org/",
+    "checked_utc": "2026-12-20T18:18:50.206496+00:00",
+    "status": 200,
+    "final_url": "https://platform.opentargets.org/",
+    "title": "Open Targets Platform",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-068",
+    "url": "https://www.ebi.ac.uk/chembl/",
+    "checked_utc": "2026-12-20T18:18:50.326816+00:00",
+    "status": 200,
+    "final_url": "https://www.ebi.ac.uk/chembl/",
+    "title": "ChEMBL - ChEMBL",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-069",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/",
+    "checked_utc": "2026-12-20T18:18:51.115055+00:00",
+    "status": 200,
+    "final_url": "https://pubchem.ncbi.nlm.nih.gov/",
+    "title": "PubChem",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-070",
+    "url": "https://www.bindingdb.org/",
+    "checked_utc": "2026-12-20T18:18:51.574015+00:00",
+    "status": 200,
+    "final_url": "https://www.bindingdb.org/",
+    "title": "BindingDB",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-071",
+    "url": "https://clue.io/",
+    "checked_utc": "2026-12-20T18:18:51.586086+00:00",
+    "status": 200,
+    "final_url": "https://clue.io/",
+    "title": "",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-072",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "checked_utc": "2026-12-20T18:18:52.162205+00:00",
+    "status": 200,
+    "final_url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+    "title": "Drugs@FDA: FDA-Approved Drugs",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-073",
+    "url": "https://www.ema.europa.eu/en/medicines",
+    "checked_utc": "2026-12-20T18:18:52.721807+00:00",
+    "status": 200,
+    "final_url": "https://www.ema.europa.eu/en/medicines",
+    "title": "Medicines | European Medicines Agency (EMA)",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-074",
+    "url": "https://openneuro.org/",
+    "checked_utc": "2026-12-20T18:18:52.786168+00:00",
+    "status": 200,
+    "final_url": "https://openneuro.org/",
+    "title": "OpenNeuro",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-075",
+    "url": "https://physionet.org/",
+    "checked_utc": "2026-12-20T18:18:54.074156+00:00",
+    "status": 200,
+    "final_url": "https://physionet.org/",
+    "title": "PhysioNet",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-076",
+    "url": "https://www.nitrc.org/",
+    "checked_utc": "2026-12-20T18:18:54.594050+00:00",
+    "status": 200,
+    "final_url": "https://www.nitrc.org/",
+    "title": "Making sure you're not a bot!",
+    "result": "browser verification required"
+  },
+  {
+    "resource_id": "OSRPC-RES-077",
+    "url": "https://ida.loni.usc.edu/",
+    "checked_utc": "2026-12-20T18:18:55.022898+00:00",
+    "status": 200,
+    "final_url": "https://ida.loni.usc.edu/",
+    "title": "",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-078",
+    "url": "https://www.synapse.org/Synapse:syn4993293",
+    "checked_utc": "2026-12-20T18:18:55.575399+00:00",
+    "status": 200,
+    "final_url": "https://www.synapse.org/Synapse:syn4993293",
+    "title": "mPower Public Researcher Portal",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-079",
+    "url": "https://www.synapse.org/Synapse:syn20825169",
+    "checked_utc": "2026-12-20T18:18:56.083614+00:00",
+    "status": 200,
+    "final_url": "https://www.synapse.org/Synapse:syn20825169",
+    "title": "BEAT-PD DREAM Challenge",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-080",
+    "url": "https://archive.ics.uci.edu/datasets?search=parkinson",
+    "checked_utc": "2026-12-20T18:18:57.181349+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/datasets?search=parkinson",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-081",
+    "url": "https://dandiarchive.org/",
+    "checked_utc": "2026-12-20T18:18:58.373810+00:00",
+    "status": 200,
+    "final_url": "https://dandiarchive.org/",
+    "title": "DANDI Archive",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-082",
+    "url": "https://modeldb.science/",
+    "checked_utc": "2026-12-20T18:18:59.047803+00:00",
+    "status": 200,
+    "final_url": "https://modeldb.science/",
+    "title": "ModelDB",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-083",
+    "url": "https://www.ebi.ac.uk/biomodels/",
+    "checked_utc": "2026-12-20T18:18:59.154764+00:00",
+    "status": 200,
+    "final_url": "https://www.biomodels.org/",
+    "title": "BioModels",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-084",
+    "url": "https://www.opensourcebrain.org/",
+    "checked_utc": "2026-12-20T18:18:59.878298+00:00",
+    "status": 200,
+    "final_url": "https://www.opensourcebrain.org/",
+    "title": "Open Source Brain",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-085",
+    "url": "https://www.ebrains.eu/",
+    "checked_utc": "2026-12-20T18:18:59.987674+00:00",
+    "status": 200,
+    "final_url": "https://ebrains.eu/",
+    "title": "EBRAINS RI - Europe's Digital Infrastructure for Brain Research",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-086",
+    "url": "https://neuromorpho.org/",
+    "checked_utc": "2026-12-20T18:19:00.134685+00:00",
+    "status": 200,
+    "final_url": "https://neuromorpho.org/",
+    "title": "NeuroMorpho.Org - a centrally curated inventory of digitally reconstructed neurons and glia",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-087",
+    "url": "https://www.commondataelements.ninds.nih.gov/Parkinson%27s%20Disease",
+    "checked_utc": "2026-12-20T18:19:01.687681+00:00",
+    "status": 200,
+    "final_url": "https://www.commondataelements.ninds.nih.gov/Parkinson%27s%20Disease",
+    "title": "Parkinson's Disease | NINDS CDE",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-088",
+    "url": "https://www.movementdisorders.org/MDS/MDS-Rating-Scales.htm",
+    "checked_utc": "2026-12-20T18:19:02.674486+00:00",
+    "status": 200,
+    "final_url": "https://www.movementdisorders.org/MDS/MDS-Clinical-Outcome-Assessment.htm",
+    "title": "Clinical Outcome Assessments",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-089",
+    "url": "https://www.protocols.io/",
+    "checked_utc": "2026-12-20T18:19:02.930099+00:00",
+    "status": 200,
+    "final_url": "https://www.protocols.io/",
+    "title": "Bring structure to your research - protocols.io",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-090",
+    "url": "https://nindsgenetics.org/",
+    "checked_utc": "2026-12-20T18:19:03.010970+00:00",
+    "status": 200,
+    "final_url": "https://nindsgenetics.org/",
+    "title": "The NINDS Human Cell and Data Repository \u2013 Providing iPSCs and Fibroblasts for the Study of Neurological Disease",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-091",
+    "url": "https://neurobiobank.nih.gov/",
+    "checked_utc": "2026-12-20T18:19:03.413754+00:00",
+    "status": 200,
+    "final_url": "https://neurobiobank.nih.gov/",
+    "title": "NIH NeuroBioBank",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-092",
+    "url": "https://ebisc.org/",
+    "checked_utc": "2026-12-20T18:19:04.147404+00:00",
+    "status": 503,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 503: Service Unavailable",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-093",
+    "url": "https://hpscreg.eu/",
+    "checked_utc": "2026-12-20T18:19:04.918412+00:00",
+    "status": 503,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 503: Service Unavailable",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-094",
+    "url": "https://zenodo.org/",
+    "checked_utc": "2026-12-20T18:19:07.070187+00:00",
+    "status": 200,
+    "final_url": "https://zenodo.org/",
+    "title": "Zenodo",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-095",
+    "url": "https://datadryad.org/",
+    "checked_utc": "2026-12-20T18:19:07.350271+00:00",
+    "status": 200,
+    "final_url": "https://datadryad.org/",
+    "title": "Dryad | Publish and preserve your data",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-096",
+    "url": "https://figshare.com/",
+    "checked_utc": "2026-12-20T18:19:07.669234+00:00",
+    "status": 403,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 403: Forbidden",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-097",
+    "url": "https://osf.io/",
+    "checked_utc": "2026-12-20T18:19:07.754590+00:00",
+    "status": 200,
+    "final_url": "https://osf.io/",
+    "title": "OSF",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-098",
+    "url": "https://fairsharing.org/",
+    "checked_utc": "2026-12-20T18:19:07.906589+00:00",
+    "status": 200,
+    "final_url": "https://fairsharing.org/",
+    "title": "FAIRsharing",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-099",
+    "url": "https://www.re3data.org/",
+    "checked_utc": "2026-12-20T18:19:08.498700+00:00",
+    "status": 200,
+    "final_url": "https://www.re3data.org/",
+    "title": "Home | re3data.org",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-100",
+    "url": "https://pubpeer.com/",
+    "checked_utc": "2026-12-20T18:19:09.750578+00:00",
+    "status": 200,
+    "final_url": "https://pubpeer.com/",
+    "title": "The online journal club - PubPeer",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-101",
+    "url": "https://www.crossref.org/services/crossmark/",
+    "checked_utc": "2026-12-20T18:19:10.405583+00:00",
+    "status": 200,
+    "final_url": "https://www.crossref.org/services/crossmark/",
+    "title": "Crossmark - Crossref",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-102",
+    "url": "https://www.crossref.org/labs/retraction-watch/",
+    "checked_utc": "2026-12-20T18:19:11.156744+00:00",
+    "status": 200,
+    "final_url": "https://www.crossref.org/labs/retraction-watch/",
+    "title": "Retraction Watch data in Labs - Crossref",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-103",
+    "url": "https://www.ncbi.nlm.nih.gov/mesh/",
+    "checked_utc": "2026-12-20T18:19:11.648855+00:00",
+    "status": 200,
+    "final_url": "https://www.ncbi.nlm.nih.gov/mesh/",
+    "title": "Home - MeSH - NCBI",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-104",
+    "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease",
+    "checked_utc": "2026-12-20T18:19:11.649979+00:00",
+    "status": 403,
+    "result": "could not verify automatically",
+    "detail": "HTTP Error 403: Forbidden",
+    "title": ""
+  },
+  {
+    "resource_id": "OSRPC-RES-105",
+    "url": "https://www.nice.org.uk/guidance/ng71",
+    "checked_utc": "2026-12-20T18:19:11.678979+00:00",
+    "status": 200,
+    "final_url": "https://www.nice.org.uk/guidance/ng71",
+    "title": "Overview | Parkinson\u2019s disease in adults | Guidance | NICE",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-106",
+    "url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+    "checked_utc": "2026-12-20T18:19:11.681930+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-107",
+    "url": "https://archive.ics.uci.edu/dataset/189/parkinsons+telemonitoring",
+    "checked_utc": "2026-12-20T18:19:12.394569+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/189/parkinsons+telemonitoring",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-108",
+    "url": "https://archive.ics.uci.edu/dataset/301/parkinson+s+speech+with+multiple+types+of+sound+recordings",
+    "checked_utc": "2026-12-20T18:19:12.812140+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/301/parkinson+s+speech+with+multiple+types+of+sound+recordings",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-109",
+    "url": "https://archive.ics.uci.edu/dataset/470/parkinson+s+disease+classification",
+    "checked_utc": "2026-12-20T18:19:13.734556+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/470/parkinson+s+disease+classification",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-110",
+    "url": "https://archive.ics.uci.edu/dataset/489/parkinson+dataset+with+replicated+acoustic+features",
+    "checked_utc": "2026-12-20T18:19:13.742394+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/489/parkinson+dataset+with+replicated+acoustic+features",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-111",
+    "url": "https://archive.ics.uci.edu/dataset/395/parkinson+disease+spiral+drawings+using+digitized+graphics+tablet",
+    "checked_utc": "2026-12-20T18:19:14.586000+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/395/parkinson+disease+spiral+drawings+using+digitized+graphics+tablet",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-112",
+    "url": "https://archive.ics.uci.edu/dataset/358/improved+spiral+test+using+digitized+graphics+tablet+for+monitoring+parkinson+s+disease",
+    "checked_utc": "2026-12-20T18:19:14.998155+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/358/improved+spiral+test+using+digitized+graphics+tablet+for+monitoring+parkinson+s+disease",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-113",
+    "url": "https://archive.ics.uci.edu/dataset/245/daphnet+freezing+of+gait",
+    "checked_utc": "2026-12-20T18:19:15.815198+00:00",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/dataset/245/daphnet+freezing+of+gait",
+    "title": "UCI Machine Learning Repository",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-114",
+    "url": "https://physionet.org/content/gaitpdb/1.0.0/",
+    "checked_utc": "2026-12-20T18:19:16.241375+00:00",
+    "status": 200,
+    "final_url": "https://physionet.org/content/gaitpdb/1.0.0/",
+    "title": "Gait in Parkinson's Disease v1.0.0",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-115",
+    "url": "https://physionet.org/content/gaitndd/1.0.0/",
+    "checked_utc": "2026-12-20T18:19:16.388241+00:00",
+    "status": 200,
+    "final_url": "https://physionet.org/content/gaitndd/1.0.0/",
+    "title": "Gait in Neurodegenerative Disease Database v1.0.0",
+    "result": "reachable"
+  },
+  {
+    "resource_id": "OSRPC-RES-116",
+    "url": "https://openneuro.org/datasets/ds002778",
+    "checked_utc": "2026-12-20T18:19:16.622888+00:00",
+    "status": 200,
+    "final_url": "https://openneuro.org/datasets/ds002778",
+    "title": "OpenNeuro",
+    "result": "reachable"
+  }
+]

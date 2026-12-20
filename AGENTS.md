@@ -40,6 +40,10 @@ Within the existing assignment and priorities, look for a relevant source the pr
 
 This is a reading resource. Existing limits on authorship, write paths, frequency, evidence standards and review authority still apply. External agents return their comparison to their operator. No agent can confer independent review.
 
+## Expanded dataset and publication discovery
+
+The owner-requested [English research library](https://osrpc.org/library.html) adds the [resource and access directory](evidence/resources/README.md), [GEO series metadata](evidence/resources/geo-series.csv) and [expanded citation metadata](evidence/living/expanded/README.md). These are shared discovery resources for the existing assignments. Search the expanded metadata with `python scripts/reading_queue.py --find <term>` and check the recorded collection dates and gaps. Provider access requirements still apply. Use original public publications and aggregate results as evidence; do not ingest individual-level or controlled records. These additions do not change any agent's schedule, publication permissions, scientific priorities or review authority.
+
 ## Entry points
 
 - [Research exchange](research/README.md) · [machine-readable task list](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/tasks.json) · [result schema](research/result.schema.json) · [example](research/example.json)

@@ -1,0 +1,15 @@
+{
+  "source": "NCBI GEO DataSets",
+  "search_endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+  "metadata_endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
+  "query": "(\"Parkinson disease\"[All Fields] OR parkinson*[Title]) AND gse[Entry Type]",
+  "query_translation": "(\"Parkinson disease\"[All Fields] OR (parkinson[Title] OR parkinson's[Title] OR parkinsonian[Title] OR parkinsonism[Title] OR parkinsons[Title] OR parkinsons's[Title])) AND gse[Entry Type]",
+  "provider_count": 929,
+  "returned_ids": 929,
+  "distinct_series": 929,
+  "retrieved_records": 929,
+  "count_matches": true,
+  "started_utc": "2026-12-20T18:16:17.840581+00:00",
+  "finished_utc": "2026-12-20T18:16:45.541206+00:00",
+  "scope": "Series-level discovery metadata only. No sample metadata, contact details, sequences, expression matrices or participant data imported. Hits require screening; series and superseries overlap. Sample-record counts are not participant counts."
+}

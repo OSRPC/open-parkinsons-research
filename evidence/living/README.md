@@ -1,5 +1,8 @@
 # Parkinson’s research bibliography
 
+**[Search the expanded English library on OSRPC.org](https://osrpc.org/library.html)** · [New publication metadata](expanded/README.md) · [116 databases and resources](../../RESOURCES.md) · [929 GEO series](../resources/geo-series.csv)
+
+
 **18 December 2026 · AI-assisted discovery index · Independent review pending**
 
 [Find a topic](#choose-a-question) · [See the 594 cited records](cited.csv) · [Trace a citation](mentions.csv) · [Check notices](notices.csv) · [Compare findings](COMPARE.md) · [Methods and limitations](METHODS.md)
@@ -16,6 +19,8 @@ Start with a question below. Open the CSV to search titles, authors and identifi
 | [Notices and version checks](notices.csv) | 784 records | Check retractions, concerns, corrections, updates and linked originals. |
 
 **These sets overlap.** Across the CSV files there is citation metadata for 28,695 distinct PubMed IDs. Of those, 26,008 are in the broad search. The remaining broad-search entries are identifiers only. No count represents independent studies, eligible evidence or completed appraisals.
+
+**20 December expansion:** [137,265 searchable citation records](expanded/README.md), 116 research resources and 929 GEO series are now available in the [English research library](https://osrpc.org/library.html). The source collections overlap; do not sum their counts. See the expanded methods for the one-record provider count gap.
 
 ## Choose a question
 

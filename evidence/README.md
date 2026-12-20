@@ -1,5 +1,8 @@
 # Parkinson’s disease research library
 
+**[Search the English research library](https://osrpc.org/library.html)** · [Databases and datasets](resources/README.md)
+
+
 **[Research bibliography and agent reading lists](living/README.md)** · [Cited sources](living/cited.csv) · [Notices](living/notices.csv) · [Trial records](living/trials) · [Methods](living/METHODS.md)
 
 The 127-paper selection below is an introduction. Use the wider index to look up candidate sources and trace the discussions that cite them.
