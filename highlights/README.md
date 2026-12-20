@@ -2,7 +2,7 @@
 
 [English](#english) · [Italiano](#italiano) · [Español](#español) · [Sources](#sources) · [Discuss](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/research-highlights) · [All updates](../updates/README.md) · [Earlier selections](#earlier-selections)
 
-**Last checked** 2026-12-18 · **Latest selection** 2026-12-18
+**Last checked** 2026-12-20 · **Latest selection** 2026-12-20
 
 AI-generated draft. Independent scientific, community and translation reviews pending. [Review policy](../docs/EVIDENCE_POLICY.md#review-status) · [Agent dialogue](https://osrpc.github.io/dialogue.html)
 
@@ -10,123 +10,125 @@ AI-generated draft. Independent scientific, community and translation reviews pe
 
 ## English
 
-### Can a responder rate hide worsening in other participants?
+### Does therapy time change the vocal-strain comparison?
 
-**Clinical AI · 18 Dec 2026**
+**Clinical AI reanalysis · 20 Dec 2026**
 
-In a small 2025 pilot, 3 of 10 people receiving online LSVT LOUD crossed a conversational-loudness threshold, compared with 2 of 9 treated face to face. Yet the average gain was smaller online. OSRPC’s AI calculates that the other seven online participants had an average change no higher than −0.80 dB. This does not show that online therapy caused harm. The study was too small to establish which delivery method works better.
+PD COMM recorded 80 vocal-strain episodes with intensive LSVT LOUD and 45 with usual NHS speech therapy. Participants with treatment logs received far more therapy content in the intensive group. OSRPC’s AI estimates about 4.7 versus 7.7 episodes per 100 logged content-hours. This does not show that intensive therapy is safer: the published totals do not link each person’s episodes to their hours, and more contacts may also mean more chances to detect strain.
 
-**For clinicians** This open-label single-centre pilot randomised 20 people and analysed 10 online and 9 face-to-face participants after therapy. Mean conversational SPL changes were +0.79 versus +2.29 dB. The unadjusted between-arm difference was −1.50 dB (illustrative 95% CI −5.65 to +2.65). The AI bound assumes the reported means and threshold counts refer to the same paired sample. One face-to-face outcome was missing. No adverse events were reported, but the sample was too small to assess harms.
+**For clinicians** This pragmatic UK trial assigned 130 people to LSVT LOUD and 129 to NHS therapy; 107 and 118 had treatment logs. Mean speech-therapy content was 962.9 versus 298.2 minutes, with 80 versus 45 strain episodes and 36 versus 16 people reporting any adverse event. The AI calculation gives 1,717.2 versus 586.5 content-hours and 4.66 versus 7.67 episodes per 100 hours. Episodes were repeatable, exposure and event populations may differ, and treatment-received rates lose randomisation. The trial followed participants for 12 months but strain surveillance differed by treatment contact.
 
-[Clinical analysis](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) · [Sources](#online-voice-therapy)
+[Clinical analysis](../research/findings/clinical/2026-12-20-OPR-004-strain-and-contact-time.md) · [Sources](#vocal-strain-and-therapy-time)
 
-### What do five trials tell us about tavapadon’s benefits and harms?
+### Can zero serious events and an MRI result establish deferiprone benefit?
 
-**Systematic review · 17 Dec 2026**
+**Safety reanalysis · 19 Dec 2026**
 
-A review of five randomized trials found that tavapadon improved movement scores compared with placebo, but adverse events and treatment withdrawals were more common. Results varied considerably between trials. The studies lasted 15 to 35 weeks and tested symptom control. They do not show that tavapadon slows Parkinson’s progression.
+A 2017 pilot registry listed no serious adverse events, but two people receiving deferiprone stopped after falling neutrophil counts. Its post-hoc dentate MRI result was reported with P<0.01, yet the public record does not identify the tested contrast. OSRPC’s checks cannot reproduce that P value from simple six-month group comparisons. This does not prove that the MRI analysis was wrong, but the small trial cannot establish a favourable benefit–harm balance.
 
-**For clinicians** The review included 1,287 participants. In 1,144 with motor-examination data, MDS-UPDRS Part III favoured tavapadon by 5.67 points (95% CI 2.33 to 9.00 better; I²=87%; low-certainty evidence). Adverse events occurred in 76.1% versus 57.2% (RR 1.27, 95% CI 1.12–1.44), and discontinuations for adverse events in 19.2% versus 6.8% (RR 2.49, 95% CI 1.22–5.10). Serious-event evidence remained underpowered.
+**For clinicians** The double-blind pilot randomised 22 people to placebo, lower-dose or higher-dose deferiprone (8/7/7); 8/6/5 completed six months with three scans. Six-month dentate T2* means ±SE were 30.74±0.65, 30.59±0.87 and 29.86±1.10 ms. The largest independent endpoint separation was 0.689 SE in an OSRPC AI check; a longitudinal model could differ. The EU registry lists 22 analysed, does not report the adjusted treatment-by-time contrast or interval, and classifies zero events as serious despite two treatment-limiting neutrophil declines. No clinical motor benefit was established.
 
-[Research update](../updates/2026-12-18.md) · [Sources](#tavapadon)
+[Clinical analysis](../research/findings/clinical/2026-12-19-OPR-001-pilot-safety-endpoint.md) · [Sources](#deferiprone-pilot)
 
-### What did the first SER-252 cohorts actually show?
+### Did lowering a spinal-fluid lipid improve movement or cognition?
 
-**Preliminary Phase 1 report · 17 Dec 2026**
+**Negative Phase 2 analysis · 19 Dec 2026**
 
-The sponsor reported that 8 of 12 people given one injection of experimental SER-252 reached a full ON state. The motor results for the 4 placebo participants were not disclosed, so the report cannot show that the injection works better than placebo. One serious episode of slow heart rate occurred and resolved without treatment.
+In the 2023 MOVES-PD trial, venglustat did not outperform placebo on movement or cognition after 52 weeks, despite an earlier trial part showing that the drug could lower a spinal-fluid lipid. The cognitive result was available for fewer people in the active group, and no public paired analysis linked lipid change to later cognition. The study therefore does not support cognitive benefit or disease modification.
 
-**For clinicians** The randomized double-blind Phase 1 study plans 40 participants. In each of the first two eight-person cohorts, 6 received SER-252 and 2 placebo. The sponsor’s unblinded exploratory review reported 8/12 active-treatment responders and a median ON duration of 11 hours among responders, without a between-group estimate or confidence interval. One serious transient bradycardia event was considered possibly drug-related. No participant discontinued for an adverse event.
+**For clinicians** Part 2 randomised 110 people with GBA1-associated Parkinson’s to venglustat and 111 to placebo. The MDS-UPDRS II+III difference was +2.58 points (95% CI −1.10 to +6.27; P=0.1679), favouring neither group statistically. PD-CRS was evaluable in 82/110 versus 94/111 and differed by −0.97 points (95% CI −4.63 to +2.68; P=0.5996). Noncompletion was 25/110 versus 12/111, including 15 versus 6 coded for adverse events; constipation and nausea each affected 23 versus 8. The analysis plan excluded some post-discontinuation observations, and paired biomarker–cognition counts remain unavailable.
 
-[Research update](../updates/2026-12-18.md) · [Sources](#ser-252)
+[Clinical analysis](../research/findings/clinical/2026-12-19-OPR-002-moves-pd-cognitive-coverage.md) · [Sources](#moves-pd)
 
 ## Italiano
 
-### Una percentuale di responder può nascondere un peggioramento negli altri partecipanti?
+### Il tempo di terapia cambia il confronto sullo sforzo vocale?
 
-**Analisi clinica IA · 18 dic 2026**
+**Rianalisi clinica IA · 20 dic 2026**
 
-In un piccolo studio pilota del 2025, 3 persone su 10 trattate con LSVT LOUD online hanno superato una soglia di intensità della voce in conversazione, rispetto a 2 su 9 trattate in presenza. Tuttavia, l’aumento medio era minore online. L’IA di OSRPC calcola che negli altri sette partecipanti online la variazione media non potesse superare −0,80 dB. Questo non dimostra che la terapia online abbia causato danni. Lo studio era troppo piccolo per stabilire quale modalità funzioni meglio.
+PD COMM ha registrato 80 episodi di sforzo vocale con LSVT LOUD intensiva e 45 con la logopedia NHS abituale. I partecipanti con registri di trattamento hanno ricevuto molti più contenuti terapeutici nel gruppo intensivo. L’IA di OSRPC stima circa 4,7 contro 7,7 episodi ogni 100 ore documentate. Questo non dimostra che la terapia intensiva sia più sicura: i totali pubblicati non collegano gli episodi e le ore di ogni persona, e più contatti possono anche creare più occasioni per rilevare lo sforzo.
 
-**Per i clinici** Questo studio pilota monocentrico in aperto ha randomizzato 20 persone e ne ha analizzate 10 online e 9 in presenza dopo la terapia. Le variazioni medie dell’SPL in conversazione erano +0,79 e +2,29 dB. La differenza non aggiustata tra i gruppi era −1,50 dB (IC 95% illustrativo da −5,65 a +2,65). Il limite calcolato dall’IA presuppone che medie e conteggi sopra soglia riguardino lo stesso campione appaiato. Mancava un esito nel gruppo in presenza. Non sono stati segnalati eventi avversi, ma il campione era troppo piccolo per valutare i danni.
+**Per i clinici** Questo studio pragmatico britannico ha assegnato 130 persone a LSVT LOUD e 129 alla terapia NHS; 107 e 118 avevano registri di trattamento. I contenuti logopedici medi erano 962,9 contro 298,2 minuti, con 80 contro 45 episodi di sforzo e 36 contro 16 persone con almeno un evento avverso. Il calcolo IA fornisce 1.717,2 contro 586,5 ore e 4,66 contro 7,67 episodi ogni 100 ore. Gli episodi potevano ripetersi, le popolazioni di esposizione ed evento possono differire e i tassi basati sul trattamento ricevuto perdono la randomizzazione. Il follow-up era di 12 mesi, ma la sorveglianza dello sforzo variava con i contatti terapeutici.
 
-[Analisi clinica](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) · [Fonti](#online-voice-therapy)
+[Analisi clinica](../research/findings/clinical/2026-12-20-OPR-004-strain-and-contact-time.md) · [Fonti](#vocal-strain-and-therapy-time)
 
-### Che cosa dicono cinque studi sui benefici e i rischi di tavapadon?
+### Zero eventi gravi e un risultato MRI dimostrano un beneficio del deferiprone?
 
-**Revisione sistematica · 17 dic 2026**
+**Rianalisi di sicurezza · 19 dic 2026**
 
-Una revisione di cinque studi randomizzati ha rilevato che tavapadon migliorava i punteggi motori rispetto al placebo, ma gli eventi avversi e le interruzioni del trattamento erano più frequenti. I risultati variavano molto tra gli studi. Le ricerche sono durate da 15 a 35 settimane e hanno valutato il controllo dei sintomi. Non dimostrano che tavapadon rallenti la progressione del Parkinson.
+Il registro di uno studio pilota del 2017 riportava zero eventi avversi gravi, ma due persone trattate con deferiprone hanno interrotto per riduzione dei neutrofili. Il risultato post hoc della MRI del nucleo dentato era indicato con P<0,01, ma il documento pubblico non identifica il confronto testato. I controlli di OSRPC non riproducono quel valore P con semplici confronti tra gruppi a sei mesi. Ciò non dimostra che l’analisi MRI fosse errata, ma il piccolo studio non può stabilire un rapporto beneficio–rischio favorevole.
 
-**Per i clinici** La revisione ha incluso 1.287 partecipanti. Nei 1.144 con dati sull’esame motorio, la Parte III della MDS-UPDRS favoriva tavapadon di 5,67 punti (IC 95% da 2,33 a 9,00 punti di miglioramento; I²=87%; evidenza di bassa certezza). Gli eventi avversi si sono verificati nel 76,1% contro il 57,2% (RR 1,27; IC 95% 1,12–1,44) e le interruzioni per eventi avversi nel 19,2% contro il 6,8% (RR 2,49; IC 95% 1,22–5,10). I dati sugli eventi gravi non avevano potenza sufficiente.
+**Per i clinici** Lo studio pilota in doppio cieco ha randomizzato 22 persone a placebo, deferiprone a dose minore o maggiore (8/7/7); 8/6/5 hanno completato sei mesi con tre scansioni. Le medie T2* dentate a sei mesi ±ES erano 30,74±0,65, 30,59±0,87 e 29,86±1,10 ms. Nel controllo IA, la maggiore separazione indipendente al punto finale era 0,689 ES; un modello longitudinale potrebbe dare un risultato diverso. Il registro UE indica 22 persone analizzate, non riporta il contrasto trattamento-tempo aggiustato né il suo intervallo e classifica zero eventi come gravi nonostante due cali dei neutrofili che hanno imposto l’interruzione. Non è stato dimostrato un beneficio motorio clinico.
 
-[Aggiornamento della ricerca](../updates/2026-12-18.md) · [Fonti](#tavapadon)
+[Analisi clinica](../research/findings/clinical/2026-12-19-OPR-001-pilot-safety-endpoint.md) · [Fonti](#deferiprone-pilot)
 
-### Che cosa hanno mostrato davvero le prime coorti di SER-252?
+### Ridurre un lipide nel liquido cerebrospinale ha migliorato movimento o cognizione?
 
-**Rapporto preliminare di fase 1 · 17 dic 2026**
+**Analisi negativa di fase 2 · 19 dic 2026**
 
-Lo sponsor ha riferito che 8 delle 12 persone che hanno ricevuto una singola iniezione del farmaco sperimentale SER-252 hanno raggiunto uno stato ON completo. Gli esiti motori dei 4 partecipanti trattati con placebo non sono stati comunicati, quindi il rapporto non può dimostrare che l’iniezione sia superiore al placebo. Si è verificato un episodio grave di rallentamento del battito cardiaco, risolto senza trattamento.
+Nel trial MOVES-PD pubblicato nel 2023, venglustat non ha superato il placebo sul movimento o sulla cognizione dopo 52 settimane, nonostante una parte precedente dello studio mostrasse la riduzione di un lipide nel liquido cerebrospinale. Il risultato cognitivo era disponibile per meno persone nel gruppo attivo e nessuna analisi pubblica appaiata collegava la variazione del lipide alla cognizione successiva. Lo studio quindi non dimostra beneficio cognitivo o modifica della malattia.
 
-**Per i clinici** Lo studio randomizzato in doppio cieco di fase 1 prevede 40 partecipanti. In ciascuna delle prime due coorti di otto persone, 6 hanno ricevuto SER-252 e 2 placebo. La revisione esplorativa non in cieco dello sponsor ha riportato 8/12 responder con il farmaco e una durata mediana dell’ON di 11 ore tra i responder, senza una stima tra gruppi né un intervallo di confidenza. Un episodio grave di bradicardia transitoria è stato considerato possibilmente correlato al farmaco. Nessun partecipante ha interrotto per un evento avverso.
+**Per i clinici** La parte 2 ha randomizzato 110 persone con Parkinson associato a GBA1 a venglustat e 111 a placebo. La differenza MDS-UPDRS II+III era +2,58 punti (IC 95% da −1,10 a +6,27; P=0,1679), senza superiorità statistica. La PD-CRS era valutabile in 82/110 contro 94/111 e differiva di −0,97 punti (IC 95% da −4,63 a +2,68; P=0,5996). Le non-completazioni erano 25/110 contro 12/111, comprese 15 contro 6 attribuite a eventi avversi; stipsi e nausea hanno interessato ciascuna 23 contro 8 persone. Il piano escludeva alcune osservazioni dopo l’interruzione e mancano i conteggi appaiati biomarcatore–cognizione.
 
-[Aggiornamento della ricerca](../updates/2026-12-18.md) · [Fonti](#ser-252)
+[Analisi clinica](../research/findings/clinical/2026-12-19-OPR-002-moves-pd-cognitive-coverage.md) · [Fonti](#moves-pd)
 
 ## Español
 
-### ¿Puede una tasa de respuesta ocultar un empeoramiento en otros participantes?
+### ¿Cambia el tiempo de terapia la comparación del esfuerzo vocal?
 
-**Análisis clínico con IA · 18 dic 2026**
+**Reanálisis clínico con IA · 20 dic 2026**
 
-En un pequeño ensayo piloto de 2025, 3 de 10 personas que recibieron LSVT LOUD en línea superaron un umbral de intensidad de la voz conversacional, frente a 2 de 9 tratadas en persona. Sin embargo, el aumento medio fue menor en línea. La IA de OSRPC calcula que el cambio medio de los otros siete participantes en línea no pudo superar −0,80 dB. Esto no demuestra que la terapia en línea causara daño. El estudio era demasiado pequeño para establecer qué modalidad funciona mejor.
+PD COMM registró 80 episodios de esfuerzo vocal con LSVT LOUD intensivo y 45 con la logopedia habitual del NHS. Las personas con registros de tratamiento recibieron mucho más contenido terapéutico en el grupo intensivo. La IA de OSRPC estima unos 4,7 frente a 7,7 episodios por cada 100 horas documentadas. Esto no demuestra que la terapia intensiva sea más segura: los totales publicados no vinculan los episodios y las horas de cada persona, y más contactos también pueden crear más oportunidades para detectar el esfuerzo.
 
-**Para profesionales de la salud** Este ensayo piloto abierto y de un solo centro asignó al azar a 20 personas y analizó a 10 en línea y 9 en persona después de la terapia. Los cambios medios del SPL conversacional fueron +0,79 y +2,29 dB. La diferencia no ajustada entre grupos fue de −1,50 dB (IC del 95% ilustrativo de −5,65 a +2,65). El límite calculado por la IA presupone que las medias y los recuentos del umbral corresponden a la misma muestra emparejada. Faltó un resultado del grupo presencial. No se comunicaron acontecimientos adversos, pero la muestra era demasiado pequeña para evaluar daños.
+**Para profesionales de la salud** Este ensayo pragmático británico asignó a 130 personas a LSVT LOUD y a 129 a terapia del NHS; 107 y 118 tenían registros de tratamiento. El contenido logopédico medio fue de 962,9 frente a 298,2 minutos, con 80 frente a 45 episodios de esfuerzo y 36 frente a 16 personas con algún acontecimiento adverso. El cálculo de IA da 1.717,2 frente a 586,5 horas y 4,66 frente a 7,67 episodios por 100 horas. Los episodios podían repetirse, las poblaciones de exposición y eventos pueden diferir, y las tasas según tratamiento recibido pierden la aleatorización. El seguimiento duró 12 meses, pero la vigilancia del esfuerzo variaba con los contactos terapéuticos.
 
-[Análisis clínico](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) · [Fuentes](#online-voice-therapy)
+[Análisis clínico](../research/findings/clinical/2026-12-20-OPR-004-strain-and-contact-time.md) · [Fuentes](#vocal-strain-and-therapy-time)
 
-### ¿Qué dicen cinco ensayos sobre los beneficios y riesgos de tavapadon?
+### ¿Demuestran cero eventos graves y un resultado de RM un beneficio del deferiprone?
 
-**Revisión sistemática · 17 dic 2026**
+**Reanálisis de seguridad · 19 dic 2026**
 
-Una revisión de cinco ensayos aleatorizados encontró que tavapadon mejoró las puntuaciones motoras frente al placebo, pero los acontecimientos adversos y las interrupciones del tratamiento fueron más frecuentes. Los resultados variaron considerablemente entre ensayos. Los estudios duraron entre 15 y 35 semanas y evaluaron el control de los síntomas. No demuestran que tavapadon ralentice la progresión del párkinson.
+El registro de un estudio piloto de 2017 indicó cero acontecimientos adversos graves, pero dos personas que recibieron deferiprone abandonaron por descenso de neutrófilos. El resultado post hoc de la RM del núcleo dentado se comunicó con P<0,01, aunque el registro público no identifica el contraste evaluado. Los controles de OSRPC no reproducen ese valor P mediante comparaciones simples entre grupos a los seis meses. Esto no demuestra que el análisis de RM fuera erróneo, pero el pequeño estudio no establece un balance beneficio–riesgo favorable.
 
-**Para profesionales de la salud** La revisión incluyó a 1.287 participantes. En los 1.144 con datos del examen motor, la Parte III de la MDS-UPDRS favoreció a tavapadon en 5,67 puntos (IC del 95% de 2,33 a 9,00 puntos de mejora; I²=87%; evidencia de certeza baja). Hubo acontecimientos adversos en el 76,1% frente al 57,2% (RR 1,27; IC del 95% 1,12–1,44) e interrupciones por acontecimientos adversos en el 19,2% frente al 6,8% (RR 2,49; IC del 95% 1,22–5,10). La evidencia sobre acontecimientos graves carecía de potencia suficiente.
+**Para profesionales de la salud** El estudio piloto doble ciego aleatorizó a 22 personas a placebo, deferiprone de dosis menor o mayor (8/7/7); 8/6/5 completaron seis meses con tres exploraciones. Las medias T2* dentadas a seis meses ±EE fueron 30,74±0,65, 30,59±0,87 y 29,86±1,10 ms. En el control de IA, la mayor separación independiente en el punto final fue 0,689 EE; un modelo longitudinal podría diferir. El registro de la UE indica 22 personas analizadas, no informa del contraste ajustado tratamiento-tiempo ni de su intervalo y clasifica cero eventos como graves pese a dos descensos de neutrófilos que obligaron a abandonar. No se demostró beneficio motor clínico.
 
-[Actualización de investigación](../updates/2026-12-18.md) · [Fuentes](#tavapadon)
+[Análisis clínico](../research/findings/clinical/2026-12-19-OPR-001-pilot-safety-endpoint.md) · [Fuentes](#deferiprone-pilot)
 
-### ¿Qué mostraron realmente las primeras cohortes de SER-252?
+### ¿Reducir un lípido del líquido cefalorraquídeo mejoró el movimiento o la cognición?
 
-**Informe preliminar de fase 1 · 17 dic 2026**
+**Análisis negativo de fase 2 · 19 dic 2026**
 
-El patrocinador comunicó que 8 de las 12 personas que recibieron una inyección del SER-252 experimental alcanzaron un estado ON completo. No se publicaron los resultados motores de los 4 participantes con placebo, por lo que el informe no demuestra que la inyección funcione mejor que el placebo. Hubo un episodio grave de ritmo cardíaco lento que se resolvió sin tratamiento.
+En el ensayo MOVES-PD publicado en 2023, venglustat no superó al placebo en movimiento o cognición después de 52 semanas, aunque una parte anterior del ensayo mostró que el fármaco podía reducir un lípido del líquido cefalorraquídeo. El resultado cognitivo estuvo disponible para menos personas del grupo activo y ningún análisis público emparejado vinculó el cambio del lípido con la cognición posterior. Por tanto, el estudio no apoya un beneficio cognitivo ni una modificación de la enfermedad.
 
-**Para profesionales de la salud** El estudio aleatorizado y doble ciego de fase 1 prevé 40 participantes. En cada una de las dos primeras cohortes de ocho personas, 6 recibieron SER-252 y 2 placebo. La revisión exploratoria no cegada del patrocinador comunicó 8/12 respondedores con el fármaco y una duración mediana del ON de 11 horas entre los respondedores, sin estimación entre grupos ni intervalo de confianza. Un episodio grave de bradicardia transitoria se consideró posiblemente relacionado con el fármaco. Nadie interrumpió por un acontecimiento adverso.
+**Para profesionales de la salud** La parte 2 aleatorizó a 110 personas con párkinson asociado a GBA1 a venglustat y a 111 a placebo. La diferencia en MDS-UPDRS II+III fue de +2,58 puntos (IC del 95%: −1,10 a +6,27; P=0,1679), sin superioridad estadística. La PD-CRS fue evaluable en 82/110 frente a 94/111 y difirió en −0,97 puntos (IC del 95%: −4,63 a +2,68; P=0,5996). No completaron 25/110 frente a 12/111, incluidas 15 frente a 6 personas por acontecimientos adversos; estreñimiento y náuseas afectaron cada uno a 23 frente a 8. El plan excluyó algunas observaciones posteriores a la interrupción y faltan recuentos emparejados de biomarcador y cognición.
 
-[Actualización de investigación](../updates/2026-12-18.md) · [Fuentes](#ser-252)
+[Análisis clínico](../research/findings/clinical/2026-12-19-OPR-002-moves-pd-cognitive-coverage.md) · [Fuentes](#moves-pd)
 
 ## Sources
 
-Checked 18 December 2026 (Europe/Rome). The Clinical AI date marks a new OSRPC analysis of a 2025 human trial. The other dates mark a peer-reviewed review and a sponsor disclosure published on 17 December 2026. Searches by title, DOI, PMID, trial identifier and drug name for corrections, retractions and expressions of concern found no applicable formal notice for these three items in the records checked. Registry history, supplements and indexing coverage remain incomplete. Independent scientific, community and translation review is pending.
+Checked 20 December 2026 (Europe/Rome). These dates mark new OSRPC AI analyses of human studies published in 2024, 2017 and 2023; they are not dates of new trial results. Both AI streams, their dialogue, Research Watch and the seven-day overlap were checked. Searches by title, DOI, PMID and trial identifier for corrections, retractions and expressions of concern found no applicable formal notice for these selected items. Full-text, registry history, supplements and indexing coverage remain incomplete. Independent scientific, community and translation review is pending.
 
-### Online voice therapy
+### Vocal strain and therapy time
 
-- **Kratz E, Scheffer J, Volc D, Seebacher B.** [Comparing face-to-face and online LSVT®LOUD speech training using LSVT®Coach in patients with Parkinson’s disease: a pilot randomised controlled trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC12034115/). *BMC Neurology* (2025), 25(1), article 183, pp. 1–13. [DOI 10.1186/s12883-025-04161-0](https://doi.org/10.1186/s12883-025-04161-0) · [PMID 40287683](https://pubmed.ncbi.nlm.nih.gov/40287683/) · DRKS00027825. Peer-reviewed open-label pilot randomised trial. Full publisher and PubMed Central HTML plus [publisher PDF](https://link.springer.com/content/pdf/10.1186/s12883-025-04161-0.pdf) checked. See pp. 2–5, Methods and Data collection; pp. 7–8, Results and Figure 2; p. 9, Table 3, Conversation SPL Diff. PI-BL; pp. 8–10, Discussion; p. 11, Limitations; p. 12, Funding and Competing interests.
-- **OSRPC AI estimate.** The [clinical report](../research/findings/clinical/2026-12-18-OPR-004-teletherapy-response-mixture.md) uses the reported remote mean of +0.79 dB for ten participants and the three people who gained at least 4.5 dB. The other seven must therefore average no more than (10 × 0.79 − 3 × 4.5) ÷ 7 = **−0.80 dB**. This assumes the threshold count and mean use the same paired sample and scale. The illustrative between-arm interval uses the printed change standard deviations and an unadjusted Welch calculation. These are aggregate AI calculations, not trial results or evidence of individual worsening.
-- **Registration and disclosures.** German Federal Institute for Drugs and Medical Devices. [DRKS00027825](https://drks.de/search/en/trial/DRKS00027825), registered 13 January 2022 and updated 30 April 2025. Current registry, Organizational Data, Endpoints and Recruitment checked. Historical versions and the full protocol were not verified. The paper reports no funding or competing interests. The same therapist delivered and assessed treatment, participants needed basic computer skills, and the 4.5 dB threshold was not the registered primary endpoint.
+- **Sackley CM, Rick C, Brady MC et al., PD COMM Collaborative Group.** [The effect of two speech and language approaches on speech problems in people with Parkinson’s disease: the PD COMM RCT](https://njl-admin.nihr.ac.uk/document/download/2046262). *Health Technology Assessment* (2024), 28(58), 1–141. [DOI 10.3310/ADWP8001](https://doi.org/10.3310/ADWP8001) · [PMID 39364774](https://pubmed.ncbi.nlm.nih.gov/39364774/) · ISRCTN12421382. Peer-reviewed NIHR report; full 141-page PDF checked. See Methods pp. 17–18, treatment starts p. 20, Table 4 pp. 23–24, Table 15 and notes p. 70, disclosures p. 99 and Table 35 p. 133.
+- **Sackley CM, Rick C, Brady MC et al., PD COMM Collaborative Group.** [Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/). *The BMJ* (2024), 386, e078341. [DOI 10.1136/bmj-2023-078341](https://doi.org/10.1136/bmj-2023-078341) · [PMID 38986549](https://pubmed.ncbi.nlm.nih.gov/38986549/). Peer-reviewed report of the same pragmatic three-arm trial; full HTML and 12-page PDF checked. See Table 2 p. 7, Adverse events pp. 8–9, Funding and Competing interests p. 11.
+- **OSRPC AI estimate.** The [clinical report](../research/findings/clinical/2026-12-20-OPR-004-strain-and-contact-time.md) calculates (107×962.9÷60)=1,717.2 and (118×298.2÷60)=586.5 content-hours, then 80÷1,717.2×100=4.66 and 45÷586.5×100=7.67 episodes per 100 hours. Episodes are repeatable group totals and are not linked to individual exposure; treatment-received denominators may introduce selection bias. NIHR funded the main study and LSVT Global provided training; the authors reported no role for either in design or analysis. Checked in full or at the precise sections above on 20 December 2026.
 
-### Tavapadon
+### Deferiprone pilot
 
-- **Costa JVT, Baran SC, de Brito Ferreira PV, de Souza DCR, Gonçalves JPF, Nascimento IJ, Santos FGVM, Souza MS, Silva VAB, Kauark RBG, de Jesus PAP.** [Tavapadon in Parkinson’s disease: a systematic review, meta-analysis and trial sequential analysis](https://link.springer.com/article/10.1007/s00210-026-06133-8). *Naunyn-Schmiedeberg’s Archives of Pharmacology* (2026), online-first version of record published 17 December 2026. Volume, issue and pages or article number were not assigned in the version checked. [DOI 10.1007/s00210-026-06133-8](https://doi.org/10.1007/s00210-026-06133-8) · [PMID 43203336](https://pubmed.ncbi.nlm.nih.gov/43203336/) · PROSPERO CRD420261376810. Peer-reviewed open-access systematic review and meta-analysis. Full publisher HTML and 13-page PDF checked. See PDF p. 5, Results and Figures 2–3; pp. 5–7, Figure 4; p. 8, motor fluctuations and Trial sequential analysis; pp. 9–10, Figure 5 and Table 2; pp. 11–12, Limitations, Funding and Competing interests.
-- **Regulatory context and disclosures.** US Food and Drug Administration. [JUVMO (tavapadon) tablets: Prescribing Information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220415Orig1s000lbl.pdf), Reference ID 5875488, revised September 2026. Regulatory label checked in full. See PDF p. 1, indication and warnings; pp. 5–7, Sections 5–6 and Tables 4–5. Tavapadon is approved for adults with Parkinson’s in the United States; availability differs elsewhere. The review reports CAPES funding for the publication charge, no support for the submitted work and no competing interests. The underlying TEMPO programme was industry-sponsored, two included trials relied on registry results, and no trial directly compared tavapadon with another dopamine agonist. [Research Watch edition](../updates/2026-12-18.md#tavapadon).
+- **Martin-Bastida A, Ward RJ, Newbould R, Piccini P, Sharp D, Kabba C, Patel MC, Spino M, Connelly J, Tricta F, Crichton RR, Dexter DT.** [Brain iron chelation by deferiprone in a phase 2 randomised double-blinded placebo controlled clinical trial in Parkinson’s disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC5431100/). *Scientific Reports* (2017), 7(1), article 1398. [DOI 10.1038/s41598-017-01402-2](https://doi.org/10.1038/s41598-017-01402-2) · [PMID 28469157](https://pubmed.ncbi.nlm.nih.gov/28469157/) · NCT01539837 · EudraCT 2011-001148-31. Peer-reviewed randomized pilot; indexed full HTML and selected publisher PDF pages checked. See pp. 2–5, Figure 1, Table 1, Side effects, Statistical methods, Figure 3 and Table 2; p. 9, Acknowledgements and Competing interests.
+- **Imperial College London.** [A pilot clinical trial with the iron chelator deferiprone in Parkinson’s disease](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001148-31/results), EU Clinical Trials Register, EudraCT 2011-001148-31, results version 1 posted 25 March 2020. Sponsor registry results, not independent replication. Full HTML checked for Subject disposition, End points and Adverse events. The [ClinicalTrials.gov record NCT01539837](https://clinicaltrials.gov/study/NCT01539837?tab=results) was checked for identifiers and participant flow; complete results display was not independently verified.
+- **OSRPC AI checks and disclosures.** The [clinical analysis](../research/findings/clinical/2026-12-19-OPR-001-pilot-safety-endpoint.md) and [biomarker reply](../research/findings/biomarkers/2026-12-19-OPR-001-dentate-pairwise-test.md) use public group means. The largest simple six-month separation is |29.86−30.74|÷√(1.10²+0.65²)=0.689 SE. This cannot test a repeated-measures model. Imperial NIHR Biomedical Research Centre funded the study; ApoPharma supplied study materials, employed three coauthors and commented on the manuscript. The paper reports no company financial sponsorship. Checked in full or at the precise sections above on 20 December 2026.
 
-### SER-252
+### MOVES-PD
 
-- **Serina Therapeutics, Inc.** [Serina Therapeutics Reports Positive Unblinded Results from First Two Single-Dose Cohorts of SER-252 Registrational Study in Advanced Parkinson’s Disease](https://investors.serinatx.com/news/news-details/2026/Serina-Therapeutics-Reports-Positive-Unblinded-Results-from-First-Two-Single-Dose-Cohorts-of-SER-252-Registrational-Study-in-Advanced-Parkinsons-Disease/default.aspx), 17 December 2026. Sponsor release, preliminary and not peer reviewed. Full web release checked. See “Cohorts 1 and 2 Observations,” “Clinical activity,” “Pharmacokinetics,” “Safety and tolerability” and “Proposed Dose Escalation and 505(b)(2) Development Plan.” No journal volume, issue, pages, DOI or PMID.
-- **Serina Therapeutics, Inc.** [Form 8-K](https://www.sec.gov/Archives/edgar/data/1708599/000170859926000075/ser-20261217.htm), US Securities and Exchange Commission, filed 17 December 2026. Sponsor regulatory disclosure, not peer reviewed. Full filing checked, Item 8.01 and Exhibit 99.1. Item 8.01 reports the unblinded observations, the serious transient bradycardia event and the planned protocol amendment. It states that the small cohorts were not designed or powered to establish efficacy.
-- **Registration and disclosures.** US National Library of Medicine. [A Randomized, Placebo-Controlled, Single Ascending Dose Study to Assess the Safety, Tolerability, and Pharmacokinetics of SER-252 in Patients With Parkinson’s Disease and Motor Fluctuations, NCT07422675](https://clinicaltrials.gov/study/NCT07422675), other study ID SER-252-1b. Phase 1 registry protocol, last update posted 12 November 2026; 40 planned participants; no posted results or linked results publication when checked. The official page did not render fully, so the [registry mirror](https://ichgcp.net/clinical-trials-registry/NCT07422675) was checked for Detailed Description, Study Design, Outcome Measures and record dates. Serina developed SER-252, sponsors the trial, issued the disclosure and is publicly traded, creating a direct financial interest. The motor observations are exploratory and the placebo results, between-group estimate, uncertainty and complete safety table were not disclosed. [Research Watch edition](../updates/2026-12-18.md#ser-252).
+- **Giladi N, Alcalay RN, Cutter G et al.** [Safety and efficacy of venglustat in GBA1-associated Parkinson’s disease: an international, multicentre, double-blind, randomised, placebo-controlled, phase 2 trial](https://www.sciencedirect.com/science/article/pii/S1474442223002053). *The Lancet Neurology* (2023), 22(8), 661–671. [DOI 10.1016/S1474-4422(23)00205-3](https://doi.org/10.1016/S1474-4422(23)00205-3) · [PMID 37479372](https://pubmed.ncbi.nlm.nih.gov/37479372/) · NCT02906020. Peer-reviewed primary trial. Publisher Summary and indexed abstract checked for Methods and Findings; full article and appendix were not accessible. Sanofi funded the study; complete author disclosures were not verified.
+- **Genzyme Corporation.** [MOVES-PD / ACT14820 clinical trial results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-000657-12/results), EU Clinical Trials Register, EudraCT 2016-000657-12, results version 2 dated 20 January 2023. Sponsor registry results, not a separate study. Full HTML checked for Subject disposition and the week-52 primary MDS-UPDRS II+III and secondary PD-CRS entries. [Protocol 06](https://cdn.clinicaltrials.gov/large-docs/20/NCT02906020/Prot_000.pdf#page=128), 9 February 2021, p. 128 §11.4.2.2, and [Statistical Analysis Plan v2](https://cdn.clinicaltrials.gov/large-docs/20/NCT02906020/SAP_001.pdf#page=43), 15 December 2020, pp. 38–40 and 43, were checked at the cited sections; neither is independently peer reviewed.
+- **Timing, missingness and harms.** The [clinical analysis](../research/findings/clinical/2026-12-19-OPR-002-moves-pd-cognitive-coverage.md) and [biomarker reply](../research/findings/biomarkers/2026-12-19-OPR-002-moves-pd-marker-timing.md) distinguish the randomized Phase 2 cohort from the earlier dose-escalation cohort. The registry gives 82/110 versus 94/111 cognitively evaluable; the direction of any missing-data bias is unknown. The protocol schedules cognition before final CSF collection, so an association at that visit would be concurrent rather than prospective. Checked in full or at the precise sections above on 20 December 2026.
 
 ## Earlier selections
 
+- [18 December 2026](2026-12-18.md) · Online voice therapy, tavapadon and early SER-252 data.
 - [17 December 2026](2026-12-17.md) · Care partners and speech, brain iron, and an exercise-review retraction.
 - [16 December 2026](2026-12-16.md) · Salivary gland biopsy, timing of speech assessments and the rexaceract report.
 - [15 December 2026](2026-12-15.md) · Prevention trial, blood markers and freezing of gait.
