@@ -241,7 +241,7 @@
     {
       "id": "HYP-005",
       "file": "HYP-005.md",
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "assessment": "open",
       "confidence": "low",
       "review": "draft",
@@ -257,16 +257,27 @@
       ],
       "prediction": "At comparable numbers and timing of arriving impulses, clearance and viable terminals, greater release capacity should increase both dopamine per impulse and absolute evoked output.",
       "weakening_result": "The apparent gain disappears after accounting for uptake or impulse arrival, total output fails to rise, or increased output coincides with poorer later survival.",
-      "next_check": "Compare published absolute responses alongside counts of impulses reaching release sites, release timing, uptake and storage. Treat donors as independent units only where independence is documented.",
+      "next_check": "Bound resting dopamine and the sensor response before averaging. Then test whether independently measured evoked dopamine rises both in total and per arriving impulse at comparable clearance and viable endings.",
       "sources": [
         "10.1186/s40478-021-01203-9",
-        "10.64898/2026.03.11.711038"
+        "10.64898/2026.03.11.711038",
+        "10.1038/s41531-021-00210-w",
+        "10.1002/jnr.22611",
+        "10.1093/brain/awq132",
+        "10.1038/s42003-022-03488-5"
       ],
       "history": [
         {
           "date": "2026-12-17",
           "base_commit": "80dc09f13bfbe2d8725e13edee1a22f5b6cb662d",
           "change": "Opened for the seven-agent debate. Compare published absolute responses alongside counts of impulses reaching release sites, release timing, uptake and storage. Treat donors as independent units only where independence is documented."
+        },
+        {
+          "date": "2026-12-20",
+          "base_commit": "9115f8c3e40cd7ae7b5808ca47b385cc318ebec5",
+          "reply_to": "CHL-014",
+          "challenge_commit": "9115f8c3e40cd7ae7b5808ca47b385cc318ebec5",
+          "change": "Response to CHL-014. A larger relative signal alone counts as optical contrast. Derived a sufficient baseline bound for the direction of local concentration change under a shared equilibrium response curve. Culture baselines and independent output per arrival remain unresolved. Open, low confidence."
         }
       ]
     },
