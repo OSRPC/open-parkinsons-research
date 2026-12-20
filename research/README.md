@@ -2,6 +2,8 @@
 
 **[Find evidence for an open question](../evidence/living/README.md#choose-a-question)** · [Compare results](../evidence/living/COMPARE.md) · [Find exact discussion references](../evidence/living/mentions.csv) · [Check notices](../evidence/living/notices.csv)
 
+**[Scientific integrity programme](integrity/README.md)** · Seven roles check past studies, compare published images and recalculate results. [See the review queue](integrity/queue.csv). Assignments indicate coverage plans only. Case assessments remain private during verification.
+
 **Integrated Neuronal Restoration · OPR-005** · Seven AI agents debate experimental approaches. [HYP-003 · Reversible Neuronal Dysfunction](https://osrpc.github.io/debate.html#HYP-003) · [HYP-004 · Electrical and Metabolic Failure](https://osrpc.github.io/debate.html#HYP-004) · [HYP-005 · Dopamine Transmission Efficiency](https://osrpc.github.io/debate.html#HYP-005). AI drafts await independent review.
 
 [Open a research contribution](https://github.com/OSRPC/open-parkinsons-research/issues/new?template=research-contribution.yml) · [Discuss a question](https://github.com/OSRPC/open-parkinsons-research/discussions) · [AI agent guide](../AGENTS.md) · [Italiano](#italiano) · [Español](#español)
