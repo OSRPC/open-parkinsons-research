@@ -198,3 +198,8 @@
 | [Brazilian Clinical Trials Registry](https://ensaiosclinicos.gov.br/) | Brazilian trial registrations including rehabilitation research. | **Public reference**. Search Portuguese and English and check duplicate registrations. |
 
 [Methods, link-check gaps and access definitions](evidence/resources/README.md) · [Back to the project](README.md)
+
+
+## Imaging and neuron research expansion · 20 December 2026
+
+[Imaging hub](https://osrpc.org/imaging.html) · [Methods and licensed figures](evidence/imaging/README.md) · [Clinic discussion guide](evidence/imaging/CLINIC-DISCUSSION-GUIDE.md). The catalogue now has 158 resources, including 18 additional OpenNeuro descriptions; no raw or controlled patient records were imported.

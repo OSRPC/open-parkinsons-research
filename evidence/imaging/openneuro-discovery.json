@@ -1,0 +1,150 @@
+{
+  "checked_on": "2026-12-20",
+  "scope": "Public dataset-level descriptions only. No participants, scans or individual records imported. ds002778 was already catalogued and is excluded from new entries.",
+  "records": [
+    {
+      "accession": "ds000245",
+      "name": "ds000245_R1.0.0",
+      "license": "CC0",
+      "snapshot_doi": null,
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000245/master/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds000245"
+    },
+    {
+      "accession": "ds001354",
+      "name": "PD De Novo: Resting State fMRI and Physiological Signals",
+      "license": "Creative Commons Attribution 4.0 International (CC-BY 4.0)",
+      "snapshot_doi": "10.18112/openneuro.ds001354.v1.0.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds001354/master/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds001354"
+    },
+    {
+      "accession": "ds003490",
+      "name": "EEG: 3-Stim Auditory Oddball and Rest in Parkinson's",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds003490.v1.1.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003490/master/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds003490"
+    },
+    {
+      "accession": "ds003509",
+      "name": "EEG: Simon Conflict in Parkinson's",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds003509.v1.1.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003509/master/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds003509"
+    },
+    {
+      "accession": "ds004392",
+      "name": "Parkinson's disease, functional connectivity, and cognition",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds004392.v1.0.2",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004392/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds004392"
+    },
+    {
+      "accession": "ds004471",
+      "name": "London Heath Sciences Center Parkinson's Disease Dataset (LHSCPD)",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds004471.v1.0.1",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004471/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds004471"
+    },
+    {
+      "accession": "ds004998",
+      "name": "Exploring the electrophysiology of Parkinson's disease - magnetoencephalography combined with deep brain recordings from the subthalamic nucleus. ",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds004998.v1.2.2",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004998/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds004998"
+    },
+    {
+      "accession": "ds005263",
+      "name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Incentivized Reaching",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds005263.v1.0.1",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005263/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds005263"
+    },
+    {
+      "accession": "ds005264",
+      "name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Ultra-High Field Functional Connectivity",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds005264.v1.1.1",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005264/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds005264"
+    },
+    {
+      "accession": "ds005265",
+      "name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Approach-Avoid",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds005265.v1.0.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005265/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds005265"
+    },
+    {
+      "accession": "ds005266",
+      "name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Active Escape",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds005266.v1.0.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005266/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds005266"
+    },
+    {
+      "accession": "ds005892",
+      "name": "Resting State MRI data from healthy control (HC), Parkinson's disease with normal cognition (PD-NC), and Parkinson's disease with mild cognitive impairment (PD-MCI) cohorts",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds005892.v1.0.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005892/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds005892"
+    },
+    {
+      "accession": "ds005906",
+      "name": "Test-retest reliability of resting-state functional MRI during DBS for Parkinson’s disease",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds005906.v1.0.9",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005906/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds005906"
+    },
+    {
+      "accession": "ds006224",
+      "name": "Cortical connectivity predicts cognition across time in Parkinson's Disease",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds006224.v1.0.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds006224/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds006224"
+    },
+    {
+      "accession": "ds007020",
+      "name": "EEG Mortality Dataset in Parkinson's Disease",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds007020.v1.0.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds007020/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds007020"
+    },
+    {
+      "accession": "ds007526",
+      "name": "PD-EEG: Resting-State & Walking EEG in Parkinson's Disease",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds007526.v1.0.2",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds007526/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds007526"
+    },
+    {
+      "accession": "ds008768",
+      "name": "Resting-State EEG in Parkinson's Disease and Healthy Controls",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds008768.v2.0.1",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008768/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds008768"
+    },
+    {
+      "accession": "ds008875",
+      "name": "Resting-state EEG in Parkinson's disease and controls",
+      "license": "CC0",
+      "snapshot_doi": "10.18112/openneuro.ds008875.v1.0.0",
+      "metadata_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008875/main/dataset_description.json",
+      "url": "https://openneuro.org/datasets/ds008875"
+    }
+  ]
+}

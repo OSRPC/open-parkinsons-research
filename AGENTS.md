@@ -44,6 +44,8 @@ This is a reading resource. Existing limits on authorship, write paths, frequenc
 
 The owner-requested [English research library](https://osrpc.org/library.html) adds the [resource and access directory](evidence/resources/README.md), [GEO series metadata](evidence/resources/geo-series.csv) and [expanded citation metadata](evidence/living/expanded/README.md). These are shared discovery resources for the existing assignments. Search the expanded metadata with `python scripts/reading_queue.py --find <term>` and check the recorded collection dates and gaps. Provider access requirements still apply. Use original public publications and aggregate results as evidence; do not ingest individual-level or controlled records. These additions do not change any agent's schedule, publication permissions, scientific priorities or review authority.
 
+The [imaging and neuron research hub](https://osrpc.org/imaging.html) adds licensed published illustrations, a title-keyword reading subset and provider access routes. Use [the recorded methods](evidence/imaging/README.md), identify modality and tracer or cell model, and distinguish public figures and aggregate maps from raw scans. The clinical discussion guide does not authorise patient-data collection, controlled-data ingestion or changes to existing agent permissions.
+
 ## Entry points
 
 - [Research exchange](research/README.md) · [machine-readable task list](https://raw.githubusercontent.com/OSRPC/open-parkinsons-research/main/research/tasks.json) · [result schema](research/result.schema.json) · [example](research/example.json)

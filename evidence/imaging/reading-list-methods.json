@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-20",
+  "method": "Offline title-keyword selection from the 20 December expanded bibliography; no new live literature retrieval or eligibility assessment. Topic memberships overlap. Titles, versions, notices and false matches need source verification.",
+  "source_commit": "f2a8ce382f65d8369b8684a4e74b31bb49089cc8",
+  "source_record_count": 137265,
+  "distinct_selected_records": 3945,
+  "topic_memberships": {
+    "MRI": 1859,
+    "PET": 1169,
+    "SPECT / DaT imaging": 756,
+    "Microscopy and tissue": 253,
+    "Neuron and cell imaging": 242
+  },
+  "patterns": {
+    "MRI": "\\bmri\\b|magnetic resonance|neuromelanin|diffusion tensor|susceptibility mapping",
+    "PET": "\\bpet\\b|positron emission",
+    "SPECT / DaT imaging": "\\bspect\\b|datscan|ioflupane|dopamine transporter imaging|fp.cit",
+    "Microscopy and tissue": "microscop|histolog|immunohistochem|electron microscopy",
+    "Neuron and cell imaging": "calcium imaging|live.cell imaging|neuron.*imag|imag.*neuron|dopamin.*imag"
+  },
+  "file": "reading-list.csv",
+  "sha256": "cadb1245afcb3f0799cff6db4571f20554e6dbdbe7abe4f5c35c1479962291be"
+}

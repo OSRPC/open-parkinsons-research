@@ -234,3 +234,5 @@ Please cite the exact OSRPC version that informed your work and acknowledge the 
 The Patient Observatory software is available under the [MIT licence](patient-observatory/LICENSE).
 
 Original project documentation and summaries are available under [CC BY 4.0](LICENSE.md). Credit the project and relevant contributors, link the licence, and identify your changes. Linked publications and external datasets retain their own terms. Listing a resource does not imply affiliation or endorsement.
+
+[Parkinson imaging hub: MRI, PET, DaT-SPECT, microscopy and neuron images](https://osrpc.org/imaging.html) · [Dataset access and clinic discussion guide](evidence/imaging/CLINIC-DISCUSSION-GUIDE.md).

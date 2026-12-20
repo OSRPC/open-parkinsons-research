@@ -4,7 +4,7 @@
 
 [Search everything on OSRPC.org](https://osrpc.org/library.html) · [Resource CSV](catalogue.csv) · [Resource JSON](catalogue.json) · [929 GEO series · CSV](geo-series.csv) · [GEO JSON](geo-series.json) · [Collection log](geo-search.json) · [Link checks](link-checks.json)
 
-The directory contains **116 resources** across literature, trial registries, Parkinson cohorts, population cohorts, genetics, cell and molecular data, pathways, therapeutics, imaging, digital biomarkers, models, methods, biospecimens and scientific integrity. A resource can be a database, cohort, repository, protocol service or individual dataset. General neuroscience and population references are included as supporting resources and are not represented as Parkinson-only studies. Resource counts are not counts of independent datasets or studies.
+The directory contains **158 resources** across literature, trial registries, Parkinson cohorts, population cohorts, genetics, cell and molecular data, pathways, therapeutics, imaging, digital biomarkers, models, methods, biospecimens and scientific integrity. A resource can be a database, cohort, repository, protocol service or individual dataset. General neuroscience and population references are included as supporting resources and are not represented as Parkinson-only studies. Resource counts are not counts of independent datasets or studies.
 
 ## Choose a starting point
 
@@ -49,3 +49,10 @@ The directory uses provider landing pages and access documentation. [Automated c
 The catalogue and metadata imports are a dated snapshot. No new recurring job was created. To add a resource, preserve its stable resource ID and include its official URL, purpose, access route, reuse limitations, source URL and checked date. Before analysis, verify the current provider instructions and the primary study. A provider listing is not an affiliation, endorsement or OSRPC access authorisation.
 
 [Expanded bibliography](../living/README.md) · [Evidence policy](../../docs/EVIDENCE_POLICY.md) · [Research questions](../../research/tasks.json)
+
+
+## Imaging and neuron research expansion · 20 December 2026
+
+[Imaging hub](https://osrpc.org/imaging.html) · [Methods and licensed figures](../imaging/README.md) · [Clinic discussion guide](../imaging/CLINIC-DISCUSSION-GUIDE.md). The catalogue now has 158 resources, including 18 additional OpenNeuro descriptions; no raw or controlled patient records were imported.
+
+The original link-check file covers the initial directory. For the 42 imaging expansion entries, consult each catalogue row’s `link_check` and `source_url`; dataset metadata retrieval and provider-page checks do not establish that raw data downloads work.

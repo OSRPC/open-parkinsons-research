@@ -41,3 +41,7 @@ The [original trial index](../trials.csv) tracks standalone pages in [trials](..
 **Drafts.** AI-assisted selection and writing. Independent scientific, community and translation reviews are pending. These materials support research and education. Ask a qualified clinician about individual care.
 
 [Evidence policy](../docs/EVIDENCE_POLICY.md) · [Contribute](../CONTRIBUTING.md) · [Licence for original text and arrangement](../LICENSE.md)
+
+## Imaging and neuron research
+
+[Imaging hub](https://osrpc.org/imaging.html) · [3,945 candidate citations and provenance](imaging/README.md) · [Clinic discussion guide](imaging/CLINIC-DISCUSSION-GUIDE.md). This is a title-keyword subset of the expanded bibliography, not additional publications or a systematic review. Published figures retain their original licences. No raw or controlled patient records were imported.

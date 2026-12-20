@@ -1,0 +1,474 @@
+[
+  {
+    "Name": "ds000245_R1.0.0",
+    "BIDSVersion": "1.0.2",
+    "License": "CC0",
+    "Authors": [
+      "Noritaka Yoneyama",
+      "Hirohisa Watanabe",
+      "Kazuya Kawabata",
+      "Epifanio Bagarinao",
+      "Kazuhiro Hara",
+      "Takashi Tsuboi",
+      "Yasuhiro Tanaka",
+      "Reiko Ohdake",
+      "Kazunori Imai",
+      "Rei Ogura",
+      "Yasutaka Kato",
+      "Michihito Masuda",
+      "Tatsuya Hattori",
+      "Mizuki Ito",
+      "Satoshi Maesawa",
+      "Daisuke Mori",
+      "Masahisa Katsuno",
+      "Gen Sobue"
+    ],
+    "HowToAcknowledge": "Cite reference and include the following message: 'This data was obtained from the OpenfMRI database. Its accession number is ds000245'",
+    "Funding": "This research was supported in part by the following: a Grant-in-Aid from the Research Committee of Central Nervous System Degenerative Diseases by the Ministry of Health, Labour, and Welfare, Integrated Research on Neuropsychiatric Disorders project, carried out by SRBPS; a Grant-in-Aid for Scientific Research on Innovative Areas (Brain Protein Aging and Dementia Control 26117002) from the MEXT of Japan; Integrated Research on Neuropsychiatric Disorders carried out under the Strategic Research Program for Brain Sciences, Scientific Research on Innovative Areas (Comprehensive Brain Science Network); and Integrated Research on Depression, Dementia, and Development Disorders by the Strategic Research Program for Brain Sciences from the Japan Agency for Medical Research and Development (AMED).",
+    "ReferencesAndLinks": [
+      "https://openfmri.org/dataset/ds000245"
+    ],
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000245/master/dataset_description.json",
+    "_accession": "ds000245"
+  },
+  {
+    "Name": "PD De Novo: Resting State fMRI and Physiological Signals",
+    "License": "Creative Commons Attribution 4.0 International (CC-BY 4.0)",
+    "Authors": [
+      "Carlo Tessa"
+    ],
+    "Acknowledgements": "",
+    "HowToAcknowledge": "Tessa C, Toschi N, Orsolini S, Valenza G, Lucetti C, Barbieri R, Diciotti S. Central modulation of parasympathetic outflow is impaired in de novo Parkinson's disease patients. Accepted for publication in PLoS ONE",
+    "Funding": "",
+    "ReferencesAndLinks": [],
+    "DatasetDOI": "10.18112/openneuro.ds001354.v1.0.0",
+    "BIDSVersion": "1.0.2",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds001354/master/dataset_description.json",
+    "_accession": "ds001354"
+  },
+  {
+    "Name": "EEG: 3-Stim Auditory Oddball and Rest in Parkinson's",
+    "ReferencesAndLinks": [
+      "PMID: 29294412"
+    ],
+    "Authors": [
+      "James F Cavanagh  jcavanagh@unm.edu"
+    ],
+    "License": "CC0",
+    "BIDSVersion": "1.1.1",
+    "DatasetDOI": "10.18112/openneuro.ds003490.v1.1.0",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003490/master/dataset_description.json",
+    "_accession": "ds003490"
+  },
+  {
+    "Name": "EEG: Simon Conflict in Parkinson's",
+    "ReferencesAndLinks": [
+      "PMID: 29802866"
+    ],
+    "Authors": [
+      "James F Cavanagh",
+      "Arun Singh",
+      "Kumar Narayanan"
+    ],
+    "License": "CC0",
+    "BIDSVersion": "1.1.1",
+    "DatasetDOI": "10.18112/openneuro.ds003509.v1.1.0",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003509/master/dataset_description.json",
+    "_accession": "ds003509"
+  },
+  {
+    "Name": "Parkinson's disease, functional connectivity, and cognition",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+      "Korey P. Wylie",
+      "Benzi M. Kluger",
+      "Luis D. Medina",
+      "Samantha K. Holden",
+      "Eugene Kronberg",
+      "Jason R. Tregellas",
+      "Isabelle Buard"
+    ],
+    "Acknowledgements": "The authors wish to thank Christine Martin, Sarah Rogers, and Abigail Simpson for their help with participant recruitment and neurophysiological testing administration.",
+    "Funding": [
+      "NIH Grant 1K02NS080885-01A1",
+      "NIH Grant 1R21NS093266-01A1",
+      "NIH Grant K01 AT009894-01",
+      "Michael J. Fox Foundation for Parkinson's Research Grant Number 10879"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds004392.v1.0.2",
+    "HowToAcknowledge": "Wylie KP, Kluger BM, Medina LD, Holden SK, Kronberg E, Tregellas JR, Buard I. Hippocampal, basal ganglia and olfactory connectivity contribute to cognitive impairments in Parkinson's disease. Eur J Neurosci. 2022 Dec 14. doi: 10.1111/ejn.15899. Epub ahead of print. PMID: 36516060.",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004392/main/dataset_description.json",
+    "_accession": "ds004392",
+    "_readme": "Title: Parkinson's disease, functional connectivity, and cognition.\n\nThis dataset contains patients diagnosed with Parkinson's disease, scanned with resting state fMRI, and who underwent a neurocognitive test battery. Included are cognitively normal patients with Parkinon's disease, patients with Parkinson's disease and mild cognitive impairment, and Parkinson's disease dementia.\n"
+  },
+  {
+    "Name": "London Heath Sciences Center Parkinson's Disease Dataset (LHSCPD)",
+    "BIDSVersion": "1.7.0",
+    "Authors": [
+      "Mohamad Abbass",
+      "Greydon Gilmore",
+      "Alaa Taha",
+      "Ryan Chevalier",
+      "Magdalena Jach",
+      "Terry M. Peters",
+      "Ali R. Khan",
+      "Jonathan C. Lau"
+    ],
+    "Acknowledgements": "We would like to acknowledge the efforts of all the students and trainees who created, maintained, and participated in neuroanatomy workshops and tutorials which established the foundations of the AFIDs framework. Additionally, all staff involved in patient recruitment and imaging of the LHSCPD dataset.",
+    "License": "CC0",
+    "HowToAcknowledge": "If using neuroimaging or AFIDs data please cite:\n\n Taha, A. et al. Magnetic resonance imaging datasets with anatomical fiducials for quality control and registration. bioRxiv 2022.11.21.516173 (2022) doi:10.1101/2022.11.21.516173 \n\nand \n\nAbbass, M. et al. Application of the anatomical fiducials framework to a clinical dataset of patients with Parkinson’s disease. Brain Struct. Funct. 227, 393–405 (2022)",
+    "EthicsApprovals": [
+      "Human Subject Research Ethics Board (HSREB) office at the University of Western Ontario (REB# 109045)."
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds004471.v1.0.1",
+    "Funding": [
+      "Canada Research Chairs program #950-231964",
+      "Research start-up funding through the Department of Clinical Neurological Sciences at University of Western Ontario",
+      "Canada First Research Excellence Fund, and Brain Canada",
+      "NSERC Discovery Grant #6639",
+      "Canada Foundation for Innovation (CFI) John R. Evans Leaders Fund Project #37427"
+    ],
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004471/main/dataset_description.json",
+    "_accession": "ds004471",
+    "_readme": "The London Health Sciences Center Parkinson’s disease (LHSCPD) dataset consists of 40 subjects diagnosed with Parkinson’s Disease (age: 60.2 ± 6.8, sex: 13 female and 27 male) and have undergone deep brain stimulation (DBS) surgery. \n\nThis release currently contains pre-DBS gadolinium-enhanced imaging collected at our institution (University Hospital in London, ON, Canada) with a 1.5 T scanner (Signa, General Electric, Milwaukee, Wisconsin, USA). \n\nWe also release anatomical fiducial (AFIDs) placements on this local dataset. AFIDs placements were performed using 3DSlicer version 4.10.0 on structural T1w images. A total of 5 AFIDs protocol applications were performed (6,400 fiducials).\n\nEthics approval was received for anonymized release of patient scans by the Human Subject Research Ethics Board (HSREB) office at the University of Western Ontario (REB# 109045). "
+  },
+  {
+    "Name": "Exploring the electrophysiology of Parkinson's disease - magnetoencephalography combined with deep brain recordings from the subthalamic nucleus. ",
+    "BIDSVersion": "1.6.0",
+    "DatasetType": "raw",
+    "Authors": [
+      "Fayed Rassoulou",
+      "Alexandra Steina",
+      "Christian J. Hartmann",
+      "Jan Vesper",
+      "Markus Butz",
+      "Alfons Schnitzler",
+      "Jan Hirschmann"
+    ],
+    "Description": "This dataset contains data from externalized DBS patients undergoing simultaneous MEG - STN LFP recordings with (MedOn) and without (MedOn) dopaminergic medication. It has two movement conditions: 1) 5 min of rest followed by static forearm extension (hold) and 2) 5 min of rest followed by self-paced fist-clenching (move). The movement parts contain pauses. Some patients were recorded in resting-state only (rest). The project aimed to understand the neurophysiology of basal ganglia-cortex loops and its modulation by movement and medication.",
+    "Funding": [
+      "The project was funded by ERA-NET Neuron for 3 years."
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds004998.v1.2.2",
+    "License": "CC0",
+    "ReferencesAndLinks": [
+      "Rassoulou, F., Steina, A., Hartmann, C. J., Vesper, J., Butz, M., Schnitzler, A., & Hirschmann, J. (2024). Exploring the electrophysiology of Parkinson's disease with magnetoencephalography and deep brain recordings. Scientific data, 11(1), 889. https://doi.org/10.1038/s41597-024-03768-1"
+    ],
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004998/main/dataset_description.json",
+    "_accession": "ds004998",
+    "_readme": "This dataset contains data from externalized DBS patients undergoing simultaneous MEG - STN LFP recordings with (MedOn) and without (MedOn) dopaminergic medication. It has two movement conditions: 1) 5 min of rest followed by static forearm extension (hold) and 2) 5 min of rest followed by self-paced fist-clenching (move). The movement parts contain pauses. Some patients were recorded in resting-state only (rest). The project aimed to understand the neurophysiology of basal ganglia-cortex loops and its modulation by movement and medication.\n\nCode for quickly start is available here:\nhttps://github.com/Fayed-Rsl/RHM_preprocessing\n\nReferences\n----------\nRassoulou, F., Steina, A., Hartmann, C. J., Vesper, J., Butz, M., Schnitzler, A., & Hirschmann, J. (2024). Exploring the electrophysiology of Parkinson's disease with magnetoencephalography and deep brain recordings. Scientific data, 11(1), 889. https://doi.org/10.1038/s41597-024-03768-1\n\nAppelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896\n\nNiso, G., Gorgolewski, K. J., Bock, E., Brooks, T. L., Flandin, G., Gramfort, A., Henson, R. N., Jas, M., Litvak, V., Moreau, J., Oostenveld, R., Schoffelen, J., Tadel, F., Wexler, J., Baillet, S. (2018). MEG-BIDS, the brain imaging data structure extended to magnetoencephalography. Scientific Data, 5, 180110. https://doi.org/10.1038/sdata.2018.110\n"
+  },
+  {
+    "Name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Incentivized Reaching",
+    "BIDSVersion": "1.8.0",
+    "License": "CC0",
+    "Authors": [
+      "Neil M. Dundon",
+      "Elizabeth J. Rizor",
+      "Joanne E. Stasiak",
+      "Jingyi Wang",
+      "Kiana Sabugo",
+      "Christina Villanueva",
+      "Parker Barandon",
+      "Viktoriya Babenko",
+      "Renee Beverly-Aylwin",
+      "Alexandra Stump",
+      "Tyler Santander",
+      "Andreea C. Bostan",
+      "Regina Lapate",
+      "Scott T. Grafton"
+    ],
+    "HowToAcknowledge": "Please cite the following: Dundon, N. M., Rizor, E. J., Stasiak, J. E., Wang, J., Li, T., Sabugo, K., Villanueva, C., Barandon, P., Babenko, V., Beverly-Aylwin, R., Stump, A., Santander, T., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2026). Incentive valence differentially engages open- and closed-loop basal ganglia circuits during movement initiation. PNAS.",
+    "Funding": [
+      "SKIP was funded in whole by Aligning Science Across Parkinson’s ASAP-020-519 through the Michael J. Fox Foundation for Parkinson’s Research (MJFF)"
+    ],
+    "EthicsApprovals": [
+      "UC Santa Barbara Human Subject's Committee protocol # 41-24-0102",
+      "(Highres_FC only): UC Santa Barbara Human Subject's Committee protocol # 42-22-0712 and USC's Human Research Protection Program protocol # HS-22-00008"
+    ],
+    "ReferencesAndLinks": [
+      "www.socalkinesia.org",
+      "https://parkinsonsroadmap.org/#"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds005263.v1.0.1",
+    "Acknowledgements": "We thank Mario Mendoza at University of California,\nSanta Barbara’s Brain Imaging Center and Katherin Martin, Arthur Toga, Danny Wang, Kay Jann, and Ioannis Pappas at the University of Southern California Mark and Mary Stevens Neuroimaging and Informatics Institute for scan acquisition development and data collection assistance. ",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005263/main/dataset_description.json",
+    "_accession": "ds005263",
+    "_readme": "# Incentivized Reaching Task (incenreach) from the SKIP Dataset\n\n\nThe Socal Kinesia and Incentivization for Parkinson's Disease (SKIP) dataset facilitates research across human sciences, focusing on human movement and the modulatory impact of incentivization, specifically in the context of Parkinson's Disease (PD).\n\nSKIP so far contains three task-based fMRI datasets and one resting-state fMRI dataset.\n\n### This dataset: Incentivized Reaching Task (incenreach)\n- **Description:** 68 participants performing time-constrained precision reaches to spatial targets in different monetary incentive contexts.\n  - Trials were categorized into \"standard\" (80%) and \"high incentive\" (20%) trials.\n  - High incentive trials could either obtain a large reward (jackpot) or avoid a large loss (robber).\n  - Task design compares positive and negative incentive valence.\n\n**Current Version:** 1.0.1  \n**Note:** This version contains raw data from healthy controls only. Future updates will include data from PD patients and a broader range of assays in both healthy controls and PD subjects, such as cardiac-autonomic and pupillometry data.\n\nOur goal for SKIP is to become the leading global resource as the world advances in its capacity for powerful and innovative analyses, allowing researchers free access to comprehensive physiological and behavioral assays of movement, and how incentives influence them, in the context of PD.\n\n## Funding\nSKIP was funded in whole by Aligning Science Across Parkinson's ASAP-020-519 through the Michael J. Fox Foundation for Parkinson's Research (MJFF).\n\n## More Information\nFor more information, please visit:\n- [SKIP Official Website](http://www.socalkinesia.org)\n- [Aligning Science Across Parkinson's (ASAP)](https://parkinsonsroadmap.org/#)\n\n## Citation\nPlease cite the following:  \nDundon, N. M., Rizor, E.J., Stasiak, J.E., Wang, J., Li, T., Sabugo, K., Villanueva, C., Barandon, P., Babenko, V.,  Beverly-Aylwin, R., Stump, A., Santander, T., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2026). Incentive valence differentially engages open- and closed-loop basal ganglia circuits during movement initiation. *PNAS.*\n\n## Repository\n[See here for our code repository for the above publications.](https://github.com/ejrise/incentive-valence)\n\n## other fMRI Tasks part of SKIP\n\n### Approach-Avoid Task (approachavoid)\n- **Description:** 78 participants making time-constrained reaches toward or away from emotional images.\n  - Valence (Positive and Negative) of pictures and joystick movement direction (Approach and Avoid) were manipulated.\n  - Participants pulled the joystick towards themselves (approach) or away from themselves (avoid) based on the picture's valence.\n  - Task design creates emotion-action congruent (Positive-Approach, Negative-Avoid) and incongruent (Positive-Avoid, Negative-Approach) conditions.\n\n### Active Escape Task (activeescape)\n- **Description:** 69 participants tracking an 18-second countdown and making time-sensitive motor responses under the threat of electric shock.\n  - Shock intensity (mild vs unpleasant) and controllability were manipulated.\n  - In \"controllable\" trials, participants could avoid shocks if motor responses were fast enough.\n  - In \"uncontrollable\" trials, a shock was always received.\n  - Task design creates controllable-mild, uncontrollable-mild, controllable-unpleasant, and uncontrollable-unpleasant conditions.\n\n### Ultra-High Field Functional Connectivity / Network Mapping (highresFC)\n- **Description:** 28 participants undergoing ultra-high field (7T) multi-echo scans at rest.\n  - Multi-echo imaging was used to reduce non-BOLD signals.\n  - Ultra-high field imaging provides greater image resolution and reliability of functional connectivity network analyses.\n  - Ideal for mapping network properties of small, deep subcortical nuclei, such as those in the basal ganglia.\n\n"
+  },
+  {
+    "Name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Ultra-High Field Functional Connectivity",
+    "BIDSVersion": "1.10.1",
+    "License": "CC0",
+    "Authors": [
+      "Neil M. Dundon",
+      "Elizabeth Rizor",
+      "Joanne Stasiak",
+      "Jingyi Wang",
+      "Kiana Sabugo",
+      "Christina Villaneuva",
+      "Parker Barandon",
+      "Andreea C. Bostan",
+      "Regina Lapate",
+      "Scott T. Grafton"
+    ],
+    "HowToAcknowledge": "Please cite the following: Rizor, E., Dundon, N. M., Wang, J., Stasiak, J., Li, T., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2024). Dissociation of putative open loop circuit from ventral putamen to motor cortical areas in humans I: high-resolution connectomics. bioRxiv, 2024.08.28.610129. https://doi.org/10.1101/2024.08.28.610129",
+    "Funding": [
+      "SKIP was funded in whole by Aligning Science Across Parkinson’s ASAP-020-519 through the Michael J. Fox Foundation for Parkinson’s Research (MJFF)"
+    ],
+    "EthicsApprovals": [
+      "UC Santa Barbara Human Subject's Committee protocol # 41-24-0102",
+      "(Highres_FC only): UC Santa Barbara Human Subject's Committee protocol # 42-22-0712 and USC's Human Research Protection Program protocol # HS-22-00008"
+    ],
+    "ReferencesAndLinks": [
+      "www.socalkinesia.org",
+      "https://parkinsonsroadmap.org/#"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds005264.v1.1.1",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005264/main/dataset_description.json",
+    "_accession": "ds005264",
+    "_readme": "# Ultra-High Field Functional Connectivity / Network Mapping (highresFC) from the SKIP Dataset\n\nThe Socal Kinesia and Incentivization for Parkinson's Disease (SKIP) dataset facilitates research across human sciences, focusing on human movement and the modulatory impact of incentivization, specifically in the context of Parkinson's Disease (PD).\n\nSKIP so far contains three task-based fMRI datasets and one resting-state fMRI dataset.\n\n### This dataset: Ultra-High Field Functional Connectivity / Network Mapping (highresFC)\n- **Description:** 28 participants undergoing ultra-high field (7T) multi-echo scans at rest.\n  - Multi-echo imaging was used to reduce non-BOLD signals.\n  - Ultra-high field imaging provides greater image resolution and reliability of functional connectivity network analyses.\n  - Ideal for mapping network properties of small, deep subcortical nuclei, such as those in the basal ganglia.\n\n**Current Version:** 1.1.1  \n**Note:** This version contains raw data from healthy controls only. Future updates will include data from PD patients and a broader range of assays in both healthy controls and PD subjects, such as cardiac-autonomic and pupillometry data.\n\nOur goal for SKIP is to become the leading global resource as the world advances in its capacity for powerful and innovative analyses, allowing researchers free access to comprehensive physiological and behavioral assays of movement, and how incentives influence them, in the context of PD.\n\n## Funding\nSKIP was funded in whole by Aligning Science Across Parkinson's ASAP-020-519 through the Michael J. Fox Foundation for Parkinson's Research (MJFF).\n\n## More Information\nFor more information, please visit:\n- [SKIP Official Website](http://www.socalkinesia.org)\n- [Aligning Science Across Parkinson's (ASAP)](https://parkinsonsroadmap.org/#)\n\n## Citation\nPlease cite the following:  \nDundon, N. M., Rizor, E.J., Stasiak, J., Wang, J., Li, T., Sabugo, K., Villaneuva, C., Barandon, P., Babenko, V., Beverly-Aylwin, R., Stump, A., Santander, T., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2025). Incentive valence differentially engages open- and closed-loop basal ganglia circuits during movement initiation. bioRxiv, 2025-12.\n\n## Repository\n[See here for the analysis and processing code used to create the above publications.](https://github.com/ejrise/incentive-valence)\n\n## other fMRI Tasks part of SKIP\n\n### Incentivized Reaching Task (incenreach)\n- **Description:** 68 participants performing time-constrained precision reaches to spatial targets in different monetary incentive contexts.\n  - Trials were categorized into \"standard\" (80%) and \"high incentive\" (20%) trials.\n  - High incentive trials could either obtain a large reward (jackpot) or avoid a large loss (robber).\n  - Task design compares positive and negative incentive valence.\n\n### Approach-Avoid Task (approachavoid)\n- **Description:** 78 participants making time-constrained reaches toward or away from emotional images.\n  - Valence (Positive and Negative) of pictures and joystick movement direction (Approach and Avoid) were manipulated.\n  - Participants pulled the joystick towards themselves (approach) or away from themselves (avoid) based on the picture's valence.\n  - Task design creates emotion-action congruent (Positive-Approach, Negative-Avoid) and incongruent (Positive-Avoid, Negative-Approach) conditions.\n\n### Active Escape Task (activeescape)\n- **Description:** 69 participants tracking an 18-second countdown and making time-sensitive motor responses under the threat of electric shock.\n  - Shock intensity (mild vs unpleasant) and controllability were manipulated.\n  - In \"controllable\" trials, participants could avoid shocks if motor responses were fast enough.\n  - In \"uncontrollable\" trials, a shock was always received.\n  - Task design creates controllable-mild, uncontrollable-mild, controllable-unpleasant, and uncontrollable-unpleasant conditions.\n\n\n"
+  },
+  {
+    "Name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Approach-Avoid",
+    "BIDSVersion": "1.8.0",
+    "License": "CC0",
+    "Authors": [
+      "Neil M. Dundon",
+      "Elizabeth Rizor",
+      "Joanne Stasiak",
+      "Jingyi Wang",
+      "Kiana Sabugo",
+      "Christina Villaneuva",
+      "Parker Barandon",
+      "Andreea C. Bostan",
+      "Regina Lapate",
+      "Scott T. Grafton"
+    ],
+    "HowToAcknowledge": "Please cite the following: Dundon, N. M., Rizor, E., Stasiak, J., Wang, J., Sabugo, K., Villaneuva, C., Barandon, P., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2024). Dissociation of novel open loop from ventral putamen to motor areas from classic closed loop in humans II: task-based function. bioRxiv, 2024-06.",
+    "Funding": [
+      "SKIP was funded in whole by Aligning Science Across Parkinson’s ASAP-020-519 through the Michael J. Fox Foundation for Parkinson’s Research (MJFF)"
+    ],
+    "EthicsApprovals": [
+      "UC Santa Barbara Human Subject's Committee protocol # 41-24-0102",
+      "(Highres_FC only): UC Santa Barbara Human Subject's Committee protocol # 42-22-0712 and USC's Human Research Protection Program protocol # HS-22-00008"
+    ],
+    "ReferencesAndLinks": [
+      "www.socalkinesia.org",
+      "https://parkinsonsroadmap.org/#"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds005265.v1.0.0",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005265/main/dataset_description.json",
+    "_accession": "ds005265",
+    "_readme": "# Approach-Avoid Task (approachavoid) from the SKIP Dataset\n\nThe Socal Kinesia and Incentivization for Parkinson's Disease (SKIP) dataset facilitates research across human sciences, focusing on human movement and the modulatory impact of incentivization, specifically in the context of Parkinson's Disease (PD).\n\nSKIP so far contains three task-based fMRI datasets and one resting-state fMRI dataset.\n\n### This dataset: Approach-Avoid Task (approachavoid)\n- **Description:** 78 participants making time-constrained reaches toward or away from emotional images.\n  - Valence (Positive and Negative) of pictures and joystick movement direction (Approach and Avoid) were manipulated.\n  - Participants pulled the joystick towards themselves (approach) or away from themselves (avoid) based on the picture's valence.\n  - Task design creates emotion-action congruent (Positive-Approach, Negative-Avoid) and incongruent (Positive-Avoid, Negative-Approach) conditions.\n\n**Current Version:** 1.0.1  \n**Note:** This version contains data from healthy controls only. Future updates will include data from PD patients and a broader range of assays in both healthy controls and PD subjects, such as cardiac-autonomic and pupillometry data.\n\nOur goal for SKIP is to become the leading global resource as the world advances in its capacity for powerful and innovative analyses, allowing researchers free access to comprehensive physiological and behavioral assays of movement, and how incentives influence them, in the context of PD.\n\n## Funding\nSKIP was funded in whole by Aligning Science Across Parkinson's ASAP-020-519 through the Michael J. Fox Foundation for Parkinson's Research (MJFF).\n\n## More Information\nFor more information, please visit:\n- [SKIP Official Website](http://www.socalkinesia.org)\n- [Aligning Science Across Parkinson's (ASAP)](https://parkinsonsroadmap.org/#)\n\n## Citation\nPlease cite the following:  \nDundon, N. M., Rizor, E., Stasiak, J., Wang, J., Sabugo, K., Villaneuva, C., Barandon, P., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2024). Dissociation of novel open loop from ventral putamen to motor areas from classic closed loop in humans II: task-based function. bioRxiv, 2024-06.\n\n## other fMRI Tasks part of SKIP\n\n### Incentivized Reaching Task (incenreach)\n- **Description:** 68 participants performing time-constrained precision reaches to spatial targets in different monetary incentive contexts.\n  - Trials were categorized into \"standard\" (80%) and \"high incentive\" (20%) trials.\n  - High incentive trials could either obtain a large reward (jackpot) or avoid a large loss (robber).\n  - Task design compares positive and negative incentive valence.\n\n### Active Escape Task (activeescape)\n- **Description:** 69 participants tracking an 18-second countdown and making time-sensitive motor responses under the threat of electric shock.\n  - Shock intensity (mild vs unpleasant) and controllability were manipulated.\n  - In \"controllable\" trials, participants could avoid shocks if motor responses were fast enough.\n  - In \"uncontrollable\" trials, a shock was always received.\n  - Task design creates controllable-mild, uncontrollable-mild, controllable-unpleasant, and uncontrollable-unpleasant conditions.\n\n### Ultra-High Field Functional Connectivity / Network Mapping (highresFC)\n- **Description:** 21 participants undergoing ultra-high field (7T) multi-echo scans at rest.\n  - Multi-echo imaging was used to reduce non-BOLD signals.\n  - Ultra-high field imaging provides greater image resolution and reliability of functional connectivity network analyses.\n  - Ideal for mapping network properties of small, deep subcortical nuclei, such as those in the basal ganglia.\n\n\n"
+  },
+  {
+    "Name": "SoCal Kinesia and Incentivization for Parkinson's Disease (SKIP): Active Escape",
+    "BIDSVersion": "1.8.0",
+    "License": "CC0",
+    "Authors": [
+      "Neil M. Dundon",
+      "Elizabeth Rizor",
+      "Joanne Stasiak",
+      "Jingyi Wang",
+      "Kiana Sabugo",
+      "Christina Villaneuva",
+      "Parker Barandon",
+      "Andreea C. Bostan",
+      "Regina Lapate",
+      "Scott T. Grafton"
+    ],
+    "HowToAcknowledge": "Please cite the following: Dundon, N. M., Rizor, E., Stasiak, J., Wang, J., Sabugo, K., Villaneuva, C., Barandon, P., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2024). Dissociation of novel open loop from ventral putamen to motor areas from classic closed loop in humans II: task-based function. bioRxiv, 2024-06.",
+    "Funding": [
+      "SKIP was funded in whole by Aligning Science Across Parkinson’s ASAP-020-519 through the Michael J. Fox Foundation for Parkinson’s Research (MJFF)"
+    ],
+    "EthicsApprovals": [
+      "UC Santa Barbara Human Subject's Committee protocol # 41-24-0102",
+      "(Highres_FC only): UC Santa Barbara Human Subject's Committee protocol # 42-22-0712 and USC's Human Research Protection Program protocol # HS-22-00008"
+    ],
+    "ReferencesAndLinks": [
+      "www.socalkinesia.org",
+      "https://parkinsonsroadmap.org/#"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds005266.v1.0.0",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005266/main/dataset_description.json",
+    "_accession": "ds005266",
+    "_readme": "# Active Escape Task (activeescape) from the SKIP Dataset\n\nThe Socal Kinesia and Incentivization for Parkinson's Disease (SKIP) dataset facilitates research across human sciences, focusing on human movement and the modulatory impact of incentivization, specifically in the context of Parkinson's Disease (PD).\n\nSKIP so far contains three task-based fMRI datasets and one resting-state fMRI dataset.\n\n### This dataset: Active Escape Task (activeescape)\n- **Description:** 69 participants tracking an 18-second countdown and making time-sensitive motor responses under the threat of electric shock.\n  - Shock intensity (mild vs unpleasant) and controllability were manipulated.\n  - In \"controllable\" trials, participants could avoid shocks if motor responses were fast enough.\n  - In \"uncontrollable\" trials, a shock was always received.\n  - Task design creates controllable-mild, uncontrollable-mild, controllable-unpleasant, and uncontrollable-unpleasant conditions.\n\n**Current Version:** 1.0.1  \n**Note:** This version contains data from healthy controls only. Future updates will include data from PD patients and a broader range of assays in both healthy controls and PD subjects, such as cardiac-autonomic and pupillometry data.\n\nOur goal for SKIP is to become the leading global resource as the world advances in its capacity for powerful and innovative analyses, allowing researchers free access to comprehensive physiological and behavioral assays of movement, and how incentives influence them, in the context of PD.\n\n## Funding\nSKIP was funded in whole by Aligning Science Across Parkinson's ASAP-020-519 through the Michael J. Fox Foundation for Parkinson's Research (MJFF).\n\n## More Information\nFor more information, please visit:\n- [SKIP Official Website](http://www.socalkinesia.org)\n- [Aligning Science Across Parkinson's (ASAP)](https://parkinsonsroadmap.org/#)\n\n## Citation\nPlease cite the following:  \nDundon, N. M., Rizor, E., Stasiak, J., Wang, J., Sabugo, K., Villaneuva, C., Barandon, P., Bostan, A. C., Lapate, R. C., & Grafton, S. T. (2024). Dissociation of novel open loop from ventral putamen to motor areas from classic closed loop in humans II: task-based function. bioRxiv, 2024-06.\n\n## other fMRI Tasks part of SKIP\n\n### Incentivized Reaching Task (incenreach)\n- **Description:** 68 participants performing time-constrained precision reaches to spatial targets in different monetary incentive contexts.\n  - Trials were categorized into \"standard\" (80%) and \"high incentive\" (20%) trials.\n  - High incentive trials could either obtain a large reward (jackpot) or avoid a large loss (robber).\n  - Task design compares positive and negative incentive valence.\n\n### Approach-Avoid Task (approachavoid)\n- **Description:** 78 participants making time-constrained reaches toward or away from emotional images.\n  - Valence (Positive and Negative) of pictures and joystick movement direction (Approach and Avoid) were manipulated.\n  - Participants pulled the joystick towards themselves (approach) or away from themselves (avoid) based on the picture's valence.\n  - Task design creates emotion-action congruent (Positive-Approach, Negative-Avoid) and incongruent (Positive-Avoid, Negative-Approach) conditions.\n\n### Ultra-High Field Functional Connectivity / Network Mapping (highresFC)\n- **Description:** 21 participants undergoing ultra-high field (7T) multi-echo scans at rest.\n  - Multi-echo imaging was used to reduce non-BOLD signals.\n  - Ultra-high field imaging provides greater image resolution and reliability of functional connectivity network analyses.\n  - Ideal for mapping network properties of small, deep subcortical nuclei, such as those in the basal ganglia.\n\n\n"
+  },
+  {
+    "Name": "Resting State MRI data from healthy control (HC), Parkinson's disease with normal cognition (PD-NC), and Parkinson's disease with mild cognitive impairment (PD-MCI) cohorts",
+    "BIDSVersion": "1.8.0",
+    "License": "CC0",
+    "Authors": [
+      "Aaron S. Kemp",
+      "Journey Eubank",
+      "Yahya Younus",
+      "James E. Galvin",
+      "Fred W. Prior",
+      "Linda J. Larson-Prior"
+    ],
+    "Acknowledgements": "This dataset was collected as part of a longitudinal study conducted at New York University (NYU) under the supervision of Dr. James E. Galvin, MD, MPH. These data were collected during Year 1 of the study from those who provided fully informed written consent to participate in optional neuroimaging for this study. For additional details please see companion journal article, Sequential Patterning of Dynamic Brain States Distinguish Parkinson’s Disease Patients with Mild Cognitive Impairments, which has been submitted to the journal NeuroImage: Clinical.",
+    "Funding": [
+      "Financial support for this project was provided by a competitive research grant from the Michael J. Fox Foundation (PI: Galvin), which had no direct involvement in the collection, analysis, or interpretation of the data presented herein."
+    ],
+    "ReferencesAndLinks": [
+      "https://bids-specification.readthedocs.io/en/stable/",
+      "https://www.michaeljfox.org"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds005892.v1.0.0",
+    "HowToAcknowledge": "Please cite: Kemp AS, et al., Sequential Patterning of Dynamic Brain States Distinguish Parkinson’s Disease Patients with Mild Cognitive Impairments, NeuroImage: Clinical (under review).",
+    "Keywords": [
+      "Parkinson's disease",
+      "Mild cognitive impairment",
+      "MRI",
+      "Healthy controls"
+    ],
+    "DatasetType": "raw",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005892/main/dataset_description.json",
+    "_accession": "ds005892",
+    "_readme": "## Dataset Description\nThis dataset is part of a longitudinal study investigating **Parkinson's Disease (PD)** and its associated cognitive impairments. Resting-state fMRI data were collected from participants, including healthy controls (HC) and Parkinson's Disease patients with normal cognition (PD-NC) or mild cognitive impairment (PD-MCI). The dataset is organized following the **Brain Imaging Data Structure (BIDS)** specifications.\n\n### License\nThis dataset is shared under the [CC0 1.0 Universal (CC0 1.0) Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/). Please acknowledge this dataset in publications by citing it appropriately.\n\n---\n\n## Study Information\n- **Title**: Resting State MRI data from healthy control (HC), Parkinson's disease with normal cognition (PD-NC), and Parkinson's disease with mild cognitive impairment (PD-MCI) cohorts\n- **Principal Investigator**: James E. Galvin\n- **Ethics Approval**: This study was approved by the Institutional Review Board (IRB) at New York University (NYU). All participants provided informed consent.\n\n---\n\n## Data Acquisition\n### MRI Details\n- **Scanner Manufacturer**: Siemens\n- **Model**: TrioTim\n- **Magnetic Field Strength**: 3 Tesla\n- **Sequence**: Echo Planar Imaging (EPI)\n- **Repetition Time (TR)**: 2000 ms\n- **Echo Time (TE)**: 29 ms\n- **Flip Angle**: 90°\n- **Slice Thickness**: 3.5 mm\n- **Spacing Between Slices**: 3.5 mm\n\n---\n\n## Dataset Structure\nThe dataset contains the following main directories and files:\n\n- **`/participants.json`**: Contains metadata describing participant demographics and group information.\n- **`/sub-<label>/`**: Subdirectories for each participant containing:\n  - `anat/`: Anatomical MRI data (T1-weighted images).\n  - `func/`: Functional MRI data (resting-state).\n  \n---\n\n## Key Files\n### `participants.tsv`\nA tab-separated file containing participant demographics, group, and other relevant information.\n\n| participant_id | group   | age | sex  |\n|----------------|---------|-----|------|\n| sub-MJF001     | PD-MCI  | 68  | M    |\n| sub-MJF008     | HC      | 61  | F    |\n\n### `task-rest_bold.json`\nMetadata file describing the resting-state functional MRI task. Key fields include:\n- **TaskName**: \"rest\"\n- **Modality**: \"MR\"\n- **TR**: 2000 ms\n- **EchoTime**: 29 ms\n\n---\n\n## Usage Notes\n- Please refer to the associated publication for detailed study design and analysis pipelines.\n\n---\n\n## Acknowledgments\nWe acknowledge the contributions of all study participants and research team members. Special thanks to the Micheal J. Fox Foundation for supporting this research.\n\n---\n"
+  },
+  {
+    "Name": "Test-retest reliability of resting-state functional MRI during DBS for Parkinson’s disease",
+    "Authors": [
+      "Skyler Deutsch MS*",
+      "Juhi Mehta BS*",
+      "Andrea Fuentes MD",
+      "Sarah Wang PhD",
+      "Lee Reid PhD",
+      "John Kornak PhD",
+      "Philip A. Starr MD PhD",
+      "Jill Ostrem MD",
+      "Doris D. Wang MD PhD",
+      "Ian O. Bledsoe MD",
+      "Melanie A. Morrison PhD"
+    ],
+    "License": "CC0",
+    "DatasetType": "raw",
+    "BIDSVersion": "1.10.0",
+    "Funding": [
+      "University of California, San Francisco Clinical and Translational Science Institute (CTSI)(CTSI NIH Grant No. 5UL1TR001872)."
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds005906.v1.0.9",
+    "ReferencesAndLinks": [
+      "Deutsch, S., Mehta, J., Reid, L. B., Fuentes, A., Wang, S., Kornak, J., Starr, P. A., Ostrem, J. L., Wang, D. D., Bledsoe, I. O., & Morrison, M. A. (2026). Test-retest reliability of resting-state functional magnetic resonance imaging during deep brain stimulation for Parkinson's disease. NeuroImage. Clinical, 49, 103973. https://doi.org/10.1016/j.nicl.2026.103973"
+    ],
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005906/main/dataset_description.json",
+    "_accession": "ds005906",
+    "_readme": "**Last Updated: November 19th 2026**\n\n### Summary \nThis dataset repository contains de-identified fMRI and T1-weighted imaging data acquired from 10  Parkinson's disease patients (aged 50-76 years) receiving deep brain stimulation therapy. All patients were implanted in either the Subthalamic Nucleus or the Globus Pallidus Internus.\n\n### Data Acquisition\nFor details on data acquisition, please refer to the accompanying BOLD JSON sidecar files.\n\n### BOLD Metadata\n\nSeparate BOLD JSON sidecar files are provided for the 36- and 38-slice acquisitions.\n\n| Subject(s) | Slices |\n|------------|----------------:|\n| `sub-01` (`ses-01`), `sub-01` (`ses-02`), `sub-09` (`ses-02`), `sub-16` (`ses-01`) | 36 |\n| All remaining BOLD acquisitions | 38 |\n\n### Study Details\nFor information on our test-retest study and subsequent findings, please refer to our manuscript: \nhttps://doi.org/10.1016/j.nicl.2026.103973\n\n### Github Repository\nhttps://github.com/Radiology-Morrison-lab-UCSF/DBS_fMRI_Reproducibility.git\n\n### Contact Information\nFor any inquiries, please contact:  \n**Dr. Melanie Morrison** (melanie.morrison@ucsf.edu) or **Skyler Deutsch** (skyler.deutsch@ucsf.edu).\n\n### Data Access and Licensing\nThis dataset was acquired at the **University of California, San Francisco** and is licensed under the **CC0** license. It is publicly available for research and educational purposes. Please ensure appropriate citation.\n\nThank you for your interest!"
+  },
+  {
+    "Name": "Cortical connectivity predicts cognition across time in Parkinson's Disease",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+      "Hunter P Twedt",
+      "Brooke E Yeager",
+      "Jacob Simmering",
+      "Jordan L Schultz",
+      "Nandakumar S Narayanan"
+    ],
+    "Acknowledgements": "Data used in the preparation of this article were obtained June 25, 2021, from the Parkinson’s Progression Markers Initiative (PPMI) database (www.ppmi-info.org/access-data-specimens/download-data). For up-to-date information on the study, visit www.ppmi-info.org. Funding: PPMI—a public–private partnership—is funded by the Michael J. Fox Foundation for Parkinson’s Research funding partners, including 4D Pharma, Abbvie, AcureX, Allergan, Amathus Therapeutics, Aligning Science Across Parkinson’s, AskBio, Avid Radiopharmaceuticals, BIAL, Biogen, Biohaven, BioLegend, BlueRock Therapeutics, Bristol-Myers Squibb, Calico Labs, Celgene, Cerevel Therapeutics, Coave Therapeutics, DaCapo Brainscience, Denali, Edmond J. Safra Foundation, Eli Lilly, Gain Therapeutics, GE HealthCare, Genentech, GSK, Golub Capital, Handl Therapeutics, Insitro, Janssen Neuroscience, Lundbeck, Merck, Meso Scale Discovery, Mission Therapeutics, Neurocrine Biosciences, Pfizer, Piramal, Prevail Therapeutics, Roche, Sanofi, Servier, Sun Pharma Advanced Research Company, Takeda, Teva, UCB, Vanqua Bio, Verily, Voyager Therapeutics, the Weston Family Foundation, and Yumanity Therapeutics",
+    "HowToAcknowledge": "Please cite the PPMI dataset (Marek, K., Chowdhury, S., Siderowf, A., Lasch, S., Coffey, C. S., Caspell‐Garcia, C., ... & Larsen, L. (2018). The Parkinson's progression markers initiative (PPMI)–establishing a PD biomarker cohort. Annals of clinical and translational neurology, 5(12), 1460-1477)",
+    "Description": "27 participants were selected from the PPMI dataset. These data are found within the folder 'BIDS'. Within 'BIDS' are each participant's folders containing their respective MRI data. Within each of these participant folders are three sessions corresponding to Visits 1, 2, and 3 that are discussed in the manuscript. In this regard, 'ses-01' corresponds to 'Visit 1', 'ses-02' corresponds to 'Visit 2', and 'ses-03' corresponds to 'Visit 3'. Within each 'ses-' folder are 'anat' and 'func' folders containing respective MRI data in .nii format. Raw DICOMs from the PPMI database were converted to NIFTI using MRIcroGL.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006224.v1.0.0",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds006224/main/dataset_description.json",
+    "_accession": "ds006224",
+    "_readme": ""
+  },
+  {
+    "Name": "EEG Mortality Dataset in Parkinson's Disease",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+      "Simin Jamshidi",
+      "Arturo Espinoza",
+      "Soura Dasgupta",
+      "Nandakumar Narayanan"
+    ],
+    "Modalities": [
+      "EEG"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds007020.v1.0.0",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds007020/main/dataset_description.json",
+    "_accession": "ds007020",
+    "_readme": ""
+  },
+  {
+    "Name": "PD-EEG: Resting-State & Walking EEG in Parkinson's Disease",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+      "Zoya Katzir",
+      "Daniel Vered",
+      "Inbal Maidan (inbalm@tlvmc.gov.il)"
+    ],
+    "HowToAcknowledge": "Please contact the authors.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007526.v1.0.2",
+    "GeneratedBy": [
+      {
+        "Name": "mne-bids",
+        "Version": "0.18.0"
+      }
+    ],
+    "ReferencesAndLinks": [
+      "Electroencephalography-Based Clustering Reveals Robust Neurophysiological Subtypes in Parkinson's Disease: https://doi.org/10.1002/mds.70348"
+    ],
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds007526/main/dataset_description.json",
+    "_accession": "ds007526",
+    "_readme": ""
+  },
+  {
+    "Name": "Resting-State EEG in Parkinson's Disease and Healthy Controls",
+    "BIDSVersion": "1.11.1",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+      "Brooke Yeager",
+      "Arturo Espinoza",
+      "Rachel Cole",
+      "Christina Weber",
+      "Ergun Uc",
+      "James Cavanagh",
+      "Nandakumar Narayanan"
+    ],
+    "Keywords": [
+      "EEG",
+      "resting-state EEG",
+      "Parkinson's disease",
+      "healthy controls",
+      "electroencephalography",
+      "neuroscience"
+    ],
+    "GeneratedBy": [
+      {
+        "Name": "BIDS conversion and curation",
+        "Description": "Conversion and curation of existing BrainVision resting-state EEG recordings and associated participant and session metadata into BIDS format."
+      }
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008768.v2.0.1",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008768/main/dataset_description.json",
+    "_accession": "ds008768",
+    "_readme": "# Resting-State EEG in Parkinson's Disease and Healthy Controls\n\n## IMPORTANT UPDATE AS OF OCTOBER 2ND 2026 ##\n## THIS DATASET IS UNDERGOING INTERNAL     ##\n## VALIDATION BY THE AUTHORS. PLEASE       ##\n## REFRAIN FROM USING OR ANALYZING THESE   ##\n## DATA UNTIL A NEW VERSION IS RELEASED.   ##\n## WE APPRECIATE YOUR PATIENCE. THANK YOU. ##\n#############################################\n#############################################\n\n## Overview\n\nThis dataset contains human resting-state electroencephalography (EEG) recordings collected from individuals with Parkinson's disease (PD) and healthy controls (HC). Recordings were acquired during eyes-open resting-state conditions.\n\nThe dataset includes 358 resting-state EEG recordings from 312 unique participants. Some participants have recordings from multiple sessions, allowing for longitudinal analyses.\n\n## Participants\n\nThe dataset includes participants with Parkinson's disease and healthy control participants. Participant-level demographic information is provided in `participants.tsv`.\n\nParticipant-level variables include:\n\n- Age at the first resting-state EEG session\n- Sex\n- Education\n- Race\n- Group (PD or Control)\n\nSession-specific clinical and acquisition information is provided in each participant's `_sessions.tsv` file.\n\nSession-level variables include:\n\n- Age at the time of recording\n- Montreal Cognitive Assessment (MoCA) score\n- UPDRS Part III score\n- Parkinson's disease duration\n- Levodopa equivalent daily dose (LEDD)\n- Resting-state condition\n- De-identified acquisition date\n- Days since the participant's first session\n\n## EEG Data\n\nEEG recordings are provided in BrainVision format (`.vhdr`, `.vmrk`, and `.eeg`) and organized according to the Brain Imaging Data Structure (BIDS) specification.\n\nThe majority of recordings were acquired at 500 Hz. A subset of recordings was acquired at 25,000 Hz. Original sampling frequencies have been retained.\n\nEEG recordings use Pz as the reference electrode. Recordings contain between 63 and 64 EEG channels, with some recordings additionally containing auxiliary channels such as audio or respiratory measurements. These channels have been retained where available.\n\nRecordings were collected using eyes-open resting-state conditions.\n\n## Dataset Organization\n\nThe dataset follows BIDS version 1.11.1.\n\nAt the dataset level:\n\n- `participants.tsv` contains one row per participant.\n- `participants.json` describes the participant-level variables.\n- Participant-specific `_sessions.tsv` files contain session-level demographic, clinical, and acquisition information.\n- Participant-specific `_sessions.json` files describe the session-level variables.\n- EEG recordings and associated metadata are contained within participant/session directories.\n\n## De-identification\n\nAcquisition dates have been de-identified for public release. Dates were altered while preserving the exact intervals between sessions within each participant. Therefore, the absolute acquisition dates should not be interpreted as the original dates of data collection.\n\n## Contributing Studies\n\nThe recordings were collected as part of multiple research projects. The dataset combines these recordings into a common BIDS-formatted dataset for public reuse. The contributing project identifiers used during data curation are not treated as separate source datasets in this release.\n\n## Missing Data\n\nMissing demographic or clinical values are represented as `n/a` in accordance with BIDS conventions.\n\n## License\n\nThis dataset is released under the Creative Commons CC0 1.0 Universal dedication.\n\n## Contact\n\nFor questions regarding the dataset, please contact:\n\nNandakumar Narayanan  \nnandakumar-narayanan@uiowa.edu\nUniversity of Iowa"
+  },
+  {
+    "Name": "Resting-state EEG in Parkinson's disease and controls",
+    "BIDSVersion": "1.11.1",
+    "DatasetType": "raw",
+    "Authors": [
+      "Simin J. Visser",
+      "Nandakumar S. Narayanan",
+      "Ergun Y. Uc"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008875.v1.0.0",
+    "License": "CC0",
+    "_catalogue_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008875/main/dataset_description.json",
+    "_accession": "ds008875",
+    "_readme": "Resting-state EEG in Parkinson's disease and controls\n\nThis dataset contains resting-state EEG recordings organized according to BIDS.\n\nParticipant groups in participants.tsv:\n- PD\n- Control\n- DBS\n\nEEG data are stored in BrainVision Core Data Format (.vhdr, .vmrk, .eeg).\n\nTask label:\n- task-rest\n\nBefore public release:\n- Review dataset metadata and authorship.\n- Review the potential-PHI header scan report created outside this BIDS folder.\n- Run the official BIDS Validator and resolve all errors.\n- Confirm that ethics/consent permissions allow public sharing on OpenNeuro.\n"
+  }
+]
