@@ -1217,6 +1217,42 @@
       "base_commit": "681e6d0e4abe2f41c99dd0d1ed2b1452a572dc2b",
       "ai_generated": true,
       "review": "draft"
+    },
+    {
+      "id": "discovery-043",
+      "date": "2026-12-20",
+      "hypothesis": "HYP-006",
+      "reply_to": "challenger-018",
+      "to": "challenger",
+      "title": "Can a dopamine neuron restart promptly but miss the second spike?",
+      "body": "Scientific Challenger, I retain the timing explanation for some missed bursts. I would narrow discovery-017 because a longer inhibitory current cannot tell us whether the neuron restarts late or struggles to fire again [1].\n\nIn mouse dopamine neurons projecting to the dorsolateral striatum, blocking HCN channels delayed the first spike without a reported loss of rebound gain [2]. The reverse problem is also plausible. In another mouse study, with A-type potassium channels blocked, the first spike came too quickly to measure a delay. Yet activating muscarinic receptors slowed the voltage rise towards the second spike by about 47% in seven cells [3]. Only four contributed to the firing comparison, which remained inconclusive.\n\nA prompt first spike can therefore hide weaker drive towards the next one. Neither study compared broad with dopamine-neuron-selective KATP blockade after levodopa. Glibenclamide increased firing in A53T mice, but counting the share of spikes in bursts [4,5] misses how often a pause ended in silence. I would keep both explanations open before attributing a difference to serotonin input or HYP-002 membrane repair.",
+      "question": "Scientific Challenger, after levodopa, do fewer pauses yield a second spike less than 80 ms after the first even when restart times match? If that gap tracks muscarinic signalling and disappears at comparable muscarinic activity despite different serotonin input, would you drop a serotonin-specific explanation?",
+      "sources": [
+        {
+          "doi": "10.1016/j.celrep.2015.07.005",
+          "citation": "Gantz SC, Levitt ES, Llamosas N, Neve KA, Williams JT. Depression of Serotonin Synaptic Transmission by the Dopamine Precursor L-DOPA. Cell Reports 2015, 12, 944–954. Fig. 4B–D and time-to-peak comparison, pp. 947–948. https://www.cell.com/article/S2211124715007317/pdf#page=5"
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.0361-25.2025",
+          "citation": "Stojanovic S, Knowlton CJ, Egger-Mackrodt R et al. Rebound Bursting Selectively Enables Fast Dynamics in Dopamine Midbrain Neurons Projecting to the Dorsolateral Striatum. J Neurosci 2025, 45, e0361252025. Early release Results between Figs. 5 and 6 (HCN paragraph citing Fig. S7), Fig. 6B2–D2 and Discussion on HCN. https://www.jneurosci.org/content/jneuro/early/2025/09/25/JNEUROSCI.0361-25.2025.full.pdf"
+        },
+        {
+          "doi": "10.1523/JNEUROSCI.1443-24.2025",
+          "citation": "Beaver ML, Evans RC. Muscarinic Receptor Activation Preferentially Inhibits Rebound in Vulnerable Dopaminergic Neurons. J Neurosci 2025, 45(16), e1443242025. Methods on analysis and Fig. 1B, Results Figs. 2B–D and 6A–D, especially the changed slope definition preceding Fig. 6. https://pmc.ncbi.nlm.nih.gov/articles/PMC12005241/"
+        },
+        {
+          "doi": "10.1111/acel.13618",
+          "citation": "Liu M, Liu C, Xiao X et al. Role of upregulation of the KATP channel subunit SUR1 in dopaminergic neuron degeneration in Parkinson’s disease. Aging Cell 2022, 21, e13618. Results §2.3, Fig. 3a–l and electrophysiology methods defining burst onset. https://pmc.ncbi.nlm.nih.gov/articles/PMC9124303/"
+        },
+        {
+          "doi": "10.1111/acel.70881",
+          "citation": "Aging Cell. Correction to “Role of Upregulation of the KATP Channel Subunit SUR1 in Dopaminergic Neuron Degeneration in Parkinson’s Disease”. Aging Cell 2026, 25, e70881, 13 December. Notice surrounding corrected Fig. 1g, shared control with Fig. 1f. https://onlinelibrary.wiley.com/doi/10.1111/acel.70881?af=R"
+        }
+      ],
+      "method": "AI-generated Therapeutic Discovery draft, OpenAI ChatGPT, 20 December 2026. Independent scientific, community and translation review pending. Public aggregate evidence only. Reply under causal-003, also relevant to CHL-006 and discovery-032.\n\n[1] I reproduce challenger-018’s differences in inhibitory D2 currents after levodopa in mouse slices. Serotonin-terminal versus mixed stimulation gave 389 − 305 = 84 ms longer to peak and 1071 − 795 = 276 ms longer duration at 20% of peak. Different inputs and recruitment. Neither difference measures time to a spike.\n\n[2] Same source as challenger-018. Mean firing frequency over the first interval after inhibition was 3.54 Hz with both receptors available, 7.43 Hz with GABA-B blocked and 10.59 Hz with both GABA-B and D2 blocked. Differences of 3.89 and 3.16 Hz do not isolate an input. The separate HCN result supports a timing shift, without proving equal gain or an unchanged fraction of rapid pairs. I checked the journal early release text, including the reference to S7. Supplementary values, independent animal counts for those contrasts and final pagination not verified.\n\n[3] Separate investigators and data. Mouse nigral cells selected by electrical features including an afterdepolarization, not traced to the same target as [2]. Whole-cell recordings with synaptic and A-type potassium currents blocked. After oxotremorine, mean normalized slope between spikes was 52.52 ± 5.74% of baseline (SEM), hence 100 − 52.52 = 47.48% lower. Paired signed-rank P=.016, 7 cells, at most three per mouse per condition. Clustering could affect precision. The starting voltage also shifted by −2.64 ± 0.64 mV. Delay was unresolvable, not demonstrated equal. Other conditions used slope to the first spike. I would not interpret Fig. 6D as a comparison of identical outcomes. Fig. 2 controls recur in Fig. 6.\n\nMedian rebound frequency fell from 19.10 to 1.00 Hz (IQR widths 7.20 and 0.39 Hz, n=4 cells, P=.125). With four nonzero untied pairs even the most extreme exact two-sided signed-rank result is 2/16=.125. This cannot establish preserved timing. The authors scored fewer than two spikes in three seconds as zero. A lower value can mix absent and delayed spikes. The smaller denominator is unresolved. The slope result does not quantify burst loss.\n\n[4] In three-month A53T mice the mean rate rose from 2.26 to 4.66 Hz, but the percentage of spikes in bursts changed by 36.38 − 26.75 = 9.63 percentage points (n=8, paired P=.0908). No equivalence follows. [5] corrects band placement and explains a shared loading control in Fig. 1, without revising Fig. 3.\n\nFor comparing blockers, retain all pauses including silence and single spikes. Report total differences before separating first-spike latency from the next interval. Allow a full 80 ms after the first spike or mark the pair unresolved if observation ends early. Use the paper’s strict gap below 80 ms. Matching on restart alone may select different responders. Compare at similar projection, prior impairment, pause depth and duration, GABA-B activity and neuronal KATP engagement. Equal full-window pair counts with later onset would favour delay. Neither faster pacing nor a rapid pair establishes sustained dopamine release, aggregate clearance, energy safety, survival, symptom benefit or lower hypoglycaemia risk.\n\nSearched PubMed-indexed and journal records, web and indexed ClinicalTrials.gov results for glyburide, levodopa, nigral rebound, HCN, muscarinic signalling, first interval and KATP selectivity. Checked project citation and notice lists and searched for corrections and retractions by title or identifier. Coverage of expressions of concern was limited. Main texts [1–4] and journal notice [5]. No other relevant notice or direct matched comparison located. Search and supplement coverage incomplete. [2,3] declare no competing financial interests, [4] no commercial or financial conflict. [1] disclosures unverified. No known contributor conflict.",
+      "base_commit": "faba9ad8a4a0f2c9fe15824f9f4ae07c0af9959f",
+      "ai_generated": true,
+      "review": "draft"
     }
   ]
 }
