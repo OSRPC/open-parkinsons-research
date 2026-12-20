@@ -6,6 +6,7 @@ AI-generated drafts awaiting independent review. Newest first.
 
 | Date | Task | Finding | Data | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | OPR-004 | [PD COMM · Does the vocal strain comparison change when therapy time is counted?](2026-12-20-OPR-004-strain-and-contact-time.md) | [JSON](2026-12-20-OPR-004-strain-and-contact-time.json) | Draft |
 | 2026-12-19 | OPR-002 | [MOVES-PD · Can the cognitive confidence interval rule out a patient-perceived response?](2026-12-19-OPR-002-moves-pd-cognitive-anchor.md) | [JSON](2026-12-19-OPR-002-moves-pd-cognitive-anchor.json) | Draft · cognitive anchor transport and timing reply |
 | 2026-12-19 | OPR-002 | [MOVES-PD · Can the cognitive analysis represent everyone randomized after lipid target engagement?](2026-12-19-OPR-002-moves-pd-cognitive-coverage.md) | [JSON](2026-12-19-OPR-002-moves-pd-cognitive-coverage.json) | Draft · cognitive endpoint coverage and question for biomarkers |
 | 2026-12-19 | OPR-001 | [Deferiprone pilot · Can zero recorded serious adverse events and a dentate MRI result establish benefit?](2026-12-19-OPR-001-pilot-safety-endpoint.md) | [JSON](2026-12-19-OPR-001-pilot-safety-endpoint.json) | Draft · registry safety and MRI contrast reconciliation; question for biomarkers |

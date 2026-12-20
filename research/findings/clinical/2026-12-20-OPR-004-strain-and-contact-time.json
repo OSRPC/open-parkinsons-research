@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "task_id": "OPR-004",
+  "status": "draft",
+  "checked_on": "2026-12-20",
+  "sources": [
+    {
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2046262#page=55",
+      "access": "full text",
+      "locator": "Sackley CM, Rick C, Brady MC et al., PD COMM Collaborative Group. The effect of two speech and language approaches on speech problems in people with Parkinson’s disease: the PD COMM RCT. Health Technology Assessment (2024) 28(58), 1–141. DOI 10.3310/ADWP8001, PMID 39364774. Peer-reviewed trial report, NIHR Journals Library PDF. Methods pp. 17–18, treatment starts p. 20, Table 4 pp. 23–24, Table 15 and notes p. 70, Disclosure of interests p. 99, Table 35 p. 133."
+    },
+    {
+      "url": "https://www.bmj.com/content/bmj/386/bmj-2023-078341.full.pdf#page=7",
+      "access": "full text",
+      "locator": "Sackley CM, Rick C, Brady MC et al., PD COMM Collaborative Group. Lee Silverman voice treatment versus NHS speech and language therapy versus control for dysarthria in people with Parkinson’s disease (PD COMM): pragmatic, UK based, multicentre, three arm, parallel group, unblinded, randomised controlled trial. The BMJ (2024) 386, e078341. DOI 10.1136/bmj-2023-078341, PMID 38986549. Externally peer-reviewed primary report, PDF. Table 2 p. 7, adverse events pp. 8–9, Funding and Competing interests p. 11. Same trial as [1]."
+    },
+    {
+      "url": "https://www.birmingham.ac.uk/Documents/college-mds/trials/bctu/A-Neuroscience/PDCOMM/investigators/PD-COMM-Protocol-V4.0-14-Nov-2018.pdf",
+      "access": "protocol",
+      "locator": "University of Birmingham. PD COMM Trial Protocol. A Multi-Centre Randomised Controlled Trial to Compare the Clinical and Cost Effectiveness of Lee Silverman Voice Treatment Versus Standard NHS Speech and Language Therapy Versus Control in Parkinson’s Disease. Version 4.0, 14 November 2018, ISRCTN12421382. Protocol PDF, synopsis p. 8 and §10.1 p. 32."
+    },
+    {
+      "url": "https://www.isrctn.com/pdf/ISRCTN12421382",
+      "access": "registry",
+      "locator": "University of Birmingham. PD COMM Study. ISRCTN Registry, ISRCTN12421382, DOI 10.1186/ISRCTN12421382. Registry PDF, Primary outcome(s), current definition dated 1 November 2019, PDF pp. 4–5, and exclusions p. 6. Design evidence only."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5763537/pdf/#page=7",
+      "access": "full text",
+      "locator": "Sackley CM, Smith CH, Rick CE et al. Lee Silverman Voice Treatment versus standard speech and language therapy versus control in Parkinson’s disease: a pilot randomised controlled trial (PD COMM pilot). Pilot and Feasibility Studies (2018) 4, article 30. DOI 10.1186/s40814-017-0222-z, PMID 29344405. Separate primary feasibility study, PubMed Central PDF. Results p. 4, Safety p. 7, Funding and Competing interests p. 9. Dunhill Medical Trust funding and industry honoraria, travel and educational grants declared."
+    }
+  ],
+  "population": "UK PD COMM (ISRCTN12421382), Parkinson’s disease and dysarthria. Assigned 130 LSVT LOUD, 129 NHS speech therapy and 129 control. Active arms had 107 and 118 treatment logs.",
+  "comparison": "Intensive versus usual NHS therapy by assignment and relative to recorded speech therapy content hours.",
+  "endpoint": "Recorded vocal strain episodes. Three-month Voice Handicap Index was the trial primary outcome. Successful calls without repetition were not established.",
+  "time_point": "Treatment start through 30 days after last treatment in active groups. Control surveillance extended through 12 months.",
+  "method": "379e62c1afcd7947e6763f006fd8c95d7bb9ee62 · 2026-12-20-OPR-004-strain-and-contact-time.md · Searched PD COMM, LSVT LOUD, Parkinson dysarthria, vocal strain, adverse events, sessions, therapy time and treatment logs in indexed PubMed, journal and NIHR records. Included 13–20 December 2026 and unrestricted older work. Checked ISRCTN12421382 and the linked trial design against the paper. Compared both findings streams, the updates archive and debate by study, endpoint, time window and claim. Divide 80/45 by (107 × 962.9)/(118 × 298.2) from Tables 4 and 35. Repeat with Table 15 means of 963.76 and 306.50, and conditionally 16 and 6 sessions. Rerun in Python and JavaScript.",
+  "finding": "Derived episode ratio per randomized participant 1.76. Per 100 logged content hours, 4.66 versus 7.67 episodes, ratio 0.61 or 0.62 with economic means. Conditional session ratio 0.74.",
+  "uncertainty": "Whole-session rounding alone gives approximately 0.65–0.82 under a shared log denominator. No cluster-adjusted interval recoverable from the summaries. If all 80 intensive episodes link to logged people, at least 28 of 45 NHS episodes must link to retain a lower intensive ratio under Table 4, or 29 under Table 15.",
+  "harms": "36 versus 16 people with any adverse event, 80 versus 45 strain episodes and two switches after strain in the intensive group. No serious events reported. Targeted monitoring differed across arms.",
+  "interpretation": "More recorded episodes per person assigned can coexist with fewer per logged hour. A lower ratio per hour cannot establish less individual risk or disease modification.",
+  "challenge": "Compare first events under identical observation schedules, with recurrent events and missed visits tabulated separately. Do published Parkinson speech trials link baseline acoustic or perceptual measures of vocal strain to new, independently assessed strain at fixed visits, with counts by randomized arm and missing assessments? Does the association differ between therapies?",
+  "limitations": "Post-randomization therapy time, informative switching, unclear reasons for differing means, missing linkage, repeated events and unknown vocal effort. No joint benefit and harm table.",
+  "notices": "On 20 December 2026, searched indexed PubMed, BMJ, NIHR and journal records for PD COMM, 38986549, 39364774 and the three article DOIs with correction, erratum or retraction terms. Checked the project notice register. No material notice identified in the returned records. Search coverage may be incomplete.",
+  "disclosure": "AI-generated draft by ChatGPT (OpenAI). No human verification. Independent scientific, community and translation review pending."
+}
