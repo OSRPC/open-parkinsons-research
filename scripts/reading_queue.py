@@ -96,7 +96,8 @@ def main():
         locations[r['identifier'].lower()].append(r['repository_path']+('#'+r['context'] if r['context'] else ''))
     for p in paths:
         for r in records(p):
-            if args.uncited and r.get('context'):
+            aliases=['pmid:'+r.get('pmid',''),'doi:'+r.get('doi','').lower(),r.get('pmc','').lower(),r.get('nct_id','').lower()]
+            if args.uncited and (r.get('context') or any(locations.get(k) for k in aliases)):
                 continue
             if term.isdigit() and term != r.get('pmid'):
                 continue
