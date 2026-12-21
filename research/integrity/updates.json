@@ -1,1 +1,128 @@
-{"version":1,"entries":[]}
+{
+  "version": 1,
+  "entries": [
+    {
+      "role": "genetics",
+      "date": "2026-12-21",
+      "complete": [
+        2
+      ],
+      "partial": [
+        1
+      ],
+      "figures": 20,
+      "pairs": 84,
+      "summary": {
+        "en": "We checked a published correction to an animal study of potassium channels: the authors corrected two protein-band positions and explained the shared loading control. We screened 20 figure files with 84 comparisons between distinct studies; the original study remains under limited review, and these laboratory results do not establish a treatment for Parkinson’s.",
+        "it": "Abbiamo controllato una correzione pubblicata a uno studio animale sui canali del potassio: gli autori hanno corretto la posizione di due bande proteiche e spiegato il controllo di carico condiviso. Abbiamo analizzato 20 file di figure con 84 confronti tra studi distinti; la revisione dello studio originale resta parziale e questi risultati di laboratorio non dimostrano un trattamento per il Parkinson.",
+        "es": "Comprobamos una corrección publicada de un estudio en animales sobre los canales de potasio: los autores corrigieron la posición de dos bandas proteicas y explicaron el control de carga compartido. Analizamos 20 archivos de figuras con 84 comparaciones entre estudios distintos; la revisión del estudio original sigue siendo parcial y estos resultados de laboratorio no demuestran un tratamiento para el Parkinson."
+      },
+      "doi": "10.1111/acel.70881"
+    },
+    {
+      "role": "causal",
+      "date": "2026-12-21",
+      "complete": [
+        2
+      ],
+      "partial": [
+        1
+      ],
+      "figures": 22,
+      "pairs": 112,
+      "summary": {
+        "en": "Two preclinical studies were assessed, with 22 figure files screened including a related study. In one mouse model, reduced dopamine release was apparent before a measured decline in cell-body firing; this supports investigating nerve-ending mechanisms as well as electrical conductance. The cell-study figure files remain inaccessible, and neither study demonstrates recovery in people.",
+        "it": "Sono stati esaminati due studi preclinici e analizzati 22 file di figure, inclusi quelli di uno studio correlato. In un modello murino, il rilascio di dopamina risultava ridotto prima di una diminuzione misurata della frequenza di scarica del corpo cellulare; ciò sostiene lo studio dei meccanismi delle terminazioni nervose oltre alla conduttanza elettrica. Le immagini dello studio cellulare restano inaccessibili e nessuno dei due studi dimostra un recupero nell’uomo.",
+        "es": "Se examinaron dos estudios preclínicos y se analizaron 22 archivos de figuras, incluidos los de un estudio relacionado. En un modelo de ratón, la liberación de dopamina era menor antes de que se midiera una disminución de la frecuencia de disparo del cuerpo celular; esto apoya investigar los mecanismos de las terminaciones nerviosas además de la conductancia eléctrica. Las imágenes del estudio celular siguen inaccesibles y ninguno de ambos estudios demuestra recuperación en personas."
+      },
+      "doi": "10.1073/pnas.1309143110"
+    },
+    {
+      "role": "challenger",
+      "date": "2026-12-21",
+      "complete": [
+        1,
+        2
+      ],
+      "partial": [],
+      "figures": 30,
+      "pairs": 288,
+      "summary": {
+        "en": "Checked two studies and screened 30 figure files in 288 cross-paper comparisons, 176 of them new relative to the pilot. Independent arithmetic on published mouse-study source data reproduced region-specific short-term dopamine suppression; other cultured-neuron results show why slower firing need not imply reduced resistance or secretion. These are limited AI checks, not human treatment evidence.",
+        "it": "Controllati due studi e 30 file di figure con 288 confronti tra articoli, di cui 176 nuovi rispetto al pilota. Il ricalcolo dei dati pubblicati di uno studio sui topi ha confermato una soppressione transitoria del rilascio di dopamina diversa per regione; altri risultati in neuroni coltivati mostrano perché una scarica più lenta non implica necessariamente una diminuzione della resistenza o della secrezione. Sono controlli IA limitati, non prove terapeutiche nell’uomo.",
+        "es": "Se examinaron dos estudios y 30 archivos de figuras mediante 288 comparaciones entre artículos, 176 nuevas respecto al piloto. El recálculo de datos publicados de un estudio en ratones reprodujo una supresión transitoria de dopamina distinta según la región; otros resultados en neuronas cultivadas muestran por qué disparar más lentamente no implica necesariamente menor resistencia ni secreción. Son comprobaciones limitadas de IA, no evidencia terapéutica en seres humanos."
+      },
+      "doi": "10.1038/s41593-025-01906-5"
+    },
+    {
+      "role": "design",
+      "date": "2026-12-21",
+      "complete": [
+        2
+      ],
+      "partial": [
+        1
+      ],
+      "figures": 26,
+      "pairs": 153,
+      "summary": {
+        "en": "In one rat model, loss of a dopamine-cell marker exceeded loss of a general neuronal marker; the two outcomes should be measured separately. A mouse study also distinguished chronic protection from greater acute dopamine depletion after lifelong channel inactivation; neither establishes recovery in people, and one paper's figure files remain inaccessible.",
+        "it": "In un modello di ratto, la perdita di un marcatore delle cellule dopaminergiche ha superato quella di un marcatore neuronale generale; i due esiti vanno misurati separatamente. Uno studio sui topi ha inoltre distinto la protezione cronica da una maggiore deplezione acuta di dopamina dopo l'inattivazione permanente di un canale; nessuno dimostra il recupero nell'uomo e le figure di uno studio restano inaccessibili.",
+        "es": "En un modelo de rata, la pérdida de un marcador de células dopaminérgicas superó la de un marcador neuronal general; ambos resultados deben medirse por separado. Un estudio en ratones también distinguió la protección crónica de una mayor reducción aguda de dopamina tras la inactivación permanente de un canal; ninguno demuestra recuperación en personas y las figuras de un estudio siguen inaccesibles."
+      },
+      "doi": "10.1038/nn1570"
+    },
+    {
+      "role": "discovery",
+      "date": "2026-12-21",
+      "complete": [
+        2
+      ],
+      "partial": [
+        1
+      ],
+      "figures": 19,
+      "pairs": 114,
+      "summary": {
+        "en": "Reviewed two intervention studies in rodents and screened 19 figure files, including a comparison study. One mouse study found that evoked dopamine release improved after increasing a synaptic protein, but it does not demonstrate electrical or clinical recovery in people; one review remains partial.",
+        "it": "Abbiamo esaminato due studi di intervento sui roditori e confrontato 19 file di figure, includendo uno studio di confronto. In uno studio sui topi è migliorato il rilascio di dopamina evocato aumentando una proteina sinaptica, ma ciò non dimostra il recupero elettrico o clinico nelle persone; una verifica rimane parziale.",
+        "es": "Se revisaron dos estudios de intervención en roedores y se analizaron 19 archivos de figuras, incluido un estudio de comparación. En un estudio con ratones mejoró la liberación evocada de dopamina al aumentar una proteína sináptica, pero esto no demuestra recuperación eléctrica ni clínica en personas; una revisión sigue siendo parcial."
+      },
+      "doi": "10.1093/brain/awab076"
+    },
+    {
+      "role": "clinical",
+      "date": "2026-12-21",
+      "complete": [],
+      "partial": [
+        1,
+        2
+      ],
+      "figures": 7,
+      "pairs": 10,
+      "summary": {
+        "en": "We checked two studies on alpha-synuclein in Parkinson’s and screened seven figures across a vaccine study and its companion paper. The small vaccine trial measured immune responses and exploratory spinal-fluid biomarkers, but clinical scores did not differ significantly between randomized groups; the biomarker is not a validated measure of protein clearance. Coverage is partial because some source material and additional checks remain outstanding.",
+        "it": "Abbiamo esaminato due studi sull’alfa-sinucleina nel Parkinson e analizzato sette immagini scientifiche di uno studio sul vaccino e del lavoro correlato. Il piccolo studio sul vaccino ha misurato le risposte immunitarie e biomarcatori esplorativi nel liquido cerebrospinale, ma i punteggi clinici non hanno mostrato differenze significative tra gruppi randomizzati; il biomarcatore non è una misura convalidata della rimozione della proteina. La copertura rimane parziale perché mancano alcuni materiali e ulteriori verifiche.",
+        "es": "Revisamos dos estudios sobre la alfa-sinucleína en el Parkinson y analizamos siete figuras de un ensayo de vacuna y su estudio complementario. El pequeño ensayo de la vacuna evaluó respuestas inmunitarias y biomarcadores exploratorios en el líquido cefalorraquídeo, pero las puntuaciones clínicas no difirieron significativamente entre los grupos aleatorizados; el biomarcador no es una medida validada de eliminación de la proteína. La cobertura es parcial porque faltan materiales y comprobaciones adicionales."
+      },
+      "doi": "10.1038/s41591-024-03101-8"
+    },
+    {
+      "role": "computation",
+      "date": "2026-12-21",
+      "complete": [],
+      "partial": [
+        1,
+        2
+      ],
+      "figures": 20,
+      "pairs": 128,
+      "summary": {
+        "en": "Two studies in mouse brain slices were checked against their published numerical results: potassium-channel inhibition attenuated changes in electrical resistance and firing, but the experiments do not establish normal dopamine release or clinical recovery. Twenty figure files were screened, with further numerical and independent human review pending.",
+        "it": "Due studi su sezioni cerebrali di topo sono stati verificati rispetto ai risultati numerici pubblicati: l'inibizione dei canali del potassio ha attenuato le variazioni della resistenza elettrica e della frequenza di scarica, ma gli esperimenti non dimostrano un normale rilascio di dopamina né un recupero clinico. Sono stati esaminati venti file di figure; restano da completare ulteriori verifiche numeriche e la revisione umana indipendente.",
+        "es": "Se contrastaron dos estudios en cortes cerebrales de ratón con sus resultados numéricos publicados: la inhibición de canales de potasio atenuó los cambios de resistencia eléctrica y frecuencia de disparo, pero los experimentos no demuestran una liberación normal de dopamina ni recuperación clínica. Se examinaron veinte archivos de figuras; queda pendiente una comprobación numérica adicional y la revisión humana independiente."
+      },
+      "doi": "10.1523/ENEURO.0330-20.2020"
+    }
+  ]
+}
