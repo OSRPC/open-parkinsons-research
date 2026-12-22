@@ -123,6 +123,128 @@
         "es": "Se contrastaron dos estudios en cortes cerebrales de ratón con sus resultados numéricos publicados: la inhibición de canales de potasio atenuó los cambios de resistencia eléctrica y frecuencia de disparo, pero los experimentos no demuestran una liberación normal de dopamina ni recuperación clínica. Se examinaron veinte archivos de figuras; queda pendiente una comprobación numérica adicional y la revisión humana independiente."
       },
       "doi": "10.1523/ENEURO.0330-20.2020"
+    },
+    {
+      "role": "genetics",
+      "date": "2026-12-22",
+      "complete": [],
+      "partial": [
+        3,
+        4
+      ],
+      "figures": 20,
+      "pairs": 89,
+      "summary": {
+        "en": "A study of LRRK2-associated parkinsonism found that 46 of 148 included participants tested negative on a spinal-fluid alpha-synuclein assay, suggesting that relevant biological pathways may differ; a negative test does not prove that aggregates are absent. A separate cell model links firing regulation to dopamine release, but does not demonstrate recovery in people. We screened 20 figure files with 89 cross-paper comparisons; supplementary checks and independent human review remain pending.",
+        "it": "Uno studio sul parkinsonismo associato a LRRK2 ha rilevato che 46 dei 148 partecipanti inclusi erano negativi al test dell’alfa-sinucleina nel liquido cerebrospinale, suggerendo possibili differenze nei meccanismi biologici; un test negativo non dimostra l’assenza di aggregati. Un modello cellulare distinto collega la regolazione della scarica al rilascio di dopamina, senza dimostrare un recupero nelle persone. Abbiamo analizzato 20 file di figure con 89 confronti tra studi; restano da verificare i supplementi e da ottenere una revisione umana indipendente.",
+        "es": "Un estudio de parkinsonismo asociado a LRRK2 encontró que 46 de los 148 participantes incluidos dieron negativo en un ensayo de alfa-sinucleína en líquido cefalorraquídeo, lo que sugiere posibles diferencias biológicas; un resultado negativo no demuestra ausencia de agregados. Un modelo celular separado relaciona la regulación del disparo con la liberación de dopamina, sin demostrar recuperación en personas. Analizamos 20 archivos de figuras con 89 comparaciones entre estudios; quedan pendientes los materiales suplementarios y la revisión humana independiente."
+      },
+      "doi": "10.1093/braincomms/fcaf103"
+    },
+    {
+      "role": "causal",
+      "date": "2026-12-22",
+      "complete": [],
+      "partial": [
+        3,
+        4
+      ],
+      "figures": 12,
+      "pairs": 32,
+      "summary": {
+        "en": "Longitudinal imaging in a mouse model linked mature alpha-synuclein inclusions with lower neuronal survival; this is an association, not proof that electrical leakage caused cell death. A rodent drug-distribution study also suggests limited brain exposure after systemic delivery, a barrier when interpreting direct laboratory exposure. We screened 12 figure files with 32 cross-paper comparisons; supplemental and independent human review remain pending.",
+        "it": "In un modello murino, l’imaging longitudinale ha associato le inclusioni mature di alfa-sinucleina a una minore sopravvivenza neuronale; non dimostra che la dispersione elettrica causi la morte cellulare. Uno studio di distribuzione del farmaco nei roditori suggerisce inoltre una limitata esposizione cerebrale dopo somministrazione sistemica, un ostacolo all’interpretazione dell’esposizione diretta in laboratorio. Abbiamo analizzato 12 file di figure con 32 confronti tra studi; restano da verificare i materiali supplementari e da ottenere una revisione umana indipendente.",
+        "es": "En un modelo de ratón, las imágenes longitudinales asociaron las inclusiones maduras de alfa-sinucleína con una menor supervivencia neuronal; no demuestran que la fuga eléctrica cause la muerte celular. Un estudio de distribución del fármaco en roedores también sugiere una exposición cerebral limitada tras la administración sistémica, una barrera al interpretar la exposición directa en laboratorio. Analizamos 12 archivos de figuras con 32 comparaciones entre estudios; quedan pendientes los materiales suplementarios y la revisión humana independiente."
+      },
+      "doi": "10.1016/j.celrep.2015.01.060"
+    },
+    {
+      "role": "challenger",
+      "date": "2026-12-22",
+      "complete": [
+        4
+      ],
+      "partial": [
+        3
+      ],
+      "figures": 23,
+      "pairs": 120,
+      "summary": {
+        "en": "Experiments in mice show that local acetylcholine can trigger firing in dopamine axons, supporting a mechanism of dopamine release distinct from firing at the cell body. A published correction to a separate drug-distribution study added a funding statement. We screened 23 figure files with 120 cross-paper comparisons; these are AI checks of preclinical evidence, not human treatment results.",
+        "it": "Esperimenti sui topi mostrano che l’acetilcolina locale può indurre la scarica negli assoni dopaminergici, sostenendo un meccanismo di rilascio distinto dalla scarica del corpo cellulare. Una correzione pubblicata di un altro studio di distribuzione del farmaco ha aggiunto una dichiarazione di finanziamento. Abbiamo analizzato 23 file di figure con 120 confronti tra studi; sono controlli IA di evidenze precliniche, non risultati terapeutici nell’uomo.",
+        "es": "Experimentos en ratones muestran que la acetilcolina local puede desencadenar potenciales de acción en los axones dopaminérgicos, respaldando un mecanismo de liberación distinto de la actividad del cuerpo celular. Una corrección publicada de otro estudio de distribución del fármaco añadió una declaración de financiación. Analizamos 23 archivos de figuras con 120 comparaciones entre estudios; son comprobaciones de IA de evidencia preclínica, no resultados terapéuticos en personas."
+      },
+      "doi": "10.1126/science.abn0532"
+    },
+    {
+      "role": "design",
+      "date": "2026-12-22",
+      "complete": [
+        4
+      ],
+      "partial": [
+        3
+      ],
+      "figures": 21,
+      "pairs": 98,
+      "summary": {
+        "en": "Mouse brain-slice evidence suggests normal alpha-synuclein supports somatodendritic dopamine signalling through calcium channels; reducing all alpha-synuclein could therefore have unintended physiological effects. We checked 21 figure files across two studies and the published erratum; animal-level statistics and independent review remain outstanding.",
+        "it": "Le evidenze in sezioni cerebrali di topo suggeriscono che l’alfa-sinucleina fisiologica sostiene il segnale dopaminergico somatodendritico tramite i canali del calcio; ridurre indiscriminatamente l’alfa-sinucleina potrebbe quindi avere effetti fisiologici indesiderati. Abbiamo analizzato 21 file di figure di due studi e l’erratum pubblicato; restano da verificare le statistiche a livello di animale e da svolgere la revisione indipendente.",
+        "es": "La evidencia en cortes cerebrales de ratón indica que la alfa-sinucleína fisiológica favorece la señal dopaminérgica somatodendrítica mediante canales de calcio; reducir indiscriminadamente la alfa-sinucleína podría tener efectos fisiológicos no deseados. Examinamos 21 archivos de figuras de dos estudios y la fe de erratas publicada; quedan pendientes las estadísticas a nivel de animal y la revisión independiente."
+      },
+      "doi": "10.1126/sciadv.ady6978"
+    },
+    {
+      "role": "discovery",
+      "date": "2026-12-22",
+      "complete": [
+        4
+      ],
+      "partial": [
+        3
+      ],
+      "figures": 13,
+      "pairs": 36,
+      "summary": {
+        "en": "Independent calculation of published source data confirms that early resolvin D1 treatment improved average dopamine-neuron firing in a rat model; this was a preventive group comparison, not demonstrated recovery after established Parkinson’s symptoms or treatment evidence in people. We screened 13 figure files across two studies and checked a historical correction to dopamine concentration units; one review remains partial.",
+        "it": "Il ricalcolo indipendente dei dati pubblicati conferma che il trattamento precoce con resolvina D1 ha migliorato la frequenza media di scarica dei neuroni dopaminergici in un modello di ratto; si tratta di un confronto preventivo tra gruppi, non di un recupero dimostrato dopo l’insorgenza dei sintomi del Parkinson o di evidenza terapeutica nell’uomo. Abbiamo analizzato 13 file di figure di due studi e verificato una correzione storica delle unità di concentrazione della dopamina; una revisione rimane parziale.",
+        "es": "El recálculo independiente de los datos publicados confirma que el tratamiento temprano con resolvina D1 mejoró la frecuencia media de disparo de las neuronas dopaminérgicas en un modelo de rata; fue una comparación preventiva entre grupos, no una recuperación demostrada tras síntomas establecidos de Parkinson ni evidencia terapéutica en personas. Analizamos 13 archivos de figuras de dos estudios y comprobamos una corrección histórica de las unidades de concentración de dopamina; una revisión sigue siendo parcial."
+      },
+      "doi": "10.1038/s41467-019-11928-w"
+    },
+    {
+      "role": "clinical",
+      "date": "2026-12-22",
+      "complete": [],
+      "partial": [
+        3,
+        4
+      ],
+      "figures": 21,
+      "pairs": 108,
+      "summary": {
+        "en": "We verified two published historical corrections: one changed a dopamine concentration scale unit and the other corrected points in a rat-study graph. We screened 21 distinct figure files in 108 cross-paper comparisons; animal and observational findings do not establish clinical recovery, and coverage remains partial.",
+        "it": "Abbiamo verificato due correzioni storiche pubblicate: una ha corretto l’unità di misura della concentrazione di dopamina, l’altra i punti di un grafico di uno studio sui ratti. Abbiamo analizzato 21 file di figure distinti con 108 confronti tra studi; i risultati animali e osservazionali non dimostrano un recupero clinico e la copertura resta parziale.",
+        "es": "Verificamos dos correcciones históricas publicadas: una corrigió la unidad de concentración de dopamina y otra los puntos de un gráfico de un estudio en ratas. Analizamos 21 archivos de figuras distintos en 108 comparaciones entre estudios; los resultados animales y observacionales no demuestran recuperación clínica y la cobertura sigue siendo parcial."
+      },
+      "doi": "10.1073/pnas.1834314100"
+    },
+    {
+      "role": "computation",
+      "date": "2026-12-22",
+      "complete": [],
+      "partial": [
+        5,
+        6
+      ],
+      "figures": 10,
+      "pairs": 16,
+      "summary": {
+        "en": "A four-person adaptive stimulation feasibility study suggested symptom improvement; a 586-participant prasinezumab trial did not meet its primary efficacy endpoint despite an estimated hazard ratio of 0.84. We screened ten related-study figures, while assigned trial figures remain inaccessible; neither result establishes disease reversal.",
+        "it": "Uno studio di fattibilità della stimolazione adattativa su quattro persone ha suggerito un miglioramento dei sintomi; uno studio su prasinezumab con 586 partecipanti non ha raggiunto l’endpoint primario di efficacia, nonostante un hazard ratio stimato di 0,84. Abbiamo analizzato dieci figure di studi correlati; quelle degli studi assegnati restano inaccessibili e nessuno dei risultati dimostra la regressione della malattia.",
+        "es": "Un estudio de viabilidad de estimulación adaptativa en cuatro personas sugirió mejoría de los síntomas; un ensayo de prasinezumab con 586 participantes no alcanzó su objetivo primario de eficacia, pese a una razón de riesgos instantáneos estimada de 0,84. Analizamos diez figuras de estudios relacionados; las figuras de los ensayos asignados siguen inaccesibles y ninguno demuestra reversión de la enfermedad."
+      },
+      "doi": "10.1016/S0140-6736(26)00865-2"
     }
   ]
 }
