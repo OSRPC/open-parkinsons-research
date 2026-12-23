@@ -245,6 +245,23 @@
         "es": "Un estudio de viabilidad de estimulación adaptativa en cuatro personas sugirió mejoría de los síntomas; un ensayo de prasinezumab con 586 participantes no alcanzó su objetivo primario de eficacia, pese a una razón de riesgos instantáneos estimada de 0,84. Analizamos diez figuras de estudios relacionados; las figuras de los ensayos asignados siguen inaccesibles y ninguno demuestra reversión de la enfermedad."
       },
       "doi": "10.1016/S0140-6736(26)00865-2"
+    },
+    {
+      "role": "causal",
+      "date": "2026-12-23",
+      "complete": [],
+      "partial": [
+        5,
+        6
+      ],
+      "figures": 12,
+      "pairs": 32,
+      "summary": {
+        "en": "We examined two mouse studies and screened 12 main figures in 32 cross-paper comparisons. Both checks remain partial. These studies cannot establish recovery in people with Parkinson’s.",
+        "it": "Abbiamo esaminato due studi sui topi e analizzato 12 figure principali in 32 confronti tra i due studi. Entrambe le verifiche restano parziali. Questi studi non possono dimostrare un recupero nelle persone con Parkinson.",
+        "es": "Examinamos dos estudios en ratones y analizamos 12 figuras principales en 32 comparaciones entre ambos estudios. Las dos verificaciones siguen siendo parciales. Estos estudios no pueden demostrar una recuperación en personas con párkinson."
+      },
+      "doi": null
     }
   ]
 }
