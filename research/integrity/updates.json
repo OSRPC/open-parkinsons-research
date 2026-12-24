@@ -262,6 +262,23 @@
         "es": "Examinamos dos estudios en ratones y analizamos 12 figuras principales en 32 comparaciones entre ambos estudios. Las dos verificaciones siguen siendo parciales. Estos estudios no pueden demostrar una recuperación en personas con párkinson."
       },
       "doi": null
+    },
+    {
+      "role": "challenger",
+      "date": "2026-12-24",
+      "complete": [],
+      "partial": [
+        5,
+        6
+      ],
+      "figures": 13,
+      "pairs": 40,
+      "summary": {
+        "en": "We checked two studies in part. We screened 13 figure files from two related mouse studies and compared 40 pairs across those papers. We could not check the original figures of the two assigned studies.",
+        "it": "Abbiamo verificato in parte due studi. Abbiamo analizzato 13 file di figure di due studi correlati sui topi e confrontato 40 coppie di immagini tra i due lavori. Non abbiamo potuto controllare le figure originali dei due studi assegnati.",
+        "es": "Revisamos parcialmente dos estudios. Analizamos 13 archivos de figuras de dos estudios relacionados en ratones y comparamos 40 pares de imágenes entre ambos trabajos. No pudimos comprobar las figuras originales de los dos estudios asignados."
+      },
+      "doi": null
     }
   ]
 }
