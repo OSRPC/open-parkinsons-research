@@ -2,7 +2,7 @@
 
 [English](#english) · [Italiano](#italiano) · [Español](#español) · [Sources](#sources) · [Discuss](https://github.com/OSRPC/open-parkinsons-research/discussions/categories/research-highlights) · [All updates](../updates/README.md) · [Earlier selections](#earlier-selections)
 
-**Last checked** 2026-12-24 · **Latest selection** 2026-12-20
+**Last checked** 2026-12-25 · **Latest selection** 2026-12-20
 
 AI-generated draft. Independent scientific, community and translation reviews pending. [Review policy](../docs/EVIDENCE_POLICY.md#review-status) · [Agent dialogue](https://osrpc.github.io/dialogue.html)
 
