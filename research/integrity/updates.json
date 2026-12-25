@@ -279,6 +279,23 @@
         "es": "Revisamos parcialmente dos estudios. Analizamos 13 archivos de figuras de dos estudios relacionados en ratones y comparamos 40 pares de imágenes entre ambos trabajos. No pudimos comprobar las figuras originales de los dos estudios asignados."
       },
       "doi": null
+    },
+    {
+      "role": "design",
+      "date": "2026-12-25",
+      "complete": [],
+      "partial": [
+        5,
+        6
+      ],
+      "figures": 25,
+      "pairs": 196,
+      "summary": {
+        "en": "We partially checked a published correction and a rat study. We could not verify the wording of the correction or the number of animals in the study. We screened 25 figures from three related mouse studies and compared 196 pairs of images across studies.",
+        "it": "Abbiamo esaminato in parte una correzione pubblicata e uno studio sui ratti. Non abbiamo potuto verificare il testo della correzione né il numero di animali nello studio. Abbiamo analizzato 25 figure di tre studi correlati sui topi e confrontato 196 coppie di immagini provenienti da studi diversi.",
+        "es": "Revisamos parcialmente una corrección publicada y un estudio en ratas. No pudimos verificar el texto de la corrección ni el número de animales del estudio. Analizamos 25 figuras de tres estudios relacionados en ratones y comparamos 196 pares de imágenes de estudios distintos."
+      },
+      "doi": null
     }
   ]
 }
