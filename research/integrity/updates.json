@@ -296,6 +296,23 @@
         "es": "Revisamos parcialmente una corrección publicada y un estudio en ratas. No pudimos verificar el texto de la corrección ni el número de animales del estudio. Analizamos 25 figuras de tres estudios relacionados en ratones y comparamos 196 pares de imágenes de estudios distintos."
       },
       "doi": null
+    },
+    {
+      "role": "discovery",
+      "date": "2026-12-26",
+      "complete": [],
+      "partial": [
+        5,
+        6
+      ],
+      "figures": 30,
+      "pairs": 293,
+      "summary": {
+        "en": "We partially checked two animal studies and screened 30 figure files, including 293 comparisons across papers. The mouse study measured short-term changes in nerve signals. Only the abstract was available for the rat study, so we could not check its figures or group sizes.",
+        "it": "Abbiamo esaminato in parte due studi su animali e analizzato 30 file di figure, con 293 confronti tra articoli diversi. Lo studio sui topi ha misurato variazioni a breve termine dei segnali nervosi. Per lo studio sui ratti era disponibile solo il riassunto, quindi non abbiamo potuto verificare le figure né il numero di animali per gruppo.",
+        "es": "Revisamos parcialmente dos estudios en animales y analizamos 30 archivos de figuras, con 293 comparaciones entre artículos distintos. El estudio en ratones midió cambios a corto plazo en las señales nerviosas. Del estudio en ratas solo estaba disponible el resumen, por lo que no pudimos comprobar las figuras ni el número de animales por grupo."
+      },
+      "doi": "10.1016/j.celrep.2025.116555"
     }
   ]
 }
