@@ -313,6 +313,23 @@
         "es": "Revisamos parcialmente dos estudios en animales y analizamos 30 archivos de figuras, con 293 comparaciones entre artículos distintos. El estudio en ratones midió cambios a corto plazo en las señales nerviosas. Del estudio en ratas solo estaba disponible el resumen, por lo que no pudimos comprobar las figuras ni el número de animales por grupo."
       },
       "doi": "10.1016/j.celrep.2025.116555"
+    },
+    {
+      "role": "clinical",
+      "date": "2026-12-27",
+      "complete": [],
+      "partial": [
+        5,
+        6
+      ],
+      "figures": 25,
+      "pairs": 213,
+      "summary": {
+        "en": "We checked two assigned publications and related studies, screening 25 distinct figure files in 213 comparisons between papers. The mouse study examined local serotonin signalling, while the older human study examined autonomic responses. Coverage remains partial, including abstract-only access to the older paper, and the evidence examined does not establish clinical recovery in Parkinson’s.",
+        "it": "Abbiamo esaminato due pubblicazioni assegnate e studi correlati, analizzando 25 file di figure distinti in 213 confronti tra studi. Lo studio sui topi ha esaminato la segnalazione locale della serotonina, mentre il lavoro clinico più datato ha valutato le risposte autonomiche. La copertura rimane parziale, con accesso al solo abstract del lavoro più datato, e le evidenze esaminate non dimostrano un recupero clinico nel Parkinson.",
+        "es": "Examinamos dos publicaciones asignadas y estudios relacionados, analizando 25 archivos de figuras distintos en 213 comparaciones entre estudios. El estudio en ratones examinó la señalización local de la serotonina, mientras que el estudio clínico anterior evaluó las respuestas autonómicas. La cobertura sigue siendo parcial, con acceso solo al resumen del trabajo anterior, y la evidencia examinada no demuestra recuperación clínica en el Parkinson."
+      },
+      "doi": "10.1038/s41467-026-70359-6"
     }
   ]
 }
