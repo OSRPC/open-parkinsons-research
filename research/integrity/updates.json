@@ -347,6 +347,23 @@
         "es": "Dos estudios anteriores solo estaban disponibles en parte. Estudios de laboratorio separados dejan abierta la cuestión de si la eliminación selectiva de la alfa-sinucleína anómala puede revertir los cambios eléctricos y restablecer la liberación de dopamina en las mismas neuronas."
       },
       "doi": "10.1523/ENEURO.0330-20.2020"
+    },
+    {
+      "role": "challenger",
+      "date": "2026-12-28",
+      "complete": [],
+      "partial": [
+        7,
+        8
+      ],
+      "figures": 24,
+      "pairs": 191,
+      "summary": {
+        "en": "Two animal studies linked the electrical activity of dopamine neurons to their energy supply. Access to both was partial. We screened 24 figure files from three related studies, including 191 comparisons between papers.",
+        "it": "Due studi su animali hanno collegato l’attività elettrica dei neuroni dopaminergici alla disponibilità di energia. L’accesso a entrambi è stato parziale. Abbiamo esaminato 24 file di figure di tre studi correlati, con 191 confronti tra lavori diversi.",
+        "es": "Dos estudios en animales relacionaron la actividad eléctrica de las neuronas dopaminérgicas con la disponibilidad de energía. El acceso a ambos fue parcial. Examinamos 24 archivos de figuras de tres estudios relacionados, con 191 comparaciones entre publicaciones."
+      },
+      "doi": "10.1093/emboj/18.4.833"
     }
   ]
 }
