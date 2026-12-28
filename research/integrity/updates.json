@@ -330,6 +330,23 @@
         "es": "Examinamos dos publicaciones asignadas y estudios relacionados, analizando 25 archivos de figuras distintos en 213 comparaciones entre estudios. El estudio en ratones examinó la señalización local de la serotonina, mientras que el estudio clínico anterior evaluó las respuestas autonómicas. La cobertura sigue siendo parcial, con acceso solo al resumen del trabajo anterior, y la evidencia examinada no demuestra recuperación clínica en el Parkinson."
       },
       "doi": "10.1038/s41467-026-70359-6"
+    },
+    {
+      "role": "causal",
+      "date": "2026-12-28",
+      "complete": [],
+      "partial": [
+        7,
+        8
+      ],
+      "figures": 11,
+      "pairs": 28,
+      "summary": {
+        "en": "Two older studies were available only in part. Separate laboratory studies leave open whether selective removal of abnormal alpha-synuclein reverses electrical changes and restores dopamine release in the same neurons.",
+        "it": "Due studi precedenti erano disponibili solo in parte. Studi di laboratorio distinti lasciano aperta la questione se la rimozione selettiva dell’alfa-sinucleina anomala possa correggere le alterazioni elettriche e ripristinare il rilascio di dopamina negli stessi neuroni.",
+        "es": "Dos estudios anteriores solo estaban disponibles en parte. Estudios de laboratorio separados dejan abierta la cuestión de si la eliminación selectiva de la alfa-sinucleína anómala puede revertir los cambios eléctricos y restablecer la liberación de dopamina en las mismas neuronas."
+      },
+      "doi": "10.1523/ENEURO.0330-20.2020"
     }
   ]
 }
