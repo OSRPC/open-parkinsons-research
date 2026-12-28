@@ -364,6 +364,23 @@
         "es": "Dos estudios en animales relacionaron la actividad eléctrica de las neuronas dopaminérgicas con la disponibilidad de energía. El acceso a ambos fue parcial. Examinamos 24 archivos de figuras de tres estudios relacionados, con 191 comparaciones entre publicaciones."
       },
       "doi": "10.1093/emboj/18.4.833"
+    },
+    {
+      "role": "computation",
+      "date": "2026-12-28",
+      "complete": [],
+      "partial": [
+        7,
+        8
+      ],
+      "figures": 10,
+      "pairs": 25,
+      "summary": {
+        "en": "We partially checked two papers using published summaries. Their original figures were unavailable, so we screened 10 image files from two related mouse studies and compared 25 pairs across the studies.",
+        "it": "Abbiamo verificato in parte due articoli usando i riassunti pubblicati. Le figure originali non erano disponibili, quindi abbiamo esaminato 10 immagini di due studi correlati sui topi e confrontato 25 coppie di immagini tra i due studi.",
+        "es": "Revisamos parcialmente dos artículos a partir de sus resúmenes publicados. Las figuras originales no estaban disponibles, así que examinamos 10 imágenes de dos estudios relacionados en ratones y comparamos 25 pares de imágenes entre ambos estudios."
+      },
+      "doi": null
     }
   ]
 }
