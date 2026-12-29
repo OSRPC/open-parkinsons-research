@@ -1,0 +1,351 @@
+{
+  "version": "1.0",
+  "citations": {
+    "10.1093/braincomms/fcaf103": "Chahine (2025)",
+    "10.1007/s00401-025-02871-w": "Jensen (2025)",
+    "10.1007/s00401-025-02872-9": "Sekiya (2025)",
+    "10.1007/s00401-023-02663-0": "Bentivenga (2024)",
+    "10.1007/s00401-026-03026-1": "Kaya (2026)",
+    "10.1111/bpa.70024": "Kim (2025)",
+    "10.1002/mds.27646": "Kang (2019)",
+    "10.1002/mds.70509": "Coughlin (2026)",
+    "10.1111/ene.70165": "Bräuer (2025)",
+    "10.1186/s13024-023-00613-8": "Bellomo (2023)",
+    "10.1002/2211-5463.12844": "Ruf (2020)",
+    "10.1093/brain/awv040": "Roberts (2015)",
+    "10.1038/s41531-025-01111-y": "Otero-Jimenez (2025)",
+    "10.3390/cells10010139": "Fenyi (2021)",
+    "10.1002/mds.29284": "Garrido (2023)",
+    "10.1002/ana.26453": "Arnold (2022)",
+    "10.1186/s40478-025-02195-6": "Baranová (2026)",
+    "10.1111/j.1460-9568.2010.07266.x": "Feng (2010)",
+    "10.1523/ENEURO.0330-20.2020": "Hill (2021)",
+    "10.1038/s41531-026-01478-6": "Del Popolo (2026)",
+    "10.1113/JP288914": "Tomagra (2026)",
+    "10.1073/pnas.1309143110": "Janezic (2013)",
+    "10.1126/science.abn0532": "Liu (2022)",
+    "10.1038/s41593-025-01906-5": "Zhang (2025)",
+    "10.1038/nn.3185": "Schiemann (2012)",
+    "10.1111/acel.13618": "Liu (2022)",
+    "10.1111/j.1471-4159.2011.07358.x": "Patel (2011)",
+    "10.1038/nn1570": "Liss (2005)",
+    "10.1016/j.nbd.2019.104525": "Patterson (2019)",
+    "10.1523/JNEUROSCI.20-13-05102.2000": "Song (2000)",
+    "10.7554/eLife.55729": "Kramer (2020)",
+    "10.1038/s41467-018-04422-2": "Ludtmann (2018)",
+    "10.1074/jbc.M114.631556": "Choi (2015)",
+    "10.7554/eLife.58359": "Banerjee (2020)",
+    "10.1038/s41467-023-39805-7": "Delignat-Lavaud (2023)",
+    "10.1523/JNEUROSCI.2652-05.2005": "Bao (2005)",
+    "10.1186/s40478-021-01203-9": "Lin (2021)",
+    "10.64898/2026.03.11.711038": "Cramb (2026) · preprint",
+    "10.1038/s41531-021-00210-w": "Dagra (2021)",
+    "10.1093/brain/awab076": "Caló (2021)",
+    "10.1126/sciadv.ady6978": "Choi (2026)",
+    "10.1172/jci.insight.135633": "Cole (2021)",
+    "10.1016/j.celrep.2015.01.060": "Osterberg (2015)",
+    "10.1038/s41591-024-03101-8": "Eijsvogel (2024)",
+    "10.1016/S0140-6736(26)00865-2": "Nikolcheva (2026)",
+    "10.1038/s41531-023-00444-w": "Ramalingam (2023)",
+    "10.1371/journal.pone.0252635": "Elfarrash (2021)",
+    "10.1093/braincomms/fcag065": "Bechkos (2026)",
+    "10.1016/j.brs.2024.02.005": "Lee (2024)",
+    "10.1007/s00401-020-02227-6": "Wu (2020)",
+    "10.1091/mbc.E12-12-0903": "Hara (2013)",
+    "10.1073/pnas.2013652117": "Somayaji (2020)",
+    "10.1371/journal.pone.0036397": "Platt (2012)",
+    "10.1186/s12883-024-03822-w": "Saeda (2024)",
+    "10.1016/j.parkreldis.2014.01.003": "Nakamura (2014)",
+    "10.1212/WNL.58.8.1247": "Goldstein (2002)",
+    "10.1093/brain/awaa238": "Horsager (2020)",
+    "10.3390/medicina62061116": "Pilateris (2026)",
+    "10.1212/WNL.0000000000213470": "Baldelli (2025)",
+    "10.1093/sleep/zsaf087": "Taha (2025)",
+    "10.1212/WNL.0000000000002030": "Gibbons (2015)",
+    "10.1111/acel.70881": "Aging Cell (2026) · corrigendum",
+    "10.1126/sciadv.aeh5172": "Science Advances (2026) · corrigendum",
+    "10.1016/S0140-6736(26)01301-2": "The Lancet (2026) · corrigendum",
+    "10.1523/JNEUROSCI.3041-12.2013": "Schmitz (2013)",
+    "10.1038/s41586-023-05995-9": "Krok (2023)",
+    "10.3389/fncel.2025.1681044": "Seddon (2025)",
+    "10.1002/jnr.22611": "Lam (2011)",
+    "10.1093/brain/awq132": "Garcia-Reitböck (2010)",
+    "10.1038/s42003-022-03488-5": "Klein Herenbrink (2022)",
+    "10.1523/JNEUROSCI.2559-04.2004": "Yavich (2004)",
+    "10.1523/JNEUROSCI.6194-10.2011": "Anwar (2011)",
+    "10.1016/j.jbc.2021.101375": "Ninkina (2021)",
+    "10.1007/s10286-016-0393-3": "Finucane (2017)",
+    "10.1016/S0002-9343(97)89517-4": "Ward (1996)",
+    "10.1111/ene.16061": "Cani (2024)",
+    "10.3390/ijms22115999": "Goldstein (2021)",
+    "10.1111/j.1471-4159.2012.07924.x": "Goldstein (2012)",
+    "10.1111/jnc.12345": "Goldstein (2013)",
+    "10.1212/WNL.0000000000218226": "Goldstein (2026)",
+    "10.1038/srep40699": "Plotegher (2017)",
+    "10.1038/s41531-023-00485-1": "Masato (2023)",
+    "10.1172/JCI72176": "Liu (2014)",
+    "10.1074/jbc.M115.686584": "Follmer (2015)",
+    "10.1371/journal.pone.0014292": "van Rooijen (2010)",
+    "10.1039/C1MB05293D": "Stöckl (2012)"
+  },
+  "cards": {
+    "HYP-001": {
+      "updated": "2026-12-17",
+      "study": "10.1093/braincomms/fcaf103",
+      "journal": "Brain Communications",
+      "en": {
+        "topic": "Spinal fluid testing",
+        "question": "Can a negative test miss some forms of alpha-synuclein?",
+        "context": "Some people have parkinsonism linked to changes in the LRRK2 gene. A spinal fluid test looks for a protein’s ability to make more of the same protein clump together.",
+        "observed": "Of 148 people with LRRK2-related parkinsonism, 46 tested negative and 102 tested positive.",
+        "limit": "A negative result could mean the clumps are absent or that some forms are hard to detect in spinal fluid.",
+        "test": "Compare brain tissue and spinal fluid from the same people. Finding no excess of hard-to-detect clumps in those who tested negative compared with controls would weaken this explanation.",
+        "change": "The comparison now accounts for abnormalities in both nerve cell bodies and their extensions. The necessary linked data are still missing."
+      },
+      "it": {
+        "topic": "Test sul liquido cerebrospinale",
+        "question": "Un test negativo può non rilevare alcune forme di alfa-sinucleina?",
+        "context": "In alcune persone il parkinsonismo è legato a varianti del gene LRRK2. Il test cerca nel liquido che circonda il cervello la capacità della proteina di far aggregare altre molecole.",
+        "observed": "In un gruppo di 148 persone con parkinsonismo associato a LRRK2, il test è risultato negativo in 46 e positivo in 102.",
+        "limit": "Un risultato negativo potrebbe dipendere dall’assenza di aggregati oppure dalla scarsa capacità del test di rilevare alcune forme della proteina nel liquido.",
+        "test": "Confrontare il test e il tessuto cerebrale delle stesse persone. Se chi ha un test negativo non presenta più aggregati difficili da rilevare rispetto ai controlli, l’ipotesi si indebolisce.",
+        "change": "Il confronto ora tiene conto delle alterazioni sia nel corpo dei neuroni sia nei loro prolungamenti. Mancano ancora dati riferiti alle stesse persone."
+      },
+      "es": {
+        "topic": "Análisis del líquido cefalorraquídeo",
+        "question": "¿Puede un resultado negativo pasar por alto algunas formas de alfa-sinucleína?",
+        "context": "Algunas personas presentan parkinsonismo asociado a variantes del gen LRRK2. La prueba busca en el líquido que rodea el cerebro la capacidad de una proteína para hacer que otras moléculas de esa proteína se agrupen.",
+        "observed": "De 148 personas con parkinsonismo asociado a LRRK2, 46 dieron negativo y 102 positivo.",
+        "limit": "Un resultado negativo puede indicar que no hay agregados o que algunas formas son difíciles de detectar en el líquido.",
+        "test": "Comparar tejido cerebral y líquido de las mismas personas. La hipótesis perdería fuerza si quienes dieron negativo no presentaran más agregados difíciles de detectar que el grupo de control.",
+        "change": "La comparación ahora considera alteraciones tanto en el cuerpo de las neuronas como en sus prolongaciones. Aún faltan datos vinculados de las mismas personas."
+      }
+    },
+    "HYP-002": {
+      "updated": "2026-12-17",
+      "study": "10.1523/ENEURO.0330-20.2020",
+      "journal": "eNeuro",
+      "en": {
+        "topic": "Electrical leakage",
+        "question": "Does a neuron that leaks more current release less dopamine?",
+        "context": "Dopamine carries messages between nerve cells. If more current passes through a cell’s membrane, the same input can produce a smaller electrical response.",
+        "observed": "In mouse brain tissue, dopamine neurons exposed to clumps of alpha-synuclein showed lower electrical resistance and fired fewer impulses per second.",
+        "limit": "The study measured an electrical change. It remains unclear whether this change also reduces dopamine release from those same cells.",
+        "test": "Compare dopamine release for the same input. Normal release despite clear electrical leakage would weaken the proposed link.",
+        "change": "The latest revision separates a change in a cell marker from lasting survival. An electrical improvement alone cannot establish that the cells live longer."
+      },
+      "it": {
+        "topic": "Dispersione elettrica",
+        "question": "Un neurone che disperde più corrente rilascia meno dopamina?",
+        "context": "La dopamina trasmette messaggi tra cellule nervose. Se la membrana lascia passare più corrente, lo stesso stimolo può produrre una risposta elettrica più debole.",
+        "observed": "In sezioni di cervello di topo, dopo l’introduzione di aggregati di alfa-sinucleina, i neuroni hanno opposto meno resistenza alla corrente e generato meno impulsi al secondo.",
+        "limit": "Lo studio documenta un cambiamento elettrico. Resta da capire se questo cambiamento riduca anche la dopamina liberata dagli stessi neuroni.",
+        "test": "Confrontare la quantità di dopamina rilasciata a parità di stimolo. Un rilascio invariato, pur in presenza di una chiara dispersione, indebolirebbe il legame proposto.",
+        "change": "L’ultima revisione distingue la variazione di un marcatore dalla sopravvivenza nel tempo. Un miglioramento elettrico da solo non dimostra che le cellule vivano più a lungo."
+      },
+      "es": {
+        "topic": "Pérdida de corriente eléctrica",
+        "question": "¿Una neurona que pierde más corriente libera menos dopamina?",
+        "context": "La dopamina transmite mensajes entre neuronas. Si pasa más corriente a través de la membrana, un mismo estímulo puede producir una respuesta eléctrica más débil.",
+        "observed": "En tejido cerebral de ratón, las neuronas expuestas a agregados de alfa-sinucleína mostraron menor resistencia eléctrica y generaron menos impulsos por segundo.",
+        "limit": "El estudio documenta un cambio eléctrico. Queda por saber si ese cambio también reduce la liberación de dopamina en las mismas células.",
+        "test": "Comparar la dopamina liberada ante el mismo estímulo. Una liberación normal pese a una clara pérdida de corriente debilitaría la hipótesis.",
+        "change": "La última revisión distingue los cambios en un marcador celular de la supervivencia a largo plazo. Una mejora eléctrica por sí sola no demuestra que las células vivan más tiempo."
+      }
+    },
+    "HYP-003": {
+      "updated": "2026-12-19",
+      "study": "10.1523/JNEUROSCI.20-13-05102.2000",
+      "journal": "Journal of Neuroscience",
+      "en": {
+        "topic": "Recovery or compensation",
+        "question": "When dopamine release improves, which neurons are responsible?",
+        "context": "Two different things could raise total dopamine output. The struggling cells might recover, or other cells might take over some of their work.",
+        "observed": "After partial injury in primates, researchers found branching of nerve fibres consistent with compensation.",
+        "limit": "A regional average cannot tell us whether previously impaired nerve endings started transmitting signals again.",
+        "test": "Follow the same endings over time. If only new branches account for the improvement, the original endings have not demonstrated recovery.",
+        "change": "The revised question distinguishes starting an impulse from getting it to the original nerve ending. New branches count as compensation."
+      },
+      "it": {
+        "topic": "Recupero o compensazione",
+        "question": "Quando il rilascio di dopamina migliora, quali neuroni ne sono responsabili?",
+        "context": "Un miglioramento della quantità totale di dopamina può avere due spiegazioni. Le cellule in difficoltà possono riprendersi, oppure altre cellule possono compensare.",
+        "observed": "Dopo una lesione parziale in primati, i ricercatori hanno osservato nuove ramificazioni delle fibre nervose compatibili con un meccanismo di compensazione.",
+        "limit": "La media di un’intera regione del cervello non ci dice se le terminazioni nervose che funzionavano male siano tornate a trasmettere il segnale.",
+        "test": "Seguire nel tempo le stesse terminazioni. Se il miglioramento dipendesse solo dalle nuove ramificazioni, non potremmo attribuirlo al recupero di quelle inizialmente in difficoltà.",
+        "change": "La revisione distingue la generazione dell’impulso dal suo arrivo alla terminazione originale. Le nuove ramificazioni sono considerate una forma di compensazione."
+      },
+      "es": {
+        "topic": "Recuperación o compensación",
+        "question": "Cuando mejora la liberación de dopamina, ¿qué neuronas son responsables?",
+        "context": "La cantidad total puede aumentar por dos motivos. Las células afectadas podrían recuperarse u otras células podrían compensar su función.",
+        "observed": "Tras una lesión parcial en primates, los investigadores observaron ramificaciones de las fibras nerviosas compatibles con un mecanismo de compensación.",
+        "limit": "El promedio de toda una región no revela si las terminaciones afectadas volvieron a transmitir señales.",
+        "test": "Seguir las mismas terminaciones en el tiempo. Si la mejora procediera solo de ramas nuevas, no se podría atribuir a la recuperación de las terminaciones originales.",
+        "change": "La revisión distingue el inicio del impulso de su llegada a la terminación original. Las ramas nuevas cuentan como compensación."
+      }
+    },
+    "HYP-004": {
+      "updated": "2026-12-17",
+      "study": "10.1038/s41467-018-04422-2",
+      "journal": "Nature Communications",
+      "en": {
+        "topic": "Energy and electrical activity",
+        "question": "Does helping a neuron produce energy make signal recovery last longer?",
+        "context": "Neurons need energy to keep sending signals. The question concerns cells that struggle both to respond electrically and to produce energy.",
+        "observed": "In cell models, small clumps of alpha-synuclein interfered with a protein involved in energy production and promoted pore opening inside mitochondria.",
+        "limit": "Mitochondria produce energy inside the cell. Changes in their membranes do not establish an electrical leak across the cell’s outer membrane.",
+        "test": "Compare dopamine release during repeated activity. Supporting energy production and correcting the electrical problem together should work longer than either alone without reducing cell survival. No additional benefit would weaken this prediction.",
+        "change": "The revised comparison asks how promptly dopamine is released. Dopamine can accumulate even when the timing remains abnormal."
+      },
+      "it": {
+        "topic": "Energia e attività elettrica",
+        "question": "Aiutare un neurone a produrre energia rende più duraturo il recupero del segnale?",
+        "context": "Per continuare a inviare segnali, un neurone consuma energia. La domanda riguarda cellule che hanno sia una risposta elettrica alterata sia difficoltà a produrre energia.",
+        "observed": "In modelli cellulari, piccoli aggregati di alfa-sinucleina hanno interferito con una proteina coinvolta nella produzione di energia e favorito l’apertura di un poro nei mitocondri.",
+        "limit": "I mitocondri producono energia all’interno della cellula. Un cambiamento della loro membrana non dimostra che la membrana esterna del neurone disperda corrente.",
+        "test": "Confrontare il rilascio di dopamina durante stimoli ripetuti. Il sostegno energetico insieme alla correzione elettrica dovrebbe dare risultati più duraturi di ciascuno dei due interventi da solo, senza ridurre la sopravvivenza cellulare. In assenza di un vantaggio, la previsione si indebolirebbe.",
+        "change": "Il confronto ora considera anche la rapidità del rilascio. La dopamina può accumularsi anche se la risposta continua ad arrivare in ritardo."
+      },
+      "es": {
+        "topic": "Energía y actividad eléctrica",
+        "question": "¿Ayudar a la neurona a producir energía permite que la recuperación de la señal dure más?",
+        "context": "Las neuronas necesitan energía para seguir enviando señales. La pregunta se refiere a células con una respuesta eléctrica alterada y dificultades para producir energía.",
+        "observed": "En modelos celulares, pequeños agregados de alfa-sinucleína interfirieron con una proteína que participa en la producción de energía y favorecieron la apertura de un poro en las mitocondrias.",
+        "limit": "Las mitocondrias producen energía dentro de la célula. Un cambio en su membrana no demuestra que la membrana externa de la neurona pierda corriente.",
+        "test": "Comparar la liberación de dopamina durante estímulos repetidos. La combinación de apoyo energético y corrección eléctrica debería durar más que cada medida por separado sin reducir la supervivencia celular. Si no aporta una ventaja, la predicción pierde fuerza.",
+        "change": "Ahora se evalúa también la rapidez de la liberación. La dopamina puede acumularse aunque la respuesta siga llegando tarde."
+      }
+    },
+    "HYP-005": {
+      "updated": "2026-12-20",
+      "study": "10.1186/s40478-021-01203-9",
+      "journal": "Acta Neuropathologica Communications",
+      "en": {
+        "topic": "Dopamine per impulse",
+        "question": "Can a nerve ending release more dopamine for the same number of arriving impulses?",
+        "context": "An electrical impulse can trigger dopamine release when it reaches the end of a neuron. Counting impulses only where they start can be misleading.",
+        "observed": "Neurons grown from a donor with a triplication of the SNCA gene showed a weaker dopamine signal after stimulation than cells from a relative used for comparison.",
+        "limit": "The signal also depends on how much dopamine is taken back up and how many impulses actually arrive. A single family comparison cannot represent all forms of Parkinson’s.",
+        "test": "Check whether total release and release per impulse both increase with similar uptake, arriving impulses and numbers of working endings. A gain that disappears after these checks would weaken the hypothesis.",
+        "change": "A larger percentage change in the sensor reading can reflect its starting value. The comparison now requires an independent measure of dopamine output."
+      },
+      "it": {
+        "topic": "Dopamina per impulso",
+        "question": "A parità di impulsi ricevuti, una terminazione nervosa può liberare più dopamina?",
+        "context": "Un impulso elettrico può innescare il rilascio di dopamina quando raggiunge l’estremità del neurone. Contare solo gli impulsi generati all’origine può essere fuorviante.",
+        "observed": "In neuroni coltivati a partire da cellule di una persona con una triplicazione del gene SNCA, i ricercatori hanno rilevato un segnale di dopamina più debole dopo la stimolazione rispetto al controllo familiare.",
+        "limit": "Il segnale dipende anche da quanta dopamina viene riassorbita e da quanti impulsi arrivano davvero. Un singolo confronto familiare non rappresenta tutte le forme di Parkinson.",
+        "test": "Verificare se aumentano sia la quantità totale rilasciata sia quella per impulso, a parità di impulsi arrivati, riassorbimento e numero di terminazioni funzionanti. Se il vantaggio scompare, l’ipotesi si indebolisce.",
+        "change": "Una variazione percentuale più ampia del segnale può dipendere dal valore iniziale del sensore. Ora si richiede una misura indipendente della dopamina rilasciata."
+      },
+      "es": {
+        "topic": "Dopamina por impulso",
+        "question": "¿Puede una terminación nerviosa liberar más dopamina si recibe el mismo número de impulsos?",
+        "context": "Un impulso eléctrico puede provocar la liberación de dopamina al llegar al extremo de la neurona. Contar solo los impulsos que se originan en la célula puede inducir a error.",
+        "observed": "En neuronas cultivadas a partir de células de una persona con triplicación del gen SNCA, la señal de dopamina tras la estimulación fue menor que en las células de un familiar de control.",
+        "limit": "También influyen la cantidad de dopamina que se reabsorbe y los impulsos que llegan. Una sola comparación familiar no representa todas las formas de párkinson.",
+        "test": "Comprobar si aumentan tanto la cantidad total como la liberada por impulso, con una reabsorción, un número de impulsos y unas terminaciones funcionales comparables. Si la diferencia desaparece, la hipótesis pierde fuerza.",
+        "change": "Un mayor cambio porcentual del sensor puede depender de su valor inicial. Ahora se pide una medición independiente de la dopamina liberada."
+      }
+    },
+    "HYP-006": {
+      "updated": "2026-12-19",
+      "study": "10.1093/brain/awab076",
+      "journal": "Brain",
+      "related": "10.1523/ENEURO.0330-20.2020",
+      "relatedJournal": "eNeuro",
+      "en": {
+        "topic": "Alpha-synuclein and recovery",
+        "question": "Does reducing alpha-synuclein clumps help impaired neurons release more dopamine?",
+        "context": "Alpha-synuclein is a protein found in neurons. We want to know whether selectively reducing abnormal forms while preserving normal ones helps cells that have already lost some function.",
+        "observed": "In genetically modified mice, an intervention involving the protein CSPα reduced clumps at nerve junctions and restored normal dopamine release.",
+        "limit": "A separate study in mouse tissue found that clumps changed electrical responses. It remains unclear whether reducing clumps corrects electrical leakage and whether this explains restored dopamine release in the same neurons.",
+        "test": "Follow the same impaired cells. If dopamine release returned to normal while electrical leakage persisted, electrical recovery would not explain that result.",
+        "change": "The revised question distinguishes recovery after prolonged activity from the ability to keep up during rapid bursts. Both timing and absolute release matter."
+      },
+      "it": {
+        "topic": "Alfa-sinucleina e recupero",
+        "question": "Ridurre gli aggregati di alfa-sinucleina aiuta i neuroni già in difficoltà a rilasciare più dopamina?",
+        "context": "L’alfa-sinucleina è una proteina presente nei neuroni. Vorremmo capire se ridurne le forme anomale, preservando quelle normali, aiuti le cellule che hanno già perso parte della loro funzione.",
+        "observed": "In topi geneticamente modificati, un intervento sulla proteina CSPα ha ridotto gli aggregati nelle sinapsi e riportato il rilascio di dopamina a livelli normali.",
+        "limit": "In un altro studio su tessuto di topo, gli aggregati hanno alterato la risposta elettrica. Resta da dimostrare se, negli stessi neuroni, la riduzione degli aggregati corregga la dispersione elettrica e se questo spieghi il recupero del rilascio di dopamina.",
+        "test": "Seguire gli stessi neuroni già compromessi. Se la dopamina tornasse a livelli normali mentre la dispersione restasse invariata, il recupero elettrico non spiegherebbe quel risultato.",
+        "change": "La revisione distingue il recupero dopo uno sforzo prolungato dalla capacità di rispondere a impulsi ravvicinati. Contano sia i tempi sia la quantità assoluta di dopamina rilasciata."
+      },
+      "es": {
+        "topic": "Alfa-sinucleína y recuperación",
+        "question": "¿Reducir los agregados de alfa-sinucleína ayuda a las neuronas afectadas a liberar más dopamina?",
+        "context": "La alfa-sinucleína es una proteína presente en las neuronas. Queremos saber si reducir sus formas anómalas y conservar las normales ayuda a las células que ya han perdido parte de su función.",
+        "observed": "En ratones modificados genéticamente, una intervención sobre la proteína CSPα redujo los agregados en las conexiones neuronales y restableció la liberación normal de dopamina.",
+        "limit": "Otro estudio en tejido de ratón observó que los agregados alteraban la respuesta eléctrica. Falta demostrar si reducirlos corrige la pérdida de corriente y si esto explica la recuperación de la liberación de dopamina en las mismas neuronas.",
+        "test": "Seguir las mismas células afectadas. Si la liberación de dopamina volviera a la normalidad mientras persistiera la pérdida de corriente, la recuperación eléctrica no explicaría ese resultado.",
+        "change": "La revisión distingue la recuperación tras una actividad prolongada de la capacidad de responder a ráfagas rápidas. Importan tanto el momento de la liberación como la cantidad absoluta."
+      }
+    },
+    "HYP-007": {
+      "updated": "2026-12-19",
+      "study": "10.1186/s12883-024-03822-w",
+      "journal": "BMC Neurology",
+      "en": {
+        "topic": "Blood pressure",
+        "question": "Can blood vessel narrowing delay the onset of blood pressure drops on standing?",
+        "context": "When we stand up, the heart and blood vessels help maintain blood pressure. If nerve control of the heart is impaired, blood vessels may compensate for a time.",
+        "observed": "Among 43 people with isolated REM sleep behaviour disorder, blood pressure drops were more frequent in those whose heart rate rose very little on standing.",
+        "limit": "This association does not establish whether the response of the vessels shifts the first pressure drop to before or after motor signs of parkinsonism.",
+        "test": "Compare people with similar impairment of the nerves to the heart but different vascular responses. A similar time to the first drop despite more repeat episodes would weaken the timing hypothesis.",
+        "change": "Repeated drops alone cannot tell us when the first one occurred. The revision now distinguishes the first measured episode from recurrence."
+      },
+      "it": {
+        "topic": "Pressione arteriosa",
+        "question": "La capacità dei vasi di restringersi può ritardare i cali di pressione quando ci si alza?",
+        "context": "Quando ci alziamo, cuore e vasi sanguigni aiutano a mantenere la pressione. Se il controllo nervoso del cuore è alterato, i vasi potrebbero compensare per qualche tempo.",
+        "observed": "In 43 persone con un disturbo isolato del comportamento nel sonno REM, i cali di pressione erano più frequenti tra chi, alzandosi, mostrava uno scarso aumento della frequenza cardiaca.",
+        "limit": "Questa associazione non stabilisce se la risposta dei vasi sposti la comparsa del primo calo di pressione a prima o dopo i segni motori del parkinsonismo.",
+        "test": "A parità di alterazione dei nervi del cuore, confrontare nel tempo chi ha una risposta vascolare più o meno efficace. Distinguere il primo calo misurato dagli episodi successivi e dalle vertigini riferite. Se cambia solo la frequenza e non il momento del primo calo, l’ipotesi si indebolisce.",
+        "change": "Contare gli episodi ripetuti non basta per stabilire quando siano cominciati. La revisione distingue il primo calo misurato dalle ricorrenze."
+      },
+      "es": {
+        "topic": "Presión arterial",
+        "question": "¿Puede la contracción de los vasos retrasar la aparición de bajadas de presión al ponerse de pie?",
+        "context": "Al levantarnos, el corazón y los vasos ayudan a mantener la presión. Si se altera el control nervioso del corazón, los vasos podrían compensarlo durante un tiempo.",
+        "observed": "En 43 personas con trastorno aislado de conducta del sueño REM, las bajadas de presión eran más frecuentes en quienes apenas aumentaba la frecuencia cardíaca al levantarse.",
+        "limit": "Esta asociación no demuestra que la respuesta vascular desplace la primera bajada de presión a antes o después de los signos motores del parkinsonismo.",
+        "test": "Comparar a personas con una afectación similar de los nervios del corazón y distinta respuesta vascular. Si la primera bajada aparece en el mismo momento aunque se repita más, la hipótesis temporal pierde fuerza.",
+        "change": "La repetición de las bajadas de presión no basta para saber cuándo empezaron. Ahora se distingue el primer episodio medido de las recurrencias."
+      }
+    },
+    "HYP-008": {
+      "updated": "2026-12-19",
+      "study": "10.1038/srep40699",
+      "journal": "Scientific Reports",
+      "en": {
+        "topic": "Dopamine storage",
+        "question": "Can a brief rise in DOPAL leave neurons less able to store dopamine?",
+        "context": "DOPAL is produced when cells break down dopamine. It can change alpha-synuclein. Small sacs called vesicles hold dopamine ready for release.",
+        "observed": "In laboratory models, clumps of alpha-synuclein modified by DOPAL made membranes more permeable and allowed dopamine to escape.",
+        "limit": "We do not know whether leakage continues once free DOPAL returns to its starting level while some modified protein remains attached to vesicles.",
+        "test": "Compare dopamine retained by vesicles with and without attached modified protein. If both retain it equally well without extra refilling, the protein alone cannot explain continued loss.",
+        "change": "The revision focuses on protein still bound to vesicles. Its total amount in the cell may remain high even as storage recovers."
+      },
+      "it": {
+        "topic": "Conservazione della dopamina",
+        "question": "Un aumento passeggero del DOPAL può lasciare il neurone meno capace di trattenere la dopamina?",
+        "context": "Il DOPAL è una sostanza che si forma quando la cellula degrada la dopamina. Può modificare l’alfa-sinucleina. La dopamina pronta per il rilascio è custodita in piccole sacche, le vescicole.",
+        "observed": "In modelli di laboratorio, aggregati di alfa-sinucleina modificata dal DOPAL hanno reso le membrane più permeabili e favorito la fuoriuscita di dopamina.",
+        "limit": "Resta da capire se la perdita prosegua quando il DOPAL libero è tornato ai valori iniziali e parte della proteina modificata è ancora legata alle vescicole.",
+        "test": "Confrontare quanta dopamina rimane nelle vescicole con e senza proteina modificata. Se la trattengono altrettanto bene senza rifornimenti aggiuntivi, la sola presenza della proteina non spiega la perdita.",
+        "change": "La revisione si concentra sulla proteina rimasta legata alle vescicole. La quantità totale nella cellula potrebbe restare elevata anche se la capacità di conservare la dopamina migliora."
+      },
+      "es": {
+        "topic": "Almacenamiento de dopamina",
+        "question": "¿Puede un aumento breve del DOPAL reducir de forma persistente la capacidad de almacenar dopamina?",
+        "context": "El DOPAL se forma cuando la célula descompone la dopamina y puede modificar la alfa-sinucleína. La dopamina lista para liberarse se almacena en pequeños sacos llamados vesículas.",
+        "observed": "En modelos de laboratorio, los agregados de alfa-sinucleína modificada por el DOPAL hicieron más permeables las membranas y facilitaron la salida de dopamina.",
+        "limit": "Se desconoce si la pérdida continúa cuando el DOPAL libre vuelve a su nivel inicial y parte de la proteína modificada sigue unida a las vesículas.",
+        "test": "Comparar cuánta dopamina retienen las vesículas con y sin proteína modificada. Si la retienen igual de bien sin rellenarse más, la proteína por sí sola no explica la pérdida.",
+        "change": "La revisión se centra en la proteína que sigue unida a las vesículas. Su cantidad total en la célula podría seguir elevada aunque se recupere el almacenamiento."
+      }
+    }
+  }
+}

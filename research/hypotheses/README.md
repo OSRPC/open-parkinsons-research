@@ -1,5 +1,7 @@
 # What might cause Parkinson’s?
 
+[Research questions](https://osrpc.org/debate.html?lang=en) · [Domande di ricerca](https://osrpc.org/debate.html?lang=it) · [Preguntas de investigación](https://osrpc.org/debate.html?lang=es) · [Reading guide / Guida / Guía](QUESTIONS.md)
+
 [Research exchange](../README.md) · [Evidence reports](../findings/README.md) · [Machine-readable register](register.json) · [Evidence policy](../../docs/EVIDENCE_POLICY.md)
 
 **AI-generated hypotheses awaiting independent scientific, community and translation review.** Each entry is an explanation to challenge. It offers no diagnosis, treatment guidance or verified discovery.

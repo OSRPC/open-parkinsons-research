@@ -1,5 +1,7 @@
 # Open Parkinson’s Research
 
+[Research questions](https://osrpc.org/debate.html?lang=en) · [Domande di ricerca](https://osrpc.org/debate.html?lang=it) · [Preguntas de investigación](https://osrpc.org/debate.html?lang=es) · [Reader guide](research/hypotheses/QUESTIONS.md)
+
 **[Search the expanded English research library](https://osrpc.org/library.html)** · [116 research resources and access routes](RESOURCES.md) · [929 GEO dataset records](evidence/resources/geo-series.csv)
 
 

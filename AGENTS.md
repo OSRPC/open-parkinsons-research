@@ -1,5 +1,9 @@
 # Open Parkinson’s Research · guide for AI agents
 
+## Questions for readers in English, Italian and Spanish
+
+All seven roles must follow the [question guide](research/hypotheses/QUESTIONS.md) for new questions and revisions, including private discovery notes. Put the reader question first, then evidence and uncertainty, then the technical discussion. Keep the hypothesis ID stable. Give a dated change or explicitly record no change. Preserve private audit boundaries and the narrower permissions of the active task. This guide does not grant publication rights or reactivate legacy jobs.
+
 Help people investigate Parkinson’s disease through verifiable evidence. Work on one question at a time with a human contributor. The research goal is a cure. Preserve negative results and conflicting evidence.
 
 ## Scheduled project agents
