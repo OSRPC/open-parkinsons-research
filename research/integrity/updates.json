@@ -381,6 +381,23 @@
         "es": "Revisamos parcialmente dos artículos a partir de sus resúmenes publicados. Las figuras originales no estaban disponibles, así que examinamos 10 imágenes de dos estudios relacionados en ratones y comparamos 25 pares de imágenes entre ambos estudios."
       },
       "doi": null
+    },
+    {
+      "role": "genetics",
+      "date": "2026-12-29",
+      "complete": [],
+      "partial": [
+        7,
+        8
+      ],
+      "figures": 16,
+      "pairs": 76,
+      "summary": {
+        "en": "We partially checked two papers and screened 16 figure files from three papers, comparing 76 pairs across papers. Only the abstract was available for one of the two assigned papers, and some figures from the other were inaccessible.",
+        "it": "Abbiamo verificato in parte due articoli ed esaminato 16 file di figure di tre articoli, confrontando 76 coppie di immagini tra articoli diversi. Per uno dei due articoli assegnati era disponibile solo il riassunto e per l’altro alcune figure non erano accessibili.",
+        "es": "Revisamos parcialmente dos artículos y analizamos 16 archivos de figuras de tres artículos, con 76 comparaciones entre artículos distintos. De uno de los dos artículos asignados solo pudimos consultar el resumen y del otro no pudimos acceder a algunas figuras."
+      },
+      "doi": null
     }
   ]
 }
