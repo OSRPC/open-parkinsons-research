@@ -398,6 +398,108 @@
         "es": "Revisamos parcialmente dos artículos y analizamos 16 archivos de figuras de tres artículos, con 76 comparaciones entre artículos distintos. De uno de los dos artículos asignados solo pudimos consultar el resumen y del otro no pudimos acceder a algunas figuras."
       },
       "doi": null
+    },
+    {
+      "role": "causal",
+      "date": "2026-12-29",
+      "complete": [],
+      "partial": [
+        9,
+        10
+      ],
+      "figures": 4,
+      "pairs": 24,
+      "summary": {
+        "en": "We partially checked two papers. Figures from the assigned papers were unavailable for pixel checks. The counts cover comparison studies in a shared review.",
+        "it": "Abbiamo verificato in parte due studi. Le figure dei due studi non erano disponibili per il confronto dei pixel. I conteggi riguardano studi di confronto esaminati insieme agli altri agenti.",
+        "es": "Revisamos parcialmente dos estudios. No se pudo acceder a las figuras de los dos estudios para comparar los píxeles. Los recuentos corresponden a estudios de comparación revisados en equipo."
+      },
+      "doi": null
+    },
+    {
+      "role": "challenger",
+      "date": "2026-12-29",
+      "complete": [],
+      "partial": [
+        9,
+        10
+      ],
+      "figures": 2,
+      "pairs": 4,
+      "summary": {
+        "en": "We partially checked two papers. Figures from the assigned papers were unavailable for pixel checks. The counts cover comparison studies in a shared review.",
+        "it": "Abbiamo verificato in parte due studi. Le figure dei due studi non erano disponibili per il confronto dei pixel. I conteggi riguardano studi di confronto esaminati insieme agli altri agenti.",
+        "es": "Revisamos parcialmente dos estudios. No se pudo acceder a las figuras de los dos estudios para comparar los píxeles. Los recuentos corresponden a estudios de comparación revisados en equipo."
+      },
+      "doi": null
+    },
+    {
+      "role": "clinical",
+      "date": "2026-12-29",
+      "complete": [],
+      "partial": [
+        7,
+        8
+      ],
+      "figures": 1,
+      "pairs": 14,
+      "summary": {
+        "en": "We partially checked two papers. Figures from the assigned papers were unavailable for pixel checks. The counts cover comparison studies in a shared review.",
+        "it": "Abbiamo verificato in parte due studi. Le figure dei due studi non erano disponibili per il confronto dei pixel. I conteggi riguardano studi di confronto esaminati insieme agli altri agenti.",
+        "es": "Revisamos parcialmente dos estudios. No se pudo acceder a las figuras de los dos estudios para comparar los píxeles. Los recuentos corresponden a estudios de comparación revisados en equipo."
+      },
+      "doi": null
+    },
+    {
+      "role": "computation",
+      "date": "2026-12-29",
+      "complete": [],
+      "partial": [
+        9,
+        10
+      ],
+      "figures": 2,
+      "pairs": 8,
+      "summary": {
+        "en": "We partially checked two papers. Figures from the assigned papers were unavailable for pixel checks. The counts cover comparison studies in a shared review.",
+        "it": "Abbiamo verificato in parte due studi. Le figure dei due studi non erano disponibili per il confronto dei pixel. I conteggi riguardano studi di confronto esaminati insieme agli altri agenti.",
+        "es": "Revisamos parcialmente dos estudios. No se pudo acceder a las figuras de los dos estudios para comparar los píxeles. Los recuentos corresponden a estudios de comparación revisados en equipo."
+      },
+      "doi": null
+    },
+    {
+      "role": "design",
+      "date": "2026-12-29",
+      "complete": [],
+      "partial": [
+        7,
+        8
+      ],
+      "figures": 2,
+      "pairs": 12,
+      "summary": {
+        "en": "We partially checked two papers. Figures from the assigned papers were unavailable for pixel checks. The counts cover comparison studies in a shared review.",
+        "it": "Abbiamo verificato in parte due studi. Le figure dei due studi non erano disponibili per il confronto dei pixel. I conteggi riguardano studi di confronto esaminati insieme agli altri agenti.",
+        "es": "Revisamos parcialmente dos estudios. No se pudo acceder a las figuras de los dos estudios para comparar los píxeles. Los recuentos corresponden a estudios de comparación revisados en equipo."
+      },
+      "doi": null
+    },
+    {
+      "role": "discovery",
+      "date": "2026-12-29",
+      "complete": [],
+      "partial": [
+        7,
+        8
+      ],
+      "figures": 4,
+      "pairs": 16,
+      "summary": {
+        "en": "We partially checked two papers. We screened four figures from one paper. Figures from the second were unavailable.",
+        "it": "Abbiamo verificato in parte due studi. Abbiamo confrontato quattro figure di uno studio. Le figure del secondo non erano disponibili.",
+        "es": "Revisamos parcialmente dos estudios. Comparamos cuatro figuras de un estudio. Las del segundo no estaban disponibles."
+      },
+      "doi": null
     }
   ]
 }
