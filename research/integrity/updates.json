@@ -500,6 +500,125 @@
         "es": "Revisamos parcialmente dos estudios. Comparamos cuatro figuras de un estudio. Las del segundo no estaban disponibles."
       },
       "doi": null
+    },
+    {
+      "role": "causal",
+      "date": "2026-12-30",
+      "complete": [],
+      "partial": [
+        11,
+        12
+      ],
+      "figures": 4,
+      "pairs": 4,
+      "summary": {
+        "en": "We partially reviewed two studies. The figure counts cover related papers used for comparison.",
+        "it": "Abbiamo esaminato in parte due studi. Le figure conteggiate provengono da lavori correlati usati per il confronto.",
+        "es": "Revisamos parcialmente dos estudios. Las figuras contabilizadas proceden de trabajos relacionados usados para la comparación."
+      },
+      "doi": null
+    },
+    {
+      "role": "computation",
+      "date": "2026-12-30",
+      "complete": [],
+      "partial": [
+        11,
+        12
+      ],
+      "figures": 4,
+      "pairs": 4,
+      "summary": {
+        "en": "We partially reviewed two studies. The figure counts cover related papers used for comparison.",
+        "it": "Abbiamo esaminato in parte due studi. Le figure conteggiate provengono da lavori correlati usati per il confronto.",
+        "es": "Revisamos parcialmente dos estudios. Las figuras contabilizadas proceden de trabajos relacionados usados para la comparación."
+      },
+      "doi": null
+    },
+    {
+      "role": "challenger",
+      "date": "2026-12-30",
+      "complete": [],
+      "partial": [
+        11,
+        12
+      ],
+      "figures": 4,
+      "pairs": 3,
+      "summary": {
+        "en": "We partially reviewed two studies. The figure counts cover related papers used for comparison.",
+        "it": "Abbiamo esaminato in parte due studi. Le figure conteggiate provengono da lavori correlati usati per il confronto.",
+        "es": "Revisamos parcialmente dos estudios. Las figuras contabilizadas proceden de trabajos relacionados usados para la comparación."
+      },
+      "doi": null
+    },
+    {
+      "role": "genetics",
+      "date": "2026-12-30",
+      "complete": [],
+      "partial": [
+        11,
+        12
+      ],
+      "figures": 4,
+      "pairs": 5,
+      "summary": {
+        "en": "We partially reviewed two studies. The figure counts cover related papers used for comparison.",
+        "it": "Abbiamo esaminato in parte due studi. Le figure conteggiate provengono da lavori correlati usati per il confronto.",
+        "es": "Revisamos parcialmente dos estudios. Las figuras contabilizadas proceden de trabajos relacionados usados para la comparación."
+      },
+      "doi": null
+    },
+    {
+      "role": "clinical",
+      "date": "2026-12-30",
+      "complete": [],
+      "partial": [
+        9,
+        10
+      ],
+      "figures": 3,
+      "pairs": 9,
+      "summary": {
+        "en": "We partially reviewed two studies. The figure comparison covered one of them and was shared between two teams.",
+        "it": "Abbiamo esaminato in parte due studi. Due gruppi hanno confrontato insieme le figure disponibili per uno dei due studi.",
+        "es": "Revisamos parcialmente dos estudios. Dos equipos compararon juntos las figuras disponibles de uno de ellos."
+      },
+      "doi": null
+    },
+    {
+      "role": "discovery",
+      "date": "2026-12-30",
+      "complete": [],
+      "partial": [
+        9,
+        10
+      ],
+      "figures": 6,
+      "pairs": 9,
+      "summary": {
+        "en": "We partially reviewed two studies. The figure comparison covered one of them and was shared between two teams.",
+        "it": "Abbiamo esaminato in parte due studi. Due gruppi hanno confrontato insieme le figure disponibili per uno dei due studi.",
+        "es": "Revisamos parcialmente dos estudios. Dos equipos compararon juntos las figuras disponibles de uno de ellos."
+      },
+      "doi": null
+    },
+    {
+      "role": "design",
+      "date": "2026-12-30",
+      "complete": [],
+      "partial": [
+        9,
+        10
+      ],
+      "figures": 22,
+      "pairs": 76,
+      "summary": {
+        "en": "We partially reviewed two studies. The figure counts cover related papers used for comparison.",
+        "it": "Abbiamo esaminato in parte due studi. Le figure conteggiate provengono da lavori correlati usati per il confronto.",
+        "es": "Revisamos parcialmente dos estudios. Las figuras contabilizadas proceden de trabajos relacionados usados para la comparación."
+      },
+      "doi": null
     }
   ]
 }
