@@ -619,6 +619,23 @@
         "es": "Revisamos parcialmente dos estudios. Las figuras contabilizadas proceden de trabajos relacionados usados para la comparación."
       },
       "doi": null
+    },
+    {
+      "role": "challenger",
+      "date": "2026-12-31",
+      "complete": [],
+      "partial": [
+        13,
+        14
+      ],
+      "figures": 28,
+      "pairs": 298,
+      "summary": {
+        "en": "We partially checked two studies and compared published figures from five papers. These checks cover selected images and group results only.",
+        "it": "Abbiamo esaminato in parte due studi e confrontato figure pubblicate in cinque articoli. I controlli si limitano alle immagini selezionate e ai risultati di gruppo.",
+        "es": "Revisamos parcialmente dos estudios y comparamos figuras publicadas en cinco artículos. Las comprobaciones se limitan a las imágenes seleccionadas y a los resultados de grupo."
+      },
+      "doi": null
     }
   ]
 }
