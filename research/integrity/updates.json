@@ -636,6 +636,23 @@
         "es": "Revisamos parcialmente dos estudios y comparamos figuras publicadas en cinco artículos. Las comprobaciones se limitan a las imágenes seleccionadas y a los resultados de grupo."
       },
       "doi": null
+    },
+    {
+      "role": "design",
+      "date": "2027-01-01",
+      "complete": [],
+      "partial": [
+        11,
+        12
+      ],
+      "figures": 11,
+      "pairs": 30,
+      "summary": {
+        "en": "We partially checked two animal studies. We compared 11 figure files from one of them and a related study. Figures from the other queued study were unavailable for pixel checks.",
+        "it": "Abbiamo esaminato in parte due studi su animali. Abbiamo confrontato 11 immagini tratte da uno dei due studi e da un lavoro correlato. Le figure dell’altro studio in elenco non erano disponibili per il confronto dei pixel.",
+        "es": "Revisamos parcialmente dos estudios en animales. Comparamos 11 imágenes de uno de ellos y de un trabajo relacionado. Las figuras del otro estudio de la lista no estaban disponibles para comparar los píxeles."
+      },
+      "doi": "10.1073/pnas.0813415106"
     }
   ]
 }
