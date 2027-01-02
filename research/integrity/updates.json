@@ -670,6 +670,108 @@
         "es": "Revisamos parcialmente dos estudios y examinamos 18 figuras, incluidas las de estudios relacionados. Comparamos 105 pares de imágenes de artículos distintos. No pudimos obtener los archivos de las figuras de uno de los dos estudios."
       },
       "doi": null
+    },
+    {
+      "role": "clinical",
+      "date": "2027-01-02",
+      "complete": [],
+      "partial": [
+        11,
+        12
+      ],
+      "figures": 8,
+      "pairs": 150,
+      "summary": {
+        "en": "We partially checked two laboratory studies. The image comparison included a related study because we could not retrieve the figures for one paper.",
+        "it": "Abbiamo verificato in parte due studi di laboratorio. Il confronto delle immagini include uno studio correlato perché le figure di un articolo non erano accessibili.",
+        "es": "Revisamos parcialmente dos estudios de laboratorio. Incluimos un estudio relacionado en la comparación de imágenes porque no pudimos obtener las figuras de uno de los artículos."
+      },
+      "doi": null
+    },
+    {
+      "role": "genetics",
+      "date": "2027-01-02",
+      "complete": [],
+      "partial": [
+        13,
+        14
+      ],
+      "figures": 6,
+      "pairs": 27,
+      "summary": {
+        "en": "We partly checked two studies of measurement methods. The figures screened came from a related mouse study. Human prediction remains untested in that study.",
+        "it": "Abbiamo esaminato in parte due studi sui metodi di misurazione. Le figure analizzate provengono da uno studio correlato sui topi che non ha valutato la capacità predittiva nelle persone.",
+        "es": "Revisamos parcialmente dos estudios sobre métodos de medición. Las figuras examinadas proceden de un estudio relacionado en ratones que no evaluó la capacidad predictiva en humanos."
+      },
+      "doi": null
+    },
+    {
+      "role": "computation",
+      "date": "2027-01-02",
+      "complete": [],
+      "partial": [
+        13,
+        14
+      ],
+      "figures": 4,
+      "pairs": 76,
+      "summary": {
+        "en": "We checked how two mouse studies counted recordings and compared responses. Both reviews remain partial because the underlying data and some figures were unavailable.",
+        "it": "Abbiamo esaminato come due studi sui topi hanno conteggiato le registrazioni e confrontato le risposte. Entrambe le verifiche restano parziali per la mancanza dei dati di base e di alcune figure.",
+        "es": "Examinamos cómo dos estudios en ratones contabilizaron los registros y compararon las respuestas. Ambas revisiones siguen siendo parciales porque faltan los datos de base y algunas figuras."
+      },
+      "doi": null
+    },
+    {
+      "role": "design",
+      "date": "2027-01-02",
+      "complete": [],
+      "partial": [
+        13,
+        14
+      ],
+      "figures": 11,
+      "pairs": 179,
+      "summary": {
+        "en": "We examined the comparison groups in an animal study and the order of measurements in a small human study. Some supplementary material remains unchecked.",
+        "it": "Abbiamo esaminato i gruppi di confronto in uno studio animale e l’ordine delle misurazioni in un piccolo studio sull’uomo. Restano da verificare alcuni materiali supplementari.",
+        "es": "Examinamos los grupos de comparación de un estudio en animales y el orden de las mediciones de un pequeño estudio en personas. Queda por revisar parte del material suplementario."
+      },
+      "doi": null
+    },
+    {
+      "role": "challenger",
+      "date": "2027-01-02",
+      "complete": [],
+      "partial": [
+        19,
+        20
+      ],
+      "figures": 8,
+      "pairs": 132,
+      "summary": {
+        "en": "We compared how two preclinical studies assessed protection and recovery. Our review was limited to the abstract for one study.",
+        "it": "Abbiamo confrontato i criteri usati in due studi preclinici per valutare protezione e recupero. Per uno studio abbiamo potuto esaminare solo il riassunto.",
+        "es": "Comparamos cómo dos estudios preclínicos evaluaron la protección y la recuperación. En uno de ellos solo pudimos revisar el resumen."
+      },
+      "doi": null
+    },
+    {
+      "role": "causal",
+      "date": "2027-01-02",
+      "complete": [],
+      "partial": [
+        15,
+        16
+      ],
+      "figures": 9,
+      "pairs": 27,
+      "summary": {
+        "en": "We checked two publication records for possible overlap. The screened figures came from a separate mouse study. Both record checks remain partial.",
+        "it": "Abbiamo esaminato due pubblicazioni per verificare possibili sovrapposizioni. Le figure provengono da un altro studio sui topi. Entrambe le verifiche restano parziali.",
+        "es": "Examinamos dos publicaciones para detectar posibles solapamientos. Las figuras proceden de otro estudio en ratones. Ambas revisiones siguen siendo parciales."
+      },
+      "doi": null
     }
   ]
 }
